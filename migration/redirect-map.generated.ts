@@ -13,6 +13,21 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/jerusalem-dead-sea-bethlehem-group-day-tour-from-sharm",
+    "destination": "/sharm-el-sheikh-small-group-day-tours",
+    "permanent": true
+  },
+  {
+    "source": "/es/jerusalen-mar-muerto-y-belen-desde-sharm-el-sheij-excursion-en-grupo",
+    "destination": "/es/excursiones-de-un-dia-en-grupo-reducido-a-sharm-el-sheij",
+    "permanent": true
+  },
+  {
+    "source": "/ja/kokkyo-o-futatsu-koeru-ichi-nichi-erusaremu-shi-umi",
+    "destination": "/ja/sharumuerusheiku-sho-gurupu-higaeri-tsua",
+    "permanent": true
+  },
+  {
     "source": "/cairo-alexandria-city-break-5-days",
     "destination": "/4-day-history-culture-escape",
     "permanent": true
@@ -604,17 +619,17 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/guide/sharm-el-sheikh/sharm-el-sheikh-to-jerusalem-and-dead-sea",
-    "destination": "/jerusalem-dead-sea-bethlehem-group-day-tour-from-sharm",
+    "destination": "/sharm-el-sheikh-small-group-day-tours",
     "permanent": true
   },
   {
     "source": "/es/guide/sharm-el-sheikh/excursion-de-dia-completo-de-sharm-el-sheikh-a-jerusalen-y-el-mar-muerto",
-    "destination": "/es/jerusalen-mar-muerto-y-belen-desde-sharm-el-sheij-excursion-en-grupo",
+    "destination": "/es/excursiones-de-un-dia-en-grupo-reducido-a-sharm-el-sheij",
     "permanent": true
   },
   {
     "source": "/ja/guide/sharumu-eru-sheiku/sharumuerusheiku-kara-erusaremu-to-shikai-e-no-furudeitua",
-    "destination": "/ja/kokkyo-o-futatsu-koeru-ichi-nichi-erusaremu-shi-umi",
+    "destination": "/ja/sharumuerusheiku-sho-gurupu-higaeri-tsua",
     "permanent": true
   },
   {
@@ -1804,7 +1819,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/jerusalem-dead-sea-bethlehem-group-day-tour-from-sharm",
-    "destination": "/ja/kokkyo-o-futatsu-koeru-ichi-nichi-erusaremu-shi-umi",
+    "destination": "/ja/sharumuerusheiku-sho-gurupu-higaeri-tsua",
     "permanent": true
   },
   {
@@ -6709,7 +6724,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/jerusalem-dead-sea-bethlehem-group-day-tour-from-sharm",
-    "destination": "/es/jerusalen-mar-muerto-y-belen-desde-sharm-el-sheij-excursion-en-grupo",
+    "destination": "/es/excursiones-de-un-dia-en-grupo-reducido-a-sharm-el-sheij",
     "permanent": true
   },
   {

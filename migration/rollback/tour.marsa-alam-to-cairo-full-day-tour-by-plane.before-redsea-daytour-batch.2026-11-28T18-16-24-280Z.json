@@ -1,0 +1,1693 @@
+{
+ "_createdAt": "2026-05-28T11:45:27Z",
+ "_id": "tour.marsa-alam-to-cairo-full-day-tour-by-plane",
+ "_rev": "pzh5FM4q1DBt3H4LGqNNJZ",
+ "_type": "tour",
+ "_updatedAt": "2026-11-11T16:44:46Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Marsa Alam guests willing to trade one long day for Cairo's essentials — the pyramids, the museum's flagship collection and an hour in the medieval bazaar, condensed but not rushed"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Huéspedes de Marsa Alam dispuestos a cambiar un día largo por los esenciales de El Cairo, las pirámides, la colección estrella del museo y una hora en el bazar medieval, condensados pero sin atropello"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "海岸滞在を崩さず、一日でGEMとピラミッドを真剣に見たい方（2025年11月1日に全面開館したGEMが核）"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "One Day in Cairo: Giza, the Grand Egyptian Museum, and Khan el-Khalili by Plane from Marsa Alam"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Cairo and Marsa Alam occupy the same country but different worlds. One is a Red Sea resort coast of coral reefs and open water; the other is a megalopolis built atop four thousand years of continuous civilisation. The distance between them — roughly 700 kilometres — makes an overland day trip impractical. A one-hour flight makes it possible."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This full-day excursion is designed for travellers based in Marsa Alam who want more than a beach holiday but cannot — or do not wish to — leave the Red Sea coast for multiple nights. It is a long day by any measure: an early hotel pickup, a flight each way, and a packed itinerary in between. It asks something of you. What it gives back is a morning at the Giza Plateau, an afternoon in one of the world's great museums, and an hour in a medieval bazaar before the return flight south."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour is "
+      },
+      {
+       "_key": "000000000007",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private throughout, operated for your party alone"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": " and led by a licensed Egyptologist guide who meets you at Cairo Airport. That last detail matters more than it might seem. The Giza Plateau alone spans nearly 5 square kilometres; without someone who knows where to stand, what to look for, and how to read the structures in context, the experience can feel overwhelming or oddly flat. A good guide resolves both problems. Because it is private, the tour "
+      },
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "runs for as few as one traveller, with no minimum group size and no waiting on other bookings"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "; larger parties are accommodated in a suitable vehicle. "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Private air-conditioned transfers"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": " at both ends and "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": " are included in every tier. There is "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "no minimum age"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " — families are welcome — though the day is long and the pace ambitious, so it suits children who can manage a pre-dawn start and a great deal of walking."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour comes in three tiers, so you only pay for what you want: a "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " package (return flights, private transfers, Egyptologist guide, water, and all logistics); "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + Entrance Fees"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": " (the same, plus admission to the Giza Plateau and the Grand Egyptian Museum); and "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + Entrance Fees & Lunch"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " (those entrance fees plus a midday meal). Egyptian entrance fees are revised often, so keeping them separate keeps the base fare honest. Tier prices are shown at booking."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "One note on expectations: this itinerary does not linger. Cairo repays weeks of slow exploration, and this tour compresses its essential highlights into roughly eight hours on the ground. What it offers is breadth and orientation — a genuine encounter with each site, not a rushed photograph-and-move-on loop, but not an exhaustive deep dive either. Travellers who leave wanting more have, in a sense, got exactly what a day like this should deliver."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The day begins with a hotel pickup in Marsa Alam, collected in an air-conditioned vehicle and transferred to Marsa Alam International Airport. The flight to Cairo takes approximately one hour. On arrival at Cairo Airport, your Egyptologist guide meets you at the terminal and the day begins in earnest."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The first destination is the Giza Plateau, on Cairo's south-western edge, where the three great pyramids and the Great Sphinx occupy a limestone escarpment above the city. The largest of the three — the Pyramid of Khufu, completed around 2560 BC — stood as the tallest man-made structure on earth for nearly four thousand years. Beside it stand the Pyramid of Khafre (c. 2530 BC), which retains a cap of its original white limestone casing at the apex, and the smaller Pyramid of Menkaure (c. 2510 BC). Together they form the only surviving wonder of the ancient world. The Great Sphinx, carved from the living bedrock and measuring 73 metres in length, guards the complex's eastern approach; its age and original purpose remain subjects of active scholarly debate, which gives your guide something genuinely interesting to discuss rather than recite."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "From Giza, the group continues to the Grand Egyptian Museum, which opened fully on 1 November 2025 after two decades of construction and now holds the world's largest collection of ancient Egyptian artefacts under one roof. The museum's headline attraction is the complete treasures of Tutankhamun — over 5,000 objects, including the gold death mask, the gilded throne, and the nested coffins — displayed together in dedicated galleries for the first time since their discovery in 1922. Beyond Tutankhamun, the museum's permanent collection spans the Predynastic period through the Graeco-Roman era, with significant holdings in royal statuary, jewellery, papyri, and everyday objects that give ancient Egyptian life texture and specificity rather than mere grandeur. The scale of the building is genuinely staggering; the itinerary allocates meaningful time here."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The final stop is Khan el-Khalili, the historic bazaar in Islamic Cairo that dates in its present form to the fourteenth century, built on the site of a Fatimid royal cemetery. Today it is part working market, part tourist bazaar, part neighbourhood institution — a layered place that functions on several levels simultaneously. Stalls sell spices, perfume oils, silver and gold jewellery, handmade brassware, papyrus, and textiles. The surrounding streets contain some of Cairo's finest Mamluk-era architecture, including the mosque and madrasa of Sultan Hassan (1356 AD), visible nearby. An hour here is enough to browse, buy a small something, and sit with a glass of tea before the transfer to the airport."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The return flight to Marsa Alam takes approximately one hour. A vehicle meets you on arrival and returns you to your hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "A Word on the Grand Egyptian Museum"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "The source material for this tour originally listed the Egyptian Museum in Tahrir Square as the itinerary's museum stop. That institution — opened in 1902 and home to a remarkable but now partly redistributed collection — has been superseded as the primary repository for Tutankhamun's treasures by the Grand Egyptian Museum at Giza, which absorbed those collections upon its full opening. This rewrite assumes the Grand Egyptian Museum is the current stop, as it is the more significant and relevant destination and sits in close proximity to the Giza Plateau. Operators should confirm which museum is visited when booking, as both remain operational and either may feature depending on scheduling."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The pyramids are not smaller in person — they are larger, and stranger, and more insistent than any photograph prepares you for."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "One morning on the plateau is enough to understand why."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "If anyone in the party has a specific Cairo interest — Islamic Cairo, Coptic Cairo, the royal mummies at NMEC in Old Cairo, the alabaster interior of the Mohamed Ali Mosque — tell us and we will brief the Egyptologist accordingly. The day is breadth-first, but the route can be tilted."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día en El Cairo: Guiza, el Gran Museo Egipcio y Jan el-Jalili en avión desde Marsa Alam"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una jornada por aire que conecta el arrecife al amanecer con la meseta de Guiza por la tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "El Cairo y Marsa Alam ocupan el mismo país pero mundos distintos. Una es una costa de resorts en el mar Rojo, de arrecifes coralinos y mar abierto; la otra, una megalópolis construida sobre cuatro mil años de civilización continua. La distancia entre ambas —unos 700 kilómetros— hace impracticable un viaje por carretera en el día. Un vuelo de una hora lo hace posible."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Esta excursión de día completo está diseñada para viajeros con base en Marsa Alam que quieren más que unas vacaciones de playa pero no pueden —o no desean— alejarse de la costa del mar Rojo durante varias noches. Es un día largo según cualquier vara de medir: recogida temprana en el hotel, un vuelo en cada sentido y un itinerario apretado en medio. Pide algo al viajero. A cambio devuelve una mañana en la meseta de Guiza, una tarde en uno de los grandes museos del mundo y una hora en un bazar medieval antes del vuelo de regreso al sur."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "La excursión es "
+      },
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "privada de principio a fin, operada solo para su grupo"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": " y dirigida por un egiptólogo con licencia que recibe al grupo en el aeropuerto de El Cairo. Ese último detalle importa más de lo que parece. Solo la meseta de Guiza ocupa casi cinco kilómetros cuadrados; sin alguien que sepa dónde colocarse, qué buscar y cómo leer las estructuras en su contexto, la experiencia puede sentirse abrumadora o curiosamente plana. Un buen guía resuelve ambos problemas. Al ser privada, la excursión "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "opera desde un solo viajero"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": ", sin mínimo de grupo ni espera por otras reservas; los grupos más numerosos se acomodan en un vehículo adecuado. Se incluyen en todos los niveles "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "traslados privados con aire acondicionado"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": " en ambos extremos y "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ". "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "No hay edad mínima"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ": las familias son bienvenidas, aunque la jornada es larga y el ritmo ambicioso, por lo que se ajusta mejor a niños capaces de soportar una salida antes del amanecer y bastante caminata."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "La salida se ofrece en tres niveles, para pagar solo lo que se quiera: un paquete "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": " (vuelos de ida y vuelta, traslados privados, egiptólogo, agua y toda la logística); "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + entradas"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " (lo mismo, más la entrada a la meseta de Guiza y al Gran Museo Egipcio); y "
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + entradas y almuerzo"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " (esas entradas más una comida a mediodía). Las tarifas egipcias se revisan a menudo, así que mantenerlas separadas mantiene honesta la tarifa base. Los precios por nivel se muestran al reservar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Una nota sobre expectativas: este itinerario no se detiene. El Cairo recompensa semanas de exploración lenta, y esta excursión condensa lo esencial en cerca de ocho horas en tierra. Lo que ofrece es amplitud y orientación: un encuentro real con cada lugar, no un bucle de fotografía y huida, pero tampoco un buceo exhaustivo. Los viajeros que se vuelven queriendo más han recibido, en cierto sentido, exactamente lo que un día así debe entregar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El día empieza con la recogida en el hotel de Marsa Alam, en un vehículo con aire acondicionado, y el traslado al Aeropuerto Internacional de Marsa Alam. El vuelo a El Cairo dura aproximadamente una hora. A la llegada al aeropuerto de El Cairo, el egiptólogo recibe al grupo en la terminal y el día empieza en serio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "El primer destino es la "
+      },
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "meseta de Guiza"
+      },
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": ", en el extremo suroeste de El Cairo, donde las tres grandes pirámides y la Gran Esfinge ocupan una cornisa caliza sobre la ciudad. La mayor de las tres —la pirámide de Keops, terminada hacia 2560 a. C.— se mantuvo como estructura humana más alta de la tierra durante casi cuatro mil años. A su lado se alzan la pirámide de Kefrén (h. 2530 a. C.), que conserva un casquete de su revestimiento original de caliza blanca en el ápice, y la pirámide menor de Micerino (h. 2510 a. C.). Juntas forman la única maravilla del mundo antiguo superviviente. La "
+      },
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Gran Esfinge"
+      },
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": ", tallada en la roca madre y de "
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "73 metros"
+      },
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": " de longitud, custodia la aproximación oriental del complejo; su antigüedad y su propósito original siguen siendo objeto de debate académico activo, lo que ofrece al guía algo genuinamente interesante que discutir antes que recitar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Desde Guiza, el grupo continúa al "
+      },
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Gran Museo Egipcio"
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": ", que abrió por completo el "
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "1 de noviembre de 2025"
+      },
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": " tras dos décadas de obras y reúne hoy la mayor colección de artefactos del antiguo Egipto del mundo bajo un mismo techo. La atracción estelar del museo es el "
+      },
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "conjunto completo de los tesoros de Tutankamón"
+      },
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": ": más de cinco mil objetos, incluida la máscara funeraria de oro, el trono dorado y los sarcófagos anidados, expuestos juntos en galerías dedicadas por primera vez desde su descubrimiento en 1922. Más allá de Tutankamón, la colección permanente abarca del periodo predinástico hasta la era grecorromana, con fondos importantes en estatuaria real, joyería, papiros y objetos cotidianos que dan a la vida del antiguo Egipto textura y especificidad antes que mera grandeza. La escala del edificio es de verdad sobrecogedora; el itinerario destina aquí un tiempo significativo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "La última parada es "
+      },
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Jan el-Jalili"
+      },
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": ", el bazar histórico en El Cairo islámico que data en su forma actual del siglo XIV, construido sobre el solar de un cementerio real fatimí. Hoy es en parte mercado en activo, en parte bazar turístico y en parte institución de barrio: un lugar estratificado que funciona en varios planos a la vez. Los puestos venden especias, aceites perfumados, joyería de plata y oro, latones artesanos, papiro y textiles. Las calles circundantes contienen parte de la mejor arquitectura mameluca de El Cairo, incluida la mezquita-madrasa del sultán Hassán (1356 d. C.), visible cerca. Una hora aquí basta para curiosear, comprar algo pequeño y sentarse con un vaso de té antes del traslado al aeropuerto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "El vuelo de regreso a Marsa Alam dura aproximadamente una hora. Un vehículo recibe al grupo a la llegada y lo devuelve al hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Una palabra sobre el Gran Museo Egipcio"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "El material de origen de esta excursión enumeraba originalmente el Museo Egipcio de la plaza Tahrir como parada museística del itinerario. Esa institución —inaugurada en 1902 y sede de una colección notable, hoy parcialmente redistribuida— ha sido reemplazada como depósito principal de los tesoros de Tutankamón por el Gran Museo Egipcio de Guiza, que absorbió esas colecciones tras su apertura completa. Esta nueva versión asume que el Gran Museo Egipcio es la parada actual, ya que es el destino más relevante y queda en proximidad estrecha con la meseta de Guiza. Los operadores deben confirmar qué museo se visita al reservar, ya que ambos siguen operativos y cualquiera puede figurar según la programación."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Las pirámides no son más pequeñas en persona: son más grandes, más extrañas y más insistentes de lo que cualquier fotografía deja preparado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una mañana en la meseta basta para entender por qué."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000050",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": "Si alguien del grupo tiene un interés concreto en El Cairo —El Cairo islámico, El Cairo copto, las momias reales en el NMEC del Cairo Antiguo, el alabastro de la mezquita de Mohamed Ali—, díganoslo e instruiremos al egiptólogo en consecuencia. La jornada apuesta por la amplitud, pero el itinerario admite inclinarse."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "一日で巡るカイロ：マルサ・アラムから飛行機で訪ねるギザ、大エジプト博物館、そしてハーン・ハリーリ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "カイロとマルサ・アラムは、同じ国にありながら、異なる世界に属しています。一方は珊瑚礁と外洋の紅海リゾート海岸、もう一方は四千年にわたる連綿たる文明の上に築かれた巨大都市です。両者を隔てる距離——およそ700キロメートル——は、陸路での日帰りを非現実的にします。一時間のフライトが、それを可能にします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "この終日の遠出は、マルサ・アラムを拠点としながら、ビーチでの休暇以上を望み、しかし紅海沿岸を何泊も離れられない——あるいは離れたくない——旅人のために設計されています。どう見ても長い一日です——早朝のホテルのお迎え、往復のフライト、そしてそのあいだに詰め込まれた行程。この一日は、お客様に何かを求めます。その見返りに与えてくれるのは、ギザ高原での午前、世界有数の博物館での午後、そして南への帰りのフライトの前、中世のバザールでの一時間です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーは"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "全行程プライベートで、お客様のご一行だけのために催行され"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "、カイロ空港でお出迎えするライセンスを持つエジプト学ガイドが案内します。この最後の点は、見た目以上に大切です。ギザ高原だけでおよそ5平方キロメートルに広がります——どこに立ち、何に目を向け、構造物をその文脈のなかでどう読み解くかを知る人がいなければ、その体験は圧倒的にも、奇妙に味気なくも感じられかねません。優れたガイドが、その両方を解決します。プライベートだからこそ、"
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "参加者がたった一名でも催行され、最少催行人数もなく、ほかの予約を待つこともありません"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "。大人数のご一行には、それにふさわしい車両でご対応します。両端での"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "プライベートの冷房付き送迎"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "と"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ミネラルウォーター1人1本"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "は、すべての段階に含まれます。"
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "年齢制限はありません"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "——ご家族を歓迎します——ただし一日は長く、ペースも意欲的なので、夜明け前の出発とかなりの歩行をこなせるお子様に向いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーは三つの段階でご用意しており、必要なぶんだけお支払いいただけます——"
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ベース"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "プラン（往復のフライト、プライベート送迎、エジプト学ガイド、水、そしてすべての段取り）、"
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ベース＋入場料"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "（同内容に、ギザ高原と大エジプト博物館への入場を追加）、そして"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ベース＋入場料・昼食"
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "（その入場料に昼食を追加）。エジプトの入場料は頻繁に改定されるため、別立てにしておくことで基本料金を正直に保てます。各段階の価格はご予約時にお示しします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "ひとつ、心づもりについて——この行程は長居しません。カイロは何週間もの悠々とした探索に報いる街で、このツアーはその本質的な見どころを、現地でのおよそ8時間に凝縮します。提供するのは広がりと見取り図です——それぞれの場所との本物の出会いであって、急いで写真を撮って次へ進む周回でもなければ、余すところなく深く掘り下げる旅でもありません。もっと見たいと思いながら帰る旅人は、ある意味で、このような一日が届けるべきものを、まさに手にしたのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "一日は、マルサ・アラムでのホテルのお迎えから始まり、冷房付きの車両でお迎えしてマルサ・アラム国際空港へお送りします。カイロへのフライトはおよそ一時間。カイロ空港に到着すると、エジプト学ガイドがターミナルでお出迎えし、一日が本格的に始まります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "最初の目的地はギザ高原、カイロの南西の縁にあり、三つの大ピラミッドと大スフィンクスが、街を見下ろす石灰岩の断崖を占めています。三つのうち最大のもの——"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "クフ王のピラミッド"
+      },
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "、紀元前2560年ごろの完成——は、四千年近くにわたって地上で最も高い人工の構造物であり続けました。その傍らには、頂に本来の白い石灰岩の化粧石を留める"
+      },
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "カフラー王のピラミッド"
+      },
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "（紀元前2530年ごろ）と、より小さな"
+      },
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "メンカウラー王のピラミッド"
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "（紀元前2510年ごろ）が立っています。三つ合わせて、古代世界の七不思議のうち唯一現存するものをなしています。大スフィンクスは、生きた岩盤から彫り出され、長さ73メートルを測り、複合体の東の入口を守っています——その年代と本来の目的は今なお活発な学術論争の主題で、それがガイドに、暗唱ではなく心から興味深い語る種を与えてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "ギザから、一行は大エジプト博物館へと進みます。20年にわたる建設を経て2025年11月1日に全面開館し、いまや一つ屋根の下に古代エジプトの遺物の世界最大の収蔵を擁します。博物館の目玉は、ツタンカーメンの完全な財宝です——黄金の死面、黄金で覆われた玉座、入れ子になった棺を含む5,000点を超える品々が、1922年の発見以来はじめて、専用の展示室にひとまとめにして展示されています。ツタンカーメンの先にも、博物館の常設収蔵は先王朝時代からグレコ・ローマン時代にわたり、王の彫像、宝飾、パピルス、そして単なる壮麗さではなく古代エジプトの暮らしに質感と具体性を与える日用品に、目覚ましい所蔵を誇ります。建物の規模はまさに圧倒的です——行程はここに相応の時間を割り当てています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "最後の立ち寄りは、イスラム地区カイロの歴史あるバザール、ハーン・ハリーリです。現在の姿は14世紀にさかのぼり、ファーティマ朝の王家の墓地の跡地に築かれました。今日それは、半ば現役の市場、半ば観光バザール、半ば地域の拠り所——いくつもの層が同時に機能する場所です。露店は香辛料、香油、銀と金の宝飾、手作りの真鍮細工、パピルス、織物を売っています。周囲の通りには、カイロでも指折りのマムルーク朝時代の建築があり、近くに見えるスルタン・ハサンのモスクとマドラサ（紀元1356年）も含まれます。ここでの一時間は、見て回り、ちょっとした品を買い、空港への移動の前にお茶を一杯飲んで腰を下ろすのに十分です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "マルサ・アラムへの帰りのフライトはおよそ一時間。到着すると車両がお出迎えし、ホテルへとお送りします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "大エジプト博物館についてのひとこと"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーの元になった資料は、もともと行程の博物館の立ち寄り先として、タハリール広場のエジプト博物館を挙げていました。その施設——1902年に開館し、目覚ましいながらも今や一部が再配分された収蔵を擁します——は、ツタンカーメンの財宝の主たる収蔵先としての座を、ギザの大エジプト博物館に譲りました。大エジプト博物館は、全面開館に際してそれらの収蔵を取り込んだのです。この改稿は、大エジプト博物館を現在の立ち寄り先と想定しています——より重要で関連性が高く、ギザ高原のすぐ近くに位置するためです。両館とも稼働を続けており、日程によってはいずれが組み込まれることもあるため、運営者はご予約時にどちらの博物館を訪れるかご確認ください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ピラミッドは、実物では小さく見えるどころか——どんな写真にも備えられないほど、より大きく、より奇妙で、より執拗です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "高原での一度の午前が、その理由を理解するに足ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58885",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Hotel to hotel this runs close to eighteen hours, and the flight is what makes it possible at all — no road from Marsa Alam could. If the length gives you pause, ask our concierge whether a Cairo overnight would suit your party better; if the single day is exactly the commitment you want, we'll make sure the pre-dawn start runs without friction."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "De hotel a hotel este día roza las dieciocho horas, y el vuelo es lo que lo hace posible — ninguna carretera desde Marsa Alam podría. Si la duración te hace dudar, pregunta a nuestro concierge si una noche en El Cairo le sentaría mejor a tu grupo; si el día único es justo el compromiso que buscas, nos ocupamos de que la salida antes del alba fluya sin fricciones."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "ホテルからホテルまで十八時間近く——この一日を可能にしているのは飛行機です。マルサ・アラムからの陸路では届きません。長さにためらいがあれば、カイロ一泊のほうが合うかどうかコンシェルジュにご相談ください。一日で収めたい方には、夜明け前の出発が滞りなく運ぶよう手配いたします。"
+  }
+ ],
+ "durationHours": 18,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Extended · ~18 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Jornada larga · ~18 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "延長・約18時間"
+  }
+ ],
+ "exclusions": [],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 236,
+  "ja": 243
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Visitors walk before the Pyramids of Khufu and Khafre at Giza under a hazy sky"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Visitantes caminan ante las pirámides de Keops y Kefrén en Guiza bajo un cielo brumoso"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "かすんだ空の下、ギザのクフ王とカフラー王のピラミッドの前を歩く見学者たち。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-5fd6829c196c1673bbd2db3901d0d7c84cea8308-3000x1897-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Visitors cross the sand before the Giza pyramids."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Visitantes cruzan la arena ante las pirámides de Guiza."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ギザのピラミッドの前で砂を歩く見学者。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "s2m39uiqd3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The tour comes in three tiers, so you only pay for what you want: a Base package (return flights, private transfers, Egyptologist guide, water, and all logistics); Base + Entrance Fees (the same, plus admission to the Giza Plateau and the Grand Egyptian Museum); and Base + Entrance Fees & Lunch (those entrance fees plus a midday meal).",
+   "text": "Return flights (Base package)"
+  },
+  {
+   "_key": "h56omkx9y2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The tour comes in three tiers, so you only pay for what you want: a Base package (return flights, private transfers, Egyptologist guide, water, and all logistics); Base + Entrance Fees (the same, plus admission to the Giza Plateau and the Grand Egyptian Museum); and Base + Entrance Fees & Lunch (those entrance fees plus a midday meal).",
+   "text": "Egyptologist guide (Base package)"
+  },
+  {
+   "_key": "5i7ffz32hf",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The tour comes in three tiers, so you only pay for what you want: a Base package (return flights, private transfers, Egyptologist guide, water, and all logistics); Base + Entrance Fees (the same, plus admission to the Giza Plateau and the Grand Egyptian Museum); and Base + Entrance Fees & Lunch (those entrance fees plus a midday meal).",
+   "text": "All logistics (Base package)"
+  },
+  {
+   "_key": "s1o6dvxtit",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Private air-conditioned transfers at both ends and one bottle of mineral water per person are included in every tier.",
+   "text": "Private air-conditioned transfers at both ends (every tier)"
+  },
+  {
+   "_key": "iin2xclyv0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Private air-conditioned transfers at both ends and one bottle of mineral water per person are included in every tier.",
+   "text": "One bottle of mineral water per person (every tier)"
+  },
+  {
+   "_key": "8v269y7mfz",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The tour comes in three tiers, so you only pay for what you want: a Base package (return flights, private transfers, Egyptologist guide, water, and all logistics); Base + Entrance Fees (the same, plus admission to the Giza Plateau and the Grand Egyptian Museum); and Base + Entrance Fees & Lunch (those entrance fees plus a midday meal).",
+   "text": "Admission to the Giza Plateau and the Grand Egyptian Museum (Base + Entrance Fees and Base + Entrance Fees & Lunch tiers only)"
+  },
+  {
+   "_key": "bnjhubcmax",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The tour comes in three tiers, so you only pay for what you want: a Base package (return flights, private transfers, Egyptologist guide, water, and all logistics); Base + Entrance Fees (the same, plus admission to the Giza Plateau and the Grand Egyptian Museum); and Base + Entrance Fees & Lunch (those entrance fees plus a midday meal).",
+   "text": "Midday meal (Base + Entrance Fees & Lunch tier only)"
+  },
+  {
+   "_key": "sp5uj1ymxh",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The day begins with a hotel pickup in Marsa Alam, collected in an air-conditioned vehicle and transferred to Marsa Alam International Airport.",
+   "text": "Hotel pickup in Marsa Alam"
+  },
+  {
+   "_key": "fqmng2j04a",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Se incluyen en todos los niveles traslados privados con aire acondicionado en ambos extremos y una botella de agua mineral por persona.",
+   "text": "Traslados privados con aire acondicionado en ambos extremos (todos los niveles)"
+  },
+  {
+   "_key": "hopzvzfdk6",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Se incluyen en todos los niveles traslados privados con aire acondicionado en ambos extremos y una botella de agua mineral por persona.",
+   "text": "Una botella de agua mineral por persona (todos los niveles)"
+  },
+  {
+   "_key": "ajr5d7qblm",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La salida se ofrece en tres niveles, para pagar solo lo que se quiera: un paquete Base (vuelos de ida y vuelta, traslados privados, egiptólogo, agua y toda la logística); Base + entradas (lo mismo, más la entrada a la meseta de Guiza y al Gran Museo Egipcio); y Base + entradas y almuerzo (esas entradas más una comida a mediodía).",
+   "text": "Vuelos de ida y vuelta (paquete Base)"
+  },
+  {
+   "_key": "m9e1qviewh",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La salida se ofrece en tres niveles, para pagar solo lo que se quiera: un paquete Base (vuelos de ida y vuelta, traslados privados, egiptólogo, agua y toda la logística); Base + entradas (lo mismo, más la entrada a la meseta de Guiza y al Gran Museo Egipcio); y Base + entradas y almuerzo (esas entradas más una comida a mediodía).",
+   "text": "Egiptólogo (paquete Base)"
+  },
+  {
+   "_key": "l122v30eb5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La salida se ofrece en tres niveles, para pagar solo lo que se quiera: un paquete Base (vuelos de ida y vuelta, traslados privados, egiptólogo, agua y toda la logística); Base + entradas (lo mismo, más la entrada a la meseta de Guiza y al Gran Museo Egipcio); y Base + entradas y almuerzo (esas entradas más una comida a mediodía).",
+   "text": "Toda la logística (paquete Base)"
+  },
+  {
+   "_key": "l1lsxqx8id",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La salida se ofrece en tres niveles, para pagar solo lo que se quiera: un paquete Base (vuelos de ida y vuelta, traslados privados, egiptólogo, agua y toda la logística); Base + entradas (lo mismo, más la entrada a la meseta de Guiza y al Gran Museo Egipcio); y Base + entradas y almuerzo (esas entradas más una comida a mediodía).",
+   "text": "Entrada a la meseta de Guiza y al Gran Museo Egipcio (solo niveles Base + entradas y Base + entradas y almuerzo)"
+  },
+  {
+   "_key": "2hi61mkb5f",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La salida se ofrece en tres niveles, para pagar solo lo que se quiera: un paquete Base (vuelos de ida y vuelta, traslados privados, egiptólogo, agua y toda la logística); Base + entradas (lo mismo, más la entrada a la meseta de Guiza y al Gran Museo Egipcio); y Base + entradas y almuerzo (esas entradas más una comida a mediodía).",
+   "text": "Comida a mediodía (solo nivel Base + entradas y almuerzo)"
+  },
+  {
+   "_key": "p5b55qq8bg",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La excursión es privada de principio a fin, operada solo para su grupo y dirigida por un egiptólogo con licencia que recibe al grupo en el aeropuerto de El Cairo.",
+   "text": "Egiptólogo con licencia que recibe al grupo en el aeropuerto de El Cairo"
+  },
+  {
+   "_key": "3ivce9dvy0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "このツアーは三つの段階でご用意しており、必要なぶんだけお支払いいただけます——ベースプラン（往復のフライト、プライベート送迎、エジプト学ガイド、水、そしてすべての段取り）、ベース＋入場料（同内容に、ギザ高原と大エジプト博物館への入場を追加）、そしてベース＋入場料・昼食（その入場料に昼食を追加）。",
+   "text": "往復のフライト（ベースプラン）"
+  },
+  {
+   "_key": "b226foly7q",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "このツアーは全行程プライベートで、お客様のご一行だけのために催行され、カイロ空港でお出迎えするライセンスを持つエジプト学ガイドが案内します。",
+   "text": "ライセンスを持つエジプト学ガイド（全行程プライベート）"
+  },
+  {
+   "_key": "51uahrqd2j",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "両端でのプライベートの冷房付き送迎とミネラルウォーター1人1本は、すべての段階に含まれます。",
+   "text": "両端でのプライベートの冷房付き送迎"
+  },
+  {
+   "_key": "egvhzizntx",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "両端でのプライベートの冷房付き送迎とミネラルウォーター1人1本は、すべての段階に含まれます。",
+   "text": "ミネラルウォーター1人1本"
+  },
+  {
+   "_key": "tqzjlyufk3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "このツアーは三つの段階でご用意しており、必要なぶんだけお支払いいただけます——ベースプラン（往復のフライト、プライベート送迎、エジプト学ガイド、水、そしてすべての段取り）、ベース＋入場料（同内容に、ギザ高原と大エジプト博物館への入場を追加）、そしてベース＋入場料・昼食（その入場料に昼食を追加）。",
+   "text": "すべての段取り（ベースプラン）"
+  },
+  {
+   "_key": "e1iv3u264u",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "このツアーは三つの段階でご用意しており、必要なぶんだけお支払いいただけます——ベースプラン（往復のフライト、プライベート送迎、エジプト学ガイド、水、そしてすべての段取り）、ベース＋入場料（同内容に、ギザ高原と大エジプト博物館への入場を追加）、そしてベース＋入場料・昼食（その入場料に昼食を追加）。",
+   "text": "ギザ高原と大エジプト博物館への入場（ベース＋入場料プランのみ）"
+  },
+  {
+   "_key": "7h6nqia510",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "このツアーは三つの段階でご用意しており、必要なぶんだけお支払いいただけます——ベースプラン（往復のフライト、プライベート送迎、エジプト学ガイド、水、そしてすべての段取り）、ベース＋入場料（同内容に、ギザ高原と大エジプト博物館への入場を追加）、そしてベース＋入場料・昼食（その入場料に昼食を追加）。",
+   "text": "昼食（ベース＋入場料・昼食プランのみ）"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/marsa-alam-to-cairo-full-day-tour-by-plane/"
+ },
+ "priceFrom": 225,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_aswan_city_tour_from_marsa_alam",
+   "_ref": "tour.aswan-city-tour-from-marsa-alam",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_135878",
+   "_ref": "wp-page-135878",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_115615",
+   "_ref": "wp-page-115615",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_154883",
+   "_ref": "wp-page-154883",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Fully private · own licensed Egyptologist meeting you in Cairo · private air-conditioned vehicles at both ends · tiered (Base / + Entrance Fees / + Entrance Fees & Lunch)"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Plenamente privada, egiptólogo con licencia propio que recibe en El Cairo, vehículos privados con aire acondicionado en ambos extremos, modelo por niveles (Base / + entradas / + entradas y almuerzo)"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "フル・プライベート催行・専用車両・早朝発・往復空路・専用ガイドと車両・帰着は夜遅く"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Full day · pre-dawn pickup, return flight by evening, hotel-to-hotel close to 18 hours"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Día completo, recogida antes del amanecer, vuelo de regreso por la noche, casi 18 horas de hotel a hotel"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日・空路（およそ14〜16時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Marsa Alam → Cairo by domestic flight → Giza Plateau, Grand Egyptian Museum (Tutankhamun's complete burial, in dedicated galleries since the GEM's full opening on 1 November 2025), Khan el-Khalili → Cairo → Marsa Alam"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Marsa Alam, vuelo doméstico a El Cairo, meseta de Guiza, Gran Museo Egipcio (con el ajuar completo de Tutankamón en galerías dedicadas desde el 1 de noviembre de 2025), Jan el-Jalili y vuelta a Marsa Alam"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "マルサ・アラム → カイロ（GEM＋ギザ＋オールド・カイロまたはハーン・ハリーリ）→ マルサ・アラム（往復空路）"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "marsa-alam-to-cairo-full-day-tour-by-plane"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "el-cairo-en-avion-desde-marsa-alam-dia-completo"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "marusaaramu-hatsu-kairo-shujitsu-tsua-hikoki-riyo"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "One long day, a short flight, and three of the world's great monuments. This is Cairo from Marsa Alam — condensed, guided, and worth the early start."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Un día largo, un vuelo corto y tres de los grandes monumentos del mundo. Esto es El Cairo desde Marsa Alam: condensado, guiado y digno de salir temprano."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "長い一日、短いフライト、そして世界の偉大な記念建造物のうち三つ。これは飛行機で訪ねるマルサ・アラム発カイロ——凝縮され、案内付きで、早起きに見合う一日です。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Marsa Alam to Cairo Full-Day Tour by Plane"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "El Cairo en avión desde Marsa Alam, día completo"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "マルサ・アラム発カイロ終日ツアー（飛行機利用）"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}

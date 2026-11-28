@@ -1,0 +1,1144 @@
+{
+ "_createdAt": "2026-05-28T11:45:36Z",
+ "_id": "tour.sharm-el-sheikh-airport-transfer",
+ "_rev": "pzh5FM4q1DBt3H4LGqNNJZ",
+ "_system": {
+  "base": {
+   "id": "tour.sharm-el-sheikh-airport-transfer",
+   "rev": "QIbTiukOLK0KckCunqSDml"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-11T16:44:46Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "First-time visitors to Egypt who want the arrivals sequence handled, and anyone landing late who doesn't want to negotiate the taxi rank"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Llegadas, familias y conexiones"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "長距離フライト後に、空港の手順を独力でさばくより段取りを任せたいすべての到着旅人——とりわけエジプトが初めての方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Sharm El Sheikh Airport Transfer"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "An airport transfer is not glamorous, but a bad one — a missing driver, a confusing visa queue, luggage left spinning on the wrong belt — can sour the first hours of a trip before it has properly begun. This is a private car service from Sharm El Sheikh Airport to your hotel: straightforward, air-conditioned, and anchored by a representative who meets you in arrivals. Nothing more, nothing less."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "It suits any traveller arriving into Sharm El Sheikh who would rather have the logistics handled than navigate an unfamiliar airport, a foreign currency transaction, and a taxi rank simultaneously. First-time visitors to Egypt in particular will find it useful: Egyptian airports have their own arrival sequence — visa purchase before immigration, not after — and knowing what to expect removes the edge from a long-haul landing."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The drive itself is brief. Sharm El Sheikh's hotels cluster along the coast between the airport and Ras Mohamed National Park, and most transfers run well under an hour. The road descends from the Sinai interior towards the Gulf of Aqaba, and the shift from bare desert plateau to turquoise coastal fringe is abrupt enough to be genuinely arresting. It is a fine first impression of the Sinai Peninsula."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "What the Day Holds"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Visa purchase."
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [],
+       "text": " Egypt does not issue visas on arrival in the way many countries do — the transaction happens at a bank counter inside the terminal, before you reach the immigration desks. The standard single-entry tourist visa costs $25 USD, paid directly at the counter. Have the cash ready; card acceptance at these counters is inconsistent. The bank staff will hand you a sticker stamp; place it on a blank page in your passport before joining the immigration queue."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Immigration."
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": " The process is standard: present your passport with the visa stamp affixed, receive the arrival seal, and you are formally in Egypt. Queues vary considerably depending on how many flights have landed simultaneously — late-night arrivals during peak Red Sea season can be slow, so build patience into your expectations."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000012",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Baggage claim."
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [],
+       "text": " Check the overhead screens for your belt number; the airport is compact enough that nothing is far. If a bag does not appear within a reasonable time, locate the airline's handling agent before leaving the hall — resolving a delayed bag is significantly easier from inside than from your hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Meet and greet."
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " Once through the exit gate, your representative will be waiting in the arrivals hall holding a sign bearing the Travel2Egypt name and your own. The exit can be busy with competing transfer drivers; look for the sign rather than responding to approaches from unmarked touts. The representative will take your bags and lead you directly to the car."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000018",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Transfer to your hotel."
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [],
+       "text": " The vehicle is a private, air-conditioned car — not a shared shuttle. The route runs through the outskirts of Sharm El Sheikh town before dropping towards whichever coastal district your hotel occupies: Naama Bay, Sharks Bay, the southern resort strip near Sharm El Maya, or further down towards Nabq. The journey typically takes between twenty and forty-five minutes depending on your destination and traffic. There is nothing you need to do except sit, decompress, and let the Red Sea reveal itself through the window."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Egypt begins, for most visitors, not at the Pyramids or the Nile, but in an arrivals hall with a customs stamp and a question about which belt their luggage is on."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Getting that part right is the whole point."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [],
+       "text": "A clean handover from arrivals to your hotel — particularly useful for first-time Egypt arrivals, who don't yet know that the visa is purchased before immigration, not after. The concierge can also coordinate the return-leg transfer when you depart."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Traslado desde el aeropuerto de Sharm el-Sheij"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Un traslado privado para pasar del aeropuerto al hotel sin negociar transporte al llegar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Un traslado al aeropuerto no es glamuroso, pero uno malo —un conductor que no aparece, una cola de visado confusa, equipaje girando en la cinta equivocada— puede agriar las primeras horas de un viaje antes de que haya empezado de verdad. Este es un servicio de coche privado desde el aeropuerto de Sharm el-Sheij a tu hotel: directo, climatizado y anclado por un representante que te recibe en llegadas. Nada más, nada menos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Conviene a cualquier viajero que aterrice en Sharm el-Sheij y prefiera tener la logística resuelta a navegar un aeropuerto desconocido, una transacción en moneda extranjera y una parada de taxis simultáneamente. Quienes pisan Egipto por primera vez lo encontrarán especialmente útil: los aeropuertos egipcios tienen su propia secuencia de llegada —compra del visado antes de inmigración, no después— y saber qué esperar quita el filo a un aterrizaje de vuelo largo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "El trayecto en sí es breve. Los hoteles de Sharm el-Sheij se agrupan a lo largo de la costa entre el aeropuerto y el Parque Nacional de Ras Mohamed, y la mayoría de los traslados duran bastante menos de una hora. La carretera desciende del interior del Sinaí hacia el golfo de Aqaba, y el paso del altiplano desértico desnudo al borde turquesa de la costa es lo bastante abrupto como para resultar genuinamente impactante. Es una buena primera impresión de la península del Sinaí."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo es la llegada"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Compra del visado."
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [],
+       "text": " Egipto no expide visado a la llegada al modo en que lo hacen muchos países —la transacción ocurre en un mostrador bancario dentro de la terminal, antes de los puestos de inmigración—. El visado turístico estándar de una entrada cuesta 25 USD, pagados directamente en el mostrador. Conviene llevar el efectivo preparado; la aceptación de tarjeta en estos mostradores no es fiable. El personal del banco entregará una pegatina-sello; pégala en una página en blanco del pasaporte antes de incorporarte a la cola de inmigración."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Inmigración."
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " El proceso es estándar: presentas el pasaporte con la pegatina del visado adherida, recibes el sello de entrada y estás formalmente en Egipto. Las colas varían bastante según cuántos vuelos hayan aterrizado a la vez —las llegadas nocturnas en plena temporada del mar Rojo pueden ser lentas, así que conviene incorporar paciencia a las expectativas—."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000014",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Recogida de equipaje."
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [],
+       "text": " Comprueba en las pantallas el número de cinta; el aeropuerto es lo bastante compacto como para que nada quede lejos. Si una maleta no aparece en un tiempo razonable, localiza al agente de manejo de la aerolínea antes de abandonar la sala: resolver una maleta retrasada es bastante más sencillo desde dentro que desde el hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Meet and greet."
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": " Una vez cruzada la puerta de salida, tu representante estará esperando en la sala de llegadas con un cartel que lleve el nombre de Travel2Egypt y el tuyo. La salida puede estar concurrida con conductores compitiendo por captar pasaje; busca el cartel y no respondas a aproximaciones de captadores no identificados. El representante se hará cargo del equipaje y te conducirá directamente al coche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Traslado al hotel."
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [],
+       "text": " El vehículo es un coche privado con aire acondicionado, no una lanzadera compartida. La ruta cruza los arrabales de la ciudad de Sharm el-Sheij antes de bajar al distrito costero que ocupe tu hotel: Naama Bay, Sharks Bay, el cordón sur de resorts cerca de Sharm el-Maya o más al sur hacia Nabq. El trayecto dura típicamente entre veinte y cuarenta y cinco minutos según el destino y el tráfico. No hay nada que hacer salvo sentarse, descomprimir y dejar que el mar Rojo se revele por la ventanilla."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Egipto empieza, para la mayoría de visitantes, no en las pirámides ni en el Nilo, sino en una sala de llegadas con un sello aduanero y la pregunta de en qué cinta sale su equipaje."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Resolver bien esa parte es el punto entero."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [],
+       "text": "No es memorable por diseno. Y eso, para un traslado, es buena noticia."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [],
+       "text": "Esta es una ruta abierta. Si quieres ajustar el ritmo, cambiar el orden de las visitas o añadir un complemento, podemos adaptarla contigo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "シャルム・エル・シェイク空港送迎"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "空港送迎は華やかなものではありませんが、悪い送迎——いないドライバー、ややこしいビザの列、違うベルトで回り続ける荷物——は、旅がきちんと始まる前に、その最初の数時間を台無しにしかねません。これはシャルム・エル・シェイク空港からホテルまでのプライベートカー・サービスです：わかりやすく、冷房が効いていて、到着ロビーでお出迎えする係員がそれを支えます。それ以上でも、それ以下でもありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "このサービスは、見知らぬ空港、外貨の両替、そしてタクシー乗り場を同時にさばくより、段取りを任せたいシャルム・エル・シェイク到着のあらゆる旅行者に向いています。とりわ���エジプトが初めての来訪者には役立つでしょう——エジプトの空港には独自の到着の手順があり——ビザの購入は入国審査の後ではなく前です——何を予期すればよいかを知っておくことが、長距離フライト後の着陸から張り詰めた感じを取り除いてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "ドライブそのものは短いものです。シャルム・エル・シェイクのホテルは、空港とラス・ムハンマド国立公園のあいだの海岸沿いに集まっており、ほとんどの送迎は十分1時間を切ります。道はシナイの内陸からアカバ湾へ向かって下り、むき出しの砂漠の高原からターコイズの海沿いの縁への移り変わりは、まぎれもなく心をつかむほどに唐突です。シナイ半島のすばらしい第一印象になります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "この一日に待つもの"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000012",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ビ��の購入。"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [],
+       "text": " エジプトは、多くの国がするようなかたちでは到着ビザを発給しません——その手続きはターミナル内の銀行窓口で、入国審査デスクにたどり着く前に行われます。標準的なシングルエントリーの観光ビザは25米ドルで、窓口に直接お支払いください。現金をご用意を。これらの窓口ではカードの受付がまちまちです。銀行のスタッフがステッカー式のスタンプを渡してくれるので、入国審査の列に並ぶ前に、パスポートの空白ページに貼ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "入国審査。"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " 手続きは標準的です：ビザのスタンプを貼ったパスポートを提示し、到着印を受け取れば、正式にエジプトに入国したことになります。同時に着陸した便の数によって、列は大きく変わります——紅海の繁忙期の深夜の到着は時間がかかることがあるので、見通しに辛抱を織り込んでおいてください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000018",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "手荷物の受け取り。"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [],
+       "text": " 頭上のスクリーンでベルトの番号をご確認を。空港はこぢんまりとしていて、遠いものは何もありません。荷物が相応の時間内に出てこない場合は、ホールを出る前に航空会社のハンドリング・エージェントを見つけてください——遅れた荷物の解決は、ホテルからより、内側からのほうがずっと容易です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ミート・アンド・グリート。"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " 出口ゲートを抜けると、係員が Travel2Egypt の名とお客様のお名前を記した札を持って、到着ロビーでお待ちしています。出口は客引きの送迎ドライバーで混み合うことがあります——無印の客引きからの声かけに応じず、札を探してください。係員が荷物を受け取り、車へと直接ご案内します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ホテルへの送迎。"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": " 車両はプライベートの冷房付きの車で——乗合のシャトルではありません。経路はシャルム・エル・シェイクの街のはずれを抜け、お客様のホテルがある海沿いの地区——ナーマ・ベイ、シャークス・ベイ、シャルム・エル・マヤ近くの南のリゾートの帯、あるいはさらに先のナブクのほう——へと下っていきます。道のりは行き先と交通状況により、おおむね20〜45分です。腰をおろし、肩の力を抜き、紅海が窓越しにその姿を現すのに身を任せること——ほかにすべきことは何もありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000020",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [],
+       "text": "道のりについてのひとこと"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000022",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [],
+       "text": "空港からホテルまでの道は短いものの、ご到着が真夜中過ぎになる場合は、窓の外の風景はほとんど暗闇です。海と砂漠が出会う景観は、翌朝にとっておくのが現実的です。逆に午前や午後のご到着なら、道中の右手にアカバ湾、左手に内陸の高原が見え、シャルム滞在の最初のスケッチがすでに窓のなかで始まります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ほとんどの来訪者にとってエジプトは、ピラミッドやナイルではなく、入国印と、荷物がどのベルトか、という問いとともにある到着ロビーで始まります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "その部分を正しく済ませること——それがすべての肝心です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000034",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [],
+       "text": "ご到着便、ホテルの場所、ご一行の人数と荷物の量をお知らせいただければ、コンシェルジュが係員の名札表記と車両の手配を整えます。深夜便や乗り換えのある旅程の場合は、その点もあらかじめお申し出を。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58927",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "The drive is twenty minutes to some hotel districts and forty-five to others — it depends where you're staying, and we plan for the honest end of it. Send our concierge your flight number and hotel, and someone will be standing in arrivals with your name on a sign whenever your flight actually lands."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "El trayecto dura veinte minutos hasta unos barrios hoteleros y cuarenta y cinco hasta otros: depende de dónde te alojes, y nosotros contamos siempre con el margen honesto. Envía a nuestro concierge tu número de vuelo y tu hotel, y habrá alguien en llegadas con un cartel a tu nombre, aterrice cuando aterrice tu avión."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "ホテルまでは20分の地区もあれば45分の地区もあります——所要時間はご滞在先しだいですが、余裕をみた計画はこちらで立てておきます。フライト番号とホテル名をコンシェルジュへお知らせください。ご到着が何時になっても、お名前入りのサインを掲げて到着ロビーでお待ちしています。"
+  }
+ ],
+ "durationDays": 1,
+ "durationHours": 2,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "約2時間"
+  }
+ ],
+ "exclusions": [],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 54,
+  "ja": 61
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Travellers with luggage gather beside a tour coach at a Sinai transfer point, mountains behind"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Viajeros con equipaje junto a un autocar turístico en un punto de traslado del Sinaí, con montañas detrás"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "シナイの送迎ポイントで、観光バスのそばに荷物を持って集まる旅行者たち。背後に山々。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-d52ff8a1f5813c6181e13a9a98db4f8d91600ae4-2048x1364-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Travellers meet their coach near Sharm el-Sheikh."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Viajeros se reúnen junto a su autocar cerca de Sharm el-Sheij."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "シャルム・エル・シェイク近くでバスに集まる旅行者。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "j6sat4yqvr",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "This is a private car service from Sharm El Sheikh Airport to your hotel: straightforward, air-conditioned, and anchored by a representative who meets you in arrivals.",
+   "text": "Private car service from Sharm El Sheikh Airport to your hotel"
+  },
+  {
+   "_key": "a5udijl1qe",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The vehicle is a private, air-conditioned car — not a shared shuttle.",
+   "text": "Private, air-conditioned car — not a shared shuttle"
+  },
+  {
+   "_key": "ywd5wqc45k",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Once through the exit gate, your representative will be waiting in the arrivals hall holding a sign bearing the Travel2Egypt name and your own.",
+   "text": "Representative waiting in the arrivals hall with a sign"
+  },
+  {
+   "_key": "msj5lxxvpv",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The representative will take your bags and lead you directly to the car.",
+   "text": "Representative takes your bags and leads you to the car"
+  },
+  {
+   "_key": "pb1ja2bhip",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Este es un servicio de coche privado desde el aeropuerto de Sharm el-Sheij a tu hotel: directo, climatizado y anclado por un representante que te recibe en llegadas.",
+   "text": "Traslado en coche privado desde el aeropuerto de Sharm el-Sheij a tu hotel"
+  },
+  {
+   "_key": "famzky0f1y",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "El vehículo es un coche privado con aire acondicionado, no una lanzadera compartida.",
+   "text": "Coche privado con aire acondicionado, no una lanzadera compartida"
+  },
+  {
+   "_key": "cys5lzvspb",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Este es un servicio de coche privado desde el aeropuerto de Sharm el-Sheij a tu hotel: directo, climatizado y anclado por un representante que te recibe en llegadas.",
+   "text": "Representante que te recibe en llegadas"
+  },
+  {
+   "_key": "pp02lu63mt",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "El representante se hará cargo del equipaje y te conducirá directamente al coche.",
+   "text": "El representante se hará cargo del equipaje"
+  },
+  {
+   "_key": "j0n0fxa1vr",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "これはシャルム・エル・シェイク空港からホテルまでのプライベートカー・サービスです：わかりやすく、冷房が効いていて、到着ロビーでお出迎えする係員がそれを支えます。",
+   "text": "シャルム・エル・シェイク空港からホテルまでのプライベートカー・サービス"
+  },
+  {
+   "_key": "16aq2mvhoc",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "車両はプライベートの冷房付きの車で——乗合のシャトルではありません。",
+   "text": "プライベートの冷房付きの車（乗合のシャトルではありません）"
+  },
+  {
+   "_key": "wa2r4gcuor",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "出口ゲートを抜けると、係員が Travel2Egypt の名とお客様のお名前を記した札を持って、到着ロビーでお待ちしています。",
+   "text": "到着ロビーでのミート・アンド・グリート（名札を持った係員）"
+  },
+  {
+   "_key": "64a1xynw2s",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "係員が荷物を受け取り、車へと直接ご案内します。",
+   "text": "係員による荷物の受け取りと車へのご案内"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/sharm-el-sheikh-airport-transfer/"
+ },
+ "priceFrom": 42.88,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_aqua_park_cleo_park",
+   "_ref": "tour.aqua-park-cleo-park",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_dahab_blue_hole_desert_snorkel_group_day_tour_from_sharm",
+   "_ref": "tour.dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_dolphin_show_sharm_el_sheikh",
+   "_ref": "tour.dolphin-show-sharm-el-sheikh",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_87634",
+   "_ref": "wp-page-87634",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Private air-conditioned car · named-sign meet-and-greet in arrivals · luggage assistance · visa walkthrough"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Traslado privado · Directo"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "プライベートの冷房付き車両 · 到着ロビーでの名札ミート・アンド・グリート · 1名から · ビザは空港の銀行窓口で別途（25米ドル現金）"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "20–45 minutes depending on hotel district"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Segun ubicacion del hotel"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "着陸からホテル到着までおよそ1〜2時間（入国手続きの混雑次第）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Sharm El Sheikh International Airport → your hotel (Naama Bay, Sharks Bay, Sharm El Maya, Nabq)"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Aeropuerto de Sharm a hotel"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "シャルム・エル・シェイク国際空港 → シャルム・エル・シェイク市内の各ホテル（ナーマ・ベイ、シャークス・ベイ、ナブクほか）"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "sharm-el-sheikh-airport-transfer"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "traslado-desde-el-aeropuerto-de-sharm-el-sheij-llegadas-resueltas"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "sharumuerusheiku-kuko-sogei-tochaku-o-shimpuru-ni"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "A private, air-conditioned transfer from Sharm El Sheikh Airport to your hotel — with a clear walkthrough of visas, immigration, and the meet-and-greet."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Un traslado privado y climatizado desde el aeropuerto de Sharm el-Sheij hasta tu hotel — con una explicación clara del visado, la inmigración y el meet-and-greet."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "シャルム・エル・シェイク空港からホテルまでの、プライベートの冷房付き送迎——ビザ、入国審査、ミート・アンド・グリートまで、わかりやすくご案内します。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Sharm El Sheikh Airport Transfer: Arrivals Made Simple"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Traslado desde el aeropuerto de Sharm el-Sheij: llegadas resueltas"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "シャルム・エル・シェイク空港送迎：到着を、シンプルに"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}

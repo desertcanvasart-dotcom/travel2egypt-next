@@ -27,6 +27,7 @@
  *   node --env-file=<.env> scripts/day-tour-format/import-airport-transfers-2026-11-19.mjs --only aswan             # dry run
  *   npx tsx --env-file=<.env> scripts/day-tour-format/import-airport-transfers-2026-11-19.mjs --only aswan --preview <out.json>
  *   node --env-file=<.env> scripts/day-tour-format/import-airport-transfers-2026-11-19.mjs --only aswan --apply --flags-approved
+ *   ... --only sharm-el-sheikh --apply --flags-approved --unpriced   # owner, 28 Nov: publish without prices until the cards exist
  */
 import { createClient } from '@sanity/client';
 import { parse as gparse, evaluate } from 'groq-js';
@@ -225,7 +226,8 @@ for (const key of keys) {
       included: fact(p.included, 'atin'), excluded: fact(p.excluded, 'atout'), options: fact(p.options, 'atopt'),
     };
   };
-  const unpriced = Object.fromEntries(LANGS.map((l) => [l, build(l, P[l].ownRows)]));
+  // Unpriced: the rows that carry {…} price slots are left out (nothing to fill them with yet).
+  const unpriced = Object.fromEntries(LANGS.map((l) => [l, build(l, P[l].ownRows.filter((r) => !/\{[^}]*\}/.test(r.text)))]));
   for (const l of LANGS) {
     const u = unpriced[l];
     const rows = curlyRows([u.intro, ...u.timeline, ...u.included, ...u.excluded, ...u.options], 'en');
@@ -297,9 +299,11 @@ for (const key of keys) {
   }
 
   if (apply) {
-    if (!ready) throw new Error(`${key}: prices not ready — fill airport-transfer-prices.json from Autoura first (owner: publish only when every area has a card).`);
+    // Owner, 27 Nov: a missing Autoura price never blocks publishing. --unpriced publishes the page without its
+    // price rows (the copy's {…} rows are left out) and with no From price; re-run without it once the cards exist.
+    if (!ready && !args.includes('--unpriced')) throw new Error(`${key}: prices not ready — fill airport-transfer-prices.json, or pass --unpriced to publish without prices.`);
     await writeRollback(client, [cfg.id], `before-airport-transfer-${key}`);
-    await client.patch(cfg.id).set(set).unset(['guideLanguagePrices']).commit();
+    await client.patch(cfg.id).set(set).unset(['guideLanguagePrices', ...(ready ? [] : ['priceFrom'])]).commit();
     console.log(`APPLIED to production ${cfg.id}`);
   }
 }
