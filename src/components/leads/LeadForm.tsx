@@ -46,6 +46,11 @@ export interface LeadPrefill {
   enquiryType?: EnquiryType;
   /** The departures the "Which departure?" select lists (EN slug → label). */
   departureOptions?: DepartureOption[];
+  /** Price calculator (2026-11-29, ships off): pre-sets adults / children and the date. */
+  adults?: number;
+  children?: number;
+  /** YYYY-MM-DD: the day-tour date (trips get travelMonth from the caller). */
+  startDate?: string;
 }
 
 export interface DepartureOption {
@@ -101,8 +106,8 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const { responseTime } = useLead();
   const full = responseTime.full;
   const [exact, setExact] = useState(false);
-  const [children, setChildren] = useState(0);
-  const [adults, setAdults] = useState(2);
+  const [children, setChildren] = useState(prefill?.children ?? 0);
+  const [adults, setAdults] = useState(prefill?.adults ?? 2);
   // Day-tour estimate: the product's own "from" price in the viewer's
   // currency, converted the same way the cards render it, times adults.
   const unitPrice =
@@ -268,7 +273,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
         <div className="lead-row">
           <div className="lead-field">
             <label htmlFor={id('startDate')}>{c.date}</label>
-            <input id={id('startDate')} name="startDate" type="date" required min={todayIso()} aria-invalid={invalid('startDate')} />
+            <input id={id('startDate')} name="startDate" type="date" required min={todayIso()} defaultValue={prefill?.startDate} aria-invalid={invalid('startDate')} />
           </div>
           <div className="lead-field">
             <label htmlFor={id('adults')}>{c.adults}</label>
@@ -371,7 +376,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           <div className="lead-row">
             <div className="lead-field">
               <label htmlFor={id('adults')}>{c.adults}</label>
-              <select id={id('adults')} name="adults" defaultValue="2">
+              <select id={id('adults')} name="adults" defaultValue={String(prefill?.adults ?? 2)}>
                 {Array.from({ length: 12 }, (_, i) => i + 1).map((n) => (
                   <option key={n} value={n}>
                     {n}
