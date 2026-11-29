@@ -1,0 +1,1503 @@
+{
+ "_createdAt": "2026-05-28T11:45:27Z",
+ "_id": "tour.group-snorkeling-adventure-in-marsa-alam",
+ "_rev": "pzh5FM4q1DBt3H4LGqNNJZ",
+ "_type": "tour",
+ "_updatedAt": "2026-11-11T16:44:46Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Mixed-confidence groups — confident snorkellers who want time and freedom, beginners who want an instructor at their shoulder, and anyone wanting the southern Red Sea's denser reef and clearer water without a shared boat"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Grupos con niveles mixtos, snorkelistas con soltura que quieren tiempo y libertad, principiantes que quieren un instructor al hombro y cualquiera que busque el arrecife más denso y el agua más clara del mar Rojo sur sin un barco compartido"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "コストを抑えつつ、マルサ・アラムの透明度の高いサンゴ礁を体験したい単独・少人数の方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "A Day on the Reef: Private Snorkelling in Marsa Alam"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Marsa Alam sits on a stretch of the Egyptian Red Sea coast that marine biologists have been arguing over for decades — not because of any dispute, but because the biodiversity here is genuinely difficult to account for. The reefs south of Hurghada receive less boat traffic, the water runs warmer and clearer, and the coral formations that line the drop-offs are, in several places, among the healthiest in the entire Red Sea basin. This day trip puts you on a private yacht, in the water at two distinct dive sites, and back at your hotel before dinner."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "It suits a wide range: confident swimmers who have never snorkelled before will be comfortable with an instructor in the water alongside them; experienced snorkellers will appreciate the choice of sites and the freedom to explore at their own pace. What it is not is a rushed group excursion with forty strangers. The private format means the pace is yours, the briefings are tailored, and the boat does not move on until you are ready."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The day runs roughly full-day in length, leaving from your hotel in the morning and returning in the evening. Marsa Alam's port is the departure point; most hotels in town are within a short transfer. You will spend the majority of the day either on the water or in it, so come prepared for sun exposure and salt."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "One honest note on expectations: snorkelling in the Red Sea is genuinely excellent by any global standard, but \"paradise\" is a word that has been so thoroughly abused in travel writing that it no longer means anything. What you will actually find here is complex coral architecture — brain corals, table corals, sea fans — inhabited by parrotfish, angelfish, lionfish, and in the right season, hawksbill turtles. That is specific and true, and it is worth the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The yacht is "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private to your party"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": " — never shared with other guests — and the outing "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "takes bookings from a single person upward"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ", with no minimum group. An "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "in-water instructor"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ", all "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "snorkelling equipment"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", and "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " (alongside other refreshments) are included. There is "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "no minimum age"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": ", but everyone entering the water should be a confident swimmer or accompanied closely; children are welcome under the direct supervision of a parent or guardian, and non-swimmers can join for the yacht experience without entering the water."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Pickup is from your Marsa Alam hotel in the morning, after which you transfer to the port and board the yacht. The vessel is equipped for comfort — shaded deck space, storage for equipment, and a galley for the midday meal — and the crossing to the first snorkel site takes a short while depending on conditions and chosen location. En route, your instructor runs a proper briefing: entry and exit technique, equalisation if relevant, what you are likely to see, and any site-specific considerations. This is not a formality; the Red Sea has currents, and knowing how to read them makes the difference between an easy drift snorkel and an exhausting one."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "At the first site, you enter the water as a group and spend the bulk of the morning exploring the reef. The instructor accompanies non-swimmers and beginners; stronger swimmers are free to range further. The coral formations here can begin just a few metres below the surface, which makes this accessible to anyone comfortable floating face-down — no scuba certification required, no dramatic depth involved."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "After the first dive, you return to the yacht for a buffet lunch served on board — the specifics vary by season and provisioning, but the format is a proper sit-down meal, not a packed sandwich. There is time to dry off, rest in the shade, and let the morning settle before the afternoon session begins."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The second snorkel site differs from the first — the operator selects locations to give some variety of reef type and marine life, so the afternoon is not simply a repeat of the morning. Sightings at the second site often include species that prefer slightly different reef architecture: moray eels threading through crevices, schools of anthias in the shallower sections, the occasional napoleon wrasse moving with its characteristic unhurried authority. The afternoon dive tends to run a little shorter than the morning session, allowing time for a leisurely cruise back toward port as the light drops."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "The return transfer to your hotel completes the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The Red Sea South of Hurghada: Why Marsa Alam"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The northern Red Sea — Hurghada, Sharm el-Sheikh, Dahab — is more developed and more heavily trafficked. Marsa Alam, which sits roughly 200 kilometres further south along the Egyptian coast, became a serious dive destination only after the airport opened in 2003, and the reefs here have had less time to absorb the pressure that comes with mass tourism. That relative youth shows. Coral coverage is higher, fish populations are denser, and the water clarity on a calm day can exceed 30 metres of visibility. The coastline also hosts dugongs — the large, slow-moving marine mammals that graze on seagrass beds — though sightings are never guaranteed and should not be expected as a given."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "For snorkellers specifically, the shallow reef structures here reward time spent hovering and watching rather than covering distance. The complexity of a healthy coral head — the number of species living in and on a single formation — is something that takes patience to appreciate. The two-dive format of this day is well-suited to that approach."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The Red Sea's southern reefs are not a metaphor for anything. They are a functioning ecosystem, specific and intricate, that happens to be accessible to anyone who can float."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "That is enough."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "Tell us how the group splits between strong swimmers, beginners and deck-only guests — the briefings work much better tailored, and the operator can match site choice to the mix. Dugongs are sometimes seen on this coastline but never promised; if a sighting matters, ask and we will work with the captain on timing and route."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día en el arrecife: snorkel privado en Marsa Alam"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Dos paradas, un yate y una de las costas con menor presión turística del Mar Rojo egipcio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Marsa Alam ocupa un tramo de costa egipcia del mar Rojo sobre el que los biólogos marinos llevan décadas discutiendo, no por desacuerdo, sino porque la biodiversidad de aquí es genuinamente difícil de contabilizar. Los arrecifes al sur de Hurgada reciben menos tráfico de barcos, las aguas son más cálidas y claras, y las formaciones coralinas que bordean las caídas figuran, en varios puntos, entre las más sanas de toda la cuenca del mar Rojo. Esta jornada coloca al viajero en un yate privado, en el agua en dos puntos distintos de inmersión, y de vuelta en el hotel antes de la cena."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Se ajusta a un perfil amplio: los nadadores con soltura que nunca han hecho snorkel estarán cómodos con un instructor en el agua a su lado; los snorkelistas con experiencia agradecerán la elección de puntos y la libertad para explorar a su propio ritmo. Lo que no es es una salida grupal con prisa, en compañía de cuarenta desconocidos. El formato privado significa que el ritmo es de uno, los briefings se adaptan y el barco no parte hasta que el grupo está listo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "La jornada cubre aproximadamente un día completo: sale del hotel por la mañana y regresa al anochecer. El puerto de Marsa Alam es el punto de partida; la mayoría de los hoteles en la zona quedan a un traslado corto. Se pasa la mayor parte del día sobre o dentro del agua, así que conviene venir preparado para la exposición al sol y a la sal."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Una nota honesta sobre expectativas: el snorkel en el mar Rojo es de verdad excelente según cualquier estándar global, pero «paraíso» es una palabra tan manoseada por la literatura de viaje que ha perdido sentido. Lo que se encontrará aquí es una arquitectura coralina compleja —corales cerebro, corales mesa, abanicos de mar— habitada por peces loro, peces ángel, peces león y, en la temporada adecuada, tortugas carey. Eso es específico y verdadero, y justifica el día."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "El yate es "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "privado para su grupo"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": " —nunca compartido con otros huéspedes— y la salida "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "acepta reservas desde una sola persona"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ", sin mínimo de grupo. Se incluyen "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "un instructor dentro del agua"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", todo el "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "equipo de snorkel"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " y "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": " (junto con otros refrigerios). "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "No hay edad mínima"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": ", pero todo el que entre al agua debe ser un nadador con soltura o ir acompañado de cerca; los niños son bienvenidos bajo la supervisión directa de un adulto o tutor, y quienes no nadan pueden sumarse para la experiencia a bordo sin entrar al agua."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "La recogida es en el hotel de Marsa Alam por la mañana; luego se traslada al puerto y se embarca en el yate. La embarcación está equipada para el confort —zona de cubierta con sombra, almacenamiento para el equipo y una cocina para la comida del mediodía— y el cruce al primer punto de snorkel dura un rato breve según las condiciones y la ubicación elegida. En el trayecto, el instructor da un briefing en condiciones: técnica de entrada y salida, compensación si procede, qué se va a ver con probabilidad y cualquier consideración específica del lugar. No es un formalismo; el mar Rojo tiene corrientes, y saber leerlas marca la diferencia entre un snorkel fácil a la deriva y otro agotador."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "En el primer punto, el grupo entra al agua como grupo y pasa el grueso de la mañana explorando el arrecife. El instructor acompaña a los principiantes y a quienes no nadan con tanta soltura; los nadadores más fuertes pueden alejarse más. Las formaciones de coral aquí pueden empezar a apenas unos metros bajo la superficie, lo que lo hace accesible para cualquiera que se encuentre cómodo flotando boca abajo: no se requiere certificación de buceo, y la profundidad no es dramática."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Tras la primera inmersión, se vuelve al yate para un almuerzo bufé servido a bordo. Los detalles varían con la temporada y el aprovisionamiento, pero el formato es una comida sentada en regla, no un sándwich envuelto. Hay tiempo para secarse, descansar a la sombra y dejar que la mañana se asiente antes de que empiece la sesión de tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "El segundo punto de snorkel difiere del primero: el operador elige los lugares para dar cierta variedad de tipo de arrecife y de vida marina, así que la tarde no es una simple repetición de la mañana. Los avistamientos en el segundo punto suelen incluir especies que prefieren una arquitectura de arrecife ligeramente distinta: morenas cruzando entre grietas, bancos de anthias en los tramos más someros, algún napoleón ocasional moviéndose con su característica autoridad sin prisa. La inmersión de tarde tiende a ser algo más corta que la sesión matinal y deja tiempo para un crucero pausado de regreso al puerto a medida que cae la luz."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "El traslado de vuelta al hotel cierra la jornada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "El mar Rojo al sur de Hurgada: por qué Marsa Alam"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El mar Rojo norte —Hurgada, Sharm el-Sheij, Dahab— está más desarrollado y soporta más tráfico. Marsa Alam, situado unos doscientos kilómetros más al sur a lo largo de la costa egipcia, se convirtió en un destino serio para el buceo solo después de que el aeropuerto abriera en 2003, y los arrecifes aquí han tenido menos tiempo para absorber la presión que trae el turismo masivo. Esa juventud relativa se nota. La cobertura de coral es mayor, las poblaciones de peces son más densas y la claridad del agua en un día calmo puede superar los 30 metros de visibilidad. Esta costa alberga además dugongos, los grandes mamíferos marinos de movimientos lentos que pastan sobre los herbazales marinos, aunque los avistamientos nunca se garantizan y no deben darse por hechos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Para quienes hacen snorkel específicamente, las estructuras someras de arrecife premian el tiempo dedicado a quedarse suspendido y mirar antes que el cubrir distancia. La complejidad de una cabeza de coral sana —el número de especies que viven en y sobre una sola formación— es algo que cuesta paciencia apreciar. El formato de dos inmersiones de esta jornada se ajusta bien a ese enfoque."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Los arrecifes meridionales del mar Rojo no son metáfora de nada. Son un ecosistema en funcionamiento, específico e intrincado, que por suerte queda al alcance de cualquiera capaz de flotar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Con eso basta."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Díganos cómo se reparte el grupo entre nadadores fuertes, principiantes y huéspedes que solo van a cubierta: los briefings funcionan mucho mejor adaptados y el operador puede ajustar la elección de los puntos a la mezcla. Los dugongos se ven a veces en esta costa pero nunca se prometen; si importa el avistamiento, díganoslo y trabajaremos con el capitán el momento y el rumbo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "珊瑚礁で過ごす一日：マルサ・アラムのプライベート・シュノーケリング"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "マルサ・アラムは、海洋生物学者たちが何十年も論じ合ってきた、エジプトの紅海沿岸の一帯に位置しています——何かの争いがあるからではなく、ここの生物多様性が、本当に説明しがたいほど豊かだからです。ハルガダより南の珊瑚礁はボートの往来が少なく、水はより暖かく澄み、ドロップオフを縁どる珊瑚の形成は、いくつもの場所で、紅海盆地ぜんたいでも最も健やかなものに数えられます。この日帰りの旅は、お客様をプライベートのヨットに乗せ、二つの異なるダイブサイトで水に入れ、夕食の前にはホテルへお戻しします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "幅広い方に向いています——これまでシュノーケリングをしたことのない自信ある泳ぎ手は、水中で寄り添うインストラクターとともに安心して楽しめますし、経験豊富なシュノーケラーは、サイトの選択肢と、自分のペースで探索できる自由をありがたく思うでしょう。これは、見知らぬ四十人と急ぎ足で巡る団体の遠出ではありません。プライベートの形式だからこそ、ペースはお客様のもの、ブリーフィングはあつらえられ、ボートはお客様の準備が整うまで動き出しません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "一日はおおむね終日の長さで、午前にホテルを出発し、夕刻に戻ります。マルサ・アラムの港が出発地点で、街のたいていのホテルからは短い移動の範囲内です。一日の大半を、水の上か水の中で過ごすことになりますので、日差しと塩にさらされる備えをしてお越しください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "心づもりについて、ひとつ正直なところを——紅海でのシュノーケリングは、どの世界的な基準で見ても本当に素晴らしいものですが、旅の文章で使い古された宣伝文句は、もはや何の意味も持ちません。ここで実際に見つかるのは、複雑な珊瑚の建築です——ノウサンゴ、テーブルサンゴ、ウミウチワ——そこにブダイ、キンチャクダイ、ミノカサゴ、そして時季が合えばタイマイが棲んでいます。それは具体的で真実であり、一日を費やすに足るものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "ヨットは"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "お客様のご一行だけのために貸し切られ"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "——ほかのゲストと相乗りすることは決してありません——この遠出は"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "一名から承り"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "、最少催行人数はありません。"
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "水中のインストラクター"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "、すべての"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "シュノーケリング用具"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "、そして"
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ミネラルウォーター1人1本"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "（その他の飲み物とともに）が含まれます。"
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "年齢制限はありません"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "が、水に入る方は皆、自信ある泳ぎ手であるか、間近に付き添われている必要があります——お子様は保護者の直接の監督のもとで歓迎し、泳がない方も水に入らずヨットの体験にご参加いただけます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "午前にマルサ・アラムのホテルでお迎えしたのち、港へ移動してヨットに乗り込みます。船は快適に整えられており——日陰のあるデッキ、用具の収納場所、そして昼食のための調理場——最初のシュノーケルサイトへの横断は、条件や選んだ場所に応じて、しばらく時間を要します。道中、インストラクターがきちんとしたブリーフィングを行います——出入りの技術、必要なら耳抜き、見られそうなもの、そしてサイトごとの留意点。これは形式ではありません——紅海には海流があり、その読み方を知っていることが、楽な漂流シュノーケルと、くたびれるシュノーケルとの差を生みます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "最初のサイトでは、グループとして水に入り、午前の大半を珊瑚礁の探索に費やします。インストラクターは泳ぎが不慣れな方や初心者に付き添い、達者な泳ぎ手はより遠くまで自由に動けます。ここの珊瑚の形成は水面のわずか数メートル下から始まることもあり、うつ伏せに浮かんでいられる方なら誰でも近づける——スキューバの資格も不要、大げさな深さも要りません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "最初のダイブののち、ヨットへ戻り、船上で供されるビュッフェの昼食をいただきます——内容は季節や仕入れによって変わりますが、形式はきちんと腰を据えた食事であって、包んだサンドイッチではありません。体を乾かし、日陰で休み、午後の部が始まる前に、午前のひとときを落ち着かせる時間があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "二つ目のシュノーケルサイトは最初のものとは異なります——運営者は珊瑚礁の種類や海の生き物に変化が出るよう場所を選びますので、午後は単なる午前の繰り返しではありません。二つ目のサイトでの目撃には、わずかに異なる珊瑚の構造を好む種が含まれることがよくあります——岩の割れ目を縫うウツボ、浅い区間でのハナダイの群れ、そして時おり、その特徴的な悠然たる風格をたたえて動くメガネモチノウオ。午後のダイブは午前の部より少し短めになる傾向にあり、光が落ちるなか港へとゆったり巡って戻る時間を残します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "ホテルへの帰りの送迎が、一日を締めくくります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "ハルガダより南の紅海：なぜマルサ・アラムなのか"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "北部の紅海——ハルガダ、シャルム・エル・シェイク、ダハブ——はより開発が進み、往来も多くなっています。エジプト沿岸をおよそ200キロメートル南に下ったところに位置するマルサ・アラムは、2003年に空港が開港してはじめて本格的なダイブの目的地となり、ここの珊瑚礁は、大量観光につきものの圧力を吸収する時間が少なくて済んできました。その相対的な若さが見て取れます。珊瑚の被覆率はより高く、魚の個体群はより密で、穏やかな日の水の透明度は30メートルの視界を超えることもあります。この海岸線にはジュゴン——海草の藻場を食む、大きくゆったり動く海生哺乳類——も生息していますが、目撃は決して保証されるものではなく、当然のこととして期待すべきではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "とりわけシュノーケラーにとっては、ここの浅い珊瑚礁の構造は、距離を稼ぐより、漂って眺めることに費やした時間に報いてくれます。健やかな珊瑚の塊の複雑さ——ひとつの形成の内と上に棲む種の数——は、味わうのに辛抱を要するものです。この一日の二度のダイブの形式は、その向き合い方によく適しています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "紅海の南の珊瑚礁は、何かの比喩ではありません。それは機能する生態系——具体的で精巧で、浮かべる者なら誰にでも近づけるところに、たまたまある——のです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "それで十分です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000042",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58885",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "This is a sea day the whole party can genuinely share — children swim under a parent's eye, and non-swimmers are welcome aboard for the yacht, the lunch and the deck alone. Say where in Marsa Alam you're staying and we'll set the hotel-to-hotel timings around your morning."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Es un día de mar que todo el grupo puede compartir de verdad: los niños nadan bajo la mirada de sus padres, y quien no nada es bienvenido a bordo por el yate, el almuerzo y la cubierta. Cuéntanos en qué parte de Marsa Alam te alojas y ajustaremos los horarios de hotel a hotel a tu mañana."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "この一日は、ご一行の全員が本当の意味で分かち合える海の日です。お子様は保護者の目の届くところで泳ぎ、泳がない方もヨットと昼食とデッキのためだけにご乗船いただけます。マルサ・アラムのどちらにご滞在かをお知らせください。ホテル発着の時刻を、皆様の朝に合わせて整えます。"
+  }
+ ],
+ "durationHours": 8,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Full day · ~8 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Día completo · ~8 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "終日・約8時間"
+  }
+ ],
+ "exclusions": [],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 82,
+  "ja": 89
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Underwater view of many fish gathering around a snorkeller's hand in clear turquoise shallows"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Vista submarina de numerosos peces reunidos en torno a la mano de un buceador con tubo en aguas turquesas y poco profundas"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "澄んだターコイズの浅瀬で、シュノーケラーの手のまわりに集まる多くの魚を水中から捉えた眺め。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-378e4caec42fc71e5f885a811e8e5535f50e1c00-3000x1687-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Fish swarm in the turquoise shallows off Marsa Alam."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Los peces se agolpan en los bajíos turquesa de Marsa Alam."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "マルサ・アラム沖のターコイズの浅瀬に群れる魚。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "npi6ecn4db",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The yacht is private to your party — never shared with other guests — and the outing takes bookings from a single person upward, with no minimum group.",
+   "text": "Private yacht"
+  },
+  {
+   "_key": "5ha9m8mde4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "An in-water instructor, all snorkelling equipment, and one bottle of mineral water per person (alongside other refreshments) are included.",
+   "text": "In-water instructor"
+  },
+  {
+   "_key": "1tno2pq7xp",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "An in-water instructor, all snorkelling equipment, and one bottle of mineral water per person (alongside other refreshments) are included.",
+   "text": "All snorkelling equipment"
+  },
+  {
+   "_key": "derkd3sjut",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "An in-water instructor, all snorkelling equipment, and one bottle of mineral water per person (alongside other refreshments) are included.",
+   "text": "One bottle of mineral water per person (alongside other refreshments)"
+  },
+  {
+   "_key": "ajsrdr6quh",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Pickup is from your Marsa Alam hotel in the morning, after which you transfer to the port and board the yacht.",
+   "text": "Hotel pickup in Marsa Alam"
+  },
+  {
+   "_key": "pri12y8vpz",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "After the first dive, you return to the yacht for a buffet lunch served on board — the specifics vary by season and provisioning, but the format is a proper sit-down meal, not a packed sandwich.",
+   "text": "Buffet lunch served on board"
+  },
+  {
+   "_key": "m8ky3yemwi",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The return transfer to your hotel completes the day.",
+   "text": "Return transfer to your hotel"
+  },
+  {
+   "_key": "j8jj19x6fl",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Se incluyen un instructor dentro del agua, todo el equipo de snorkel y una botella de agua mineral por persona (junto con otros refrigerios).",
+   "text": "Instructor dentro del agua"
+  },
+  {
+   "_key": "gukjx1mbnz",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Se incluyen un instructor dentro del agua, todo el equipo de snorkel y una botella de agua mineral por persona (junto con otros refrigerios).",
+   "text": "Todo el equipo de snorkel"
+  },
+  {
+   "_key": "tkcktp77be",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Se incluyen un instructor dentro del agua, todo el equipo de snorkel y una botella de agua mineral por persona (junto con otros refrigerios).",
+   "text": "Una botella de agua mineral por persona"
+  },
+  {
+   "_key": "d2t1sb8roh",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Se incluyen un instructor dentro del agua, todo el equipo de snorkel y una botella de agua mineral por persona (junto con otros refrigerios).",
+   "text": "Otros refrigerios"
+  },
+  {
+   "_key": "n4nfqqzmei",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "El yate es privado para su grupo —nunca compartido con otros huéspedes— y la salida acepta reservas desde una sola persona, sin mínimo de grupo.",
+   "text": "Yate privado para su grupo"
+  },
+  {
+   "_key": "jbj9z0x3y9",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Tras la primera inmersión, se vuelve al yate para un almuerzo bufé servido a bordo.",
+   "text": "Almuerzo bufé servido a bordo"
+  },
+  {
+   "_key": "jf5rwvemz3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "La recogida es en el hotel de Marsa Alam por la mañana; luego se traslada al puerto y se embarca en el yate.",
+   "text": "Recogida en el hotel de Marsa Alam"
+  },
+  {
+   "_key": "gmfk8ja82k",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "El traslado de vuelta al hotel cierra la jornada.",
+   "text": "Traslado de vuelta al hotel"
+  },
+  {
+   "_key": "983y02ucw5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "水中のインストラクター、すべてのシュノーケリング用具、そしてミネラルウォーター1人1本（その他の飲み物とともに）が含まれます。",
+   "text": "水中のインストラクター"
+  },
+  {
+   "_key": "j665sjdupt",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "水中のインストラクター、すべてのシュノーケリング用具、そしてミネラルウォーター1人1本（その他の飲み物とともに）が含まれます。",
+   "text": "すべてのシュノーケリング用具"
+  },
+  {
+   "_key": "htvle69l7k",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "水中のインストラクター、すべてのシュノーケリング用具、そしてミネラルウォーター1人1本（その他の飲み物とともに）が含まれます。",
+   "text": "ミネラルウォーター1人1本（その他の飲み物とともに）"
+  },
+  {
+   "_key": "9iow2a1vte",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ヨットはお客様のご一行だけのために貸し切られ——ほかのゲストと相乗りすることは決してありません——この遠出は一名から承り、最少催行人数はありません。",
+   "text": "お客様のご一行だけのために貸し切られたヨット"
+  },
+  {
+   "_key": "hvvqfjhhgx",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "最初のダイブののち、ヨットへ戻り、船上で供されるビュッフェの昼食をいただきます——内容は季節や仕入れによって変わりますが、形式はきちんと腰を据えた食事であって、包んだサンドイッチではありません。",
+   "text": "船上で供されるビュッフェの昼食"
+  },
+  {
+   "_key": "wm39kmv2tq",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "午前にマルサ・アラムのホテルでお迎えしたのち、港へ移動してヨットに乗り込みます。",
+   "text": "マルサ・アラムのホテルでのお迎え"
+  },
+  {
+   "_key": "uis6kn9iro",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ホテルへの帰りの送迎が、一日を締めくくります。",
+   "text": "ホテルへの帰りの送迎"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/group-snorkeling-adventure-in-marsa-alam/"
+ },
+ "priceFrom": 71,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_aswan_city_tour_from_marsa_alam",
+   "_ref": "tour.aswan-city-tour-from-marsa-alam",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_135878",
+   "_ref": "wp-page-135878",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_marsa_alam_to_cairo_full_day_tour_by_plane",
+   "_ref": "tour.marsa-alam-to-cairo-full-day-tour-by-plane",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_115615",
+   "_ref": "wp-page-115615",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Private yacht for your party alone · in-water instructor at each site · full snorkelling kit · buffet lunch served onboard · no minimum age (children under direct parental supervision; non-swimmers may join for the yacht only)"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Yate privado para el grupo, instructor dentro del agua en cada punto, equipo de snorkel completo, almuerzo bufé servido a bordo, sin edad mínima (niños bajo supervisión directa de un adulto, los no nadadores pueden sumarse solo para el yate)"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "フル・プライベート催行・専用車両・終日・小グループ便（最大15〜20名）・船と用具込み・初心者にも対応"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Full day, hotel-to-hotel — morning departure, evening return"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Día completo, de hotel a hotel, con salida por la mañana y regreso al anochecer"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日（およそ8〜10時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Marsa Alam hotel → port → two southern Red Sea reef sites chosen by the operator for variety of reef architecture"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Hotel en Marsa Alam al puerto y dos puntos del mar Rojo meridional elegidos por el operador para dar variedad de arquitectura de arrecife"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "マルサ・アラム → 南紅海の二〜三礁（マルサ・ムバラクなど）→ マルサ・アラム"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "group-snorkeling-adventure-in-marsa-alam"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "dia-de-snorkel-privado-en-marsa-alam-arrecifes-del-mar-rojo-en-yate"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "marusaaramu-no-puraibetoshunokeringu-ichi-nichi-yotto-de"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Two reef dives, a yacht lunch, and the Red Sea at its clearest — a full-day snorkelling excursion from Marsa Alam for beginners and experienced swimmers alike."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Dos inmersiones de arrecife, un almuerzo a bordo y el mar Rojo en su mayor claridad: una jornada completa de snorkel desde Marsa Alam para principiantes y nadadores experimentados."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "二度の珊瑚礁ダイブ、ヨット上の昼食、そして最も澄んだ紅海——初心者から経験豊富な泳ぎ手まで楽しめる、マルサ・アラム発の終日シュノーケリングの遠出。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Private Snorkelling Day in Marsa Alam: Red Sea Reefs by Yacht"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Día de snorkel privado en Marsa Alam: arrecifes del mar Rojo en yate"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "マルサ・アラムのプライベート・シュノーケリング一日：ヨットで巡る紅海の珊瑚礁"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}
