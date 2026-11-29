@@ -1,0 +1,192 @@
+# Lago Nasser en barco pequeño: 4 días de Abu Simbel a Asuán, templos y la orilla del desierto
+
+---
+
+## Panel
+
+**Tipo:** privado, el barco entero para tu grupo · **Duración:** 4 días, 3 noches
+**Ruta:** Abu Simbel · Qasr Ibrim · Amada · Wadi es-Sebua · Kalabsha · Asuán
+**Noches:** 3 a bordo de un pequeño barco privado en el lago Nasser
+**Tamaño del grupo:** solo tu grupo, dos por camarote; el barco tiene tres o cuatro camarotes
+**Temporada:** de octubre a abril
+**Fechas:** cualquier fecha, a convenir
+**Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
+**Vuelos:** vuelos internos no incluidos; te asesoramos sobre los horarios
+**Tu guía habla:** español
+**Tu naturalista:** aves y desierto, en inglés
+
+---
+
+## Apertura
+
+Este es el lago Nasser a paso tranquilo: tres noches en un barco pequeño de tres o cuatro camarotes, todos para tu grupo, navegando hacia el norte de Abu Simbel a Asuán. Los templos de la Baja Nubia se cortaron de sus emplazamientos en los años sesenta y se reconstruyeron en terreno más alto antes de que subiera el agua, y llegas a ellos desde el lago. Entre uno y otro, los días son del propio lago: aves al amanecer y al atardecer, paseos donde el agua se encuentra con el desierto y noches en cubierta bajo un cielo oscuro.
+
+---
+
+## Por qué funciona esta ruta
+
+Empezar en Abu Simbel pone primero los templos rupestres de Ramsés II y deja después que el lago se asiente en su propia calma. Navegando hacia el norte, encuentras los templos en el orden en que los habría encontrado un viajero que bajara por el río desde Nubia, y terminas en Asuán, donde pueden seguir Filé, el Museo Nubio o un crucero por el Nilo hasta Luxor. Dos guías se reparten los días: un egiptólogo con licencia, en tu idioma, en los templos, y un naturalista que sabe leer los pájaros y las huellas. Los templos ocupan el centro del día; las primeras horas de la mañana y las tardes, cuando la luz es suave y el desierto está más fresco, son para el lago.
+
+---
+
+## Tus cuatro días
+
+### Día 1 · Abu Simbel
+**Los templos de Ramsés II, y la primera noche fondeados**
+
+**Mañana.** Te recibimos en el aeropuerto de Abu Simbel y te llevamos al barco, cerca de los templos. Conoces a tus guías y a la tripulación, te instalas en tu camarote y recibes las indicaciones.
+
+**Mediodía.** Almuerzo a bordo y después tiempo para descansar en la cubierta a la sombra.
+
+**Tarde.** Con tu egiptólogo, el Gran Templo, excavado en el acantilado de arenisca para Ramsés II en el siglo XIII a. C., con sus cuatro figuras sedentes del rey de unos veinte metros de altura, y el templo más pequeño de su reina Nefertari. Hacia el 22 de febrero y el 22 de octubre, el sol llega al santuario. Entre 1964 y 1968, los dos templos se cortaron en bloques y se reconstruyeron 65 metros más arriba.
+
+**Noche.** El barco sale a navegar por el lago. De camino al primer fondeadero, tu naturalista te ayuda a buscar garzas, garcetas, cormoranes, martines pescadores y otras aves acuáticas en las bahías resguardadas y las islas rocosas, según la ruta. La tripulación prepara la cena al momento, y la noche es para las estrellas.
+
+**El día:** Gran Templo de Abu Simbel · templo de Nefertari · observación de aves al atardecer · el cielo nocturno desde la cubierta
+**Noche:** barco privado fondeado en el lago Nasser
+**Comidas:** almuerzo · cena
+**Traslados:** asistencia a la llegada en el aeropuerto de Abu Simbel · traslado privado al barco · barco privado
+**Ritmo:** llegada, los templos por la tarde y una noche fondeados
+
+---
+
+### Día 2 · Qasr Ibrim y Amada
+**Aves con la primera luz, una fortaleza desde el barco y los templos pintados**
+
+**Primera hora.** Una primera salida para observar aves, con la luz suave y el lago en calma, por ensenadas resguardadas y hábitats de orilla. Tu naturalista te ayuda a identificar lo que ves y te explica cómo usa cada especie los distintos ambientes del lago.
+
+**Mañana.** Desayuno a bordo mientras el barco navega hacia el norte. Qasr Ibrim desde el barco: es el único lugar del lago que nunca se trasladó. Su colina era lo bastante alta para quedar por encima del agua, y hoy parece una isla. No se permite desembarcar.
+
+**Mediodía.** Almuerzo y descanso a bordo. Si la tripulación conoce cerca un rincón poco profundo y resguardado y lo considera seguro, hay tiempo para un baño.
+
+**Tarde.** Amada, uno de los templos más antiguos de Nubia, iniciado en la XVIII dinastía, con relieves que aún conservan el color. A su lado, Derr, un templo rupestre de Ramsés II, y la tumba pintada de Pennut, un funcionario de la Baja Nubia bajo Ramsés VI. Más tarde, desembarcas en un punto autorizado para un paseo guiado por el desierto, allí donde el lago se encuentra con él: plantas adaptadas a la sequía, formaciones rocosas y huellas de animales en la arena.
+
+**Noche.** De vuelta a bordo hacia el atardecer. Cena a bordo y una segunda noche en el lago.
+
+**El día:** observación de aves al amanecer · Qasr Ibrim (desde el barco) · templo de Amada · templo de Derr · tumba de Pennut · paseo por el desierto al atardecer
+**Noche:** barco privado en el lago Nasser, rumbo a Wadi es-Sebua
+**Comidas:** desayuno · almuerzo · cena
+**Traslados:** barco privado · breves traslados en barca a los puntos de desembarco · a pie
+**Ritmo:** madrugón, un mediodía tranquilo, y visitas y un paseo por la tarde
+
+---
+
+### Día 3 · Wadi es-Sebua, Dakka y Maharraqa
+**Huellas al amanecer, el Valle de los Leones y las dunas**
+
+**Primera hora.** Un breve traslado en barca te lleva al punto de desembarco elegido para el paseo de la mañana. Tu naturalista te guía por hábitats de orilla y de uadi, deteniéndose para leer huellas y escudriñar el paisaje. Donde los avistamientos locales recientes lo justifican, buscáis gacelas dorcas y zorros del desierto. Son animales salvajes en un paisaje inmenso: puede que los veas, que encuentres señales de su paso o que no veas ni lo uno ni lo otro.
+
+**Mañana.** Desayuno a bordo y después Wadi es-Sebua, el Valle de los Leones, llamado así por la avenida de esfinges que sube hasta el templo de Ramsés II. Más tarde se usó como iglesia, y en el santuario una figura pintada de san Pedro ocupa el lugar donde estaba la imagen de culto del rey. Cerca, reconstruidos en el mismo lugar, Dakka, un templo ptolemaico dedicado a Thot y terminado bajo los romanos, y el pequeño quiosco romano de Maharraqa.
+
+**Mediodía.** Almuerzo y descanso a bordo mientras el barco navega hacia el norte. Un baño, si la tripulación encuentra un rincón seguro.
+
+**Tarde.** A última hora de la tarde bajas a tierra para explorar las dunas a pie: laderas de arena y el desierto que las rodea, cómo el viento da forma al terreno y cómo los pequeños animales dejan rastro de sus movimientos. Eliges un mirador para ver cómo cambian los colores y vuelves al barco.
+
+**Noche.** Cena a bordo y una última noche en el lago, bajo las estrellas.
+
+**El día:** paseo al amanecer y rastreo de fauna · templo de Wadi es-Sebua · templo de Dakka · Maharraqa · paseo por las dunas al atardecer
+**Noche:** barco privado en el lago Nasser, rumbo a la Gran Presa
+**Comidas:** desayuno · almuerzo · cena
+**Traslados:** barco privado · breves traslados en barca a los puntos de desembarco · a pie
+**Ritmo:** madrugón, una mañana en tierra, un mediodía tranquilo y un paseo a última hora de la tarde
+
+**Opcional:**
+- Paseo en camello en Wadi es-Sebua: extra opcional
+
+---
+
+### Día 4 · Kalabsha → Asuán
+**Una última hora con las aves, tres templos rescatados en una isla, y después Asuán**
+
+**Primera hora.** Una última hora de observación de aves desde la cubierta, mientras el lago está en calma.
+
+**Mañana.** Desayuno a bordo, y dejas el barco cerca de la Gran Presa. Una breve travesía en lancha motora te lleva a la isla de Nueva Kalabsha, donde se reconstruyeron tres monumentos: el templo de Kalabsha, construido en época romana para el dios nubio Mandulis; Beit el-Wali, un templo rupestre de Ramsés II cuyos relieves de colores muestran sus campañas, y el quiosco de Kertassi, una pequeña construcción romana con dos columnas con cabeza de Hathor. Después, el traslado a Asuán.
+
+**El día:** observación de aves desde la cubierta · templo de Kalabsha · Beit el-Wali · quiosco de Kertassi
+**Noche:** —
+**Comidas:** desayuno
+**Traslados:** traslados privados · lancha motora a Nueva Kalabsha · asistencia en el aeropuerto o la estación de Asuán, o traslado a tu hotel de Asuán
+**Ritmo:** una primera hora en cubierta, una mañana de visitas y, después, a seguir viaje
+
+---
+
+*Los templos se salvaron del lago con prisa. Tres noches en él les dan, a ellos y al lago, el tiempo que el rescate nunca tuvo.*
+
+---
+
+## Alojamiento y traslados
+
+**El barco:** un barco pequeño de tres o cuatro camarotes, todos para tu grupo, dos por camarote, con una cubierta a la sombra. Duermes a bordo las tres noches. La tripulación prepara las comidas, que se sirven a bordo o desde un barco de apoyo, según la configuración confirmada en tu propuesta. Antes de reservar te enviamos fotos del barco, la distribución de los camarotes y el aseo.
+
+**Tus guías:** un egiptólogo con licencia en tu idioma (español) en los templos, y un naturalista para las aves y el desierto, en inglés.
+
+**Llegada y salida:** asistencia en el aeropuerto de Abu Simbel, y en Asuán para tu viaje en avión o en tren, o traslado a tu hotel.
+
+**En el lago:** breves traslados en barca a los puntos de desembarco, paseos guiados en tierra y un baño en rincones resguardados cuando la tripulación dice que es seguro.
+
+**Cada día:** pensión completa desde el almuerzo del día 1 hasta el desayuno del día 4, con agua potable, té, café y refrescos.
+
+---
+
+## Incluido y extras
+
+**Incluido**
+- Viaje privado: el barco entero para tu grupo
+- Un egiptólogo con licencia en tu idioma (español) en los templos
+- Un guía naturalista para las aves y el desierto, en inglés
+- Tres noches a bordo de un pequeño barco privado, en pensión completa desde el almuerzo del día 1 hasta el desayuno del día 4
+- Agua potable, té, café y refrescos
+- Tripulación y combustible para el itinerario acordado
+- Observación de aves guiada, paseos por el desierto y exploración de dunas
+- Baño en rincones resguardados, donde y cuando la tripulación dice que es seguro
+- Entradas a los lugares del programa diario
+- Asistencia en el aeropuerto de Abu Simbel y en Asuán (aeropuerto, estación u hotel)
+- Traslados privados, y la lancha motora a Nueva Kalabsha
+- Traslados a la orilla y los permisos de acceso necesarios para la ruta confirmada
+
+**No incluido**
+- Vuelos internacionales
+- Vuelo interno a Abu Simbel: se cotiza aparte, porque las tarifas cambian según la temporada
+- Visado de Egipto
+- Seguro de viaje
+- Bebidas alcohólicas y compras personales
+- Noches de hotel en Asuán antes o después del viaje
+- Propinas para la tripulación del barco: habituales y esperadas, no incluidas en el precio
+- Propinas para tus guías: no obligatorias, pero recomendadas
+- Entrada a Wadi Allaqi u otras zonas protegidas, salvo que se confirme en tu propuesta por escrito
+- Paseo en camello en Wadi es-Sebua: ver día 3
+
+---
+
+## ¿Es este viaje para ti?
+
+**Encaja contigo si:**
+- quieres los templos rescatados de Nubia y el lago que los rodea a partes iguales
+- quieres ver Abu Simbel con calma, no en una excursión de un día
+- te gusta madrugar, las aves y caminar sin prisa
+- te gustaría tener un barco para vosotros solos, con el día organizado en torno a tu grupo
+
+**Conviene saber:**
+- **No se pueden garantizar los avistamientos.** Las aves varían según la temporada y el hábitat, y puede que las gacelas, los zorros y el resto de la fauna no aparezcan. Tus guías dan prioridad a la observación en silencio y no molestan a los animales ni se acercan a madrigueras ni a lugares de anidación.
+- **El baño lo decide la tripulación.** En el lago Nasser viven cocodrilos del Nilo. Solo hay baño en un rincón poco profundo y resguardado que la tripulación conoce, y solo cuando dice que es seguro. Algunos días no hay baño.
+- El viaje se ofrece de octubre a abril.
+- En el lago no hay pueblos, ni tiendas, ni mercado por la noche. El tiempo libre se pasa en el barco.
+- Qasr Ibrim solo se ve desde el barco.
+- Tu egiptólogo habla tu idioma; el naturalista habla inglés.
+- Madrugones y paseos por arena, piedras y terreno irregular. Las distancias se pueden adaptar a tu grupo, pero bajar a tierra exige una movilidad razonable.
+- Lleva prismáticos, calzado cómodo para caminar, protección solar, bañador, una botella de agua reutilizable y algo de abrigo para las mañanas y las noches frescas.
+- Los fondeaderos y los puntos de desembarco dependen de los permisos, el tiempo, el nivel del agua y las condiciones locales de cada día.
+- La propina a la tripulación del barco es habitual y se espera. Calcúlala aparte.
+
+---
+
+## Hazlo a tu medida
+
+Este es un viaje privado, hecho a la medida de tu grupo. Cambios habituales:
+- Llegar a Abu Simbel por carretera desde Asuán en lugar de en avión
+- Más tiempo para observar aves, hacer fotos o caminar por el desierto
+- Añadir un día en Asuán para Filé y el Museo Nubio
+- Seguir desde Asuán en un crucero por el Nilo hasta Luxor
+- Empezar por El Cairo y el Gran Museo Egipcio
+
+**[Personalizar este viaje]** · Consulta rápida por WhatsApp →
