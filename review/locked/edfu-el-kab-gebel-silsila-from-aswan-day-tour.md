@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Full day, about 8 hours, roughly half of it on the road
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** 09:00 from your hotel in Aswan
 **Back:** to your hotel in Aswan
 **Lunch:** included, at a local restaurant

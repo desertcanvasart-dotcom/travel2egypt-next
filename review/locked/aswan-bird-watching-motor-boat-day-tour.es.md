@@ -7,7 +7,7 @@
 **Tipo:** barco privado · **Duración:** de 2 a 3 horas en el agua
 **Dónde:** a elegir entre dos aguas: el Nilo entre las islas de Asuán, o el lago tranquilo alrededor de Filé
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** antes del amanecer, en tu hotel de Asuán
 **Regreso:** a tu hotel en coche privado, con todo el día por delante
 **Prismáticos:** incluidos

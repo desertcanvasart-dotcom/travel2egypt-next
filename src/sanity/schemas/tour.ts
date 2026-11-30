@@ -521,6 +521,22 @@ export const tourSchema = defineType({
         ),
     }),
 
+    // ── Live prices from Autoura (price calculator, 29 Nov 2026) ──────
+    defineField({
+      name: 'autouraSlug',
+      title: 'Autoura slug (live prices)',
+      description:
+        "The tour's slug on the Autoura publish site (data feed /tours/{slug}). Prices on the page come from Autoura when set.",
+      type: 'string',
+      group: 'pricing',
+      // Private tours only: group tours are booked on Sawa, never priced here.
+      hidden: ({ document }) => document?.tourMode === 'group',
+      validation: (Rule) =>
+        Rule.custom((v) =>
+          !v || /^[a-z0-9]+(-[a-z0-9]+)*$/.test(String(v)) ? true : 'Lowercase letters, digits and single hyphens only, e.g. giza-pyramids-day-tour',
+        ),
+    }),
+
     // ── Scheduled departures (group packages only) ────────────────────
     defineField({
       name: 'basePrice',

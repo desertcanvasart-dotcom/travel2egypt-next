@@ -1,0 +1,2970 @@
+{
+ "_createdAt": "2026-05-13T22:23:58Z",
+ "_id": "wp-page-88177",
+ "_rev": "FAFpOejK5iJTHMN4uzkn5C",
+ "_system": {
+  "base": {
+   "id": "wp-page-88177",
+   "rev": "LMUgafKEvELchM4PJDh9x4"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-22T14:46:53Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers with one full Luxor day who want both banks read as a single New Kingdom system, not a string of disconnected stops"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros con una sola jornada completa en Luxor que quieren leer ambas orillas como un único sistema del Imperio Nuevo, no como una sucesión de paradas inconexas"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "滞在が一日しかなく、ルクソールの新王国の全景を一気に押さえたい、歩きの体力のある旅人"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor in a Day: Ancient Thebes from Temple to Tomb"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": " The city of roughly 500,000 people sits on top of Thebes, the capital of the New Kingdom pharaohs, and within a ten-kilometre radius you will find more great monuments than most countries hold. A day here is not a casual affair. This tour covers five major sites across both banks of the Nile — the East Bank's great temples and the West Bank's royal necropolis — and it asks something of you: an early start, sustained walking, and genuine attention. What it gives back is a coherent arc through 1,500 years of Egyptian civilisation."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a tour suited to travellers who want context, not just photographs. Each stop connects to the others: the pharaohs worshipped at Karnak and Luxor Temple, were buried in the Valley of the Kings. The mortuary temples on the West Bank — including Hatshepsut's — served the cult of the dead king. Seeing them in a single day makes the logic of the whole system legible in a way that a piecemeal visit rarely achieves."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "A word of honest preparation: this is a long day. The West Bank sites alone require a vehicle transfer and considerable walking on uneven ground, often in direct sun. In summer (May through September), temperatures in Luxor regularly exceed 40°C by midday. Early morning departures are not optional theatre — they are the difference between a manageable day and an exhausting one. Bring water, sun protection, and shoes you have already broken in."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a private tour, operated for your party alone — never shared with other guests. Because it is private, it runs for as few as one traveller, with no minimum group size and no waiting on other bookings; larger parties are accommodated in a suitable vehicle. A private, air-conditioned vehicle, a licensed Egyptologist guide in your language, and one bottle of mineral water per person are included. It is a long day on foot with steep tomb descents — families with young children should weigh that honestly."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Standard entrance to all five sites and lunch are included; Tutankhamun’s tomb is extra."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The day begins on the West Bank, in the Theban hills, where the desert begins and the tombs and terraces are best seen before the heat."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [],
+       "text": "The "
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Valley of the Kings"
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [],
+       "text": " was the chosen burial ground of Egypt's New Kingdom rulers from roughly 1550 to 1070 BC — the era of Thutmose III, Seti I, Ramses II, and Tutankhamun. More than sixty tombs have been discovered here, cut deep into the limestone cliffs of the Theban hills. The standard entry covers three tombs; the tomb of Tutankhamun requires a separate ticket but is worth it — not for the treasures (those are in Cairo, now at the Grand Egyptian Museum, which opened fully on 1 November 2025) but for the painted burial chamber, small and vivid, which retains its original colour with unusual intensity. The hieroglyphic programmes in the larger royal tombs — Ramses VI, Seti I, Merenptah — are among the most complete surviving examples of New Kingdom funerary literature."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [],
+       "text": "Next is the "
+      },
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "mortuary temple of Queen Hatshepsut"
+      },
+      {
+       "_key": "000000000039",
+       "_type": "span",
+       "marks": [],
+       "text": " at Deir el-Bahari. Hatshepsut ruled Egypt as pharaoh from roughly 1473 to 1458 BC, one of the few women to have held the title outright. Her temple, designed by her chief architect Senenmut and cut into the cliffs of the Theban mountain, is architecturally unlike anything else in Egypt — three colonnaded terraces rising against the rock face, conceived in horizontal planes rather than the axial progression of most Egyptian temples. Reliefs inside recount her trading expedition to the land of Punt and assert her divine birth. It is a fitting close to a day that has moved from ceremony to burial to this — a monument to a ruler who insisted, in every medium available to her, on being remembered."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [],
+       "text": "Heading back towards the Nile, you stop at the "
+      },
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Colossi of Memnon"
+      },
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [],
+       "text": " — two seated figures of Amenhotep III, each roughly 18 metres tall, carved from quartzite sandstone and set in what was once the forecourt of his mortuary temple (his vast temple, now largely destroyed). They have stood in this field since approximately 1350 BC. They are roadside monuments in the most literal sense — you can photograph them from the verge — but their scale and solitude are striking, and the brief stop anchors you in the landscape of the West Bank."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [],
+       "text": "After lunch, you cross the Nile to the East Bank, where the ancient city’s ceremonial core once stood."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000028",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon begins at "
+      },
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Karnak"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [],
+       "text": ", the first of the afternoon’s two East Bank temples. Karnak is not one temple but a city of temples, built and expanded by successive pharaohs across approximately 1,500 years, from the Middle Kingdom through the Ptolemaic period. The whole complex covers about 100 hectares; the Hypostyle Hall, with its 134 columns reaching up to 21 metres, remains one of the most visually arresting spaces in all of Egyptian architecture. Wandering it seriously takes the better part of an hour. The Sacred Lake, the avenue of ram-headed sphinxes, the obelisks of Hatshepsut and Thutmose I — each deserves its moment. Budget your time accordingly."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Luxor Temple"
+      },
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [],
+       "text": " is the fitting close — a short drive south, about three kilometres, central, accessible and relatively compact. Built primarily under Amenhotep III (c. 1390–1352 BC) and expanded by Ramses II, the temple was dedicated to the Opet festival, during which the statue of Amun was carried in procession from Karnak to Luxor each year. What makes it unusual is the evidence of every subsequent civilisation that used it: a Roman legionary chapel occupies one of its courts, and a mosque — still active — sits above its interior, built atop accumulated centuries of debris that eventually buried the columns to their capitals. The first courtyard's scale, with Ramses II's colossi flanking the entrance pylon, sets the tone for what is to come."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000032",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [],
+       "text": "A short drive west brings you to the "
+      },
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Valley of the Queens"
+      },
+      {
+       "_key": "000000000031",
+       "_type": "span",
+       "marks": [],
+       "text": ", where the wives and children of the New Kingdom pharaohs were buried. The necropolis contains over 90 tombs, though the one that justifies the stop is the Tomb of Nefertari, chief wife of Ramses II (c. 1295–1255 BC). Its wall paintings are among the finest in Egypt — rich in colour, precise in draughtsmanship, and preserved well enough that the original pigments remain vivid. Entry to Nefertari's tomb requires a separate, premium ticket and is subject to a visitor cap; confirm availability in advance."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003b",
+       "_type": "span",
+       "marks": [],
+       "text": "The Historical Frame"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000003e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003d",
+       "_type": "span",
+       "marks": [],
+       "text": "The five sites on this tour all belong to a single civilisational moment: the New Kingdom (c. 1550–1070 BC), when Egypt was arguably the most powerful state in the ancient world, and Thebes was its capital. Karnak and Luxor Temple were its ceremonial heart; the West Bank was its city of the dead. Understanding that these are not isolated curiosities but components of one coherent urban and religious system changes how you see each of them. The drive between sites — across farmland, through the Nile flood plain, into the desert cliffs — maps the ancient city's geography in a way that no museum can replicate."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003f",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Six sites, two banks, three thousand years — this is Luxor taken seriously."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000042",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000041",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Go early, go slowly, and let the scale speak for itself."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000050",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004f",
+       "_type": "span",
+       "marks": [],
+       "text": "Three tiers (Base / + Entrance Fees / + Entrance Fees & Lunch); Tutankhamun's tomb and Nefertari's tomb stay separate locally because of cap and quota. The concierge can advise on whether to add either on the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000053",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000051",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor en un día: la antigua Tebas, del templo a la tumba"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "La jornada privada que lee las dos orillas de Luxor como las dos mitades de un único sistema religioso, no como una lista de paradas sueltas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": " La ciudad, de unos 500.000 habitantes, se asienta sobre Tebas, capital de los faraones del Imperio Nuevo, y en un radio de diez kilómetros se encuentran más grandes monumentos que los que reúnen la mayoría de los países. Un día aquí no es asunto menor. Este tour cubre cinco grandes yacimientos en ambas orillas del Nilo —los grandes templos de la orilla oriental y la necrópolis real de la occidental— y pide algo del viajero: salida temprana, caminata sostenida y atención genuina. Lo que entrega a cambio es un arco coherente a través de 1.500 años de civilización egipcia."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Es un tour adecuado para el viajero que quiere contexto, no solo fotografías. Cada parada conecta con las demás: los faraones rendían culto en Karnak y en el templo de Luxor, eran sepultados en el Valle de los Reyes. Los templos funerarios de la orilla occidental —el de Hatshepsut entre ellos— sostenían el culto al rey muerto. Verlos en un único día hace legible la lógica del sistema entero de una manera que la visita por entregas raramente consigue."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Una palabra de preparación honesta: es un día largo. Solo los yacimientos de la orilla occidental requieren traslado en vehículo y considerable caminata sobre terreno irregular, a menudo bajo sol directo. En verano (de mayo a septiembre), las temperaturas en Luxor superan habitualmente los 40 °C a mediodía. Las salidas a primera hora no son teatro de catálogo: son la diferencia entre una jornada manejable y una agotadora. Lleve agua, protección solar y calzado ya domado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Se trata de un tour estrictamente privado, operado en exclusiva para su grupo y nunca compartido con otros viajeros. Por su carácter privado, opera desde un único viajero, sin tamaño mínimo de grupo y sin esperas a otras reservas; los grupos más amplios se acomodan en un vehículo adecuado. Se incluyen un vehículo privado con aire acondicionado, un guía egiptólogo licenciado en tu idioma y una botella de agua mineral por persona. Es una jornada larga a pie con descensos empinados a las tumbas: las familias con niños pequeños deberían sopesarlo con honestidad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "La entrada estándar a los cinco yacimientos y el almuerzo están incluidos; la tumba de Tutankamón es aparte."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "La jornada arranca en la orilla occidental, en las colinas tebanas, donde empieza el desierto y las tumbas y terrazas se ven mejor antes del calor."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "El "
+      },
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Valle de los Reyes"
+      },
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": " fue el cementerio escogido por los gobernantes egipcios del Imperio Nuevo entre, aproximadamente, el 1550 y el 1070 a. C., la era de Tutmosis III, Seti I, Ramsés II y Tutankamón. Se han descubierto aquí más de sesenta tumbas, excavadas a profundidad en los acantilados calizos de los cerros tebanos. La entrada estándar cubre tres tumbas; la de Tutankamón requiere boleto aparte, pero vale la pena, no por los tesoros (esos están ahora en el Gran Museo Egipcio de Guiza, que abrió completamente el 1 de noviembre de 2025) sino por la cámara funeraria pintada, pequeña y nítida, que conserva su color original con una intensidad inusual. Los programas jeroglíficos de las grandes tumbas reales —Ramsés VI, Seti I, Merenptah— están entre los ejemplos más completos que se conservan de la literatura funeraria del Imperio Nuevo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "A continuación, el "
+      },
+      {
+       "_key": "00000000003b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "templo funerario de la reina Hatshepsut"
+      },
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": " en Deir el-Bahari. Hatshepsut gobernó Egipto como faraón entre, aproximadamente, el 1473 y el 1458 a. C., una de las pocas mujeres que ostentaron el título de pleno derecho. Su templo, diseñado por su arquitecto jefe Senenmut y excavado en los acantilados de la montaña tebana, es arquitectónicamente distinto de cualquier otra cosa en Egipto: tres terrazas columnadas que se elevan contra el frente rocoso, concebidas en planos horizontales en lugar de la progresión axial habitual de los templos egipcios. Los relieves del interior recogen su expedición comercial al país de Punt y proclaman su nacimiento divino. Es un cierre adecuado para una jornada que ha avanzado de la ceremonia al enterramiento y, finalmente, hasta este monumento a una gobernante que insistió, por todos los medios a su alcance, en ser recordada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "De camino al Nilo, se hace alto en los "
+      },
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Colosos de Memnón"
+      },
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": ": dos figuras sedentes de Amenhotep III, de unos 18 metros de altura cada una, talladas en arenisca cuarcítica e instaladas en lo que fue el atrio del templo funerario del rey (su vasto templo, hoy desaparecido en su práctica totalidad). Llevan en este campo desde, aproximadamente, el 1350 a. C. Son monumentos a pie de carretera en el sentido más literal —pueden fotografiarse desde el arcén—, pero su escala y su soledad impactan, y la breve parada ancla al viajero en el paisaje de la orilla occidental."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Tras el almuerzo, se cruza el Nilo a la orilla oriental, donde antiguamente se alzaba el núcleo ceremonial de la ciudad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde empieza en "
+      },
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Karnak"
+      },
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": ", el primero de los dos templos de la orilla oriental de la tarde. Karnak no es un templo, sino una ciudad de templos, construida y ampliada por faraones sucesivos a lo largo de unos 1.500 años, desde el Imperio Medio hasta el periodo ptolemaico. Todo el complejo cubre unas 100 hectáreas; la Sala Hipóstila, con sus 134 columnas que alcanzan hasta 21 metros, sigue siendo uno de los espacios más impactantes visualmente de toda la arquitectura egipcia. Recorrerla en serio se lleva buena parte de una hora. El Lago Sagrado, la avenida de esfinges con cabeza de carnero, los obeliscos de Hatshepsut y de Tutmosis I: cada elemento merece su momento. Administre el tiempo en consecuencia."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "El "
+      },
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "templo de Luxor"
+      },
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": " es el cierre adecuado: un corto trayecto al sur, de unos tres kilómetros; céntrico, accesible y relativamente compacto. Construido principalmente bajo Amenhotep III (hacia 1390-1352 a. C.) y ampliado por Ramsés II, el templo estaba consagrado a la Fiesta de Opet, durante la cual la estatua de Amón se llevaba en procesión cada año desde Karnak hasta Luxor. Lo que lo hace singular es la huella de cada civilización posterior que lo utilizó: una capilla legionaria romana ocupa uno de sus patios, y una mezquita —aún activa— se asienta sobre el interior, levantada sobre los siglos de aluvión acumulados que llegaron a enterrar las columnas hasta los capiteles. La escala del primer patio, con los colosos de Ramsés II flanqueando el pilono de entrada, marca el tono de lo que viene."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Un corto trayecto al oeste lleva al "
+      },
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Valle de las Reinas"
+      },
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": ", donde se enterraba a las esposas e hijos de los faraones del Imperio Nuevo. La necrópolis contiene más de 90 tumbas, aunque la que justifica la parada es la tumba de Nefertari, esposa principal de Ramsés II (hacia 1295-1255 a. C.). Sus pinturas murales se hallan entre las mejores de Egipto —rica paleta de color, precisión de trazo y un estado de conservación lo bastante íntegro como para que los pigmentos originales sigan vivos—. La entrada a la tumba de Nefertari requiere un boleto adicional con sobreprecio y está sujeta a cupo de visitantes; confirme disponibilidad por adelantado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "El marco histórico"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Los cinco yacimientos de este tour pertenecen a un único momento de civilización: el Imperio Nuevo (hacia 1550-1070 a. C.), cuando Egipto fue, podría defenderse, el Estado más poderoso del mundo antiguo y Tebas era su capital. Karnak y el templo de Luxor fueron su corazón ceremonial; la orilla occidental fue su ciudad de los muertos. Entender que no son curiosidades aisladas, sino componentes de un único sistema urbano y religioso coherente, cambia la manera de ver cada una. La conducción entre yacimientos —por terreno de cultivo, por la llanura aluvial del Nilo, hasta los acantilados desérticos— cartografía la geografía de la ciudad antigua de un modo que ningún museo replica."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Seis yacimientos, dos orillas, tres mil años: este es Luxor tomado en serio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Salga pronto, vaya despacio y deje que la escala hable por sí sola."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000055",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000054",
+       "_type": "span",
+       "marks": [],
+       "text": "Los tres niveles (Base / + entradas / + entradas y almuerzo); la tumba de Tutankamón y la de Nefertari quedan separadas localmente por cupo y cuota. El concierge puede aconsejar si añadir cualquiera de las dos durante la jornada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000058",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000056",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "一日で巡るルクソール：神殿から墓まで、古代テーベを"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "およそ50万人の街が、新王国のファラオたちの首都テーベの上に座しており、半径10キロメートルのうちに、たいていの国が抱えるよりも多くの偉大な記念建造物を見いだすことになります。ここでの一日は、気楽なものではありません。このツアーはナイル両岸にまたがる五つの主要な遺跡を巡ります——東岸の偉大な神殿群と、西岸の王家のネクロポリス——そしてあなたに何かを求めます——早い出発、絶え間ない歩き、そして本物の注意を。その代わりに与えてくれるのは、エジプト文明の1,500年を貫く、筋の通った弧です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "これは、写真だけではなく背景を求める旅行者に合うツアーです。どの立ち寄り先も、ほかと結びついています——ファラオたちはカルナックとルクソール神殿で礼拝し、王家の谷に葬られ。西岸の葬祭殿——ハトシェプストのものを含みます——は、亡き王の祭祀に仕えました。それらを一日で見ることは、断片的な訪問ではめったに達せないやり方で、体系全体の論理を読み取れるものにします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "正直な備えを一言——これは長い一日です。西岸の遺跡だけでも車両での移動と、しばしば直射日光のもとでの、凹凸のある地面でのかなりの歩きを要します。夏（5月から9月）には、ルクソールの気温は正午までにしばしば40℃を超えます。早朝の出発は任意の演出ではありません——それは、こなせる一日と疲れ果てる一日とを分けるものです。水と、日除けと、すでに履き慣らした靴をお持ちください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "一日は西岸から始まります。テーベの丘のふもと、砂漠が始まる場所で、墓とテラスは暑くなる前に見るのがいちばんです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "王家の谷"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "は、エジプトの新王国の統治者たち——トトメス3世、セティ1世、ラムセス2世、ツタンカーメンの時代——が、およそ紀元前1550年から1070年にかけて選んだ埋葬地でした。ここでは60を超える墓が発見されており、テーベの丘の石灰岩の崖に深く穿たれています。標準の入場は三つの墓を賄います。ツタンカーメンの墓は別のチケットを要しますが、その価値があります——宝物のためではなく（それらは2025年11月1日に全面開館したカイロのGEMにあります）、彩色された墓室のためです。小さく、鮮やかで、もとの色をきわだった強さで保っています。より大きな王墓——ラムセス6世、セティ1世、メルエンプタハ——のヒエログリフの体系は、新王国の葬祭文学について現存する最も完全な例のひとつです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "次に、デイル・アル・バハリにある"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ハトシェプスト女王の葬祭殿"
+      },
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "を訪れます。ハトシェプストはおよそ紀元前1473年から1458年にかけてファラオとしてエジプトを統治しました——その称号を文字どおり保持した数少ない女性のひとりです。彼女の主任建築家センエンムトによって設計され、テーベの山の崖に穿たれた神殿は、エジプトのほかの何ものとも異なる建築です——大半のエジプト神殿の軸に沿った進行ではなく、岩壁に向かって立ち上がる三段の列柱のあるテラスとして、水平の面のうちに構想されています。内部の浮彫は、彼女のプントの地への交易遠征を物語り、その神聖な出自を主張します。儀礼から埋葬へ、そしてこれへと——あらゆる手立てを尽くして記憶されることを求めた統治者への記念建造物へと——移ってきた一日を締めくくるにふさわしいものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイルへ戻る途中、"
+      },
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "メムノンの巨像"
+      },
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "に立ち寄ります——アメンホテプ3世の二体の坐像で、各々およそ18メートルの高さ、珪岩の砂岩から彫られ、かつて彼の葬祭殿（彼の広大な神殿で、いまは大半が破壊されています）の前庭であった場所に据えられています。それらはおよそ紀元前1350年以来、この野に立ってきました。最も文字どおりの意味で道端の記念建造物です——路肩から撮影できます——けれど、その規模と孤独は印象的で、この短い立ち寄りが、あなたを西岸の風景のなかに錨を下ろさせます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [],
+       "text": "昼食のあと、ナイルを渡って東岸へ。かつて古代都市の儀礼の中核が立っていた場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000018",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [],
+       "text": "午後はカルナックから始まります。"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "カルナック"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [],
+       "text": "は、午後に訪れる東岸の二つの神殿の最初です。カルナックはひとつの神殿ではなく、神殿の都市です——中王国時代からプトレマイオス朝にかけて、およそ1,500年にわたって歴代のファラオによって築かれ拡張されました。複合体全体でおよそ100ヘクタールを覆い、最も高いもので21メートルに達する134本の柱をもつ大列柱室は、いまなおエジプト建築のすべてのなかで最も視覚的に心をとらえる空間のひとつです。本気で歩き回れば、1時間の大半を要します。聖なる湖、牡羊頭のスフィンクス参道、ハトシェプスト（29.5メートル）とトトメス1世のオベリスク——それぞれがその一瞬に値します。時間配分はそれに応じて。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000014",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ルクソール神殿"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [],
+       "text": "が締めくくりにふさわしい場所です——南へ少し走ったところ、約3キロメートル、中心にあり、近づきやすく、比較的こぢんまりとしています。おもにアメンホテプ3世（紀元前1390〜1352年ごろ）のもとで築かれ、ラムセス2世によって拡張されたこの神殿は、アムンの像が毎年カルナックからルクソールへ行列で運ばれたオペト祭に奉献されました。これを異例にしているのは、これを用いた後続のあらゆる文明の痕跡です——ローマ軍団の礼拝堂がその中庭のひとつを占め、モスク——いまも現役——が、ついには柱を柱頭まで埋めてしまった積み重なる何世紀もの瓦礫の上に築かれて、その内部の上に座しています。入口の塔門に寄り添うラムセス2世の巨像とともに、第一の中庭の規模が、これから来るものの調子を定めます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "西へ短いドライブで、"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "王妃の谷"
+      },
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "に着きます。新王国のファラオたちの妃や子らが葬られた場所です。このネクロポリスには90を超える墓がありますが、立ち寄りを正当化するのはネフェルタリの墓——ラムセス2世の正妃（紀元前1295〜1255年ごろ）です。その壁画はエジプトで最も見事なものに数えられます——色彩に富み、描線が精緻で、もとの顔料が鮮やかなまま残るほどよく保存されています。ネフェルタリの墓への入場は別の割増チケットを要し、来訪者数の上限の対象です。空き状況を事前にご確認ください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "歴史的な枠組み"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーの五つの遺跡はすべて、ひとつの文明史上の瞬間に属します——新王国（紀元前1550〜1070年ごろ）、エジプトがおそらく古代世界で最も強大な国家であり、テーベがその首都であった時代です。カルナックとルクソール神殿はその儀礼の心臓部であり、西岸はその死者の都市でした。これらが孤立した珍奇な品々ではなく、ひとつの筋の通った都市的・宗教的体系の構成要素なのだと理解することが、それぞれの見え方を変えます。遺跡のあいだのドライブ——農地を抜け、ナイルの氾濫原を通り、砂漠の崖へと——は、いかなる博物館も再現できないやり方で、古代都市の地理を地図に描き出します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "六つの遺跡、二つの岸、三千年——これがルクソールを本気で受けとめるということです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "早く行き、ゆっくり巡り、規模そのものに語らせてください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "ネフェルタリの墓の入場枠を確保するか、ハトシェプストを朝に組むか締めに残すか、両岸を一日で本当にこなせるか——コンシェルジュが、お客様の体力と関心の重みで順序を整えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000042",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58877",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "About ten hours across both banks is Luxor taken seriously, and the early start is what makes it possible. If that weight gives you pause, the same five monuments sit just as happily across two gentler days — say so, and our concierge will split the itinerary where the river already divides it."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Unas diez horas entre las dos orillas es Luxor tomado en serio, y el madrugón es lo que lo hace posible. Si ese peso te hace dudar, los mismos cinco monumentos caben igual de bien en dos días más suaves: dilo, y nuestro concierge partirá el itinerario justo donde el río ya lo divide."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "両岸あわせて約10時間——ルクソールに正面から向き合う一日で、早朝の出発がそれを支えています。その重さに少しためらいがあれば、同じ5つの遺跡は、より穏やかな二日間にもきれいに収まります。そうお伝えいただければ、川がすでに分けている場所で、コンシェルジュが行程を二つに分けます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "gwopt1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Split the five sites across two gentler days, West Bank and East Bank"
+  },
+  {
+   "_key": "gwopt2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Add Tutankhamun’s tomb"
+  },
+  {
+   "_key": "gwopt1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Reparte los cinco lugares en dos días más tranquilos, orilla oeste y orilla este"
+  },
+  {
+   "_key": "gwopt2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Añade la tumba de Tutankamón"
+  },
+  {
+   "_key": "gwopt1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "五つの見どころを、西岸と東岸のゆとりある二日間に分けることもできます"
+  },
+  {
+   "_key": "gwopt2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "ツタンカーメン王墓を追加できます"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "dt-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "The West Bank",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Your driver and Egyptologist collect you early in a private air-conditioned car.",
+     "title": "Pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.valley-of-the-kings",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Valley of the Kings"
+      }
+     ],
+     "text": "The burial ground of the New Kingdom pharaohs, about 1550–1070 BC, with more than sixty tombs in the Theban hills. Your ticket covers three, chosen with your guide from those open on the day; Ramses VI, Seti I and Merenptah carry some of the most complete funerary texts to survive.",
+     "title": "The Valley of the Kings"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-mortuary-temple-of-queen-hatshepsut",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Temple of Hatshepsut"
+      }
+     ],
+     "text": "At Deir el-Bahari, the temple Senenmut designed for the woman who ruled as pharaoh around 1473–1458 BC: three colonnaded terraces against the cliff, with reliefs of the voyage to Punt and of her divine birth.",
+     "title": "The Temple of Hatshepsut"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-colossi-of-memnon",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Colossi of Memnon"
+      }
+     ],
+     "text": "Two seated figures of Amenhotep III, about 18 metres tall, standing in the fields since around 1350 BC where his vast temple once was. A brief stop on the way back to the river, but one that sets you in the landscape.",
+     "title": "The Colossi of Memnon"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "optional": [
+      {
+       "_key": "o1",
+       "_type": "dayTourOptional",
+       "cost": "extraTicket",
+       "text": "Tutankhamun’s tomb in the Valley of the Kings: extra ticket. Its small painted burial chamber keeps its colour with unusual intensity."
+      }
+     ],
+     "skipGlance": true,
+     "title": "Optional extra, if you’ve chosen it"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Lunch",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Between the two banks. Drinks aren’t included.",
+     "title": "Lunch at a local restaurant (included)"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "The East Bank",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-karnak-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Karnak"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "name": "Great Hypostyle Hall"
+      },
+      {
+       "_key": "x312",
+       "_type": "dayTourSite",
+       "name": "Sacred Lake"
+      }
+     ],
+     "text": "Not one temple but a city of them, built over some 1,500 years. The Hypostyle Hall’s 134 columns, up to 21 metres high, need the best part of an hour on their own; then the Sacred Lake, the ram-headed sphinxes and the obelisks of Hatshepsut and Thutmose I.",
+     "title": "Karnak"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Luxor Temple"
+      }
+     ],
+     "text": "A short drive south, and a fitting close. Built mainly under Amenhotep III and extended by Ramses II, whose colossi flank the pylon. Here Amun’s statue arrived each year at the Opet festival. A Roman chapel occupies one court, and a still-active mosque sits high on the debris that once buried the columns to their capitals.",
+     "title": "Luxor Temple"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "title": "Back to your hotel"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "La orilla oeste",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Tu conductor y tu egiptólogo te recogen temprano en un coche privado con aire acondicionado.",
+     "title": "Recogida en tu hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.valley-of-the-kings",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Valle de los Reyes"
+      }
+     ],
+     "text": "El lugar de enterramiento de los faraones del Imperio Nuevo, hacia 1550–1070 a. C., con más de sesenta tumbas en las colinas tebanas. Tu entrada cubre tres, elegidas con tu guía entre las abiertas ese día; las de Ramsés VI, Seti I y Merenptah conservan algunos de los textos funerarios más completos que han llegado hasta nosotros.",
+     "title": "El Valle de los Reyes"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-mortuary-temple-of-queen-hatshepsut",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Templo de Hatshepsut"
+      }
+     ],
+     "text": "En Deir el-Bahari, el templo que Senenmut diseñó para la mujer que reinó como faraón hacia 1473–1458 a. C.: tres terrazas con columnatas contra el acantilado, con relieves del viaje al Punt y de su nacimiento divino.",
+     "title": "El templo de Hatshepsut"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-colossi-of-memnon",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Colosos de Memnón"
+      }
+     ],
+     "text": "Dos figuras sedentes de Amenhotep III, de unos 18 metros de altura, que se alzan en los campos desde hacia el 1350 a. C., donde antes estaba su enorme templo. Una parada breve de camino al río, pero que te sitúa en el paisaje.",
+     "title": "Los Colosos de Memnón"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "optional": [
+      {
+       "_key": "o1",
+       "_type": "dayTourOptional",
+       "cost": "extraTicket",
+       "text": "La tumba de Tutankamón en el Valle de los Reyes: entrada aparte. Su pequeña cámara funeraria pintada conserva el color con una intensidad poco común."
+      }
+     ],
+     "skipGlance": true,
+     "title": "Extra opcional, si lo has elegido"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Almuerzo",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Entre las dos orillas. Las bebidas no están incluidas.",
+     "title": "Almuerzo en un restaurante local (incluido)"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "La orilla este",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-karnak-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Karnak"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "name": "Gran Sala Hipóstila"
+      },
+      {
+       "_key": "x312",
+       "_type": "dayTourSite",
+       "name": "Lago Sagrado"
+      }
+     ],
+     "text": "No un templo, sino una ciudad de templos, construida a lo largo de unos 1500 años. Las 134 columnas de la Sala Hipóstila, de hasta 21 metros de altura, necesitan casi una hora por sí solas; después, el Lago Sagrado, las esfinges con cabeza de carnero y los obeliscos de Hatshepsut y Tutmosis I.",
+     "title": "Karnak"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Templo de Luxor"
+      }
+     ],
+     "text": "Un trayecto corto hacia el sur, y un cierre a la altura. Construido sobre todo bajo Amenhotep III y ampliado por Ramsés II, cuyos colosos flanquean el pilono. Aquí llegaba cada año la estatua de Amón en la fiesta de Opet. Una capilla romana ocupa uno de los patios, y una mezquita todavía en uso se alza sobre los escombros que llegaron a enterrar las columnas hasta los capiteles.",
+     "title": "El templo de Luxor"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "title": "Regreso a tu hotel"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "西岸",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "ドライバーとエジプト学ガイドが、早朝に冷房付きの専用車でお迎えにあがります。",
+     "title": "ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.valley-of-the-kings",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "王家の谷"
+      }
+     ],
+     "text": "紀元前1550年ごろから紀元前1070年ごろまでの新王国時代のファラオたちの埋葬地で、テーベの丘に六十を超える墓があります。チケットで入れるのは三つの墓で、その日に公開されている墓のなかからガイドと選びます。ラムセス6世、セティ1世、メルエンプタハの墓には、現存するなかでも特に完全な葬祭文書が残っています。",
+     "title": "王家の谷"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-mortuary-temple-of-queen-hatshepsut",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ハトシェプスト女王葬祭殿"
+      }
+     ],
+     "text": "デイル・エル・バハリにある、紀元前1473年ごろから紀元前1458年ごろにファラオとして君臨した女性のために、センエンムトが設計した神殿です。崖を背にした三段の列柱テラスがあり、プント遠征や女王の神聖な誕生を描いたレリーフが残っています。",
+     "title": "ハトシェプスト女王葬祭殿"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-colossi-of-memnon",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "メムノンの巨像"
+      }
+     ],
+     "text": "アメンヘテプ3世の二体の座像で、高さは約18メートル。紀元前1350年ごろから、かつて王の巨大な神殿があった畑の中に立っています。川へ戻る途中の短い立ち寄りですが、この土地の風景のなかに自分を置いてくれる場所です。",
+     "title": "メムノンの巨像"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "optional": [
+      {
+       "_key": "o1",
+       "_type": "dayTourOptional",
+       "cost": "extraTicket",
+       "text": "王家の谷のツタンカーメン王墓：別途チケット。小さな彩色の玄室は、驚くほど鮮やかな色を残しています。"
+      }
+     ],
+     "skipGlance": true,
+     "title": "オプション（お申し込みの場合）"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "昼食",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "両岸のあいだで。飲み物は含まれません。",
+     "title": "地元のレストランで昼食（含まれます）"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "東岸",
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-karnak-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "カルナック神殿"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "name": "大列柱室"
+      },
+      {
+       "_key": "x312",
+       "_type": "dayTourSite",
+       "name": "聖なる池"
+      }
+     ],
+     "text": "一つの神殿ではなく、約1,500年をかけて築かれた神殿の都市です。高さ最大21メートルの大列柱室の134本の柱だけで、1時間近くかかります。その先には、聖なる池、牡羊頭のスフィンクス、ハトシェプスト女王とトトメス1世のオベリスクがあります。",
+     "title": "カルナック神殿"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ルクソール神殿"
+      }
+     ],
+     "text": "車で南へ少し走ります。1日を締めくくるのにふさわしい場所です。主にアメンヘテプ3世の時代に建てられ、ラムセス2世が増築しました。塔門の両側にはラムセス2世の巨像が立っています。毎年オペト祭のときには、アメン神の像がここに運ばれてきました。中庭の一つにはローマ時代の礼拝所があり、かつて柱頭まで神殿を埋めていた土砂の上には、今も使われているモスクが高く建っています。",
+     "title": "ルクソール神殿"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "title": "ホテルへお戻り"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "Five sites, two banks, three thousand years: Luxor taken seriously. Go early, go slowly, and let the scale speak for itself.",
+   "closingRef": "000000000040",
+   "fitFor": [
+    "have one full day in Luxor and want both banks as one story",
+    "want context, not just photographs"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "included",
+    "text": "included, at a local restaurant"
+   },
+   "needsReview": false,
+   "opening": "Luxor sits on top of Thebes, capital of the New Kingdom, and within ten kilometres you’ll find more great monuments than most countries hold. This private day crosses both banks to see five of them: the Valley of the Kings, Hatshepsut’s temple and the Colossi of Memnon on the West Bank, then Karnak and Luxor Temple on the East. The kings were buried on one bank and worshipped on the other; seeing both in a day makes the whole system make sense.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Children under 12",
+     "text": "50% off"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "early morning, from your hotel in Luxor"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Lunch",
+     "text": "included, at a local restaurant"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Your guide speaks",
+     "text": "English"
+    }
+   ],
+   "pickupLine": "early morning, from your hotel in Luxor",
+   "skipRefs": [
+    "000000000032",
+    "000000000042",
+    "000000000050",
+    "000000000053"
+   ],
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "whyThisOrder": "The early start isn’t theatre. From May to September, Luxor passes 40°C by midday, and the tombs and Hatshepsut’s open terraces are best before the heat. So the West Bank comes first, then lunch, then the East Bank temples in the afternoon, finishing at Luxor Temple as the light softens. It’s a long day, about ten hours; if that gives you pause, the same monuments split neatly into two gentler days, along the line the river already draws.",
+   "worthKnowing": [
+    "A long day, about ten hours: an early start, a lot of walking on uneven ground in the sun, and steep tomb descents.",
+    "Families with young children should weigh it honestly.",
+    "Wear shoes you’ve already broken in."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Cinco lugares, dos orillas, tres mil años: Luxor tomado en serio. Ve temprano, ve despacio, y deja que la escala hable por sí sola.",
+   "closingRef": "000000000043",
+   "fitFor": [
+    "tienes un día completo en Luxor y quieres las dos orillas como una sola historia",
+    "buscas contexto, no solo fotos"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "included",
+    "text": "incluido, en un restaurante local"
+   },
+   "needsReview": false,
+   "opening": "Luxor se asienta sobre Tebas, capital del Imperio Nuevo, y en un radio de diez kilómetros encontrarás más grandes monumentos que los que reúne la mayoría de los países. Este día privado cruza las dos orillas para ver cinco de ellos: el Valle de los Reyes, el templo de Hatshepsut y los Colosos de Memnón en la orilla oeste, y después Karnak y el templo de Luxor en la este. Los reyes se enterraban en una orilla y rendían culto en la otra; ver las dos en un día hace que todo el sistema cobre sentido.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Niños menores de 12 años",
+     "text": "50 % de descuento"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "a primera hora de la mañana, en tu hotel de Luxor"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Almuerzo",
+     "text": "incluido, en un restaurante local"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Tu guía habla",
+     "text": "español"
+    }
+   ],
+   "pickupLine": "a primera hora de la mañana, en tu hotel de Luxor",
+   "skipRefs": [
+    "000000000035",
+    "000000000045",
+    "000000000055",
+    "000000000058"
+   ],
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "whyThisOrder": "Madrugar no es teatro. De mayo a septiembre, Luxor supera los 40 °C a mediodía, y las tumbas y las terrazas abiertas de Hatshepsut se disfrutan mejor antes del calor. Por eso la orilla oeste va primero, luego el almuerzo y, por la tarde, los templos de la orilla este, para terminar en el templo de Luxor cuando la luz se suaviza. Es un día largo, de unas diez horas; si eso te frena, los mismos monumentos se reparten con naturalidad en dos días más tranquilos, siguiendo la línea que ya traza el río.",
+   "worthKnowing": [
+    "Un día largo, de unas diez horas: salida temprana, mucho caminar por terreno irregular al sol y bajadas empinadas a las tumbas.",
+    "Las familias con niños pequeños deberían valorarlo con sinceridad.",
+    "Lleva un calzado que ya hayas usado."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "五つの遺跡、二つの岸、三千年。ルクソールを本気で味わう1日です。朝早く出発し、ゆっくり歩き、そのスケールに語らせてください。",
+   "closingRef": "00000000002f",
+   "fitFor": [
+    "ルクソールでまる1日あり、両岸を一つの物語として見たい方",
+    "写真だけでなく、背景を知りたい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "included",
+    "text": "地元のレストランにて（含まれます）"
+   },
+   "needsReview": false,
+   "opening": "ルクソールは新王国時代の都テーベの上にある街で、半径十キロの範囲に、たいていの国が持つ以上の偉大な遺跡が集まっています。このプライベートな1日では両岸を渡り、そのうち五つを訪れます。西岸の王家の谷、ハトシェプスト女王葬祭殿、メムノンの巨像、そして東岸のカルナック神殿とルクソール神殿です。王たちは一方の岸に葬られ、もう一方の岸で神々を祀りました。両岸を1日で見れば、その仕組み全体がすっと腑に落ちます。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "12歳未満のお子様",
+     "text": "50%割引"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "早朝、ルクソールのホテルにて"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "昼食",
+     "text": "地元のレストランにて（含まれます）"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "ガイドの言語",
+     "text": "日本語"
+    }
+   ],
+   "pickupLine": "早朝、ルクソールのホテルにて",
+   "skipRefs": [
+    "000000000021",
+    "000000000031",
+    "00000000003f",
+    "000000000042"
+   ],
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "whyThisOrder": "早朝の出発は演出ではありません。5月から9月にかけて、ルクソールは正午には40°Cを超えます。墓とハトシェプスト女王葬祭殿の開けたテラスは、暑くなる前に見るのがいちばんです。そこで、まず西岸、次に昼食、そして午後に東岸の神殿を巡り、光がやわらぐ頃にルクソール神殿で締めくくります。約十時間の長い1日です。長すぎると感じたら、同じ遺跡を、川が引いた線に沿って、ゆとりのある二日間にきれいに分けることもできます。",
+   "worthKnowing": [
+    "約十時間の長い1日です。早朝に出発し、日差しのなか、でこぼこした地面を長く歩き、墓では急な階段を下ります。",
+    "小さなお子様連れのご家族は、この1日が合うかどうか率直にご検討ください。",
+    "履き慣れた靴でお越しください。"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "_key": "day-1",
+   "_type": "tourDay",
+   "dayNumber": 1,
+   "morning": [
+    {
+     "_key": "en",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000002",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Luxor Temple:"
+        },
+        {
+         "_key": "000000000001",
+         "_type": "span",
+         "marks": [],
+         "text": " Start your exploration at Luxor Temple, an architectural masterpiece from the 18th and 19th dynasties. This temple exemplifies ancient Egyptian temple design and has been a witness to history's ebb and flow, from the Pharaohs to the Roman era."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000005",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000003",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Karnak Temple:"
+        },
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [],
+         "text": " Next, visit the expansive Karnak Temple, the largest religious building ever constructed. This complex is a testament to the devotion of many generations of builders, featuring a vast array of chapels, pylons, and obelisks that narrate the history of Theban gods and goddesses."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000006",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Valley of the Kings:"
+        },
+        {
+         "_key": "000000000007",
+         "_type": "span",
+         "marks": [],
+         "text": " Proceed to the Valley of the Kings, the burial site of "
+        },
+        {
+         "_key": "000000000009",
+         "_type": "span",
+         "marks": [
+          "000000000008"
+         ],
+         "text": "Egypt’s"
+        },
+        {
+         "_key": "00000000000a",
+         "_type": "span",
+         "marks": [],
+         "text": " rulers from the 16th to the 11th century BC. This site includes the famous tomb of Tutankhamun, known for its intricate hieroglyphics and stunning tomb paintings."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000008",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "http://travel2egypt.org/egypt-on-the-go/"
+         },
+         "_type": "externalLink",
+         "href": "/egypt-on-the-go",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000c",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Valley of the Queens:"
+        },
+        {
+         "_key": "00000000000d",
+         "_type": "span",
+         "marks": [],
+         "text": " Explore "
+        },
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [
+          "00000000000e"
+         ],
+         "text": "the Valley of the Queens"
+        },
+        {
+         "_key": "000000000010",
+         "_type": "span",
+         "marks": [],
+         "text": ", home to the tombs of royal consorts and offspring. The necropolis is highlighted by the exquisite Tomb of Nefertari, offering deep insights into the lives and legacies of Egypt’s royal women."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "00000000000e",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/luxor-travel-guide/the-valley-of-the-queens/"
+         },
+         "_type": "externalLink",
+         "href": "/guide/luxor/valley-of-the-queens",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000012",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Colossi of Memnon:"
+        },
+        {
+         "_key": "000000000013",
+         "_type": "span",
+         "marks": [],
+         "text": " Visit the Colossi of Memnon, two massive stone statues of Pharaoh Amenhotep III. These monumental statues have been standing for millennia, serving as a grand welcome to visitors."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000015",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Temple of Queen Hatshepsut:"
+        },
+        {
+         "_key": "000000000016",
+         "_type": "span",
+         "marks": [],
+         "text": " Conclude your tour at the mortuary temple of "
+        },
+        {
+         "_key": "000000000018",
+         "_type": "span",
+         "marks": [
+          "000000000017"
+         ],
+         "text": "Hatshepsut"
+        },
+        {
+         "_key": "000000000019",
+         "_type": "span",
+         "marks": [],
+         "text": ", Egypt’s first female pharaoh. Set against dramatic cliffs, the temple features terraces, chapels, and statues that honor her reign and divine lineage."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000017",
+         "_type": "externalLink",
+         "href": "https://en.wikipedia.org/wiki/Hatshepsut",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000006",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000001",
+         "_type": "span",
+         "marks": [
+          "strong",
+          "000000000000"
+         ],
+         "text": "Templo de Luxor"
+        },
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": ":"
+        },
+        {
+         "_key": "000000000003",
+         "_type": "span",
+         "marks": [],
+         "text": " Comienza tu exploración en el Templo de Luxor, una obra maestra arquitectónica de las dinastías XVIII y XIX."
+        },
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000005",
+         "_type": "span",
+         "marks": [],
+         "text": "Este templo ejemplifica el diseño de los antiguos templos egipcios y ha sido testigo del flujo y reflujo de la historia, desde los faraones hasta la época romana."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000000",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/es/guia-de-viaje-de-luxor/el-templo-de-luxor/"
+         },
+         "_type": "externalLink",
+         "href": "/es/guide/luxor/el-templo-de-luxor",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000007",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Templo de Karnak:"
+        },
+        {
+         "_key": "000000000008",
+         "_type": "span",
+         "marks": [],
+         "text": " A continuación, "
+        },
+        {
+         "_key": "00000000000a",
+         "_type": "span",
+         "marks": [
+          "000000000009"
+         ],
+         "text": "visita el extenso Templo de Karnak"
+        },
+        {
+         "_key": "00000000000b",
+         "_type": "span",
+         "marks": [],
+         "text": ", el mayor edificio religioso jamás construido."
+        },
+        {
+         "_key": "00000000000c",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "00000000000d",
+         "_type": "span",
+         "marks": [],
+         "text": "Este complejo es un testimonio de la devoción de muchas generaciones de constructores, y presenta un vasto conjunto de capillas, pilones y obeliscos que narran la historia de los dioses y diosas tebanos."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000009",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/es/129-razones-para-visitar-el-templo-de-karnak/"
+         },
+         "_type": "externalLink",
+         "href": "/es/blog/129-razones-para-visitar-el-templo-de-karnak",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Valle de los Reyes:"
+        },
+        {
+         "_key": "000000000010",
+         "_type": "span",
+         "marks": [],
+         "text": " Dirígete al Valle de los Reyes, el lugar de enterramiento de los gobernantes "
+        },
+        {
+         "_key": "000000000012",
+         "_type": "span",
+         "marks": [],
+         "text": "de Egipto"
+        },
+        {
+         "_key": "000000000013",
+         "_type": "span",
+         "marks": [],
+         "text": " desde el siglo XVI al XI a.C."
+        },
+        {
+         "_key": "000000000014",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000015",
+         "_type": "span",
+         "marks": [],
+         "text": "Este lugar incluye la famosa tumba de Tutankamón, conocida por sus intrincados jeroglíficos e impresionantes pinturas funerarias."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000017",
+         "_type": "span",
+         "marks": [],
+         "text": "Valle de las Reinas: Explora el Valle de las Reinas, hogar de las tumbas de consortes y vástagos reales."
+        },
+        {
+         "_key": "000000000018",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000019",
+         "_type": "span",
+         "marks": [],
+         "text": "La necrópolis destaca por la exquisita Tumba de Nefertari, que ofrece una visión profunda de la vida y el legado de las mujeres de la realeza egipcia."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001b",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Colosos de Memnon:"
+        },
+        {
+         "_key": "00000000001c",
+         "_type": "span",
+         "marks": [],
+         "text": " Visita los Colosos de Memnon, dos enormes estatuas de piedra del faraón Amenhotep III."
+        },
+        {
+         "_key": "00000000001d",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "00000000001e",
+         "_type": "span",
+         "marks": [],
+         "text": "Estas estatuas monumentales llevan milenios en pie, sirviendo de grandiosa bienvenida a los visitantes."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000024",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000020",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Templo de la reina Hatshepsut:"
+        },
+        {
+         "_key": "000000000021",
+         "_type": "span",
+         "marks": [],
+         "text": " Concluye tu visita en el templo mortuorio de Hatshepsut, la primera mujer faraón de Egipto."
+        },
+        {
+         "_key": "000000000022",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000023",
+         "_type": "span",
+         "marks": [],
+         "text": "Situado entre espectaculares acantilados, el templo cuenta con terrazas, capillas y estatuas que honran su reinado y su linaje divino."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "ja",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000002",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "ルクソール神殿:"
+        },
+        {
+         "_key": "000000000001",
+         "_type": "span",
+         "marks": [],
+         "text": " まずは、18王朝および19王朝時代の建築の傑作であるルクソール神殿から旅を始めましょう。この神殿は古代エジプトの寺院建築の模範であり、ファラオ時代からローマ時代に至るまでの歴史の流れを見守ってきました。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000005",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000003",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "カルナック神殿:"
+        },
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [],
+         "text": " 次に訪れるのは、史上最大の宗教施設であるカルナック神殿。この壮大な複合施設は、多くの世代の建築家たちの信仰心を物語り、無数の礼拝堂、塔門、オベリスクがテーベの神々の歴史を物語っています。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000006",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "王家の谷:"
+        },
+        {
+         "_key": "000000000007",
+         "_type": "span",
+         "marks": [],
+         "text": " 続いて、紀元前16世紀から紀元前11世紀にかけてエジプトの支配者たちが埋葬された王家の谷へ向かいます。特に、精巧なヒエログリフや見事な壁画で有名なツタンカーメンの墓が見どころです。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000009",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "王妃の谷:"
+        },
+        {
+         "_key": "00000000000a",
+         "_type": "span",
+         "marks": [],
+         "text": " 次に、王妃や王族の子供たちの墓がある王妃の谷を訪れます。このネクロポリスの中でも、ネフェルタリの墓は特に美しく、エジプトの王族女性たちの生涯や遺産について深い洞察を与えてくれます。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000c",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "メムノンの巨像:"
+        },
+        {
+         "_key": "00000000000d",
+         "_type": "span",
+         "marks": [],
+         "text": " ファラオ・アメンホテプ3世の巨大な石像、メムノンの巨像を訪れましょう。何千年もの間そびえ立ち、訪れる者を壮大に出迎えてきたこれらの像は圧巻です。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "ハトシェプスト女王の神殿:"
+        },
+        {
+         "_key": "000000000010",
+         "_type": "span",
+         "marks": [],
+         "text": " 最後に、エジプト初の女性ファラオであるハトシェプストの葬祭殿を訪れます。断崖絶壁を背景にしたこの神殿は、テラス、礼拝堂、像などが彼女の治世と神聖な血統を讃えています。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "_key": "en",
+     "value": "The Ultimate Luxor Day Tour"
+    },
+    {
+     "_key": "es",
+     "value": "Día 1 Excursión de un día por Luxor"
+    },
+    {
+     "_key": "ja",
+     "value": "1日目 究極のルクソール日帰りツアー"
+    }
+   ]
+  }
+ ],
+ "durationDays": 1,
+ "durationHours": 10,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Full day · ~10 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Día completo · ~10 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "1日・約10時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "gwout1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Tutankhamun’s tomb: extra ticket"
+  },
+  {
+   "_key": "gwout2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Drinks"
+  },
+  {
+   "_key": "gwout3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Tipping for your guide: not obligatory, but recommended"
+  },
+  {
+   "_key": "gwout1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "La tumba de Tutankamón: entrada aparte"
+  },
+  {
+   "_key": "gwout2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Bebidas"
+  },
+  {
+   "_key": "gwout3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Propina del guía: no es obligatoria, pero se recomienda"
+  },
+  {
+   "_key": "gwout1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "ツタンカーメン王墓：別途チケット"
+  },
+  {
+   "_key": "gwout2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "飲み物"
+  },
+  {
+   "_key": "gwout3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "ガイドへのチップ：義務ではありませんが、おすすめします"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 133,
+  "ja": 150
+ },
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The colonnaded terraces of Hatshepsut's mortuary temple set against Deir el-Bahari's cliffs."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Las terrazas con columnas del templo funerario de Hatshepsut bajo los acantilados de Deir el-Bahari."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "デイル・エル・バハリの断崖を背にしたハトシェプスト葬祭殿の列柱テラス。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-f9cc4be42bd05ae52fb47bb8e7a8a3d622e00d38-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Hatshepsut's temple rises beneath the towering cliffs of Deir el-Bahari."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El templo de Hatshepsut se alza bajo los imponentes acantilados de Deir el-Bahari."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "そびえ立つ断崖の下に広がるハトシェプスト女王葬祭殿。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "gwin1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Private tour for your party, from one traveller upward"
+  },
+  {
+   "_key": "gwin2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese)"
+  },
+  {
+   "_key": "gwin3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Transport in a private air-conditioned car, with pickup and return to your hotel in Luxor"
+  },
+  {
+   "_key": "gwin4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Standard entrance to all five sites, including three tombs in the Valley of the Kings"
+  },
+  {
+   "_key": "gwin5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Lunch at a local restaurant"
+  },
+  {
+   "_key": "gwin6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "gwin7-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.md (22 Nov 2026).",
+   "text": "Tipping for your driver"
+  },
+  {
+   "_key": "gwin1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Excursión privada para tu grupo, desde un viajero"
+  },
+  {
+   "_key": "gwin2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Un guía egiptólogo con licencia en tu idioma (inglés, español o japonés)"
+  },
+  {
+   "_key": "gwin3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Transporte en coche privado con aire acondicionado, con recogida y regreso a tu hotel en Luxor"
+  },
+  {
+   "_key": "gwin4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Entrada estándar a los cinco lugares, incluidas tres tumbas en el Valle de los Reyes"
+  },
+  {
+   "_key": "gwin5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Almuerzo en un restaurante local"
+  },
+  {
+   "_key": "gwin6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "gwin7-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.es.md (22 Nov 2026).",
+   "text": "Propina del conductor"
+  },
+  {
+   "_key": "gwin1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "お客様だけのプライベートツアー（1名様から）"
+  },
+  {
+   "_key": "gwin2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "ご希望の言語（英語・スペイン語・日本語）を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "gwin3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "冷房付き専用車での移動、ルクソールのホテルでのお迎えとお送り"
+  },
+  {
+   "_key": "gwin4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "五つの見どころの標準入場料（王家の谷の墓三つを含む）"
+  },
+  {
+   "_key": "gwin5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "地元のレストランでの昼食"
+  },
+  {
+   "_key": "gwin6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "お一人様につき水一本"
+  },
+  {
+   "_key": "gwin7-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/ultimate-luxor-day-tour.ja.md (22 Nov 2026).",
+   "text": "ドライバーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/the-ultimate-luxor-day-tour/"
+ },
+ "priceFrom": 122,
+ "relatedTours": [
+  {
+   "_key": "rel_wp_page_88178",
+   "_ref": "wp-page-88178",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_88167",
+   "_ref": "wp-page-88167",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_esna_edfu_kom_ombo_temples_group_day_tour_from_luxor",
+   "_ref": "tour.esna-edfu-kom-ombo-temples-group-day-tour-from-luxor",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_88170",
+   "_ref": "wp-page-88170",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Full day, about 10 hours, both banks"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Día completo, unas 10 horas, las dos orillas"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日、約10時間、両岸"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Luxor: the Valley of the Kings, Hatshepsut, the Colossi of Memnon, Karnak, Luxor Temple"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Luxor: Valle de los Reyes, Hatshepsut, Colosos de Memnón, Karnak, templo de Luxor"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "ルクソール：王家の谷、ハトシェプスト葬祭殿、メムノンの巨像、カルナック、ルクソール神殿"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "the-ultimate-luxor-day-tour"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "el-gran-tour-de-luxor-en-un-dia"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "kyukyoku-no-rukusorudeitsua-muttsu-no-kinen-kenzo-butsu"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Luxor sits on top of Thebes, capital of the New Kingdom, and within ten kilometres you'll find more great monuments than most countries hold. This private day crosses both banks to see five of them: the Valley of the Kings, Hatshepsut's temple and the Colossi of Memnon on the West Bank, then Karnak and Luxor Temple on the East."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Luxor se asienta sobre Tebas, capital del Imperio Nuevo, y en un radio de diez kilómetros encontrarás más grandes monumentos que los que reúne la mayoría de los países. Este día privado cruza las dos orillas para ver cinco de ellos: el Valle de los Reyes, el templo de Hatshepsut y los Colosos de Memnón en la orilla oeste, y después Karnak y el templo de Luxor en la este."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ルクソールは新王国時代の都テーベの上にある街で、半径十キロの範囲に、たいていの国が持つ以上の偉大な遺跡が集まっています。このプライベートな1日では両岸を渡り、そのうち五つを訪れます。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "The Ultimate Luxor Day Tour: Both Banks in One Day"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "La gran excursión de un día por Luxor: las dos orillas en una jornada"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ルクソール満喫の1日：東岸と西岸を1日で"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}

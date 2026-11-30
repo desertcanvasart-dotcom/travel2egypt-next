@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas 9 horas
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a las 07:00 en tu hotel de Luxor
 **Almuerzo:** incluido, en un restaurante local
 **Tu guía habla:** español

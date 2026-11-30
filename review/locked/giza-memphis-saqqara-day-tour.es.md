@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas 8½ horas
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a las 08:30 en tu hotel de El Cairo o Giza, incluidos los hoteles del aeropuerto de El Cairo. Nuevo Cairo, la Nueva Capital Administrativa, Sheikh Zayed y Ciudad 6 de Octubre: con suplemento
 **Regreso:** hacia las 17:00
 **Almuerzo:** incluido, en un restaurante local

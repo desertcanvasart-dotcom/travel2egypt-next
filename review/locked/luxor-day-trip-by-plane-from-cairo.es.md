@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, con un vuelo de ida y otro de vuelta: salida entre las 06:00 y las 08:00, regreso hacia las 21:00–22:00
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento en el precio de la excursión (los vuelos se cotizan aparte)
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento en el precio de la excursión (los vuelos se cotizan aparte)
 **Recogida:** a primera hora de la mañana, en tu hotel de El Cairo o Guiza, incluidos los hoteles del aeropuerto, para el vuelo hacia el sur
 **Zonas de recogida con suplemento:** Nuevo Cairo, la Nueva Capital Administrativa, Sheikh Zayed y 6 de Octubre
 **Regreso:** a tu hotel de El Cairo, ya entrada la noche

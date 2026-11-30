@@ -1,0 +1,2216 @@
+{
+ "_createdAt": "2026-05-28T11:45:36Z",
+ "_id": "tour.sataya-reef-marsa-alam-dolphin-house",
+ "_rev": "z4lDGYHhnnUMuDR3560ZWK",
+ "_type": "tour",
+ "_updatedAt": "2026-11-28T18:16:58Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Confident swimmers — solos, couples, capable families — who want wild dolphins in open water (no enclosure, no feeding) and one of the southern Red Sea's healthiest reefs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Nadadores con soltura, solos, parejas y familias capaces, que quieren delfines salvajes en mar abierto (sin recinto, sin alimentación dirigida) y uno de los arrecifes más sanos del mar Rojo sur"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "日帰りで外洋のサタヤ礁まで足を伸ばし、定住スピナーイルカの群れに出会いたい泳ぎ手"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Sataya Reef, Marsa Alam: Swimming with Spinner Dolphins in the Open Red Sea"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "There are places in Egypt that have nothing to do with pharaohs. Sataya Reef — known locally as Dolphin House — is one of them. It sits roughly 90 kilometres south of Marsa Alam, a horseshoe-shaped coral atoll at the edge of the Egyptian shelf, and it has become one of the most consistently rewarding wildlife encounters the Red Sea offers: a resident pod of spinner dolphins that returns to the lagoon most mornings to rest, and a surrounding reef system that ranks among the healthiest in the region."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a long day. You will leave your hotel before sunrise, spend around two and a half hours on the water getting there, make three stops in the open sea and inside the lagoon, and return to your hotel in the evening. If you are hoping for a gentle float near a beach resort, this is not that day. If you want to spend several hours in open, clear water with dolphins that are genuinely wild — not trained, not fed, not in an enclosure — and explore a reef that sees far less pressure than the sites around Hurghada or Sharm el-Sheikh, it is worth the early alarm and the travel time."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The spinner dolphin ("
+      },
+      {
+       "_key": "000000000007",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Stenella longirostris"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": ") is the species most commonly encountered at Sataya. They are smaller than the bottlenose dolphins most people picture, highly acrobatic, and social. The pod that uses the Sataya lagoon is large — estimates typically run to several hundred individuals — and because they come to rest and socialise rather than feed, encounters in the water tend to be calm rather than frenetic. No guide can guarantee wildlife, but Sataya has one of the highest sighting rates of any site on this coastline."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The reef itself is the other reason to come. The outer walls and the coral gardens inside the lagoon support dense fish populations and excellent coral cover. Conditions at Sataya are generally suitable for both snorkellers and divers, with calm water inside the atoll and stronger current on the outer reef for those who want it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The hotel transfer is "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private to your party"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "; the day boat to Sataya is a "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "shared vessel"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ", run by its crew. The trip "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "takes bookings from a single person upward"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", with no minimum group, and "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " is provided alongside the meals served aboard. There is "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "no fixed minimum age"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": ", but this is an open-water excursion: everyone entering the water should be a confident swimmer, and children are welcome only under the close supervision of a parent or guardian."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "The day begins with a hotel pickup, typically before sunrise or at first light, depending on your location in Marsa Alam or the surrounding resort strip. The drive south to the departure dock takes approximately two hours — bring a jacket for the early morning, and sleep in the vehicle if you can."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "At the dock, you board the day boat and set out across open water. The crossing to Sataya takes roughly two and a half hours. This is not a short trip, and the sea state varies: the Red Sea in this region is generally calm, but there can be chop, particularly in the afternoon. If you are prone to seasickness, take precautions before boarding."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The first stop is in the lagoon itself — the crescent of sheltered water at the heart of Sataya Reef. This is where the dolphins tend to be in the morning hours, moving slowly and resting near the surface. Guests enter the water here. The guides will advise on behaviour: do not chase the animals, do not dive down towards them, move slowly. The dolphins will approach or they will not; the idea is to be present in the water without disrupting them. After time in the lagoon, you return to the boat for rest and refreshment."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The second stop shifts focus to the reef itself. This is a snorkelling and diving site proper — coral formations, schools of reef fish, and the kind of visibility (often 20 to 30 metres on a clear day) that makes the Red Sea a serious destination for underwater enthusiasts. The reef at Sataya is generally in good condition relative to more-visited sites; the distance from major resort towns has helped protect it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "A third and final stop allows for additional swimming and snorkelling before the return journey begins. The boat heads back to the dock in the afternoon, and a vehicle transfers you to your hotel by evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The Reef in Context"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Sataya sits within the protected waters managed under Egyptian environmental regulations for the Red Sea coast. Spinner dolphins have used this lagoon as a resting site for decades, and the atoll's remoteness — it is accessible only by boat — has kept it relatively undisturbed compared to the northern Red Sea's busier dive sites."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "The coral ecosystem here is Indo-Pacific in character: table corals, brain corals, and gorgonian fans populate the walls, with parrotfish, surgeonfish, and the occasional reef shark in the open water beyond. Turtles are a common sighting. The water temperature in the southern Red Sea sits between roughly 24°C and 30°C depending on season, warm enough to make extended time in the water comfortable without a wetsuit for most visitors, though a short wetsuit or rash guard is useful for sun protection during a long day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a genuinely long way from Luxor and Cairo. Sataya is best accessed by guests staying in Marsa Alam itself or at the resort developments north and south of it. If you are based in Hurghada, the logistics become significantly more demanding; check transfer times before booking."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Sataya Reef is one of the few places on this coastline where the draw is entirely biological — no ruins, no history, just open water and the chance of something genuinely alive."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The dolphins do not perform. That is precisely the point."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Sataya has a high sighting rate for the resident spinner pod but never a guarantee — wild animals on their own schedule. Tell us if anyone in the party would rather dive than snorkel; we can confirm certification requirements with the operator in advance. The overnight version of this trip is also available if a day return feels too compressed."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Arrecife de Sataya, Marsa Alam: nadar con delfines giradores en el mar Rojo abierto"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Los delfines no actúan. Esa es exactamente la idea."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Hay lugares en Egipto que no tienen nada que ver con los faraones. El arrecife de Sataya —conocido localmente como Dolphin House— es uno de ellos. Se halla aproximadamente a "
+      },
+      {
+       "_key": "000000000005",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "90 kilómetros al sur de Marsa Alam"
+      },
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": ", un atolón coralino con forma de herradura en el borde de la plataforma egipcia, y se ha convertido en uno de los encuentros con fauna salvaje más consistentemente recompensantes que ofrece el mar Rojo: una manada residente de delfines giradores que regresa a la laguna la mayoría de las mañanas a descansar, y un sistema arrecifal circundante que figura entre los más sanos de la región."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Es un día largo. Se sale del hotel antes del amanecer, se pasan unas dos horas y media en el agua para llegar, se hacen tres paradas en mar abierto y dentro de la laguna y se regresa al hotel al anochecer. Si lo que se busca es un flotar tranquilo junto a la playa del resort, este no es el día. Si lo que se quiere son varias horas en agua abierta y clara, con delfines genuinamente salvajes —no entrenados, no alimentados, no encerrados— y explorar un arrecife que recibe mucha menos presión que los puntos en torno a Hurgada o Sharm el-Sheij, vale la pena la alarma temprana y el tiempo de desplazamiento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "El "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "delfín girador"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": " ("
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Stenella longirostris"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ") es la especie más habitual en Sataya. Son más pequeños que los delfines mulares que la mayoría imagina, muy acrobáticos y sociales. La manada que usa la laguna de Sataya es grande —las estimaciones rondan habitualmente los varios cientos de individuos— y, como vienen a descansar y socializar antes que a alimentarse, los encuentros en el agua tienden a ser calmos antes que frenéticos. Ningún guía puede garantizar fauna salvaje, pero Sataya tiene una de las tasas de avistamiento más altas de cualquier punto de esta costa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "El propio arrecife es la otra razón para venir. Las paredes exteriores y los jardines de coral del interior de la laguna sostienen poblaciones densas de peces y una excelente cobertura coralina. Las condiciones en Sataya son por lo general aptas tanto para snorkel como para buceo, con agua tranquila en el interior del atolón y corriente más fuerte en el arrecife exterior para quienes la quieran."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "El traslado al hotel es "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "privado para su grupo"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "; el barco de día a Sataya es una "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "embarcación compartida"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": ", operada por su tripulación. La salida "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "acepta reservas desde una sola persona"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": ", sin mínimo de grupo, y se incluye "
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " junto con las comidas servidas a bordo. "
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "No hay edad mínima fija"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": ", pero es una salida en mar abierto: todo el que entre al agua debe ser un nadador con soltura y los niños son bienvenidos solo bajo la supervisión cercana de un adulto o tutor."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El día empieza con la recogida en el hotel, normalmente antes del amanecer o a primera luz, según la ubicación en Marsa Alam o en la franja de resorts circundante. El trayecto al sur hasta el muelle de salida dura aproximadamente dos horas; conviene llevar una chaqueta para la madrugada y dormir en el vehículo si es posible."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "En el muelle se embarca en el barco de día y se sale a mar abierto. La travesía hasta Sataya dura unas dos horas y media. No es un viaje corto, y el estado del mar varía: el mar Rojo en esta zona es por lo general calmo, pero puede haber marejada, sobre todo por la tarde. Quien sea propenso al mareo conviene que tome precauciones antes de embarcar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "La primera parada es en la propia laguna, la media luna de aguas resguardadas en el corazón del arrecife de Sataya. Es donde tienden a estar los delfines en las horas de la mañana, moviéndose despacio y descansando cerca de la superficie. Los huéspedes entran al agua aquí. Los guías aconsejarán sobre el comportamiento: no perseguir a los animales, no descender hacia ellos, moverse despacio. Los delfines se acercarán o no; la idea es estar presente en el agua sin perturbarlos. Tras un tiempo en la laguna, se regresa al barco para descansar y reponer fuerzas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "La segunda parada desplaza el foco al propio arrecife. Es un punto de snorkel y buceo en regla: formaciones de coral, bancos de peces de arrecife y el tipo de visibilidad (a menudo de 20 a 30 metros en un día claro) que hace del mar Rojo un destino serio para los entusiastas del mundo submarino. El arrecife de Sataya está por lo general en buen estado en relación con los puntos más visitados; la distancia a las grandes localidades turísticas ha ayudado a protegerlo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Una tercera y última parada permite más natación y snorkel antes de iniciar el regreso. El barco vuelve al muelle por la tarde y un vehículo devuelve al grupo al hotel al anochecer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "El arrecife en su contexto"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Sataya está dentro de las aguas protegidas gestionadas por la normativa ambiental egipcia para la costa del mar Rojo. Los delfines giradores llevan décadas usando esta laguna como punto de descanso, y la lejanía del atolón —solo accesible por barco— lo ha mantenido relativamente intacto frente a los puntos de buceo más concurridos del norte del mar Rojo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "El ecosistema coralino aquí es de carácter indopacífico: corales mesa, corales cerebro y abanicos gorgoniáceos pueblan las paredes, con peces loro, cirujanos y algún tiburón de arrecife ocasional en el agua abierta más allá. Las tortugas son un avistamiento frecuente. La temperatura del agua en el mar Rojo meridional se mantiene entre 24 y 30 °C según la estación, lo bastante cálida como para que el tiempo prolongado en el agua resulte cómodo sin neopreno para la mayoría de los visitantes, aunque una camiseta de licra o un neopreno corto resultan útiles como protección solar a lo largo de un día largo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Esto está genuinamente lejos de Luxor y de El Cairo. A Sataya se accede mejor desde Marsa Alam o desde los desarrollos hoteleros al norte y al sur. Si se está alojado en Hurgada, la logística se vuelve mucho más exigente; conviene comprobar los tiempos de traslado antes de reservar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Sataya es uno de los pocos lugares de esta costa donde el atractivo es enteramente biológico: sin ruinas, sin historia, solo mar abierto y la posibilidad de algo genuinamente vivo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Los delfines no actúan. Esa es exactamente la idea."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000046",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "Sataya tiene una alta tasa de avistamiento para la manada residente de giradores, pero nunca una garantía: son animales salvajes con su propio horario. Díganos si alguien del grupo prefiere bucear en vez de hacer snorkel; podemos confirmar con el operador los requisitos de certificación con antelación. La versión con pernocta de esta salida también está disponible si la ida y vuelta en el día parece demasiado comprimida."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "サタヤ・リーフ（マルサ・アラム）：開けた紅海でスピナーイルカと泳ぐ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "エジプトには、ファラオとは何の関わりもない場所があります。サタヤ・リーフ——地元ではドルフィンハウスとして知られています——は、そのひとつです。マルサ・アラムの南およそ90キロメートル、エジプト大陸棚の縁にある馬蹄形の珊瑚の環礁で、紅海が提供する野生との出会いのなかでも、最も一貫して報いの大きいもののひとつになっています——休息のためにたいていの朝ラグーンに戻ってくる、棲みついたスピナーイルカの群れと、この地域でも最も健やかなものに数えられる周囲の珊瑚礁の系です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "これは長い一日です。日の出前にホテルを発ち、たどり着くのに水の上でおよそ2時間半を過ごし、外洋とラグーンの内側で三度の立ち寄りをし、夕刻にホテルへ戻ります。ビーチリゾートのそばでのんびり浮かぶことをお望みなら、これはその一日ではありません。澄んだ開けた水のなかで、まことに野生の——調教されてもおらず、餌づけもされておらず、囲いのなかでもない——イルカと数時間を過ごし、ハルガダやシャルム・エル・シェイク周辺のサイトよりはるかに圧力の少ない珊瑚礁を探索したいなら、早起きの目覚ましと移動の時間に見合うものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "スピナーイルカ（"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Stenella longirostris"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "）は、サタヤで最もよく出会う種です。たいていの人が思い描くバンドウイルカより小さく、きわめて軽業に長け、社会的です。サタヤのラグーンを使う群れは大きく——推計はたいてい数百頭にのぼります——彼らが採餌ではなく休息と社交のために来るため、水中での出会いは、騒がしいというより穏やかなものになりがちです。野生を保証できるガイドはいませんが、サタヤはこの海岸線のどのサイトと比べても最も高い目撃率のひとつを誇ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "珊瑚礁そのものが、訪れるもうひとつの理由です。外側の壁と、ラグーンの内側の珊瑚の庭は、密な魚の個体群と見事な珊瑚の被覆を支えています。サタヤの条件はおおむねシュノーケラーにもダイバーにも適しており、環礁の内側は穏やかな水、望む人には外側の珊瑚礁により強い海流があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "ホテルの送迎は"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "お客様のご一行だけのプライベート"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "です。サタヤへのデイボートは、乗組員が運航する"
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "乗合の船"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "です。この旅は"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "一名から承り"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "、最少催行人数はなく、"
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ミネラルウォーター1人1本"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "が、船上で供される食事とともに供されます。"
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "定まった参加年齢の下限はありません"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "が、これは外洋の遠出です——水に入る方は皆、自信ある泳ぎ手であるべきで、お子様は保護者の間近の監督のもとでのみ歓迎します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "一日は、ご滞在先がマルサ・アラムや周囲のリゾート一帯のどこにあるかに応じて、たいてい日の出前か明け方にホテルでお迎えして始まります。出発の埠頭へ南下する道はおよそ2時間——早朝のために上着をお持ちになり、できれば車中でおやすみください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "埠頭でデイボートに乗り込み、開けた海へと出ます。サタヤへの横断はおよそ2時間半。短い旅ではなく、海の状態は変わります——この地域の紅海はおおむね穏やかですが、とりわけ午後には波立つことがあります。船酔いしやすい方は、乗船前に対策を講じてください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "最初の立ち寄りは、ラグーンそのもの——サタヤ・リーフの中心にある、守られた三日月形の水域です。ここが、朝の時間にイルカがいる傾向のあるところで、ゆっくり動きながら水面近くで休んでいます。お客様はここで水に入ります。ガイドが振る舞いを助言します——動物を追い回さない、彼らに向かって潜らない、ゆっくり動く。イルカは近づいてくるかもしれませんし、こないかもしれません——眼目は、彼らを乱すことなく水のなかにいることです。ラグーンでの時間ののち、休息と軽食のためにボートへ戻ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "二つ目の立ち寄りは、焦点を珊瑚礁そのものへと移します。ここは正真正銘のシュノーケリングとダイビングのサイトです——珊瑚の形成、珊瑚礁の魚の群れ、そして紅海を水中愛好家の本格的な目的地にしている類の視界（晴れた日にはしばしば20〜30メートル）。サタヤの珊瑚礁は、より訪れる人の多いサイトに比べておおむね良好な状態です——主要なリゾートの街からの距離が、それを守るのに役立ってきました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "三つ目の最後の立ち寄りでは、帰路が始まる前に、さらなる遊泳とシュノーケリングができます。ボートは午後に埠頭へ引き返し、車両が夕刻までにホテルへとお送りします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "文脈のなかの珊瑚礁"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "サタヤは、紅海沿岸のためにエジプトの環境規制のもとで管理される、守られた水域のなかに位置しています。スピナーイルカは何十年にもわたってこのラグーンを休息の場として使ってきました——そして環礁の人里離れたさま——ボートでしかたどり着けません——が、北部紅海の往来の多いダイブサイトに比べて、それを比較的乱されないままに保ってきました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "ここの珊瑚の生態系はインド太平洋の性格を帯びています——テーブルサンゴ、ノウサンゴ、そしてヤギ類のウチワが壁に棲み、ブダイ、ニザダイ、そして時おりその先の開けた水にはサメが現れます。ウミガメはよく見かけます。南部紅海の水温は季節に応じておよそ24℃から30℃のあいだにあり、たいていの来訪者にはウェットスーツなしで長く水にいられるほど暖かいものの、長い一日の日除けには、短いウェットスーツかラッシュガードが役立ちます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "ここはルクソールやカイロからまことに遠く離れています。サタヤは、マルサ・アラムそのものや、その南北のリゾート開発地に滞在するお客様が最も訪れやすいところです。ハルガダを拠点とする場合、段取りはぐっと厳しくなります——ご予約前に移動時間をご確認ください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "サタヤ・リーフは、この海岸線でも、その魅力がまったく生物的なものである数少ない場所のひとつです——遺跡もなく、歴史もなく、ただ開けた水と、まことに生きた何かに出会える見込みだけ。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "イルカは芸をしません。それこそが、まさに眼目なのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000044",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58885",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Getting there is half the day — a pre-sunrise pickup, ninety kilometres of road, then a two-and-a-half-hour sail — and the lagoon repays the effort. The stops themselves are open-water snorkels from the boat, so let our concierge know how confident your party's swimmers are and we'll make sure the day is set up around them."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Llegar es la mitad del día —recogida antes del amanecer, noventa kilómetros de carretera y luego dos horas y media de navegación— y la laguna devuelve el esfuerzo. Las paradas son esnórquel en aguas abiertas desde el barco, así que cuéntale a nuestro concierge qué tal nadan los tuyos y prepararemos el día en torno a ellos."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "行程の半分は、たどり着くことそのものです——夜明け前のお迎え、九十キロの道のり、そして二時間半の航海——それでも、あのラグーンは労に報いてくれます。各ポイントは船からの外洋シュノーケリングですから、ご一行の泳ぎの経験をコンシェルジュにお知らせください。それに合わせて一日を整えます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "rs39op1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Stay out overnight: our Overnight Sataya Dolphin Reef Safari sleeps aboard at the reef and adds a dawn swim"
+  },
+  {
+   "_key": "rs39op2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Dive rather than snorkel, where the boat offers it; we confirm the certification needed in advance"
+  },
+  {
+   "_key": "rs39op3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Wetsuits arranged in advance for the cooler months"
+  },
+  {
+   "_key": "rs39op1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Quédate a pasar la noche: nuestra noche en el arrecife de los delfines de Sataya duerme a bordo en el arrecife y añade un baño al amanecer"
+  },
+  {
+   "_key": "rs39op2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Bucea en lugar de hacer esnórquel, donde el barco lo ofrezca; confirmamos de antemano el título que se necesita"
+  },
+  {
+   "_key": "rs39op3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Trajes de neopreno reservados de antemano para los meses más frescos"
+  },
+  {
+   "_key": "rs39op1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "海で一夜を過ごすことも。「サタヤのイルカの礁で船中泊」では、サンゴ礁で船に泊まり、夜明けのひと泳ぎが加わります"
+  },
+  {
+   "_key": "rs39op2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ボートが対応していれば、シュノーケリングの代わりにダイビングも。必要なライセンスは事前に確認します"
+  },
+  {
+   "_key": "rs39op3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "涼しい季節には、ウェットスーツを事前に手配できます"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "rs39-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "The road south and the sail out",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "A private car collects you early for the drive south to Hamata, about two hours depending on where your hotel sits along the coast.",
+     "title": "Pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "About two hours across open water, with breakfast on board. If you’re prone to seasickness, take precautions before you board.",
+     "title": "The sail to Shaab Sataya"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Shaab Sataya"
+      }
+     ],
+     "text": "Your guide briefs you on how to behave in the water, then leads the first snorkel where the dolphins are active: you swim near them, you never chase them, and you don’t dive down towards them. They will come close or they won’t; the idea is to be in the water without disturbing them.",
+     "title": "The lagoon"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "The reef",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "Shaab Sataya"
+      }
+     ],
+     "text": "On the reef itself, among table corals and sea fans, with reef fish all around.",
+     "title": "The second stop"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "title": "Lunch on board (included)"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "A last swim and the way home",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "text": "One more session in the water before the boat turns for Hamata.",
+     "title": "The third stop"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "About two hours by sea, then the private car north to your hotel, about two hours more. You’re back in the evening.",
+     "title": "Back to Marsa Alam"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "La carretera al sur y la travesía",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Un coche privado te recoge temprano para el trayecto hacia el sur hasta Hamata, unas dos horas según dónde esté tu hotel a lo largo de la costa.",
+     "title": "Recogida en tu hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "Unas dos horas en mar abierto, con desayuno a bordo. Si te mareas con facilidad, toma precauciones antes de embarcar.",
+     "title": "La travesía hasta Shaab Sataya"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Shaab Sataya"
+      }
+     ],
+     "text": "Tu guía te explica cómo comportarte en el agua y después dirige el primer esnórquel donde los delfines están activos: nadas cerca de ellos, nunca los persigues y no buceas hacia ellos. Se acercarán o no; la idea es estar en el agua sin molestarlos.",
+     "title": "La laguna"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "El arrecife",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "Shaab Sataya"
+      }
+     ],
+     "text": "En el propio arrecife, entre corales de mesa y gorgonias, con peces de arrecife por todas partes.",
+     "title": "La segunda parada"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "title": "Almuerzo a bordo (incluido)"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "Un último baño y la vuelta",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "text": "Una sesión más en el agua antes de que el barco ponga rumbo a Hamata.",
+     "title": "La tercera parada"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "Unas dos horas por mar y después el coche privado hacia el norte hasta tu hotel, unas dos horas más. Llegas por la tarde-noche.",
+     "title": "Regreso a Marsa Alam"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "南への道と沖への航海",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "早朝に専用車がお迎えにあがり、南のハマタへ向かいます。ホテルが海岸沿いのどこにあるかによりますが、約2時間です。",
+     "title": "ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "外洋を約2時間。船上で朝食をとります。船酔いしやすい方は、乗船前に対策をしておいてください。",
+     "title": "シャアブ・サタヤへの航海"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "シャアブ・サタヤ"
+      }
+     ],
+     "text": "水中でのふるまい方についてガイドから説明を受けたら、イルカが活発に動いている場所で最初のシュノーケリングへ。イルカの近くを泳ぎますが、決して追いかけず、イルカに向かって潜ることもしません。近づいてくるかどうかはイルカしだい。イルカを邪魔せずに同じ海にいることが目的です。",
+     "title": "礁湖"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "サンゴ礁",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "シャアブ・サタヤ"
+      }
+     ],
+     "text": "サンゴ礁そのものへ。テーブルサンゴやウミウチワの間を、たくさんの礁の魚たちが泳いでいます。",
+     "title": "2回目のポイント"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "title": "船上での昼食（含まれます）"
+    }
+   ]
+  },
+  {
+   "_key": "rs39-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "最後のひと泳ぎと帰り道",
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "text": "ボートがハマタへ向かう前に、もう一度海に入ります。",
+     "title": "3回目のポイント"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "海路で約2時間、そこから専用車で北のホテルへ、さらに約2時間です。夕方から夜にかけてホテルに戻ります。",
+     "title": "マルサ・アラムへの帰り道"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "The dolphins don’t perform, and that is the point. A long day at sea for the chance to share their water on their terms.",
+   "fitFor": [
+    "want to see wild dolphins in open sea, not in a pool or a pen",
+    "are confident in the water and happy with a long day for it"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "included"
+   },
+   "needsReview": false,
+   "opening": "This day has nothing to do with pharaohs. A shared day boat leaves Hamata, south of Marsa Alam, for Shaab Sataya, a crescent-shaped reef about 45 kilometres offshore whose lagoon is home to a resident pod of spinner dolphins. You snorkel three times, in the lagoon and on the reef, and sail home in the afternoon. The dolphins are wild: on most days they are in the lagoon, but no crew can promise an encounter.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Children under 12",
+     "text": "50% off"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "early morning, around first light, from your hotel in the Marsa Alam area; time confirmed with your booking"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Back",
+     "text": "to your hotel in the evening"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Meals",
+     "text": "breakfast and lunch on board"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "With you",
+     "text": "the boat’s crew and snorkelling guide"
+    }
+   ],
+   "pickupLine": "early morning, around first light, from your hotel in the Marsa Alam area; time confirmed with your booking",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000009",
+    "00000000000b",
+    "000000000017",
+    "000000000019",
+    "00000000001b",
+    "00000000001d",
+    "00000000001f",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000027",
+    "000000000029",
+    "00000000002b",
+    "00000000002d",
+    "00000000002f",
+    "00000000003d",
+    "000000000040"
+   ],
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "Getting there is half the day: about two hours by road to Hamata, then about two hours by sea. The lagoon comes first, because the dolphins use it to rest and socialise through the day, and the morning is the best chance of finding them there. The crescent of the reef breaks the swell, which keeps the water inside calm and clear. Then the reef itself, and a last swim before the sail back.",
+   "worthKnowing": [
+    "Everyone who goes in the water should be a confident swimmer. This is open sea, far from shore.",
+    "There is no fixed minimum age, but children come only under the close supervision of a parent or guardian.",
+    "Currents can run at Sataya, depending on the tide and wind; your guide chooses the entry points.",
+    "Spinner dolphins are wild animals. On most days they are in the lagoon, but no crew can promise an encounter.",
+    "The boat is shared with other travellers, and its timings are fixed. Your car is private."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Los delfines no actúan, y de eso se trata. Un día largo en el mar por la oportunidad de compartir su agua, en sus condiciones.",
+   "fitFor": [
+    "quieres ver delfines salvajes en mar abierto, no en una piscina ni en un recinto",
+    "te desenvuelves bien en el agua y no te importa un día largo a cambio"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "included"
+   },
+   "needsReview": false,
+   "opening": "Este día no tiene nada que ver con los faraones. Un barco de día compartido sale de Hamata, al sur de Marsa Alam, hacia Shaab Sataya, un arrecife en forma de media luna a unos 45 kilómetros de la costa, en cuya laguna vive un grupo residente de delfines giradores. Haces esnórquel tres veces, en la laguna y en el arrecife, y vuelves navegando por la tarde. Los delfines son salvajes: casi todos los días están en la laguna, pero ninguna tripulación puede prometer un encuentro.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Niños menores de 12 años",
+     "text": "50 % de descuento"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "a primera hora de la mañana, hacia el amanecer, en tu hotel de la zona de Marsa Alam; la hora se confirma con tu reserva"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Regreso",
+     "text": "a tu hotel por la tarde-noche"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Comidas",
+     "text": "desayuno y almuerzo a bordo"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Contigo",
+     "text": "la tripulación del barco y su guía de esnórquel"
+    }
+   ],
+   "pickupLine": "a primera hora de la mañana, hacia el amanecer, en tu hotel de la zona de Marsa Alam; la hora se confirma con tu reserva",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000007",
+    "000000000009",
+    "00000000000f",
+    "000000000011",
+    "00000000001d",
+    "00000000001f",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000027",
+    "000000000029",
+    "00000000002b",
+    "00000000002d",
+    "00000000002f",
+    "000000000031",
+    "000000000033",
+    "000000000035",
+    "000000000046"
+   ],
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "Llegar ya es medio día: unas dos horas por carretera hasta Hamata y después unas dos horas por mar. La laguna va antes que nada, porque los delfines la usan para descansar y relacionarse durante el día, y la mañana es la mejor ocasión de encontrarlos allí. La media luna del arrecife rompe el oleaje, y eso mantiene el agua del interior tranquila y clara. Después, el propio arrecife, y un último baño antes de la vuelta.",
+   "worthKnowing": [
+    "Todos los que entren en el agua deben nadar con soltura. Es mar abierto, lejos de la costa.",
+    "No hay una edad mínima fija, pero los niños solo vienen bajo la estrecha supervisión de su padre, su madre o un tutor.",
+    "En Sataya puede haber corrientes, según la marea y el viento; tu guía elige los puntos de entrada.",
+    "Los delfines giradores son animales salvajes. Casi todos los días están en la laguna, pero ninguna tripulación puede prometer un encuentro.",
+    "El barco se comparte con otros viajeros y sus horarios son fijos. Tu coche es privado."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "イルカはショーをしません。そこにこそ意味があります。彼らの海を、彼らのやり方で分かち合うチャンスのために、海で長い1日を過ごします。",
+   "fitFor": [
+    "プールや囲いの中ではなく、外洋で野生のイルカを見たい方",
+    "泳ぎに自信があり、そのために長い1日を過ごすのが苦にならない方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "included"
+   },
+   "needsReview": false,
+   "opening": "この1日は、ファラオとは何の関係もありません。乗り合いの日帰りボートがマルサ・アラムの南、ハマタを出て、沖合約45キロにある、弓なりに弧を描くサンゴ礁、シャアブ・サタヤへ向かいます。その礁湖には、ハシナガイルカの群れが棲みついています。礁湖とサンゴ礁で3回シュノーケリングをし、午後に船で戻ります。イルカは野生の動物です。ほとんどの日は礁湖にいますが、出会いを約束できるクルーはいません。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "12歳未満のお子様",
+     "text": "50%割引"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "早朝、夜明けごろ、マルサ・アラム周辺のホテルにて。時間はご予約時に確定します"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "お戻り",
+     "text": "夕方から夜、ホテルまで"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "食事",
+     "text": "船上での朝食・昼食"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "同行",
+     "text": "ボートのクルーとシュノーケリングガイド"
+    }
+   ],
+   "pickupLine": "早朝、夜明けごろ、マルサ・アラム周辺のホテルにて。時間はご予約時に確定します",
+   "skipRefs": [
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000f",
+    "000000000011",
+    "00000000001d",
+    "00000000001f",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000027",
+    "000000000029",
+    "00000000002b",
+    "00000000002d",
+    "00000000002f",
+    "000000000031",
+    "000000000033",
+    "000000000035",
+    "000000000044"
+   ],
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "行き帰りだけで1日の半分を使います。ハマタまで車で約2時間、そこから海路で約2時間です。最初に礁湖へ向かうのは、イルカが日中そこで休み、群れで過ごすからで、朝がいちばん出会いやすい時間です。弧を描く礁がうねりをさえぎるため、内側の海は穏やかで澄んでいます。そのあとはサンゴ礁そのものへ。最後にもうひと泳ぎしてから帰路につきます。",
+   "worthKnowing": [
+    "海に入る方は全員、泳ぎに自信があることが条件です。岸から遠く離れた外洋です。",
+    "年齢の下限は決まっていませんが、お子様の参加は、保護者がそばでしっかり見守る場合に限ります。",
+    "サタヤでは、潮や風によって流れが生じることがあります。海に入る場所はガイドが選びます。",
+    "ハシナガイルカは野生の動物です。ほとんどの日は礁湖にいますが、出会いを約束できるクルーはいません。",
+    "ボートはほかの旅行者との乗り合いで、時間は決まっています。車は専用です。"
+   ]
+  }
+ ],
+ "durationHours": 12,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Full day · ~12 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Día completo · ~12 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "終日・約12時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "rs39ex1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Wetsuit hire and underwater camera housings"
+  },
+  {
+   "_key": "rs39ex2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Drinks other than water"
+  },
+  {
+   "_key": "rs39ex3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Diving: available as an extra on some boats; ask when you book"
+  },
+  {
+   "_key": "rs39ex1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Alquiler de neopreno y carcasas submarinas para cámaras"
+  },
+  {
+   "_key": "rs39ex2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Bebidas que no sean agua"
+  },
+  {
+   "_key": "rs39ex3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Buceo: disponible como extra en algunos barcos; pregúntanos al reservar"
+  },
+  {
+   "_key": "rs39ex1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ウェットスーツのレンタル、カメラ用の水中ハウジング"
+  },
+  {
+   "_key": "rs39ex2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "水以外の飲み物"
+  },
+  {
+   "_key": "rs39ex3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ダイビング：一部のボートで追加料金にて可能です。ご予約時にお問い合わせください"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 98,
+  "ja": 105
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A pod of spinner dolphins glides through deep-blue water as a freediver follows above them"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un grupo de delfines tornillo se desliza por el agua azul profunda mientras un apneísta los sigue por encima"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "深い青の水中を進むハシナガイルカの群れと、その上を追う素潜りのダイバー。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-7b74f731c890169b85915deadef6f46794406d0f-3000x1686-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Spinner dolphins glide past a freediver at Sataya Reef."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Delfines tornillo se deslizan junto a un apneísta en el arrecife de Sataya."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "サタヤ・リーフで素潜りのダイバーのそばを進むハシナガイルカ。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "rs39in1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A private car for your party, from one traveller upward, between your hotel in the Marsa Alam area and Hamata jetty, both ways"
+  },
+  {
+   "_key": "rs39in2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "An assistant for the day"
+  },
+  {
+   "_key": "rs39in3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A place on a shared day boat, with its crew and snorkelling guide"
+  },
+  {
+   "_key": "rs39in4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Three guided snorkelling stops"
+  },
+  {
+   "_key": "rs39in5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Breakfast and lunch on board"
+  },
+  {
+   "_key": "rs39in6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "rs39in7-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Tipping for your driver and the crew"
+  },
+  {
+   "_key": "rs39in1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un coche privado para tu grupo, desde un viajero, entre tu hotel de la zona de Marsa Alam y el embarcadero de Hamata, ida y vuelta"
+  },
+  {
+   "_key": "rs39in2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un asistente durante el día"
+  },
+  {
+   "_key": "rs39in3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Una plaza en un barco de día compartido, con su tripulación y su guía de esnórquel"
+  },
+  {
+   "_key": "rs39in4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Tres paradas de esnórquel guiadas"
+  },
+  {
+   "_key": "rs39in5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Desayuno y almuerzo a bordo"
+  },
+  {
+   "_key": "rs39in6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "rs39in7-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Propina del conductor y de la tripulación"
+  },
+  {
+   "_key": "rs39in1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "マルサ・アラム周辺のホテルとハマタの桟橋のあいだを往復する、お客様専用の車（1名様から）"
+  },
+  {
+   "_key": "rs39in2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "1日を通してのアシスタント"
+  },
+  {
+   "_key": "rs39in3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "乗り合いの日帰りボートの席（クルーとシュノーケリングガイド付き）"
+  },
+  {
+   "_key": "rs39in4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ガイド付きシュノーケリング3回"
+  },
+  {
+   "_key": "rs39in5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "船上での朝食と昼食"
+  },
+  {
+   "_key": "rs39in6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "お一人様につき水一本"
+  },
+  {
+   "_key": "rs39in7-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"sataya-reef-marsa-alam-dolphin-house\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ドライバーとクルーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/sataya-reef-marsa-alam-dolphin-house/"
+ },
+ "priceFrom": 87,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_aswan_city_tour_from_marsa_alam",
+   "_ref": "tour.aswan-city-tour-from-marsa-alam",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_135878",
+   "_ref": "wp-page-135878",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_marsa_alam_to_cairo_full_day_tour_by_plane",
+   "_ref": "tour.marsa-alam-to-cairo-full-day-tour-by-plane",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_115615",
+   "_ref": "wp-page-115615",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Private road transfer · shared day boat · guided snorkel at the dolphin lagoon and two reef stops · breakfast and lunch onboard · scuba available as a paid add-on"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Traslado privado por carretera, barco de día compartido, snorkel guiado en la laguna de los delfines y en dos paradas de arrecife, desayuno y almuerzo a bordo, buceo disponible como suplemento de pago"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "フル・プライベート催行・専用車両・終日・専用陸送（片道約1.5〜2時間）＋ボート約1時間半・自信のある泳ぎ手向け"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Long full day, pre-sunrise pickup to evening return"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Día completo largo, recogida antes del amanecer y regreso al anochecer"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日（およそ8〜10時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Marsa Alam → road south to the departure dock (about 90 km) → two-and-a-half-hour sail to Shaab Sataya — the horseshoe atoll locally known as Dolphin House — for three stops in the lagoon and outer reef"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Marsa Alam, trayecto por carretera hacia el sur hasta el muelle de salida (unos 90 km), navegación de dos horas y media hasta Shaab Sataya, el atolón en herradura conocido localmente como Dolphin House, con tres paradas en la laguna y el arrecife exterior"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "マルサ・アラム → ハマタ港 → サタヤ礁（ドルフィン・ハウス）→ マルサ・アラム"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "sataya-reef-marsa-alam-dolphin-house"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "arrecife-de-sataya-y-dolphin-house-desde-marsa-alam-un-dia-en-el-mar"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "satayarifu-to-dorufin-hausu-marusaaramu-kaijo-de-no-ichi"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "This day has nothing to do with pharaohs. A shared day boat leaves Hamata, south of Marsa Alam, for Shaab Sataya, a crescent-shaped reef about 45 kilometres offshore whose lagoon is home to a resident pod of spinner dolphins. You snorkel three times, in the lagoon and on the reef, and sail home in the afternoon. The dolphins are wild: on most days they are in the lagoon, but no crew can promise an encounter."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Este día no tiene nada que ver con los faraones. Un barco de día compartido sale de Hamata, al sur de Marsa Alam, hacia Shaab Sataya, un arrecife en forma de media luna a unos 45 kilómetros de la costa, en cuya laguna vive un grupo residente de delfines giradores. Haces esnórquel tres veces, en la laguna y en el arrecife, y vuelves navegando por la tarde. Los delfines son salvajes: casi todos los días están en la laguna, pero ninguna tripulación puede prometer un encuentro."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "この1日は、ファラオとは何の関係もありません。乗り合いの日帰りボートがマルサ・アラムの南、ハマタを出て、沖合約45キロにある、弓なりに弧を描くサンゴ礁、シャアブ・サタヤへ向かいます。その礁湖には、ハシナガイルカの群れが棲みついています。礁湖とサンゴ礁で3回シュノーケリングをし、午後に船で戻ります。イルカは野生の動物です。ほとんどの日は礁湖にいますが、出会いを約束できるクルーはいません。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Sataya Reef Day Trip from Marsa Alam: Snorkelling with Wild Spinner Dolphins, Private Transfers"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Excursión de un día al arrecife de Sataya desde Marsa Alam: esnórquel con delfines giradores salvajes, traslados privados"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "マルサ・アラムからサタヤ礁への日帰りツアー：野生のハシナガイルカとシュノーケリング（専用車での送迎）"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}

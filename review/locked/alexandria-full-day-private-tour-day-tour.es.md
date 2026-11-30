@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas 8 horas
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de Alejandría, o en tu crucero en el puerto de Alejandría
 **Regreso:** a tu hotel o a tu barco, incluido
 **Almuerzo:** incluido, en un restaurante local de pescado

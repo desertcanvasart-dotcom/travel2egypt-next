@@ -23,6 +23,8 @@ import { routeStops, type RouteLegRow } from '@/lib/products/routeLabels';
 import { ProductLeadButton, ProductViewTracker } from '../product/ProductActions';
 import { HOME_COPY, homeLocale } from '../home-sales/copy';
 import { buildProductOffer } from '@/lib/productOffer';
+import { getTourPricing } from '@/lib/autoura/tourPricing';
+import { PriceCalculatorBlock } from '../product/PriceCalculatorBlock';
 import { buildDepartures, type RawDeparture } from './departures';
 import '@/styles/tour-system.css';
 
@@ -47,6 +49,11 @@ export interface PackageDoc {
   durationDays?: number;
   durationLabel?: string;
   priceFrom?: number;
+  /** Owner, 2026-11-18: transfers are priced per car (never the calculator). */
+  priceBasis?: 'perPerson' | 'perCar' | null;
+  /** Live prices from Autoura (price calculator; off unless PRICE_FORM_ENABLED). */
+  autouraSlug?: string | null;
+  enSlug?: string | null;
   priceTiers?: Array<{ name?: string; sub?: string; price?: number; unit?: string }> | null;
   priceNote?: string;
   /** ES/JA: priceFrom includes the guide-language supplement. */
@@ -183,9 +190,17 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
   const itinFormat = itineraryFormatReady(tour.itineraryFormat, durationDays) ? tour.itineraryFormat : null;
 
 
-  // "From" amount: group packages show the base price (falling back to
-  // priceFrom); private packages priceFrom, else the first price tier.
-  const fromAmount = isGroup
+  // Price calculator (ships off): null unless PRICE_FORM_ENABLED and the tour
+  // is private (never a group/Sawa tour), per person, has an Autoura slug and
+  // the feed has a rate.
+  const pricing = isGroup ? null : await getTourPricing(tour, locale);
+
+  // "From" amount: Autoura's lowest band when the calculator shows; group
+  // packages the base price (falling back to priceFrom); private packages
+  // priceFrom, else the first price tier.
+  const fromAmount = pricing
+    ? pricing.fromEur
+    : isGroup
     ? typeof tour.basePrice === 'number'
       ? tour.basePrice
       : typeof tour.priceFrom === 'number'
@@ -475,6 +490,16 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
               heroed
               notes={tour.priceNote ? <p className="price-note">{tour.priceNote}</p> : null}
             />
+            {pricing && (
+              <PriceCalculatorBlock
+                locale={locale}
+                pricing={pricing}
+                kind="multi"
+                slug={tour.slug}
+                title={tour.title}
+                durationDays={durationDays || null}
+              />
+            )}
             <YourRoute locale={locale} legs={approvedRoute} />
             {/* Sawa trips are fixed products: no "Make it your own" here. */}
             {!sawaUrl && <MakeItYourOwn

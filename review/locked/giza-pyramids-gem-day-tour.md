@@ -8,7 +8,7 @@
 
 **Type:** Private · **Duration:** Full day, about 9 hours
 **From:** ${lowest per-person tier} per person. The price depends on group size; your total is calculated when you choose your number of travellers.
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** 08:00 from your hotel in Cairo or Giza, including Cairo airport hotels. New Cairo, the New Administrative Capital, Sheikh Zayed and 6th of October: extra charge
 **Back:** around 17:00–18:00, depending on your hotel's location
 **Lunch:** included, at a local restaurant
@@ -103,7 +103,7 @@ Around 17:00 if you're staying near the pyramids, later for central Cairo. You'r
 - It's about nine hours. That's a lot for very young children.
 - The plateau is uneven desert ground, and the pyramid passages are steep and narrow. The museum is very large. It's demanding for anyone with limited mobility.
 - Cairo traffic can shift the times above. They're approximate.
-- Children under 12 pay half price.
+- Children under 6 go free; from 6 to 11 they pay half price.
 
 ---
 

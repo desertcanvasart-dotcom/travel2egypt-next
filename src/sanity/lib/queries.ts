@@ -334,6 +334,8 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     "seo": { "noIndex": seo.noIndex },
     // Group tours booked on Sawa (27 Nov 2026): only a group tour links out.
     "sawaUrl": select(tourMode == "group" => sawaUrl),
+    // Live prices from Autoura (price calculator; read only when PRICE_FORM_ENABLED).
+    autouraSlug,
     "body": ${portableTextBodyProjection('body', locale)},
     // Locale-strict: no English fallback, so a language without its own
     // practical information shows none rather than English text.

@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Full day, about 8 hours
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel in Alexandria, or from your cruise ship at Alexandria port
 **Back:** to your hotel or your ship, included
 **Lunch:** included, at a local seafood restaurant

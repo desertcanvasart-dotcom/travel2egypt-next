@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Long day, about 10 to 12 hours, with about 220 kilometres each way
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, from any hotel in Alexandria, or at the entrance of Alexandria port if you’re arriving by cruise ship
 **Back:** to your hotel, or the port entrance, in the evening
 **Lunch:** included, at a local restaurant
