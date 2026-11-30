@@ -6,7 +6,7 @@
 
 **Tipo:** traslados privados, barco compartido · **Duración:** unas 3 horas, de hotel a hotel, con alrededor de una hora en el arrecife
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de la zona de Marsa Alam; la hora se confirma con tu reserva
 **Regreso:** a tu hotel unas tres horas después
 **Contigo:** la tripulación del barco y un guía a bordo

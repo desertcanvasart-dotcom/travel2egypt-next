@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado · espectáculo compartido con entrada · **Duración:** unas 2 horas de hotel a hotel, con un espectáculo de cerca de una hora
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de Hurghada, a la hora que te confirmamos al reservar
 **Te acompañan:** nuestro conductor y un asistente de nuestro equipo
 

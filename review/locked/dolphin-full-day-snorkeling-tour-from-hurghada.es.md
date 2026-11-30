@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas 8 horas de hotel a hotel
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de Hurghada, a la hora que te confirmamos al reservar
 **El barco:** solo para tu grupo, desde un viajero
 **Te acompañan:** la tripulación del barco y un asistente de nuestro equipo

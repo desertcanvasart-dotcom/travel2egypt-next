@@ -7,7 +7,7 @@
 
 **Type:** Private transfer, shared park · **Duration:** Full day, about 8 hours, or a half day if you prefer
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel lobby in Sharm El Sheikh, at a time agreed with you
 **Back:** to your hotel at the time you choose
 **Park:** Cleo Park, in the Hadaba district

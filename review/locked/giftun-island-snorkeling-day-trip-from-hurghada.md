@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Full day, about 8 hours from hotel to hotel
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, from your hotel in Hurghada
 **The boat:** yours alone, from one traveller upward
 **With you:** the boat’s crew, a snorkelling guide in the water at each site, and an assistant from our team

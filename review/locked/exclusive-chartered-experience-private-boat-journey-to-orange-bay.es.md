@@ -6,7 +6,7 @@
 
 **Tipo:** chárter privado · **Duración:** día completo, unas 8 horas de hotel a hotel
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** por la mañana, en tu hotel de Hurghada
 **El barco:** fletado solo para tu grupo, desde un viajero hasta 25
 **Almuerzo:** incluido, un bufé a bordo

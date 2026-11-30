@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, de 10 a 12 horas, con unos 220 kilómetros en cada sentido
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a primera hora de la mañana, en cualquier hotel de Alejandría, o en la entrada del puerto de Alejandría si llegas en crucero
 **Regreso:** a tu hotel, o a la entrada del puerto, por la tarde-noche
 **Almuerzo:** incluido, en un restaurante local

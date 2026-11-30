@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 18 hours door to door, with a flight each way
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off the tour price (flights are separate)
+**Children:** under 6 free · 6 to 11: 50% off the tour price (flights are separate)
 **Pickup:** before dawn, from your hotel in the Marsa Alam area, timed to your flight
 **Back:** to your hotel late at night
 **Flights:** not included; we advise on timing

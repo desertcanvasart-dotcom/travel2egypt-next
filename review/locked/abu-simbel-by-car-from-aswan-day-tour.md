@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Full day, about ten hours, with about seven hours on the road and two to two and a half hours at the temples
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** 06:00 from your hotel in Aswan
 **Back:** around 16:00
 **Lunch:** included, at a lake-view restaurant in Abu Simbel

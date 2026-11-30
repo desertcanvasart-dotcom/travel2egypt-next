@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, unas 12 horas de puerta a puerta, con un vuelo de ida y otro de vuelta
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento en el precio de la excursión (los vuelos se cotizan aparte)
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento en el precio de la excursión (los vuelos se cotizan aparte)
 **Recogida:** antes del amanecer, en tu hotel de Sharm el-Sheij, según la hora de tu vuelo
 **Regreso:** a tu hotel de Sharm el-Sheij, por la tarde-noche
 **Vuelos:** no incluidos; te los cotizamos para tu fecha y tu grupo

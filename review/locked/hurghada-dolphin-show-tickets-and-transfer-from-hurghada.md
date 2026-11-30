@@ -7,7 +7,7 @@
 
 **Type:** Private transfer · shared, ticketed show · **Duration:** About 2 hours from hotel to hotel, with a show of about an hour
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel in Hurghada, at a time we confirm when you book
 **With you:** our driver, and an assistant from our team
 

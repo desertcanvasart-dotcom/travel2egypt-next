@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 12 to 14 hours, including five to six hours on the road
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, around 06:00, from any hotel in Alexandria, or at the entrance of Alexandria port if you’re arriving by cruise ship
 **Back:** to your hotel, or the port entrance, in the evening
 **Lunch:** included, at a local restaurant

@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Full day, about 8½ hours
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** 08:30 from your hotel in Cairo or Giza, including Cairo airport hotels. New Cairo, the New Administrative Capital, Sheikh Zayed and 6th of October: extra charge
 **Back:** around 17:00
 **Lunch:** included, at a local restaurant

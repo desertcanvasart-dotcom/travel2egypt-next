@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, with a flight each way: close to 18 hours from hotel to hotel
 **From:** price on request
-**Children under 12:** 50% off the tour price (flights are quoted separately)
+**Children:** under 6 free · 6 to 11: 50% off the tour price (flights are quoted separately)
 **Pickup:** before dawn, from your hotel in Hurghada, for the morning flight to Cairo
 **Back:** to your Hurghada hotel late at night
 **Flights:** not included; we quote them for your date and party

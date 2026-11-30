@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Half day, about 5 hours, late afternoon into the evening
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** late afternoon from your hotel in Sharm El Sheikh, timed to the sunset
 **Back:** to your hotel after dark
 **Guides:** the operator’s desert guides lead the ride; our assistant is with you from your hotel

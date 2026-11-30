@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, de unas 13 a 14 horas, con unas cinco horas de carretera
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** antes del amanecer, en tu hotel de Safaga o en la entrada del puerto de cruceros
 **Regreso:** por la tarde-noche
 **Almuerzo:** incluido, en un restaurante local

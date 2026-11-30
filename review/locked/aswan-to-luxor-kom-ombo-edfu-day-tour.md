@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Most of the day: about four hours on the road, plus the two temples and lunch
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, from your hotel or cruise ship in Aswan
 **Drop-off:** your hotel, cruise ship or the airport in Luxor
 **Lunch:** included, at a local restaurant on arrival in Luxor

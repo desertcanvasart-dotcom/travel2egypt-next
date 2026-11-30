@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado · submarino compartido · **Duración:** unas 3 horas de hotel a hotel, con unos 40 minutos bajo el agua
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de Hurghada, según tu turno de salida; te confirmamos la hora la víspera
 **Salida desde:** el puerto deportivo, Hurghada
 **Profundidad:** hasta unos 22 metros

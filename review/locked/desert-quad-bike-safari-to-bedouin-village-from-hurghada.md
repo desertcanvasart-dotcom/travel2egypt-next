@@ -7,7 +7,7 @@
 
 **Type:** Private: your own car · shared ride and village · **Duration:** Afternoon into evening, about 4 hours
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** in the afternoon, from your hotel in Hurghada
 **Back:** in the evening
 **Dinner:** included, a barbecue at the Bedouin village

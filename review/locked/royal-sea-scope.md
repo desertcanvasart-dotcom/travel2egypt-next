@@ -7,7 +7,7 @@
 
 **Type:** Private transfer, shared vessel · **Duration:** About 2 hours on the water, a half day with the transfers
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Departure:** 10:00 from the marina, back at about 12:00
 **Pickup:** from your hotel in Sharm El Sheikh, timed to the departure
 **On board:** the crew narrates the reef from the viewing cabin

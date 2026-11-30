@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas diez horas, con unas siete horas de carretera y de dos a dos horas y media en los templos
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a las 06:00 en tu hotel de Asuán
 **Regreso:** hacia las 16:00
 **Almuerzo:** incluido, en un restaurante con vistas al lago en Abu Simbel

@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado, parque compartido · **Duración:** día completo, unas 8 horas, o medio día si lo prefieres
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en el vestíbulo de tu hotel de Sharm el-Sheij, a la hora que acordemos contigo
 **Regreso:** a tu hotel, a la hora que elijas
 **Parque:** Cleo Park, en el barrio de Hadaba

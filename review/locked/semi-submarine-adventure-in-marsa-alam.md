@@ -7,7 +7,7 @@
 
 **Type:** Private transfers, shared boat · **Duration:** About 3 hours, hotel to hotel, with about an hour at the reef
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel in the Marsa Alam area; time confirmed with your booking
 **Back:** to your hotel about three hours later
 **With you:** the boat’s crew and a guide on board
