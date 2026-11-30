@@ -192,7 +192,7 @@ export async function CompactStickyCard({
         </ProductSawaLink>
       ) : (
         <ProductLeadButton location="product_sticky_card" prefill={prefill} className="pdp-btn pdp-btn--primary">
-          {kind === 'multi' ? t('ctaCustomise') : t('ctaCheckDate')}
+          {t('ctaExactPrice')}
         </ProductLeadButton>
       )}
       {why && (

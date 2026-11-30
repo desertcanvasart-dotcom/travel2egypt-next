@@ -94,7 +94,7 @@ export async function dayCardRenderer(locale: Locale) {
         summary={tour.summary}
         listName={opts.listName}
         source="day_tour_hub"
-        checkLabel={tp('ctaCheckDate')}
+        checkLabel={tp('ctaExactPrice')}
         fromPerPerson={fromPerPerson}
         priceOnRequest={tp('priceOnRequest')}
         hub={opts.hub}

@@ -24,6 +24,7 @@ import { HOME_COPY, homeLocale } from '../home-sales/copy';
 import { buildProductOffer } from '@/lib/productOffer';
 import { getTourPricing } from '@/lib/autoura/tourPricing';
 import { PriceCalculatorBlock } from '../product/PriceCalculatorBlock';
+import { RegisterTourBands } from '../leads/tourPriceBands';
 import '@/styles/tour-system.css';
 
 import { WHATSAPP_LINK as WHATSAPP, waTourTitle } from '@/lib/concierge/constants';
@@ -72,6 +73,7 @@ export interface SingleTour {
   priceBasis?: 'perPerson' | 'perCar' | null;
   /** Live prices from Autoura (price calculator; off unless PRICE_FORM_ENABLED). */
   autouraSlug?: string | null;
+  groupBands?: Array<{ minPax: number; maxPax: number; perPerson: number }> | null;
   enSlug?: string | null;
   trustSignals?: string[] | null;
   accreditations?: string;
@@ -335,6 +337,7 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
 
           <div className="pdp-side">
             <DayTourPanel locale={locale} facts={panelFacts} tiers={tiers} />
+            {pricing && <RegisterTourBands slug={tour.slug} bands={pricing.bands} />}
             {pricing && (
               <PriceCalculatorBlock locale={locale} pricing={pricing} kind="day" slug={tour.slug} title={tour.title} durationDays={null} />
             )}

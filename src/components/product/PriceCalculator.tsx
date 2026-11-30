@@ -182,9 +182,11 @@ export function PriceCalculator({
         )}
         {season ? (
           <p className="pdp-calc__peak">{t('priceCalcPeak', { pct: season.upliftPercent })}</p>
-        ) : peakNote && (!date || seasons.length === 0) ? (
-          // No date yet, or the calendar could not be read: never imply a date is off-peak.
-          
+        ) : peakNote && seasons.length === 0 ? (
+          // No peak calendar yet: say which dates cost more rather than asking for a date that changes nothing.
+          <p className="pdp-calc__note">{t('priceCalcPeakNoCalendar')}</p>
+        ) : peakNote && !date ? (
+          // No date yet: never imply a date is off-peak.
           <p className="pdp-calc__note">{t('priceCalcPeakMaybe')}</p>
         ) : null}
         {children > 0 && <p className="pdp-calc__note">{t(isDay ? 'priceCalcChildRuleDay' : 'priceCalcChildRule')}</p>}

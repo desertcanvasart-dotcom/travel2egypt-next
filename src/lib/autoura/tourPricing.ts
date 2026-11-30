@@ -1,7 +1,7 @@
 import 'server-only';
 
 import { feedMockActive, getFeedSeasons, getFeedTourPrice } from './feed';
-import { fromPrice, type Band, type Season } from '@/lib/pricing/travellers';
+import { fromPrice, usableBands, type Band, type Season } from '@/lib/pricing/travellers';
 
 /**
  * The price calculator's switch and data (29 Nov 2026). Ships OFF: with no
@@ -41,7 +41,10 @@ interface TourLike {
   priceBasis?: string | null;
   autouraSlug?: string | null;
   enSlug?: string | null;
+  /** Synced from Autoura's pricing engine for this page's guide language (1 Dec 2026). */
+  groupBands?: Band[] | null;
 }
+
 
 export function priceFormEnabled(locale: string): boolean {
   if (process.env.PRICE_FORM_ENABLED !== '1') return false;
@@ -62,8 +65,25 @@ function slugOverride(enSlug: string | null | undefined): string | null {
 }
 
 export async function getTourPricing(tour: TourLike, locale: string): Promise<TourPricing | null> {
-  if (!priceFormEnabled(locale)) return null;
   if (tour.tourMode === 'group' || tour.priceBasis === 'perCar') return null;
+  // Owner, 1 Dec 2026: show the prices Autoura's engine already computes, now, in every language that has them
+  // (scripts/autoura/sync-group-prices.mjs writes them per guide language). No flag: a tour with no synced bands
+  // for this language keeps today's page. Peak calendar: Autoura has no seasons for Travel2Egypt yet.
+  const synced = usableBands(tour.groupBands);
+  if (synced) {
+    const from = fromPrice(synced);
+    if (from !== null) {
+      const seasons = priceFormEnabled(locale) ? await getFeedSeasons() : null;
+      const list: Season[] = (seasons?.seasons ?? []).map((s) => ({
+        name: s.name,
+        upliftPercent: s.upliftPercent,
+        ranges: s.ranges.map((r) => ({ start: r.start, end: r.end })),
+      }));
+      // peakNote stays on: Christmas, New Year and Easter cost more (owner, 14 Nov) even before Autoura has a calendar.
+      return { bands: synced, fromEur: from, seasons: list, peakNote: true };
+    }
+  }
+  if (!priceFormEnabled(locale)) return null;
   const slug = tour.autouraSlug || slugOverride(tour.enSlug);
   if (!slug) return null;
   const [price, seasons] = await Promise.all([getFeedTourPrice(slug, locale), getFeedSeasons()]);
