@@ -1,0 +1,1700 @@
+{
+ "_createdAt": "2026-05-28T11:45:20Z",
+ "_id": "tour.dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm",
+ "_rev": "oQIoOuFCFepdOsaLW4SLST",
+ "_type": "tour",
+ "_updatedAt": "2026-11-28T18:15:16Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Sharm travellers who want desert, oasis, and reef in a single day rather than choosing between them"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros activos, familias y amantes del mar Rojo"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "シャルムの「砂漠 vs 海」の二択ではなく、両方を一日に組み込みたい方／ブルーホールを安全な作法で見たい方／ベドウィン共同体への立ち寄りを「演出」ではなく成立させたい方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Dahab, Wadi Qunai & Blue Hole: Desert & Snorkel Day Tour"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "— Sharm El Sheikh's standard combination day: desert in the morning, oasis at midday, the Blue Hole reef in the afternoon —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Dahab is the southern Sinai's other coast — quieter than Sharm, dive-town in character, an hour and a quarter north along the eastern shore of the peninsula. The Blue Hole is the most famous of its dive sites: a circular submarine sinkhole about a kilometre north of the town, the rim of the reef sitting just below the surface and the floor at roughly 100 metres. From the snorkeler's perspective, the Blue Hole is a saddle of shallow reef and a vertical drop-off into water that turns indigo within metres of the rim. Spectacular without going deep."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "This is the standard shared day from Sharm. Jeep transfer through the southern Sinai interior, Bedouin village tea, the small oasis of Wadi Qunai with its sandstone canyon, a camel ride through the desert, Dahab town, lunch, and the snorkel at the Blue Hole. Back at your hotel in the evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The day, hour by hour"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Morning pickup from your Sharm El Sheikh hotel. Air-conditioned vehicle north through the Sinai interior, transferring to open jeeps for the desert track section."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000010",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Bedouin village tea."
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [],
+       "text": " A working stop, not a staged one. The villages along the route are Jebeliya and Mzeina Bedouin communities; the tea is sweet and strong and the hour spent gives the day a register that nothing else on the Sinai coast quite matches."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Wadi Qunai oasis."
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": " A small, palm-shaded oasis in a sandstone canyon. Brief walk through the canyon; the geology is the point — wind-eroded sandstone walls in colours the desert does not show outside the wadis."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000016",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Camel ride."
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [],
+       "text": " A short guided ride through the desert paths between the oasis and the road. Optional — you can decline and ride in the jeep — but the ride is part of the day's standard rhythm."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Dahab and lunch."
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " Continue to Dahab town. Lunch at a local restaurant on the seafront — Egyptian standards, fresh fish, salads, included in the package."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The Blue Hole snorkel."
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [],
+       "text": " A short drive north of town to the dive site. Snorkel gear provided. The snorkel route circles the rim of the saddle reef; the drop-off is visible directly below. Roughly an hour and a half in the water."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": "Return drive to your hotel in Sharm El Sheikh. Drop-off in the evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000022",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Three things at once: a Bedouin afternoon, an oasis walk, a famous reef site."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "One of the better-balanced Sharm day trips, and one of the more honest."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000031",
+       "_type": "span",
+       "marks": [],
+       "text": "The Blue Hole has a real diver-fatality history at depth, which is why we keep the day strictly at the rim with the guide; we can flag this and the camel-optionality with your party when we plan the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Dahab, Wadi Qunai y Blue Hole: jornada de desierto y snórquel desde Sharm el-Sheij"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "— La combinación habitual del día desde Sharm el-Sheij: desierto por la mañana, oasis al mediodía, el arrecife del Blue Hole por la tarde —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Dahab es la otra costa del sur del Sinaí — más tranquila que Sharm, de carácter más cercano al pueblo de buceadores, a una hora y cuarto al norte por la orilla oriental de la península. El Blue Hole es el más conocido de sus puntos de inmersión: un sumidero submarino circular a aproximadamente un kilómetro al norte del pueblo, con el borde del arrecife justo bajo la superficie y el fondo a unos 100 metros. Desde la perspectiva del nadador con tubo, el Blue Hole es una albardilla de arrecife somero y una caída vertical hacia un agua que vira al añil a pocos metros del borde. Espectacular sin necesidad de bajar en profundidad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Ésta es la salida habitual compartida desde Sharm. Traslado en jeep por el interior del sur del Sinaí, té en aldea beduina, el pequeño oasis de Wadi Qunai con su cañón de arenisca, paseo en camello por el desierto, el pueblo de Dahab, almuerzo y la sesión de snórquel en el Blue Hole. Regreso al hotel por la tarde-noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "El día, hora a hora"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Recogida matutina en el hotel de Sharm el-Sheij. Vehículo climatizado hacia el norte por el interior del Sinaí, con transferencia a jeeps abiertos para el tramo de pista de desierto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000010",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Té en aldea beduina."
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [],
+       "text": " Una parada de trabajo, no escenificada. Las aldeas de la ruta son de las comunidades beduinas Jebeliya y Mzeina; el té es dulce y fuerte, y la hora que se pasa allí da al día un registro que nada más en la costa del Sinaí iguala del todo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Oasis de Wadi Qunai."
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": " Pequeño oasis con palmeras dentro de un cañón de arenisca. Breve paseo a pie por el cañón; la geología es el punto de interés — paredes de arenisca erosionadas por el viento, con colores que el desierto no muestra fuera de los wadis."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000016",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Paseo en camello."
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [],
+       "text": " Trayecto corto guiado por las sendas del desierto entre el oasis y la carretera. Opcional — quien lo prefiera puede continuar en el jeep — pero forma parte del ritmo habitual del día."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Dahab y almuerzo."
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " Continuación hasta el pueblo de Dahab. Almuerzo en un restaurante local del frente marítimo — cocina egipcia estándar, pescado fresco, ensaladas, incluido en el paquete."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Snórquel en el Blue Hole."
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [],
+       "text": " Breve traslado al norte del pueblo hasta el punto de inmersión. Equipo de snórquel provisto. El recorrido bordea el borde de la albardilla del arrecife; la caída vertical es visible justo debajo. Aproximadamente una hora y media en el agua."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": "Regreso por carretera al hotel en Sharm el-Sheij. Llegada por la tarde-noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000022",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Tres cosas a la vez: una tarde beduina, un paseo por un oasis y un sitio de arrecife célebre."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una de las jornadas mejor equilibradas que se pueden hacer desde Sharm y una de las más honestas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000034",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [],
+       "text": "El dia funciona porque el Sinai aparece completo: seco arriba, vivo bajo la superficie."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [],
+       "text": "Esta es una ruta abierta. Si quieres ajustar el ritmo, cambiar el orden de las visitas o añadir un complemento, podemos adaptarla contigo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "ダハブ・ブルーホールの一日：砂漠と、評判をもつ礁——その両方を、装飾なしに"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "シャルムから半島の東岸を北へ。ベドウィンの村でのお茶、ワディ・クナイのオアシス、そしてブルーホールでのシュノーケリング——本格的なダイブサイトとして名高い場所で、安全に水中の時間を過ごす道筋を含んだ一日。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "この一日は、シャルムの定番の三つを束ねます——砂漠のベドウィン共同体、オアシスの峡谷、そして紅海でもとりわけよく知られた礁の地点。けれど、束ね方が大切です。ベドウィンの村でのお茶は演出ではなく、ジェベリヤとムゼイナの共同体の生きた一場面。ワディ・クナイは見栄えのする景観のために存在するのではなく、その地質のために存在します。そしてブルーホールは——名前から想像される以上に——本格的なダイブサイトです。そこを、ふつうの体力で安全に味わう道筋が、この日の中心にあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "シャルムから半島の東岸を北へ1時間ほど、ジープに乗り換えてシナイ内陸へ。ベドウィンの村ではお茶——甘く濃い、シナイ沿岸のほかのどことも違う調子の時間が、ここに1時間。ワディ・クナイは砂岩の峡谷に抱かれた小さなオアシスで、ヤシの木陰の下、風に削られた砂岩の壁が、ワディの外では砂漠が見せない色をたたえています。そこから砂漠の小道を行く短いラクダ乗りは、任意——お断りしてジープに乗ることもできますが、この騎乗もこの一日の定番のリズムの一部です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "ダハブの町で昼食（地元レストランの定番料理）のあと、北へ短いドライブでブルーホール。町の北およそ1キロ、礁の縁が水面のすぐ下にあり、底はおよそ100メートルの円形の海底陥没孔です。ここを正直にお話しします——ブルーホールには、訓練の足りないダイバーが命を落とした事故の歴史が、現実にあります。私たちが組むのはダイビングではなく、礁の鞍部の縁をめぐるシュノーケリングです。シュノーケリングのルートでは、すぐ真下にインディゴへ落ちるドロップオフが見え、深く潜らずとも壮観です。ふつうの体力で十分にこなせて、安全です。ガイドの入水・退水点の指示に従い、グループから離れず、深い区画へ潜り込もうとしない——この三つさえ守れば、ブルーホールはこの一日でいちばん記憶に残る部分になります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "砂漠のお茶、オアシスの地質、評判をもつ礁。この一日が「バランスのとれた、正直な」シャルムの日帰りのひとつだと私たちが呼ぶ理由は、三つそれぞれが、自分が何であるかを正直に見せている点にあります。装飾ではなく、選び方そのものが、この日の値打ちです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000018",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "これは出発点であり、固定パッケージではありません。プライベートの車両に切り替えたい、ブルーホール以外の礁（リシャ、エルファンタジー、コーラルガーデン）も加えたい、ベドウィンとの夕食をきちんと組み込みたい——そうした一日の組み立て方は、コンシェルジュとご相談ください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58927",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Snorkellers and non-swimmers ride equally well here — the canyon, the camels, and the Bedouin tea ask nothing of the sea. If Dahab tempts a longer, slower visit — an overnight, a dive course in town — tell our concierge before you go."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Aquí viajan igual de bien quienes hacen esnórquel y quienes no nadan — el cañón, los camellos y el té beduino no piden nada al mar. Si Dahab te tienta para una visita más lenta — una noche, un curso de buceo en el pueblo —, dilo antes de ir."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "泳がない方も同じように楽しめる一日です——峡谷もラクダもベドウィンのお茶も、海を必要としません。ダハブの町にもう少し長く（一泊、ダイビング講習など）滞在したいと思ったら、出発前にコンシェルジュへご相談ください。"
+  }
+ ],
+ "customisationOptions": [],
+ "dayTimeline": [
+  {
+   "_key": "rs05-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "The Sinai interior",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Your guide collects you and the rest of the group in an air-conditioned vehicle for the drive north through the Sinai mountains.",
+     "title": "Pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "For the desert track, the group changes to open jeeps.",
+     "title": "Into the desert by jeep"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "A stop for sweet, strong tea with a Bedouin family. It’s a tourism visit, and an honest one: time to sit, and to ask how life is organised out here.",
+     "title": "Tea at a Bedouin village"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "name": "Wadi Qunai"
+      }
+     ],
+     "text": "A small palm oasis in a sandstone canyon. A short walk through the canyon, where wind has cut the walls into colours the open desert doesn’t show.",
+     "title": "Wadi Qunai"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "text": "A guided ride on the desert paths between the oasis and the road. You can skip it and ride in the jeep instead.",
+     "title": "A short camel ride"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Dahab",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "Dahab"
+      }
+     ],
+     "text": "At a local restaurant by the sea: Egyptian dishes, fresh fish and salads.",
+     "title": "Lunch on the Dahab seafront (included)"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "The Blue Hole",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "wp-page-59426",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Blue Hole"
+      }
+     ],
+     "text": "A short drive north of the town, a sinkhole in the reef about 100 metres deep. Snorkellers stay at the surface with the guide, circling the rim of the reef with the drop-off directly below, where the water turns deep blue within metres. About an hour and a half in the water. Snorkel gear is provided.",
+     "title": "Snorkelling at the Blue Hole"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "Drop-off at your hotel in the evening.",
+     "title": "The drive back to Sharm El Sheikh"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "El interior del Sinaí",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Tu guía te recoge a ti y al resto del grupo en un vehículo con aire acondicionado para el trayecto hacia el norte entre las montañas del Sinaí.",
+     "title": "Recogida en tu hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "Para la pista del desierto, el grupo cambia a jeeps abiertos.",
+     "title": "Hacia el desierto en jeep"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "Una parada para tomar un té dulce y fuerte con una familia beduina. Es una visita turística, y una visita honesta: tiempo para sentarse y preguntar cómo se organiza aquí la vida.",
+     "title": "Té en un poblado beduino"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "name": "Wadi Qunai"
+      }
+     ],
+     "text": "Un pequeño oasis de palmeras en un cañón de arenisca. Un paseo corto por el cañón, donde el viento ha tallado en las paredes colores que el desierto abierto no muestra.",
+     "title": "Wadi Qunai"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "text": "Un paseo guiado por los caminos del desierto entre el oasis y la carretera. Puedes saltártelo e ir en el jeep.",
+     "title": "Un paseo corto en camello"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Dahab",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "Dahab"
+      }
+     ],
+     "text": "En un restaurante local junto al mar: platos egipcios, pescado fresco y ensaladas.",
+     "title": "Almuerzo frente al mar en Dahab (incluido)"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "El Blue Hole",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "wp-page-59426",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Blue Hole"
+      }
+     ],
+     "text": "A poca distancia en coche al norte del pueblo, una dolina en el arrecife de unos 100 metros de profundidad. Quienes hacen esnórquel se quedan en la superficie con el guía, rodeando el borde del arrecife con el cantil justo debajo, donde el agua se vuelve azul profundo en pocos metros. Alrededor de hora y media en el agua. Se incluye el equipo de esnórquel.",
+     "title": "Esnórquel en el Blue Hole"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "Llegada a tu hotel por la tarde-noche.",
+     "title": "El viaje de vuelta a Sharm el-Sheij"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "シナイの内陸",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "ガイドが、冷房付きの車でお客様とほかの参加者をお迎えにあがり、シナイの山あいを北へ向かいます。",
+     "title": "ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "砂漠のコースでは、グループでオープンタイプのジープに乗り換えます。",
+     "title": "ジープで砂漠へ"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "ベドウィンの家族と、甘く濃いお茶をいただく休憩です。観光の訪問ではありますが、偽りのない訪問です。腰を下ろして、この土地での暮らしがどう成り立っているのかを尋ねる時間があります。",
+     "title": "ベドウィンの村でお茶"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "name": "ワディ・クナイ"
+      }
+     ],
+     "text": "砂岩の峡谷にある、ヤシの小さなオアシスです。峡谷を短く歩きます。風に削られた壁には、開けた砂漠では見られない色が現れています。",
+     "title": "ワディ・クナイ"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "text": "オアシスと道路のあいだの砂漠の道を、案内付きでラクダに乗って進みます。乗らずに、ジープで移動することもできます。",
+     "title": "短いラクダ乗り"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "ダハブ",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "ダハブ"
+      }
+     ],
+     "text": "海沿いの地元のレストランで、エジプト料理、新鮮な魚、サラダをいただきます。",
+     "title": "ダハブの海辺で昼食（含まれます）"
+    }
+   ]
+  },
+  {
+   "_key": "rs05-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "ブルーホール",
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "wp-page-59426",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ブルーホール"
+      }
+     ],
+     "text": "町から車で北へ少し、リーフにあいた深さ約100メートルの縦穴です。シュノーケリングでは、ガイドとともに水面にとどまり、すぐ真下に深みが落ち込むリーフの縁に沿って一周します。ほんの数メートル先で、海は深い青に変わります。海で過ごす時間は約1時間半。シュノーケリング器材をご用意します。",
+     "title": "ブルーホールでシュノーケリング"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "夕方以降にホテルへお送りします。",
+     "title": "シャルム・エル・シェイクへの帰り道"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "fitFor": [
+    "want one day away from the resort, with desert and sea together",
+    "are travelling with someone who doesn’t swim: the desert half asks nothing of the sea",
+    "want company on the road rather than a private car"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "included",
+    "text": "included, at a seafront restaurant in Dahab"
+   },
+   "needsReview": false,
+   "opening": "Dahab is South Sinai’s other coast: about an hour north of Sharm El Sheikh on the Gulf of Aqaba, low-rise, dive-town in character, and quieter in every way. This shared day gets there through the desert, with tea at a Bedouin village, a walk in the palm oasis of Wadi Qunai and a short camel ride, then lunch on the Dahab seafront and a snorkel over the rim of the Blue Hole. Desert in the morning, reef in the afternoon.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "From",
+     "text": "price on request"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "in the morning, from your hotel in Sharm El Sheikh"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Back",
+     "text": "to your hotel in the evening"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Lunch",
+     "text": "included, at a seafront restaurant in Dahab"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Your guide speaks",
+     "text": "English, or your language when the travellers on your date share it"
+    }
+   ],
+   "pickupLine": "in the morning, from your hotel in Sharm El Sheikh",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "00000000000b",
+    "00000000000d",
+    "000000000010",
+    "000000000013",
+    "000000000016",
+    "000000000019",
+    "00000000001c",
+    "00000000001e",
+    "000000000022",
+    "000000000024",
+    "000000000033"
+   ],
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "The desert stops come while the morning is still cool, and the water when the day has warmed up. The vehicle carries the group north, and open jeeps take over for the desert track, so the camel ride and the oasis walk are the only stretches on foot or saddle. Lunch comes before the snorkel, and the Blue Hole gets a long session, about an hour and a half in the water, before the drive back.",
+   "worthKnowing": [
+    "A date runs once four travellers have booked it.",
+    "It’s a long day, with several hours on the road.",
+    "The Blue Hole has a serious record among deep divers. This day is snorkelling only, at the surface, with the guide.",
+    "Sea conditions can occasionally rule out the snorkel.",
+    "For a private version of this day, see our Sharm to Dahab and the Blue Hole private day."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "fitFor": [
+    "quieres un día lejos del resort, con desierto y mar juntos",
+    "viajas con alguien que no nada: la mitad del desierto no le pide nada al mar",
+    "prefieres compañía en el camino a un coche privado"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "included",
+    "text": "incluido, en un restaurante frente al mar en Dahab"
+   },
+   "needsReview": false,
+   "opening": "Dahab es la otra costa del sur del Sinaí: a una hora más o menos al norte de Sharm el-Sheij, en el golfo de Aqaba, de edificios bajos, con carácter de pueblo de buceadores y más tranquila en todos los sentidos. Este día compartido llega hasta allí a través del desierto, con té en un poblado beduino, un paseo por el oasis de palmeras de Wadi Qunai y un paseo corto en camello, y después almuerzo frente al mar en Dahab y esnórquel sobre el borde del Blue Hole. Desierto por la mañana, arrecife por la tarde.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Desde",
+     "text": "a consultar"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "por la mañana, en tu hotel de Sharm el-Sheij"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Regreso",
+     "text": "a tu hotel, por la tarde-noche"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Almuerzo",
+     "text": "incluido, en un restaurante frente al mar en Dahab"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Tu guía habla",
+     "text": "inglés, o tu idioma cuando los viajeros de tu fecha lo comparten"
+    }
+   ],
+   "pickupLine": "por la mañana, en tu hotel de Sharm el-Sheij",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "00000000000b",
+    "00000000000d",
+    "000000000010",
+    "000000000013",
+    "000000000016",
+    "000000000019",
+    "00000000001c",
+    "00000000001e",
+    "000000000022",
+    "000000000024",
+    "000000000034",
+    "000000000037"
+   ],
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "Las paradas en el desierto llegan mientras la mañana todavía está fresca, y el agua cuando el día ya se ha calentado. El vehículo lleva al grupo hacia el norte y, para la pista del desierto, toman el relevo jeeps abiertos, así que el paseo en camello y el paseo por el oasis son los únicos tramos a pie o a lomos de un animal. El almuerzo va antes del esnórquel, y el Blue Hole tiene una sesión larga, alrededor de hora y media en el agua, antes del viaje de vuelta.",
+   "worthKnowing": [
+    "Una fecha sale en cuanto cuatro viajeros la han reservado.",
+    "Es un día largo, con varias horas de carretera.",
+    "El Blue Hole tiene un historial serio entre los buceadores de profundidad. Este día es solo de esnórquel, en la superficie, con el guía.",
+    "Alguna vez el estado del mar puede impedir el esnórquel.",
+    "Si prefieres una versión privada de este día, mira nuestro día privado de Sharm a Dahab y el Blue Hole."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "fitFor": [
+    "リゾートを離れて、砂漠と海を1日で楽しみたい方",
+    "泳がない方とご一緒の方：砂漠の半日は、海に入らなくても楽しめます",
+    "専用車より、道中をほかの旅行者と一緒に過ごしたい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "included",
+    "text": "ダハブの海沿いのレストランにて（含まれます）"
+   },
+   "needsReview": false,
+   "opening": "ダハブは、南シナイのもう一つの海岸です。シャルム・エル・シェイクから北へ約1時間、アカバ湾に面した低い建物の町で、ダイバーの町らしい雰囲気があり、何もかもがシャルムより静かです。他の参加者と一緒に出かけるこの1日は、砂漠を抜けてダハブへ向かいます。ベドウィンの村でお茶をいただき、ヤシのオアシス、ワディ・クナイを歩き、短いラクダ乗りを楽しんだあと、ダハブの海辺で昼食をとり、ブルーホールの縁の上でシュノーケリングをします。午前は砂漠、午後はリーフです。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "料金",
+     "text": "お問い合わせください"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "朝、シャルム・エル・シェイクのホテルにて"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "お戻り",
+     "text": "夕方以降、ホテルまで"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "昼食",
+     "text": "ダハブの海沿いのレストランにて（含まれます）"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "ガイドの言語",
+     "text": "英語。同じ日程の参加者が同じ言語を話す場合は、その言語でご案内します。"
+    }
+   ],
+   "pickupLine": "朝、シャルム・エル・シェイクのホテルにて",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "000000000018"
+   ],
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "砂漠での立ち寄りは朝の涼しいうちに、海は日が高くなって暖かくなってからです。北へはグループで車に乗って向かい、砂漠のコースではオープンタイプのジープに乗り換えるので、歩いたりラクダに乗ったりするのは、ラクダ乗りとオアシスの散策だけです。昼食はシュノーケリングの前にとり、帰路につく前に、ブルーホールで約1時間半、たっぷり海で過ごします。",
+   "worthKnowing": [
+    "各日程は、4名のご予約がそろった時点で催行が決まります。",
+    "道路での移動が数時間ある、長い1日です。",
+    "ブルーホールは、ディープダイバーのあいだで重い記録のある場所です。この1日は、ガイドとともに水面で行うシュノーケリングのみです。",
+    "まれに、海の状態によってシュノーケリングができない場合があります。",
+    "プライベートで参加したい方は、シャルムからダハブとブルーホールへのプライベート日帰りツアーをご覧ください。"
+   ]
+  }
+ ],
+ "durationHours": 10,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Full day · ~10 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Día completo · ~10 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "終日・約10時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "rs05ex1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Drinks"
+  },
+  {
+   "_key": "rs05ex2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Gratuities"
+  },
+  {
+   "_key": "rs05ex3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Personal expenses"
+  },
+  {
+   "_key": "rs05ex1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Bebidas"
+  },
+  {
+   "_key": "rs05ex2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Propinas"
+  },
+  {
+   "_key": "rs05ex3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Gastos personales"
+  },
+  {
+   "_key": "rs05ex1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "飲み物"
+  },
+  {
+   "_key": "rs05ex2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "チップ"
+  },
+  {
+   "_key": "rs05ex3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "個人的な出費"
+  }
+ ],
+ "groupSize": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4–8 guests"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4–8 personas"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4〜8名"
+  }
+ ],
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Two people ride camels led along a pebbly shore beside a turquoise lagoon, bare desert mountains behind"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Dos personas montan camellos guiados por una orilla de guijarros junto a una laguna turquesa, con montañas desérticas detrás"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "小石の浜辺をターコイズの干潟に沿って引かれて進む二頭のラクダに乗る二人。背後に裸の砂漠の山。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-eef5ec12d805f2ce6f5fbedb3d55d0026082448a-3000x1999-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Camels pass a turquoise lagoon on the Sinai coast near Dahab."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Camellos recorren una laguna turquesa en la costa del Sinaí cerca de Dahab."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ダハブ近く、シナイ海岸のターコイズの干潟を行くラクダ。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "rs05in1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A shared small-group departure, four to eight travellers"
+  },
+  {
+   "_key": "rs05in2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A guide for the day"
+  },
+  {
+   "_key": "rs05in3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Transport in an air-conditioned vehicle, with open jeeps for the desert section, and pickup and return to your hotel in Sharm El Sheikh"
+  },
+  {
+   "_key": "rs05in4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Tea at a Bedouin village"
+  },
+  {
+   "_key": "rs05in5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "The walk at Wadi Qunai and a short camel ride"
+  },
+  {
+   "_key": "rs05in6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Lunch at a seafront restaurant in Dahab"
+  },
+  {
+   "_key": "rs05in7-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Snorkel gear"
+  },
+  {
+   "_key": "rs05in1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Una salida compartida en grupo reducido, de cuatro a ocho viajeros"
+  },
+  {
+   "_key": "rs05in2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un guía durante el día"
+  },
+  {
+   "_key": "rs05in3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Transporte en un vehículo con aire acondicionado, con jeeps abiertos para el tramo de desierto, y recogida y regreso a tu hotel en Sharm el-Sheij"
+  },
+  {
+   "_key": "rs05in4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Té en un poblado beduino"
+  },
+  {
+   "_key": "rs05in5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "El paseo por Wadi Qunai y un paseo corto en camello"
+  },
+  {
+   "_key": "rs05in6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Almuerzo en un restaurante frente al mar en Dahab"
+  },
+  {
+   "_key": "rs05in7-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Equipo de esnórquel"
+  },
+  {
+   "_key": "rs05in1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "他の参加者と一緒の少人数グループツアー（4〜8名）"
+  },
+  {
+   "_key": "rs05in2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "1日同行するガイド"
+  },
+  {
+   "_key": "rs05in3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "冷房付きの車での移動（砂漠の区間はオープンタイプのジープ）、シャルム・エル・シェイクのホテルでのお迎えとお送り"
+  },
+  {
+   "_key": "rs05in4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ベドウィンの村でのお茶"
+  },
+  {
+   "_key": "rs05in5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ワディ・クナイの散策と短いラクダ乗り"
+  },
+  {
+   "_key": "rs05in6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ダハブの海沿いのレストランでの昼食"
+  },
+  {
+   "_key": "rs05in7-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "シュノーケリング器材"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm/"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel_tour_aqua_park_cleo_park",
+   "_ref": "tour.aqua-park-cleo-park",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_dolphin_show_sharm_el_sheikh",
+   "_ref": "tour.dolphin-show-sharm-el-sheikh",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_87634",
+   "_ref": "wp-page-87634",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Shared group departure · air-conditioned vehicle with open-jeep desert section · Bedouin tea stop · snorkel gear and lunch included"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Salida compartida de desierto y snorkel · Variado, con jeep, costa y agua"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "乗合の小グループ出発・冷房付き車両＋オープンジープ・経験豊富なガイドとドライバー・シュノーケリング用具込み・任意のラクダ乗り"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Full day, ≈10 hours"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Dia completo"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "一日（ドアtoドアでおよそ10〜11時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Sharm El Sheikh → Sinai interior (Bedouin village stop, Wadi Qunai oasis and sandstone canyon, camel ride) → Dahab (lunch and Blue Hole snorkel) → Sharm El Sheikh"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Sharm, Wadi Qunai, Dahab y Blue Hole"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "シャルム → 半島東岸を北上 → シナイ内陸（ベドウィンの村／ワディ・クナイのオアシス） → ダハブ → ブルーホール → シャルムへ戻る"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "dahab-wadi-qunai-y-blue-hole-desde-sharm-el-sheij-desierto-y-snorquel-en-grupo"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "dahabuburuhoru-no-ichi-nichi-sabaku-to-hyoban-o-motsu-sono"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Dahab is South Sinai’s other coast: about an hour north of Sharm El Sheikh on the Gulf of Aqaba, low-rise, dive-town in character, and quieter in every way. This shared day gets there through the desert, with tea at a Bedouin village, a walk in the palm oasis of Wadi Qunai and a short camel ride, then lunch on the Dahab seafront and a snorkel over the rim of the Blue Hole. Desert in the morning, reef in the afternoon."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Dahab es la otra costa del sur del Sinaí: a una hora más o menos al norte de Sharm el-Sheij, en el golfo de Aqaba, de edificios bajos, con carácter de pueblo de buceadores y más tranquila en todos los sentidos. Este día compartido llega hasta allí a través del desierto, con té en un poblado beduino, un paseo por el oasis de palmeras de Wadi Qunai y un paseo corto en camello, y después almuerzo frente al mar en Dahab y esnórquel sobre el borde del Blue Hole. Desierto por la mañana, arrecife por la tarde."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ダハブは、南シナイのもう一つの海岸です。シャルム・エル・シェイクから北へ約1時間、アカバ湾に面した低い建物の町で、ダイバーの町らしい雰囲気があり、何もかもがシャルムより静かです。他の参加者と一緒に出かけるこの1日は、砂漠を抜けてダハブへ向かいます。ベドウィンの村でお茶をいただき、ヤシのオアシス、ワディ・クナイを歩き、短いラクダ乗りを楽しんだあと、ダハブの海辺で昼食をとり、ブルーホールの縁の上でシュノーケリングをします。午前は砂漠、午後はリーフです。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Dahab, Wadi Qunai & the Blue Hole: Desert & Snorkel Group Day Tour from Sharm El Sheikh"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Dahab, Wadi Qunai y el Blue Hole: excursión de un día en grupo de desierto y esnórquel desde Sharm el-Sheij"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ダハブ、ワディ・クナイ、ブルーホール：シャルム・エル・シェイク発、砂漠とシュノーケリングの少人数グループ日帰りツアー"
+  }
+ ],
+ "tourMode": "group",
+ "type": "dayTour"
+}
