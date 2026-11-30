@@ -6,7 +6,7 @@
 
 **Tipo:** traslados privados, barco compartido · **Duración:** día completo y largo, unas 12 horas, con unas dos horas de carretera y dos de mar en cada sentido
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a primera hora de la mañana, hacia el amanecer, en tu hotel de la zona de Marsa Alam; la hora se confirma con tu reserva
 **Regreso:** a tu hotel por la tarde-noche
 **Comidas:** desayuno y almuerzo a bordo

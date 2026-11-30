@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, unas 12 horas, con unas seis horas de carretera
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a primera hora, en tu hotel de El Cairo o Giza, incluidos los hoteles del aeropuerto
 **Zonas de recogida con suplemento:** Nuevo Cairo, la Nueva Capital Administrativa, Sheikh Zayed y Ciudad 6 de Octubre
 **Regreso:** a primera hora de la noche

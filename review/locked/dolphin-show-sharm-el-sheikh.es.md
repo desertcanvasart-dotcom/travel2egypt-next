@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado, espectáculo compartido · **Duración:** medio día, unas 3 a 4 horas con los traslados
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de Sharm el-Sheij, a media mañana o a primera hora de la tarde, según la hora del espectáculo
 **Regreso:** a tu hotel, nada más terminar el espectáculo
 **El espectáculo:** alrededor de una hora, sentado, en un parque marino de Sharm el-Sheij

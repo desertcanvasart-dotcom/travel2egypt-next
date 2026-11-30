@@ -7,7 +7,7 @@
 
 **Type:** Private boat · **Duration:** About 2 hours, with both boat legs
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Starting point:** the Corniche in Aswan, at a landing we confirm when you book
 **With you:** your boatman and an English-speaking assistant
 

@@ -6,7 +6,7 @@
 
 **Type:** Private horse carriage, up to 2 per carriage · **Duration:** about 2 hours
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Minimum age:** 6, for safety in the carriage
 **Pickup:** in the evening, from your hotel in Luxor
 **Back:** to your hotel

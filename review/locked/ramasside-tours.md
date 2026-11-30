@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Full day, about 9 to 10 hours
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** between 07:00 and 08:00 from your hotel in Sharm El Sheikh
 **Back:** to your hotel in the early evening
 **Lunch:** included, at a seafront restaurant in Dahab

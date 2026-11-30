@@ -7,7 +7,7 @@
 
 **Type:** Private: your own car · shared activities at the camp · **Duration:** Late afternoon into night, about 6 hours
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** late afternoon, from your hotel in Hurghada
 **Back:** late in the evening
 **Dinner:** included, an Egyptian buffet at the camp

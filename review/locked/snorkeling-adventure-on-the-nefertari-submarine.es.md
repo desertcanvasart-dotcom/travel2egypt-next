@@ -6,7 +6,7 @@
 
 **Tipo:** traslados privados, barco compartido · **Duración:** de la tarde a la noche, con unas tres horas y media en el barco
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** hacia las 14:00, en tu hotel de la zona de Marsa Alam; la hora se confirma con tu reserva, porque depende de la distancia entre tu hotel y Port Ghalib
 **Regreso:** el coche sale de la marina a las 19:30
 **Cena:** incluida, una cena de marisco servida a bordo al atardecer

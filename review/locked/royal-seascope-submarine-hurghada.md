@@ -7,7 +7,7 @@
 
 **Type:** Private transfer · shared semi-submarine · **Duration:** About 2 to 3 hours from hotel to hotel, with about 50 minutes of underwater viewing
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** usually in the morning, from your hotel in Hurghada, at a time we confirm when you book
 **Departs from:** the Sinbad pier, Hurghada
 **With you:** the vessel’s crew, our driver, and an assistant from our team

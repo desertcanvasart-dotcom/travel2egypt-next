@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** medio día, unas 5 horas, de media tarde a la noche
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a media tarde en tu hotel de Sharm el-Sheij, a la hora que marque el atardecer
 **Regreso:** a tu hotel, ya de noche
 **Guías:** los guías de desierto del operador dirigen la ruta; nuestro asistente te acompaña desde tu hotel

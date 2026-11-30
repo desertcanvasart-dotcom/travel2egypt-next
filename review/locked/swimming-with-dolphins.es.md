@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado, instalación compartida · **Duración:** medio día, en turno de mañana o de tarde
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** en tu hotel de Sharm el-Sheij, según la hora de tu turno
 **Regreso:** a tu hotel, después de la sesión de baño
 **Dónde:** Dolphinella, en el barrio de Hadaba

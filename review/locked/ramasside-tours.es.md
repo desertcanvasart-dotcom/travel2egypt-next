@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, de unas 9 a 10 horas
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** entre las 07:00 y las 08:00 en tu hotel de Sharm el-Sheij
 **Regreso:** a tu hotel a primera hora de la tarde-noche
 **Almuerzo:** incluido, en un restaurante frente al mar en Dahab

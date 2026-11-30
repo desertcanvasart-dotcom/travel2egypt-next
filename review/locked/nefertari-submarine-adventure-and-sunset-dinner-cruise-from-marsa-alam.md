@@ -7,7 +7,7 @@
 
 **Type:** Private transfers, shared boat · **Duration:** Most of the day, with about five hours on and around the boat
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** around 09:00, from your hotel in the Marsa Alam area; time confirmed with your booking, as it depends on your hotel’s distance from Port Ghalib
 **Back:** the car leaves the marina at 15:30
 **Lunch:** included, a seafood lunch served on deck

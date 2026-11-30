@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Full day, about 8 hours
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** morning, from your hotel or cruise ship in Aswan
 **Back:** mid-afternoon
 **Lunch:** included, at a local restaurant

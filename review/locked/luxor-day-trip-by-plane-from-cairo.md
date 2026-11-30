@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Extended day, with a flight each way: out between 06:00 and 08:00, back around 21:00–22:00
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off the tour price (flights are quoted separately)
+**Children:** under 6 free · 6 to 11: 50% off the tour price (flights are quoted separately)
 **Pickup:** early morning, from your hotel in Cairo or Giza, including the airport hotels, for the flight south
 **Pickup areas with an extra charge:** New Cairo, the New Administrative Capital, Sheikh Zayed and 6th of October
 **Back:** to your Cairo hotel late in the evening

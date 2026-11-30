@@ -6,7 +6,7 @@
 
 **Tipo:** barco privado · **Duración:** unas 3 horas en el río, con el almuerzo incluido
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Punto de salida:** el embarcadero frente a la oficina de EgyptAir, en la Corniche de Asuán
 **Almuerzo:** incluido, en una mesa sobre una playa de arena junto al río, después del paseo
 **Contigo:** tu capitán nubio y un asistente de habla inglesa

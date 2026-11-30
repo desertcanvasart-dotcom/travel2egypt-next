@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 13 to 14 hours, with about five hours on the road
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** before dawn, from your hotel in Safaga or at the cruise-port entrance
 **Back:** in the evening
 **Lunch:** included, at a local restaurant

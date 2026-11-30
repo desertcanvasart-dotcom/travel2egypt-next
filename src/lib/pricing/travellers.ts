@@ -5,9 +5,11 @@
  * - The price is per person, set by the number of ADULTS (the band that
  *   contains that count). The calculator offers 1–8 adults; 9 or more (or a
  *   count no band covers) is "ask us" — no price.
- * - Children aged 2–11 do not count toward the group size: each pays 50% of
- *   the adult per-person rate for that adult count. Under 2 travel free (on
- *   packages the page adds a note about the infant's domestic flight).
+ * - Children do not count toward the group size: each paying child pays 50% of
+ *   the adult per-person rate for that adult count; the youngest go free.
+ *   Ages (owner, 30 Nov 2026): DAY TOURS — under 6 free, 6–11 half price;
+ *   PACKAGES — under 2 free (the page adds the infant's domestic flight note),
+ *   2–11 half price. `children` = the paying children, `infants` = the free ones.
  * - "From" = the lowest band price for 1–8 adults (normally the 8-person rate).
  * - Peak dates: per person × (1 + uplift / 100), rounded to the cent; when a
  *   date falls in more than one season the highest uplift wins (Autoura's

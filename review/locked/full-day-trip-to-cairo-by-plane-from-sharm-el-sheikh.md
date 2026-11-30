@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 12 hours door to door, with a flight each way
 **From:** price on request
-**Children under 12:** 50% off the tour price (flights are quoted separately)
+**Children:** under 6 free · 6 to 11: 50% off the tour price (flights are quoted separately)
 **Pickup:** before dawn, from your hotel in Sharm El Sheikh, timed to your flight
 **Back:** to your Sharm El Sheikh hotel in the evening
 **Flights:** not included; we quote them for your date and party

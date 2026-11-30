@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 12–13 hours, with eight hours or more on the road
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** before dawn, from your hotel in Hurghada
 **Back:** in the evening
 **Lunch:** included, at a local restaurant

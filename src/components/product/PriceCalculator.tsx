@@ -95,6 +95,8 @@ export function PriceCalculator({
   const [adults, setAdults] = useState(2);
   const [children, setChildren] = useState(0);
   const [infants, setInfants] = useState(0);
+  // Owner, 30 Nov 2026: day tours — under 6 free, 6–11 half price; packages — under 2 free (+ flight), 2–11 half.
+  const isDay = kind !== 'multi';
   const [date, setDate] = useState('');
 
   const season = useMemo(() => seasonFor(seasons, date), [seasons, date]);
@@ -111,8 +113,8 @@ export function PriceCalculator({
 
   function onCta() {
     const notes = q.overMax
-      ? t('priceCalcNotesAsk', { adults: adults > MAX_ADULTS ? `${MAX_ADULTS + 1}+` : adults, children, infants, date: dateText })
-      : t('priceCalcNotes', { adults, children, infants, date: dateText, total: totalC !== null ? fmt(totalC) : '' });
+      ? t(isDay ? 'priceCalcNotesAskDay' : 'priceCalcNotesAsk', { adults: adults > MAX_ADULTS ? `${MAX_ADULTS + 1}+` : adults, children, infants, date: dateText })
+      : t(isDay ? 'priceCalcNotesDay' : 'priceCalcNotes', { adults, children, infants, date: dateText, total: totalC !== null ? fmt(totalC) : '' });
     const base: LeadPrefill =
       kind === 'day'
         ? {
@@ -143,8 +145,8 @@ export function PriceCalculator({
           display={adults > MAX_ADULTS ? `${MAX_ADULTS}+` : undefined}
           onChange={setAdults}
         />
-        <Stepper label={t('priceCalcChildren')} hint={t('priceCalcChildrenHint')} value={children} min={0} max={MAX_CHILDREN} onChange={setChildren} />
-        <Stepper label={t('priceCalcInfants')} hint={t('priceCalcInfantsHint')} value={infants} min={0} max={MAX_INFANTS} onChange={setInfants} />
+        <Stepper label={t('priceCalcChildren')} hint={t(isDay ? 'priceCalcChildrenHintDay' : 'priceCalcChildrenHint')} value={children} min={0} max={MAX_CHILDREN} onChange={setChildren} />
+        <Stepper label={t(isDay ? 'priceCalcInfantsDay' : 'priceCalcInfants')} hint={t(isDay ? 'priceCalcInfantsHintDay' : 'priceCalcInfantsHint')} value={infants} min={0} max={MAX_INFANTS} onChange={setInfants} />
         <div className="pdp-calc__step pdp-calc__date">
           <label className="pdp-calc__lbl" htmlFor={dateId}>
             {t('priceCalcDate')}
@@ -168,7 +170,7 @@ export function PriceCalculator({
             </div>
             {children > 0 && childC !== null && (
               <div>
-                <dt>{t('priceCalcPerChild')}</dt>
+                <dt>{t(isDay ? 'priceCalcPerChildDay' : 'priceCalcPerChild')}</dt>
                 <dd>{fmt(childC)}</dd>
               </div>
             )}
@@ -185,8 +187,8 @@ export function PriceCalculator({
           
           <p className="pdp-calc__note">{t('priceCalcPeakMaybe')}</p>
         ) : null}
-        {children > 0 && <p className="pdp-calc__note">{t('priceCalcChildRule')}</p>}
-        {infants > 0 && <p className="pdp-calc__note">{kind === 'multi' ? t('priceCalcInfantFlight') : t('priceCalcInfantFree')}</p>}
+        {children > 0 && <p className="pdp-calc__note">{t(isDay ? 'priceCalcChildRuleDay' : 'priceCalcChildRule')}</p>}
+        {infants > 0 && <p className="pdp-calc__note">{kind === 'multi' ? t('priceCalcInfantFlight') : t('priceCalcInfantFreeDay')}</p>}
         {adults <= MAX_ADULTS && !q.overMax && (
           <p className="pdp-calc__note pdp-calc__nine">
             <button type="button" className="pdp-link" onClick={() => setAdults(MAX_ADULTS + 1)}>

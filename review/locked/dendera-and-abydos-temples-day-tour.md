@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 12 to 14 hours, with about seven hours on the road
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, from your hotel in Safaga or at the cruise-port entrance
 **Back:** in the evening, in Safaga, or at a hotel in Luxor if you’re moving on
 **Lunch:** included, at a local restaurant

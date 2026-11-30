@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, de unas 14 a 16 horas, con unas ocho horas de carretera
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** entre las 05:00 y las 06:00, en tu hotel de El Gouna
 **Regreso:** a tu hotel, ya entrada la noche
 **Almuerzo:** incluido, en un restaurante local

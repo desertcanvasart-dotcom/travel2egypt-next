@@ -7,7 +7,7 @@
 
 **Type:** Private transfer, shared show · **Duration:** Half day, about 3 to 4 hours with the transfers
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel in Sharm El Sheikh, mid-morning or early afternoon, timed to the show
 **Back:** to your hotel straight after the show
 **The show:** about an hour, seated, at a marine park in Sharm El Sheikh

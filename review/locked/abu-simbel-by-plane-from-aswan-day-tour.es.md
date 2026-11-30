@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** media jornada, unas 5 horas, con un vuelo de 40 minutos en cada sentido
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento sobre el precio publicado de la excursión
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento sobre el precio publicado de la excursión
 **Vuelos:** no incluidos; la tarifa depende de la fecha y de la disponibilidad
 **Recogida:** a primera hora, en tu hotel de Asuán; la hora la marca el horario de vuelos
 **Regreso:** a tu hotel de Asuán, con casi todo el día por delante
