@@ -10,7 +10,7 @@
 - **Set-menu dinner** on the *Nile Maxim*
 
 **From:** {lowest per-person price, by boat} · price depends on group size
-**Children aged 5 to 11:** 50% off the adult price
+**Children:** under 6 free · 6 to 11: 50% off the adult price
 **Pickup:** in the evening, from your hotel in Cairo or Giza, including the airport hotels; time set by the boat’s boarding window
 **Pickup areas with an extra charge:** New Cairo, the New Administrative Capital, Sheikh Zayed and 6th of October
 **Back:** to your hotel after the cruise
@@ -81,7 +81,7 @@ The evening ends when you’re home.
 - The two options are priced differently: the buffet on the *Nile Pharaoh* and the set menu on the *Nile Maxim*. Choose when you book.
 - The boat is shared with other guests; your transfers are private.
 - Drinks aren’t included. You order them on board and pay there, by card or in cash.
-- Children are welcome. From 5 to 11, they pay 50% of the adult price.
+- Children are welcome. Under 6 they go free; from 6 to 11 they pay 50% of the adult price.
 - The programme on board runs to the boat’s schedule, not ours.
 
 ---

@@ -10,7 +10,7 @@
 - **Cena de menú** en el *Nile Maxim*
 
 **Desde:** {precio por persona más bajo, según el barco} · el precio depende del tamaño del grupo
-**Niños de 5 a 11 años:** 50 % de descuento sobre el precio de adulto
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento sobre el precio de adulto
 **Recogida:** por la tarde-noche, en tu hotel de El Cairo o Giza, incluidos los hoteles del aeropuerto; la hora depende del horario de embarque del barco
 **Zonas de recogida con suplemento:** Nuevo Cairo, la Nueva Capital Administrativa, Sheikh Zayed y Ciudad 6 de Octubre
 **Regreso:** a tu hotel después del crucero
@@ -81,7 +81,7 @@ La noche termina cuando llegas a tu hotel.
 - Las dos opciones tienen precios distintos: el bufé en el *Nile Pharaoh* y el menú en el *Nile Maxim*. Elige al reservar.
 - El barco se comparte con otros pasajeros; tus traslados son privados.
 - Las bebidas no están incluidas. Se piden a bordo y se pagan allí, con tarjeta o en efectivo.
-- Los niños son bienvenidos. De 5 a 11 años, pagan el 50 % del precio de adulto.
+- Los niños son bienvenidos. Los menores de 6 años van gratis; de 6 a 11 años pagan el 50 % del precio de adulto.
 - El programa a bordo sigue el horario del barco, no el nuestro.
 
 ---
