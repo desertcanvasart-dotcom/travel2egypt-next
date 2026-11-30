@@ -26,7 +26,9 @@ export const MAP = {
   'T2E-DT-ALX-02': 'alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili',
   'T2E-DT-ALX-03': 'private-day-trip-to-memphis-saqqara-and-dahshur-from-alexandria',
   'T2E-DT-ASW-01': 'aswan-full-day-city-tour',
-  'T2E-DT-ASW-02': 'aswan-private-car-and-guide',
+  // ASW-02 held (1 Dec): since the 19 Nov price (€47 for 2) the engine picks the 8-hour car card (4,400 EGP) instead of
+  // "Town Tour" (1,650 EGP) → €76 for 2. The owner decides which car card this product uses, then add it back.
+  //   'T2E-DT-ASW-02': 'aswan-private-car-and-guide',
   'T2E-DT-ASW-03': 'nubian-life-private-nubian-village-and-nile-tour-with-motor-boat',
   'T2E-DT-ASW-04': 'edfu-el-kab-and-gebel-silsila-from-aswan',
   'T2E-DT-ASW-05': 'private-tour-transfer-from-aswan-to-luxor-by-bus',
@@ -47,6 +49,8 @@ export const MAP = {
   'T2E-DT-CAI-14': 'the-giza-sound-and-light-show-experience',
   'T2E-DT-CAI-15': 'nmec-royal-mummies-old-cairo',
   'T2E-DT-CAI-16': 'full-day-trip-to-cairo-by-plane-from-luxor',
+  // Created in Autoura 1 Dec 2026 for this page (owner: "add a Giza, Memphis & Saqqara template").
+  'T2E-DT-CAI-17': 'private-tour-pyramids-of-giza-sphinx-memphis-and-saqqara',
   'T2E-DT-LXR-02': 'private-tour-karnak-temple-luxor-temple',
   'T2E-DT-LXR-03': 'luxor-private-car-and-guide',
   'T2E-DT-LXR-05': 'dendera-and-abydos-temples-from-luxor',
@@ -74,7 +78,9 @@ const byCode = new Map(input.map((t) => [t.code, t]));
 const plan = [];
 const attention = []; // { what, why[] }
 
-for (const t of input) if (!MAP[t.code]) attention.push({ what: `${t.code} ${t.name}`, why: ['No Travel2Egypt page matches this Autoura template.'] });
+const HELD = { 'T2E-DT-ASW-02': 'Held: since the 19 Nov price, Autoura picks the 8-hour car card (4,400 EGP) instead of the Town Tour card (1,650 EGP), so 2 travellers would go from €47 to €76. Decide which car card this tour uses.' };
+for (const t of input) if (HELD[t.code]) attention.push({ what: `${t.code} ${t.name}`, why: [HELD[t.code]] });
+for (const t of input) if (!MAP[t.code] && !HELD[t.code]) attention.push({ what: `${t.code} ${t.name}`, why: ['No Travel2Egypt page matches this Autoura template.'] });
 
 for (const [code, slug] of Object.entries(MAP)) {
   const t = byCode.get(code);
