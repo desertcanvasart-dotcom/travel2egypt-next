@@ -26,9 +26,8 @@ export const MAP = {
   'T2E-DT-ALX-02': 'alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili',
   'T2E-DT-ALX-03': 'private-day-trip-to-memphis-saqqara-and-dahshur-from-alexandria',
   'T2E-DT-ASW-01': 'aswan-full-day-city-tour',
-  // ASW-02 held (1 Dec): since the 19 Nov price (€47 for 2) the engine picks the 8-hour car card (4,400 EGP) instead of
-  // "Town Tour" (1,650 EGP) → €76 for 2. The owner decides which car card this product uses, then add it back.
-  //   'T2E-DT-ASW-02': 'aswan-private-car-and-guide',
+  // ASW-02: owner, 1 Dec — the Town Tour car card, named on the template day (Autoura transport_card).
+  'T2E-DT-ASW-02': 'aswan-private-car-and-guide',
   'T2E-DT-ASW-03': 'nubian-life-private-nubian-village-and-nile-tour-with-motor-boat',
   'T2E-DT-ASW-04': 'edfu-el-kab-and-gebel-silsila-from-aswan',
   'T2E-DT-ASW-05': 'private-tour-transfer-from-aswan-to-luxor-by-bus',
@@ -78,7 +77,7 @@ const byCode = new Map(input.map((t) => [t.code, t]));
 const plan = [];
 const attention = []; // { what, why[] }
 
-const HELD = { 'T2E-DT-ASW-02': 'Held: since the 19 Nov price, Autoura picks the 8-hour car card (4,400 EGP) instead of the Town Tour card (1,650 EGP), so 2 travellers would go from €47 to €76. Decide which car card this tour uses.' };
+const HELD = {};
 for (const t of input) if (HELD[t.code]) attention.push({ what: `${t.code} ${t.name}`, why: [HELD[t.code]] });
 for (const t of input) if (!MAP[t.code] && !HELD[t.code]) attention.push({ what: `${t.code} ${t.name}`, why: ['No Travel2Egypt page matches this Autoura template.'] });
 
