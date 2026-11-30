@@ -1,0 +1,2727 @@
+{
+ "_createdAt": "2026-05-28T11:45:20Z",
+ "_id": "tour.alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili",
+ "_rev": "z4lDGYHhnnUMuDR3580KGK",
+ "_type": "tour",
+ "_updatedAt": "2026-11-30T12:41:51Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers based in Alexandria — including cruise port calls — who want the Giza-and-GEM core of ancient Egypt in a single immersive day"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros alojados en Alejandria o escalas de crucero"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "アレクサンドリア滞在中・クルーズ寄港中で、長い往復を承知のうえで、ギザ・GEM・中世カイロを一日に凝縮したい歴史好きの旅人"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "One Very Long Day: Cairo from Alexandria by Private Car"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "There is no gentle way to frame this. Alexandria to Cairo and back is roughly 220 kilometres each way, and on a day that includes the Giza Plateau, a major museum, and a working bazaar, you will be on the road before most people have had breakfast and back at your hotel well after dark. That is not a reason to skip it. It is a reason to go in clear-eyed, comfortable shoes, and with a genuine appetite for what Cairo actually is: one of the densest accumulations of human history on the planet, still very much alive and generating noise."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This tour suits travellers staying in Alexandria — whether on a cruise port call or mid-trip — who want a single-day immersion in ancient and medieval Cairo without the logistical overhead of organising it independently. It does not suit anyone who needs a gentle day, dislikes crowds, or objects to spending four-plus hours in a car. It absolutely suits people who want to stand at the base of the Great Pyramid of Khufu and feel the full weight of 4,500 years pressing down on them."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a "
+      },
+      {
+       "_key": "000000000007",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private tour, operated for your party alone"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": " — your own vehicle, your own guide, no shared-coach compromises. Because it is private, it "
+      },
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "runs for as few as one traveller, with no minimum group size and no waiting on other bookings"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "; larger parties are accommodated in a suitable vehicle. A "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private, air-conditioned vehicle"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": ", a "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "licensed, English-speaking Egyptologist guide"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ", and "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " are included in every tier. Given the long desert drive, the heat, and the uneven ground at Giza, the "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "minimum age for this tour is 18"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ". The itinerary is fixed by geography and logic — Giza first while energy is high, then the museum, then the bazaar as the afternoon softens into early evening — before the long return drive west along the desert road."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour comes in three tiers, so you only pay for what you want: a "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": " package (private vehicle, guide, water, and all driving and logistics); "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + Entrance Fees"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " (the same, plus entry to the Giza Plateau and the Grand Egyptian Museum); and "
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + Entrance Fees & Lunch"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " (those entrance fees plus a midday meal). Egyptian entrance fees are revised often, so keeping them separate keeps the base fare honest. Tier prices are shown at booking."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The drive from Alexandria takes approximately two to two-and-a-half hours depending on traffic, which on the Cairo ring road can be unpredictable. An early departure is standard; expect a 6:00 or 6:30 AM start."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000022",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The Giza Plateau"
+      },
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [],
+       "text": " is the first stop, and rightly so. The three pyramids here — Khufu (c. 2560 BC), Khafre (c. 2530 BC), and Menkaure (c. 2510 BC) — are the only surviving wonder of the ancient world, and no photograph or description prepares you for the scale of the masonry at close range. Khufu's pyramid originally stood 146 metres; it remains the largest stone structure ever built. Khafre's pyramid appears taller because it sits on higher ground and retains its original limestone casing at the apex — a detail worth noticing. Menkaure's is the smallest of the three, but the precision of its construction is no less impressive."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [],
+       "text": "The Great Sphinx sits at the eastern end of the plateau, carved directly from the bedrock, most likely during Khafre's reign. Its face — battered by centuries of wind erosion, Napoleonic-era cannon fire according to legend (probably false), and general antiquity — still commands the landscape. Your guide will walk you through the plateau, explaining the mortuary complex that connected each pyramid to its valley temple and the Nile beyond."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The Grand Egyptian Museum (GEM)"
+      },
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": ", which opened fully on 1 November 2025 after more than two decades of construction, sits at the foot of the Giza Plateau and is, by most measures, the largest archaeological museum in the world. The former Egyptian Museum in Tahrir Square — where many visitors have gone in the past — has now ceded the bulk of its collection to GEM, including the complete contents of Tutankhamun's tomb: over 5,000 objects, among them the gold funerary mask, the golden throne, and the boy king's chariots, all displayed together for the first time since their discovery by Howard Carter in 1922. The museum is built around a vast atrium and the Grand Staircase, lined with royal statuary and crowned by a colossal statue of Ramses II, with galleries spanning Egyptian history from the prehistoric period through to the Greco-Roman era. (The royal mummies are not here; they are displayed at the National Museum of Egyptian Civilisation in Old Cairo.) A full day would not exhaust it. Your visit will be selective and guided — which is, in the context of a long day, the sensible approach."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Khan el-Khalili"
+      },
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [],
+       "text": " is the afternoon's final stop. The bazaar dates to 1382, when the Mamluk emir Djaharks el-Khalili built a caravanserai on the site of a Fatimid royal cemetery. What surrounds it today is an organic sprawl of covered alleys, coffee houses, perfume merchants, spice stalls, gold and silver workshops, and souvenir sellers of every conceivable type. It is crowded, occasionally pushy, and entirely authentic. The coffee house El-Fishawi, operating continuously since 1773, according to its own account, is worth ten minutes of anyone's time simply to sit in. Brass lamps, hand-painted papyrus, cotton galabiyyas, and ground spices make reasonable purchases; mass-produced alabaster tends not to. Bargaining is expected in the souvenir stalls, less so in the fixed-price shops."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [],
+       "text": "After Khan el-Khalili, the drive back to Alexandria begins. Expect to arrive at your hotel late evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [],
+       "text": "A Note on the Grand Egyptian Museum"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000030",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [],
+       "text": "It is worth being direct about one change that affects this itinerary. The 1902 Egyptian Museum on Tahrir Square has transferred its headline collections to GEM, which opened fully on 1 November 2025. This tour visits GEM, which is the correct and current choice: it is adjacent to the Giza Plateau, eliminating a separate cross-city drive, and the Tutankhamun collection is now displayed to a standard that the old building, for all its charm, could never match. Visitors who feel nostalgic for Tahrir Square should know that the building remains open in a reduced capacity, but the treasures are at Giza now."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000032",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000031",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Few single days in travel ask as much of you as this one — logistically, physically, and cognitively."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000034",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Few deliver as much in return."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000042",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000041",
+       "_type": "span",
+       "marks": [],
+       "text": "A genuinely demanding day that resolves the Alexandria–Cairo gap without an overnight. The concierge can advise on which tier suits the party, brief you on the GEM's Tutankhamun galleries before arrival, and coordinate cruise all-aboard timing where relevant."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000043",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día muy largo: El Cairo desde Alejandría en coche privado"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una excursión privada exigente para viajeros que quieren conectar la ciudad mediterránea con la capital faraónica y medieval en una sola jornada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "No hay manera suave de encuadrar esto. De Alejandría a El Cairo y vuelta son aproximadamente 220 kilómetros por sentido, y en una jornada que incluye la meseta de Guiza, un museo mayor y un mercado en activo estarás en carretera antes de que la mayoría haya desayunado y de vuelta en el hotel bien entrada la noche. No es razón para descartarlo. Es razón para abordarlo con la mirada limpia, calzado cómodo y un apetito genuino por lo que El Cairo es en realidad: una de las acumulaciones más densas de historia humana del planeta, todavía muy viva y generando ruido."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Este tour conviene a viajeros alojados en Alejandría —ya sea en escala de crucero o a mitad de itinerario— que quieren una inmersión de un día en El Cairo antiguo y medieval sin la sobrecarga logística de organizarla por su cuenta. No conviene a quien necesite un día pausado, evite multitudes o no soporte pasar más de cuatro horas en un coche. Conviene en cambio, sin reservas, a quien quiera estar al pie de la Gran Pirámide de Keops y sentir el peso completo de 4500 años cayendo sobre los hombros."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Es un "
+      },
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "tour privado, operado solo para tu grupo"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": " —vehículo propio, guía propio, sin las cesiones del autocar compartido—. Al ser privado, "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "se opera para una sola persona, sin grupo mínimo ni esperas por otras reservas"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "; los grupos mayores se acomodan en un vehículo adecuado. En cada nivel se incluyen un "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "vehículo privado con aire acondicionado"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ", un "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "egiptólogo titulado angloparlante (o hispanohablante a petición)"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " y "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ". Dado el largo trayecto desértico, el calor y el suelo irregular de Guiza, la "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "edad mínima son 18 años"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": ". El itinerario lo fija la geografía y la lógica: Guiza primero, mientras la energía está alta; luego el museo; luego el bazar a medida que la tarde se suaviza en inicio de noche, antes del largo regreso al oeste por la carretera del desierto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "El tour viene en tres niveles, de modo que solo pagas por lo que quieres: un nivel "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " (vehículo privado, guía, agua y toda la conducción y logística); "
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + entradas"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " (lo mismo, más el acceso a la meseta de Guiza y al Gran Museo Egipcio); y "
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + entradas y almuerzo"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": " (esas entradas más una comida al mediodía). Las tasas de entrada egipcias se revisan con frecuencia, así que mantenerlas aparte preserva la honestidad de la tarifa base. Los precios por nivel se muestran al reservar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El trayecto desde Alejandría toma aproximadamente entre dos y dos horas y media según el tráfico, que en la circunvalación de El Cairo puede ser imprevisible. Una salida temprana es estándar: cabe esperar arrancar a las 6:00 o 6:30."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La meseta de Guiza"
+      },
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [],
+       "text": " es la primera parada, y con razón. Las tres pirámides de aquí —Keops (h. 2560 a. C.), Kefrén (h. 2530 a. C.) y Micerinos (h. 2510 a. C.)— son la única maravilla del mundo antiguo que se conserva, y ninguna foto o descripción prepara para la escala de la mampostería a corta distancia. La pirámide de Keops alcanzó originalmente los 146 metros; sigue siendo la mayor estructura de piedra jamás construida. La pirámide de Kefrén parece más alta porque se asienta sobre terreno más elevado y conserva su revestimiento original de caliza en el vértice, un detalle que conviene notar. La de Micerinos es la menor de las tres, pero la precisión de su construcción no es menos notable."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [],
+       "text": "La Gran Esfinge se halla en el extremo oriental de la meseta, tallada directamente en el lecho rocoso, con toda probabilidad durante el reinado de Kefrén. Su rostro —castigado por siglos de erosión eólica, por la artillería napoleónica según la leyenda (probablemente falso) y por la antigüedad en general— sigue dominando el paisaje. El guía os llevará por la meseta y explicará el complejo funerario que conectaba cada pirámide con su templo del valle y, más allá, con el Nilo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "El Gran Museo Egipcio (GEM)"
+      },
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": ", que abrió completamente el 1 de noviembre de 2025 tras más de dos décadas de construcción, se halla al pie de la meseta de Guiza y es, por la mayoría de las medidas, el museo arqueológico más grande del mundo. El antiguo Museo Egipcio en la plaza de Tahrir —donde acudía buena parte de los visitantes hasta ahora— ha cedido el grueso de su colección al GEM, incluido el contenido íntegro de la tumba de Tutankamón: más de 5000 objetos, entre ellos la máscara funeraria de oro, el trono dorado y los carros del joven rey, expuestos todos juntos por primera vez desde su descubrimiento por Howard Carter en 1922. El museo se articula en torno a un vasto atrio y a la Gran Escalera, flanqueada por estatuaria real y coronada por un coloso de Ramsés II, con galerías que cruzan la historia egipcia desde el periodo prehistórico hasta la era grecorromana. (Las momias reales no están aquí; se exhiben en el Museo Nacional de la Civilización Egipcia, en El Cairo Antiguo.) Un día entero no lo agotaría. Tu visita será selectiva y guiada, que es, en el contexto de una jornada larga, lo sensato."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Jan el-Jalili"
+      },
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [],
+       "text": " es la última parada de la tarde. El bazar data de 1382, cuando el emir mameluco Yarqas al-Jalili levantó un caravasar sobre el solar de una necrópolis real fatimí. Lo que lo rodea hoy es un despliegue orgánico de callejones cubiertos, casas de café, perfumeros, puestos de especias, talleres de oro y plata y vendedores de recuerdos de todo tipo concebible. Está concurrido, ocasionalmente insistente y enteramente auténtico. El café El-Fishawi, en funcionamiento sin interrupción desde 1773, según su propio relato, vale los diez minutos de cualquier visitante sencillamente para sentarse. Lámparas de latón, papiro pintado a mano, "
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "galabiyyas"
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [],
+       "text": " de algodón y especias molidas son compras razonables; el alabastro producido en masa, no. El regateo es esperado en los puestos de recuerdo, menos en las tiendas con precio fijo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000030",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [],
+       "text": "Tras Jan el-Jalili comienza el regreso a Alejandría. Cabe esperar llegada al hotel a última hora de la noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000032",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000031",
+       "_type": "span",
+       "marks": [],
+       "text": "Una nota sobre el Gran Museo Egipcio"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000034",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [],
+       "text": "Vale la pena ser directos sobre un cambio que afecta a este itinerario. El Museo Egipcio de 1902 en la plaza de Tahrir ha trasladado sus colecciones de cabecera al GEM, abierto completamente el 1 de noviembre de 2025. Este tour visita el GEM, que es la elección correcta y actual: queda adyacente a la meseta de Guiza, lo que elimina un desplazamiento aparte cruzando la ciudad, y la colección de Tutankamón se expone hoy a un estándar que el antiguo edificio, con todo su encanto, nunca podría igualar. Quien sienta nostalgia por Tahrir debe saber que el edificio sigue abierto en capacidad reducida, pero los tesoros están ahora en Guiza."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Pocos días de viaje exigen tanto como este — logística, física y cognitivamente—."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000038",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Pocos entregan tanto a cambio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000048",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000047",
+       "_type": "span",
+       "marks": [],
+       "text": "Es un dia para quien acepta el esfuerzo a cambio de pasar del Mediterraneo a las piramides en una sola linea."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000049",
+       "_type": "span",
+       "marks": [],
+       "text": "Esta es una ruta abierta. Si quieres ajustar el ritmo, cambiar el orden de las visitas o añadir un complemento, podemos adaptarla contigo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "とても長い一日：プライベートカーで行くアレクサンドリア発カイロ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "これを穏やかに言い表す方法はありません。アレクサンドリアからカイロへの往復は片道およそ220キロ。ギザ高原、大きな博物館、そして生きたバザールを含む一日となれば、多くの人がまだ朝食もとらないうちに出発し、すっかり日が暮れてからホテルへ戻ることになります。それは見送る理由ではありません。澄んだ目と、履き慣れた靴と、カイロが実際に何であるか——地上で最も濃密な人類史の集積のひとつで、いまも盛んに息づき、騒がしさを生み続けている——への本物の渇望をもって臨むべき理由です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーは、アレクサンドリアに滞在する方——クルーズの寄港中であれ旅の途中であれ——で、独力で段取りする手間をかけずに、古代と中世のカイロにまる一日浸りたい方に向いています。穏やかな一日を求める方、混雑が苦手な方、車中で4時間以上を過ごすのに抵抗のある方には向きません。けれど、クフ王の大ピラミッドの基部に立ち、4,500年の重みがのしかかるのを全身で感じたい方には、まさにうってつけです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "これは"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "お客様のご一行だけのために催行されるプライベートツアー"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "で——専用の車両、専属のガイド、相乗りコーチの妥協はありません。プライベートだからこそ、"
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "参加者がたった一名でも催行され、最少催行人数もなく、ほかの予約を待つこともありません"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "。大人数のご一行には、それにふさわしい車両でご対応します。"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "プライベートの冷房付き車両"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "、"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ライセンスを持つ英語対応のエジプト学ガイド"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "、そして"
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ミネラルウォーター1人1本"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "は、すべての段階に含まれます。長い砂漠のドライブ、暑さ、そしてギザの凹凸のある足場を考え、"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "このツアーの参加年齢は18歳以上"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "です。行程は地理と論理によって定まっています——体力のあるうちにまずギザ、次に博物館、そして午後が夕方へとやわらぐころにバザール——その先に、砂漠の道を西へ戻る長い帰路があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーは三つの段階でご用意しており、必要なぶんだけお支払いいただけます——"
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ベース"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "プラン（プライベート車両、ガイド、水、そしてすべての運行と段取り）、"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ベース＋入場料"
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "（同内容に、ギザ高原と大エジプト博物館への入場を追加）、そして"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ベース＋入場料・昼食"
+      },
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "（その入場料に昼食を追加）。エジプトの入場料は頻繁に改定されるため、別立てにしておくことで基本料金を正直に保てます。各段階の価格はご予約時にお示しします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "アレクサンドリアからのドライブは交通状況によりおよそ2〜2時間半。カイロ環状道路の流れは読みにくいことがあります。早朝の出発が通常で、午前6時か6時半の開始を見込んでください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000028",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ギザ高原"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [],
+       "text": "が最初の立ち寄りで、それは当然のことです。ここの三大ピラミッド——クフ王（紀元前2560年ごろ）、カフラー王（紀元前2530年ごろ）、メンカウラー王（紀元前2510年ごろ）——は古代世界の七不思議で唯一現存するもので、間近で見る石積みの規模には、どんな写真も説明も心の準備をさせてはくれません。クフ王のピラミッドはもともと146メートルあり、今も人類が築いた最大の石造構造物です。カフラー王のピラミッドは、より高い地盤の上にあり頂部に当初の石灰岩の化粧張りを残しているため、より高く見えます——気づく価値のある細部です。メンカウラー王のものは三基で最も小さいですが、その建造の精度は少しも見劣りしません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [],
+       "text": "大スフィンクスは高原の東端、岩盤から直接彫り出され、おそらくカフラー王の治世のものです。その顔は——幾世紀もの風化、伝説によればナポレオン時代の砲撃（おそらく事実ではありません）、そして全般的な古さに痛めつけられながらも——いまも景観を統べています。ガイドが高原を案内し、各ピラミッドをその河岸神殿、そしてその先のナイルへとつないでいた葬祭複合体について説明します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [],
+       "text": "**大エジプト博物館（GEM）**は、20年以上の建設を経て2025年11月1日に全面開館し、多くの基準で世界最大の考古学博物館です。ギザ高原のふもとに建ちます。これまで多くの旅人が足を運んできたタハリール広場の旧エジプト博物館は、いまやその収蔵の大半をGEMに譲りました——ツタンカーメンの墓の完全な中身、すなわち5,000点を超える品々を含み、そのなかには黄金の埋葬マスク、黄金の玉座、少年王の戦車があり、1922年のハワード・カーターによる発見以来、初めて一堂に展示されています。博物館は広大なアトリウムと、王室の彫像が並び巨大なラムセス2世像が頂を飾る大階段（グランド・ステアケース）を中心に構成され、展示室は先史時代からグレコ・ローマ期までのエジプト史にわたります。（王家のミイラはここにはありません。オールド・カイロの国立エジプト文明博物館に展示されています。）まる一日でも見尽くせません。見学は選び抜かれ、ガイドが導きます——長い一日という文脈では、それが賢明なやり方です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ハーン・ハリーリ"
+      },
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "が午後の最後の立ち寄りです。このバザールは1382年にさかのぼり、マムルーク朝のアミール、ジャハルクス・エル・ハリーリが、ファーティマ朝の王室墓地の跡地にキャラバンサライを築いたのが始まりです。今日それを取り巻くのは、屋根付きの路地、コーヒーハウス、香水商、香辛料の屋台、金銀の工房、そしてありとあらゆる土産物売りの、有機的な広がりです。混み合い、ときに押しが強く、そしてまったく本物です。コーヒーハウスのエル・フィシャーウィーは、店自身によれば1773年から営業を続けており、ただ腰かけるためだけでも、誰にとっても10分の価値があります。真鍮のランプ、手描きのパピルス、綿のガラベイヤ、挽いた香辛料はまずまずの買い物になります。大量生産のアラバスターはそうではありません。土産物の屋台では値段交渉が当たり前で、定価の店ではあまり行われません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "ハーン・ハリーリのあと、アレクサンドリアへの帰路が始まります。ホテルへの到着は夜遅くを見込んでください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "大エジプト博物館についての注記"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "この行程に関わるひとつの変化について、率直に述べておく価値があります。1902年創立のタハリール広場のエジプト博物館は、その目玉の収蔵品を、2025年11月1日に全面開館したGEMへ移しました。このツアーが訪ねるのはGEMで、それが正しく、今にかなった選択です——ギザ高原に隣接しているため、市内を横断する別のドライブが不要になり、ツタンカーメンの収蔵品は、旧館がその魅力にもかかわらず決して及ばなかった水準で展示されています。タハリール広場を懐かしむ方は、旧館が規模を縮小して開いていることを知っておくとよいでしょう。けれど、宝物は今、ギザにあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "道のりについてのひとこと"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "砂漠の道は片道2〜2時間半、カイロ環状道路は時間帯によって流れが急に変わります。アレクサンドリアからの早朝発（午前6時前後）が、ギザ高原の暑さと混雑の前に高原入りするうえでも、ハーン・ハリーリで夕方の光に間に合ううえでも、最も理にかなった出発です。クルーズの寄港日に組まれる場合は、船の最終乗船時刻を出発前に必ずご確認ください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "旅のなかで、これほど多くを——段取りのうえでも、体力のうえでも、頭のうえでも——求める一日はそうありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "そして、これほど多くを返してくれる一日も、そうはありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004a",
+       "_type": "span",
+       "marks": [],
+       "text": "ご出発時刻、段階のお選び、クルーズ寄港日に組む場合の最終乗船時刻の余裕——いずれもコンシェルジュが、お客様の旅程と体力にあわせて整えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58750",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Be under no illusion: pre-dawn to late night, with 220 km of desert road at each end. Because the day is fully private, it can be trimmed — two stops instead of three, or a longer sit-down lunch to break the middle. Say how hard your party wants to push and we'll set the shape before you leave Alexandria."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Que no haya engaño: de antes del amanecer hasta bien entrada la noche, con 220 km de carretera del desierto en cada extremo. Como el día es totalmente privado, se puede aligerar — dos paradas en vez de tres, o un almuerzo más largo que parta la jornada. Dinos cuánto quiere exigirse tu grupo y fijamos la forma del día antes de salir de Alejandría."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "正直に申し上げます。夜明け前に出て夜遅くに戻る一日で、往復それぞれ220kmの砂漠道が待っています。完全プライベートの一日ですから、削ることもできます——三か所を二か所に絞る、昼食を長めに取って中だるみを防ぐ、など。どこまで踏み込みたいか、アレクサンドリアを発つ前にお聞かせください。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "od09op1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Trim the day to two of the three stops, or take a longer lunch to break the middle"
+  },
+  {
+   "_key": "od09op2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Add the Great Pyramid of Khufu or a camel ride"
+  },
+  {
+   "_key": "od09op3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Tell us what matters most at the museum, and your Egyptologist will shape the visit around it"
+  },
+  {
+   "_key": "od09op1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Reduce el día a dos de las tres paradas, o alarga el almuerzo para cortar la jornada"
+  },
+  {
+   "_key": "od09op2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Añade la Gran Pirámide de Keops o un paseo en camello"
+  },
+  {
+   "_key": "od09op3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Cuéntanos qué es lo que más te importa del museo, y tu egiptólogo organizará la visita en torno a ello"
+  },
+  {
+   "_key": "od09op1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "三つの立ち寄り先のうち二つに絞ることも、昼食を長めにとって1日の中ほどで一息つくこともできます"
+  },
+  {
+   "_key": "od09op2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "クフ王の大ピラミッドやラクダ乗りを追加できます"
+  },
+  {
+   "_key": "od09op3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "博物館でいちばん見たいものをお知らせいただければ、それを中心にエジプト学者が見学を組み立てます"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "od09-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "The road south and the Giza Plateau",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Your driver and Egyptologist collect you from your hotel, or meet you at the port entrance, in a private air-conditioned car. The desert road to Giza takes about two and a half to three hours.",
+     "title": "Around 06:00 · Pickup from your hotel or the port"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "includedNote": "Inside a pyramid (included). You go inside the pyramid of Khafre or Menkaure, subject to site rules and availability on the day. A narrow passage leads down to the burial chamber; it needs some crouching.",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.the-great-pyramid-of-khufu",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Great Pyramid of Khufu"
+      },
+      {
+       "_key": "x121",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.pyramid-of-khafre",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Pyramid of Khafre"
+      },
+      {
+       "_key": "x122",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.pyramid-of-menkaure",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Pyramid of Menkaure"
+      }
+     ],
+     "text": "Khufu’s Great Pyramid, begun around 2560 BC: 146 metres high when finished, an estimated 2.3 million blocks averaging about 2.5 tonnes each. Khafre’s looks taller because it stands on higher ground, and near its top its original Tura limestone casing still shows how all three once shone. Menkaure’s is much smaller, and the contrast is its own history lesson.",
+     "title": "The three pyramids"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "A rise in the desert where all three pyramids line up in one frame. This is the photography stop.",
+     "title": "The panorama viewpoint"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.the-great-sphinx",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Great Sphinx"
+      },
+      {
+       "_key": "x141",
+       "_type": "dayTourSite",
+       "name": "Valley Temple of Khafre"
+      }
+     ],
+     "text": "Cut from the bedrock, 73 metres long and 20 high, most probably under Khafre, with his Valley Temple beside it. Who built the Sphinx, and when, is still debated, and your guide’s answer is more interesting than a confident one would be.",
+     "title": "The Great Sphinx and the Valley Temple"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "optional": [
+      {
+       "_key": "o1",
+       "_type": "dayTourOptional",
+       "cost": "extraTicket",
+       "text": "Inside the Great Pyramid of Khufu: extra ticket, subject to availability and site rules on the day"
+      },
+      {
+       "_key": "o2",
+       "_type": "dayTourOptional",
+       "cost": "extraCost",
+       "text": "A camel ride at the panorama area: extra cost. We work with handlers we know, whose animals are in good condition, and the ride is entirely your choice."
+      }
+     ],
+     "skipGlance": true,
+     "title": "Optional extras, if you’ve chosen them"
+    }
+   ]
+  },
+  {
+   "_key": "od09-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Lunch",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Drinks aren’t included.",
+     "title": "Lunch at a local restaurant (included)"
+    }
+   ]
+  },
+  {
+   "_key": "od09-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "The Grand Egyptian Museum",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "name": "Grand Egyptian Museum"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "name": "Tutankhamun galleries"
+      }
+     ],
+     "text": "Fully open since 1 November 2025, at the north-east edge of the plateau. It’s vast, so the visit is focused, not comprehensive. The centrepiece is the Tutankhamun galleries: his complete burial equipment, reassembled for the first time, including the golden throne, the shrines, the canopic equipment and the chariots. After that, your guide follows your interests, from Old Kingdom statuary to the grand staircase lined with royal statues. The royal mummies aren’t here; they’re at the National Museum of Egyptian Civilisation.",
+     "title": "The Grand Egyptian Museum"
+    }
+   ]
+  },
+  {
+   "_key": "od09-en-4",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "evening",
+   "periodLabel": "Khan El Khalili and the road home",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s4-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x410",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.cairo.khan-el-khalili",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Khan El Khalili"
+      }
+     ],
+     "text": "Across the city in medieval Cairo. Founded in 1382 and trading ever since: covered lanes of spices, textiles, copper, silver, perfume and papyrus, of very mixed quality, and old coffee houses to sit in. Your guide gives you a short primer on bargaining before you go in. It’s crowded and sometimes pushy, and it’s the real thing.",
+     "title": "Khan El Khalili"
+    },
+    {
+     "_key": "s4-2",
+     "_type": "dayTourStop",
+     "text": "Back at your hotel, or the port entrance, in the evening, traffic permitting.",
+     "title": "The drive back to Alexandria"
+    }
+   ]
+  },
+  {
+   "_key": "od09-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "La carretera hacia el sur y la meseta de Guiza",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Tu conductor y tu egiptólogo te recogen en tu hotel, o te esperan en la entrada del puerto, en un coche privado con aire acondicionado. La carretera del desierto hasta Guiza lleva de dos horas y media a tres horas.",
+     "title": "Hacia las 06:00 · Recogida en tu hotel o en el puerto"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "includedNote": "Dentro de una pirámide (incluido). Entras en la pirámide de Kefrén o en la de Micerino, según las normas del recinto y la disponibilidad del día. Un pasadizo estrecho baja hasta la cámara funeraria; hay que agacharse un poco.",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.the-great-pyramid-of-khufu",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Gran Pirámide de Keops"
+      },
+      {
+       "_key": "x121",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.pyramid-of-khafre",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Pirámide de Kefrén"
+      },
+      {
+       "_key": "x122",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.pyramid-of-menkaure",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Pirámide de Micerino"
+      }
+     ],
+     "text": "La Gran Pirámide de Keops, iniciada hacia el 2560 a. C.: 146 metros de altura al terminarse, unos 2,3 millones de bloques con una media de unas 2,5 toneladas cada uno. La de Kefrén parece más alta porque se alza sobre un terreno más elevado, y cerca de la cima su revestimiento original de caliza de Tura todavía muestra cómo brillaban las tres. La de Micerino es mucho más pequeña, y el contraste es en sí mismo una lección de historia.",
+     "title": "Las tres pirámides"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "Una elevación en el desierto desde la que las tres pirámides se alinean en un solo encuadre. Es la parada para las fotos.",
+     "title": "El mirador panorámico"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.the-great-sphinx",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Gran Esfinge"
+      },
+      {
+       "_key": "x141",
+       "_type": "dayTourSite",
+       "name": "Templo del Valle de Kefrén"
+      }
+     ],
+     "text": "Tallada en la roca madre, de 73 metros de largo y 20 de alto, muy probablemente en tiempos de Kefrén, con su Templo del Valle al lado. Quién construyó la Esfinge, y cuándo, sigue debatiéndose, y la respuesta de tu guía es más interesante que una respuesta tajante.",
+     "title": "La Gran Esfinge y el Templo del Valle"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "optional": [
+      {
+       "_key": "o1",
+       "_type": "dayTourOptional",
+       "cost": "extraTicket",
+       "text": "Dentro de la Gran Pirámide de Keops: entrada aparte, según disponibilidad y las normas del recinto ese día"
+      },
+      {
+       "_key": "o2",
+       "_type": "dayTourOptional",
+       "cost": "extraCost",
+       "text": "Un paseo en camello en la zona del mirador: con coste adicional. Trabajamos con cuidadores que conocemos, cuyos animales están en buen estado, y el paseo es decisión tuya."
+      }
+     ],
+     "skipGlance": true,
+     "title": "Extras opcionales, si los has elegido"
+    }
+   ]
+  },
+  {
+   "_key": "od09-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Almuerzo",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Las bebidas no están incluidas.",
+     "title": "Almuerzo en un restaurante local (incluido)"
+    }
+   ]
+  },
+  {
+   "_key": "od09-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "El Gran Museo Egipcio",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "name": "Gran Museo Egipcio"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "name": "Galerías de Tutankamón"
+      }
+     ],
+     "text": "Abierto completamente desde el 1 de noviembre de 2025, en el borde nororiental de la meseta. Es inmenso, así que la visita es focalizada antes que exhaustiva. La pieza central son las galerías de Tutankamón: su ajuar funerario completo, reunido por primera vez, incluidos el trono dorado, las naos, el material canopo y los carros. Después, tu guía sigue tus intereses, de la estatuaria del Imperio Antiguo a la gran escalera flanqueada por estatuas reales. Las momias reales no están aquí, sino en el Museo Nacional de la Civilización Egipcia.",
+     "title": "El Gran Museo Egipcio"
+    }
+   ]
+  },
+  {
+   "_key": "od09-es-4",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "evening",
+   "periodLabel": "El Jan el-Jalili y el regreso",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s4-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x410",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.cairo.khan-el-khalili",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Jan el-Jalili"
+      }
+     ],
+     "text": "Al otro lado de la ciudad, en El Cairo medieval. Fundado en 1382 y comerciando desde entonces: callejuelas cubiertas de especias, tejidos, cobre, plata, perfumes y papiro, de calidad muy variada, y viejos cafés donde sentarse. Tu guía te da una breve introducción al regateo antes de entrar. Hay mucha gente y a veces algo de insistencia, y es auténtico.",
+     "title": "El Jan el-Jalili"
+    },
+    {
+     "_key": "s4-2",
+     "_type": "dayTourStop",
+     "text": "De vuelta en tu hotel, o en la entrada del puerto, por la noche, si el tráfico lo permite.",
+     "title": "El viaje de vuelta a Alejandría"
+    }
+   ]
+  },
+  {
+   "_key": "od09-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "南へのドライブとギザ台地",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "ドライバーとエジプト学ガイドが、冷房付きの専用車でホテルにお迎えにあがるか、港の入口でお待ちします。ギザまでの砂漠道路は2時間半から3時間ほどです。",
+     "title": "06:00ごろ　·　ホテルまたは港でのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "includedNote": "ピラミッドの内部見学（含まれます）。 当日の遺跡の規則と空き状況に応じて、カフラー王またはメンカウラー王のピラミッドの内部に入ります。狭い通路を下って玄室へ向かうため、少しかがむ必要があります。",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.the-great-pyramid-of-khufu",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "クフ王の大ピラミッド"
+      },
+      {
+       "_key": "x121",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.pyramid-of-khafre",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "カフラー王のピラミッド"
+      },
+      {
+       "_key": "x122",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.pyramid-of-menkaure",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "メンカウラー王のピラミッド"
+      }
+     ],
+     "text": "クフ王の大ピラミッドは紀元前2560年ごろに着工し、完成時の高さは146メートル。推定230万個の石材が使われ、その重さは平均約2.5トンです。カフラー王のピラミッドは高台に建つため実際より高く見え、頂上付近にはトゥーラ産石灰岩の外装が残り、かつて三つのピラミッドがどのように輝いていたかを今に伝えています。メンカウラー王のピラミッドはずっと小さく、その対比自体が歴史の教材です。",
+     "title": "三大ピラミッド"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "三つのピラミッドが一枚の構図に収まる、砂漠の小高い場所です。写真を撮るならここです。",
+     "title": "パノラマ展望ポイント"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.giza.the-great-sphinx",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "大スフィンクス"
+      },
+      {
+       "_key": "x141",
+       "_type": "dayTourSite",
+       "name": "カフラー王の河岸神殿"
+      }
+     ],
+     "text": "岩盤から彫り出された像で、長さ73メートル、高さ20メートル。おそらくカフラー王の時代に造られ、そばには王の河岸神殿があります。誰が、いつスフィンクスを造ったのかは今も議論が続いており、ガイドの話は、断定的な答えよりずっと面白いはずです。",
+     "title": "大スフィンクスと河岸神殿"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "optional": [
+      {
+       "_key": "o1",
+       "_type": "dayTourOptional",
+       "cost": "extraTicket",
+       "text": "クフ王の大ピラミッドの内部見学：別途チケットが必要です。当日の空き状況と遺跡の規則によります"
+      },
+      {
+       "_key": "o2",
+       "_type": "dayTourOptional",
+       "cost": "extraCost",
+       "text": "パノラマ展望エリアでのラクダ乗り：追加料金。私たちが信頼する、動物をきちんと世話している業者と提携しています。乗るかどうかは、あくまでお客様のご判断です。"
+      }
+     ],
+     "skipGlance": true,
+     "title": "オプション（お申し込みの場合）"
+    }
+   ]
+  },
+  {
+   "_key": "od09-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "昼食",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "飲み物は含まれません。",
+     "title": "地元のレストランで昼食（含まれます）"
+    }
+   ]
+  },
+  {
+   "_key": "od09-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "大エジプト博物館",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "name": "大エジプト博物館"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "name": "ツタンカーメンの展示室"
+      }
+     ],
+     "text": "2025年11月1日に全面開館し、ギザ台地の北東の縁に建ちます。非常に広いので、見学は網羅的というより焦点を絞ったものになります。中心はツタンカーメンの展示室です。少年王の完全な埋葬装具が初めて組み直され、黄金の玉座、厨子、カノポスの装具、戦車が並びます。その後は、古王国の彫像から王の彫像が並ぶ大階段まで、ガイドがお客様の関心に沿ってご案内します。王のミイラはここではなく、国立エジプト文明博物館にあります。",
+     "title": "大エジプト博物館"
+    }
+   ]
+  },
+  {
+   "_key": "od09-ja-4",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "evening",
+   "periodLabel": "ハーン・ハリーリと帰り道",
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s4-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x410",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.cairo.khan-el-khalili",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ハーン・ハリーリ"
+      }
+     ],
+     "text": "街を横切った先、中世のカイロにあります。1382年の創設以来、商いが続くバザールです。屋根のある路地に香辛料、布地、銅製品、銀製品、香水、パピルスが並び、品質はさまざま。腰を落ち着けられる古いコーヒーハウスもあります。入る前にガイドが値段交渉のコツを手短にお伝えします。混み合い、ときに売り込みも強めですが、これが本物のバザールです。",
+     "title": "ハーン・ハリーリ"
+    },
+    {
+     "_key": "s4-2",
+     "_type": "dayTourStop",
+     "text": "交通状況にもよりますが、夜にはホテルまたは港の入口に戻ります。",
+     "title": "アレクサンドリアへの帰り道"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "It asks a great deal of one day. What it gives back is the pyramids, Tutankhamun and the old city, and your own bed in Alexandria that night.",
+   "fitFor": [
+    "are based in Alexandria and want Giza and Tutankhamun without a night in Cairo",
+    "will trade a very long day for seeing all three in one go"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "included",
+    "text": "included, at a local restaurant"
+   },
+   "needsReview": false,
+   "opening": "There’s no gentle way to put it: Cairo and back from Alexandria in one day means about 220 kilometres of desert road at each end, a start before breakfast and a return in the evening. What it buys is the Giza Plateau, Tutankhamun’s treasure at the Grand Egyptian Museum and the old bazaar of Khan El Khalili, with your own car, driver and Egyptologist, and no night away from your Alexandria hotel.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Children",
+     "text": "under 6 free · 6 to 11: 50% off"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "early morning, around 06:00, from any hotel in Alexandria, or at the entrance of Alexandria port if you’re arriving by cruise ship"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Back",
+     "text": "to your hotel, or the port entrance, in the evening"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Lunch",
+     "text": "included, at a local restaurant"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Your guide speaks",
+     "text": "English"
+    }
+   ],
+   "pickupLine": "early morning, around 06:00, from any hotel in Alexandria, or at the entrance of Alexandria port if you’re arriving by cruise ship",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000013",
+    "00000000001b",
+    "00000000001d",
+    "00000000001f",
+    "000000000022",
+    "000000000024",
+    "000000000027",
+    "00000000002a",
+    "00000000002c",
+    "00000000002e",
+    "000000000030",
+    "000000000032",
+    "000000000034",
+    "000000000042",
+    "000000000045"
+   ],
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "whyThisOrder": "The road decides the shape. Leaving around 06:00 gets you through the desert road and onto the plateau in the morning, while it’s cooler and your energy is highest. Lunch comes next, then the museum’s air-conditioned halls fill the afternoon, and the bazaar comes last, as the light softens, before the long drive back west. Because the day is private, it can be trimmed: tell us how hard your party wants to push, and we’ll set the shape before you leave Alexandria.",
+   "worthKnowing": [
+    "A 12- to 14-hour day: a start around 06:00 and a return in the evening, with five to six hours on the road.",
+    "Cruise passengers: we meet you at the port entrance. We don’t go inside the port, so please walk out to the entrance to meet your driver and guide. Check that your ship’s all-aboard time leaves room for a day this long.",
+    "Uneven desert ground at Giza, long gallery time at the museum and crowded lanes in the bazaar. Closed shoes, please.",
+    "If your trip later passes through Cairo, these sites are far easier from there."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Le pide mucho a un solo día. A cambio te da las pirámides, Tutankamón y la ciudad antigua, y esa noche tu propia cama en Alejandría.",
+   "fitFor": [
+    "te alojas en Alejandría y quieres Guiza y Tutankamón sin pasar una noche en El Cairo",
+    "aceptas un día muy largo a cambio de ver los tres lugares de una vez"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "included",
+    "text": "incluido, en un restaurante local"
+   },
+   "needsReview": false,
+   "opening": "No hay forma suave de decirlo: ir a El Cairo y volver desde Alejandría en un día supone unos 220 kilómetros de carretera del desierto en cada sentido, salir antes del desayuno y regresar por la noche. A cambio tienes la meseta de Guiza, el tesoro de Tutankamón en el Gran Museo Egipcio y el viejo bazar del Jan el-Jalili, con tu propio coche, tu conductor y tu egiptólogo, y sin pasar ninguna noche fuera de tu hotel de Alejandría.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Niños",
+     "text": "menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "muy temprano, hacia las 06:00, en cualquier hotel de Alejandría, o en la entrada del puerto de Alejandría si llegas en crucero"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Regreso",
+     "text": "a tu hotel, o a la entrada del puerto, por la noche"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Almuerzo",
+     "text": "incluido, en un restaurante local"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Tu guía habla",
+     "text": "español"
+    }
+   ],
+   "pickupLine": "muy temprano, hacia las 06:00, en cualquier hotel de Alejandría, o en la entrada del puerto de Alejandría si llegas en crucero",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000015",
+    "00000000001d",
+    "00000000001f",
+    "000000000021",
+    "000000000024",
+    "000000000026",
+    "000000000029",
+    "00000000002e",
+    "000000000030",
+    "000000000032",
+    "000000000034",
+    "000000000036",
+    "000000000038",
+    "000000000048",
+    "00000000004b"
+   ],
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "whyThisOrder": "La carretera decide la forma del día. Salir hacia las 06:00 te permite cruzar la carretera del desierto y llegar a la meseta por la mañana, cuando hace más fresco y tienes más energía. Después viene el almuerzo; luego las salas climatizadas del museo ocupan la tarde, y el bazar llega al final, cuando la luz se suaviza, antes del largo viaje de vuelta hacia el oeste. Como el día es privado, se puede recortar: dinos hasta dónde quiere llegar tu grupo y fijaremos la forma del día antes de salir de Alejandría.",
+   "worthKnowing": [
+    "Un día de 12 a 14 horas: salida hacia las 06:00 y regreso por la noche, con cinco a seis horas de carretera.",
+    "Pasajeros de crucero: te esperamos en la entrada del puerto. No entramos en el puerto, así que sal a pie hasta la entrada para encontrarte con tu conductor y tu guía. Comprueba que la hora de embarque de tu barco deja margen para un día tan largo.",
+    "Terreno irregular de desierto en Guiza, mucho tiempo en las salas del museo y callejuelas abarrotadas en el bazar. Calzado cerrado, por favor.",
+    "Si más adelante tu viaje pasa por El Cairo, estos lugares son mucho más fáciles desde allí."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "1日に求めるものは、たしかに大きいツアーです。その代わりに、ピラミッド、ツタンカーメン、古い街並み、そしてその夜はアレクサンドリアのいつものベッドが待っています。",
+   "fitFor": [
+    "アレクサンドリアに滞在し、カイロに泊まらずにギザとツタンカーメンを見たい方",
+    "とても長い1日になっても、三つの見どころを一度に見たい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "included",
+    "text": "地元のレストランにて（含まれます）"
+   },
+   "needsReview": false,
+   "opening": "正直に申し上げます。アレクサンドリアからカイロへ日帰りで往復するには、片道約220キロの砂漠道路を走り、朝食前に出発して、夜に戻ることになります。その代わりに手に入るのは、ギザ台地、大エジプト博物館のツタンカーメンの秘宝、そしてハーン・ハリーリの古いバザール。専用車とドライバー、専属のエジプト学者が同行し、アレクサンドリアのホテルを離れて泊まる必要もありません。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "お子様",
+     "text": "6歳未満は無料・6〜11歳は50%割引"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "早朝06:00ごろ、アレクサンドリア市内のホテル、またはクルーズ船でお越しの場合はアレクサンドリア港の入口にて"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "お戻り",
+     "text": "夜、ホテルまたは港の入口へ"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "昼食",
+     "text": "地元のレストランにて（含まれます）"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "ガイドの言語",
+     "text": "日本語"
+    }
+   ],
+   "pickupLine": "早朝06:00ごろ、アレクサンドリア市内のホテル、またはクルーズ船でお越しの場合はアレクサンドリア港の入口にて",
+   "skipRefs": [
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "000000000019",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000028",
+    "00000000002a",
+    "00000000002c",
+    "00000000002f",
+    "000000000031",
+    "000000000033",
+    "000000000035",
+    "000000000037",
+    "000000000039",
+    "00000000003b",
+    "00000000003d",
+    "00000000004b",
+    "00000000004e"
+   ],
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "whyThisOrder": "1日の形を決めるのは道路です。06:00ごろに出発すれば、砂漠道路を抜けて午前中のうちに台地に着けます。涼しく、体力もいちばんある時間帯です。続いて昼食、午後は冷房の効いた博物館の展示室で過ごし、日差しがやわらぐころ最後にバザールへ。そのあと、西へ向かう長い帰り道です。プライベートツアーなので、行程を減らすこともできます。どこまで回りたいかをお知らせいただければ、アレクサンドリアを出発する前に1日の形を決めます。",
+   "worthKnowing": [
+    "06:00ごろに出発して夜に戻る、12〜14時間の1日です。移動だけで5〜6時間かかります。",
+    "クルーズ船でお越しの方：港の入口でお待ちします。港の中には入れませんので、入口まで歩いてお越しいただき、ドライバーとガイドと合流してください。船の帰船時刻に、これだけ長い1日を過ごす余裕があるかご確認ください。",
+    "ギザの砂漠はでこぼこしており、博物館では展示室で長く過ごし、バザールの路地は混み合います。つま先の覆われた靴でお越しください。",
+    "旅の後半でカイロを通る予定があれば、これらの見どころはカイロからのほうがずっと楽に訪れられます。"
+   ]
+  }
+ ],
+ "durationHours": 13,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Extended · ~12–14 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Jornada larga · ~12–14 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "長めの1日・約12〜14時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "od09ex1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Inside the Great Pyramid of Khufu: extra ticket"
+  },
+  {
+   "_key": "od09ex2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Camel ride: extra cost"
+  },
+  {
+   "_key": "od09ex3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Drinks, and anything you buy in the bazaar"
+  },
+  {
+   "_key": "od09ex4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Tipping for your guide: not obligatory, but recommended"
+  },
+  {
+   "_key": "od09ex1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Interior de la Gran Pirámide de Keops: entrada aparte"
+  },
+  {
+   "_key": "od09ex2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Paseo en camello: con coste adicional"
+  },
+  {
+   "_key": "od09ex3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Bebidas, y lo que compres en el bazar"
+  },
+  {
+   "_key": "od09ex4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Propina del guía: no es obligatoria, pero se recomienda"
+  },
+  {
+   "_key": "od09ex1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "クフ王の大ピラミッドの内部見学：別途チケット"
+  },
+  {
+   "_key": "od09ex2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ラクダ乗り：追加料金"
+  },
+  {
+   "_key": "od09ex3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "飲み物、バザールでのお買い物"
+  },
+  {
+   "_key": "od09ex4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ガイドへのチップ：義務ではありませんが、おすすめします"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 169,
+  "ja": 176
+ },
+ "heroImage": {
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Polished black granite statue of an Egyptian pharaoh in a museum, shown in profile with the nemes headdress"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Estatua de granito negro pulido de un faraón egipcio en un museo, de perfil y con el tocado nemes"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "博物館に置かれた、ネメス頭巾をまとうエジプト王の磨かれた黒い花崗岩の像を横から見る。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-0a1c037f91da64b35cca170ba201671644615a7a-3000x2250-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A granite pharaoh statue on display in a Cairo museum."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Estatua de granito de un faraón expuesta en un museo de El Cairo."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "カイロの博物館に展示された花崗岩の王の像。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "od09in1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Private tour for your party, from one traveller upward"
+  },
+  {
+   "_key": "od09in2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese)"
+  },
+  {
+   "_key": "od09in3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Transport in a private air-conditioned car, with pickup and return to your hotel in Alexandria or the port entrance"
+  },
+  {
+   "_key": "od09in4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Entrance to the Giza Plateau, including the Great Sphinx, the Valley Temple and the panorama viewpoint"
+  },
+  {
+   "_key": "od09in5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Entry inside one pyramid: Khafre or Menkaure"
+  },
+  {
+   "_key": "od09in6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Entrance to the Grand Egyptian Museum, including the Tutankhamun galleries"
+  },
+  {
+   "_key": "od09in7-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Lunch at a local restaurant"
+  },
+  {
+   "_key": "od09in8-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "od09in9-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Tipping for your driver"
+  },
+  {
+   "_key": "od09in1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Excursión privada para tu grupo, desde un viajero"
+  },
+  {
+   "_key": "od09in2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Un guía egiptólogo con licencia en tu idioma (inglés, español o japonés)"
+  },
+  {
+   "_key": "od09in3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Transporte en coche privado con aire acondicionado, con recogida y regreso a tu hotel de Alejandría o a la entrada del puerto"
+  },
+  {
+   "_key": "od09in4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Entrada a la meseta de Guiza, incluidos la Gran Esfinge, el Templo del Valle y el mirador panorámico"
+  },
+  {
+   "_key": "od09in5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Entrada al interior de una pirámide: Kefrén o Micerino"
+  },
+  {
+   "_key": "od09in6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Entrada al Gran Museo Egipcio, incluidas las galerías de Tutankamón"
+  },
+  {
+   "_key": "od09in7-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Almuerzo en un restaurante local"
+  },
+  {
+   "_key": "od09in8-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "od09in9-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Propina del conductor"
+  },
+  {
+   "_key": "od09in1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "お客様だけのプライベートツアー（1名様から）"
+  },
+  {
+   "_key": "od09in2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ご希望の言語（英語・スペイン語・日本語）を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "od09in3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "冷房付き専用車での移動、アレクサンドリアのホテルまたは港の入口でのお迎えとお送り"
+  },
+  {
+   "_key": "od09in4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "大スフィンクス、河岸神殿、パノラマ展望ポイントを含むギザ台地の入場料"
+  },
+  {
+   "_key": "od09in5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ピラミッド一基の内部見学：カフラー王またはメンカウラー王"
+  },
+  {
+   "_key": "od09in6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ツタンカーメンの展示室を含む大エジプト博物館の入場料"
+  },
+  {
+   "_key": "od09in7-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "地元のレストランでの昼食"
+  },
+  {
+   "_key": "od09in8-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "お一人様につき水一本"
+  },
+  {
+   "_key": "od09in9-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ドライバーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili/"
+ },
+ "priceFrom": 158,
+ "relatedTours": [
+  {
+   "_key": "rel_wp_page_87309",
+   "_ref": "wp-page-87309",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_private_day_trip_to_memphis_saqqara_and_dahshur_from_alexandria",
+   "_ref": "tour.private-day-trip-to-memphis-saqqara-and-dahshur-from-alexandria",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_237730",
+   "_ref": "wp-page-237730",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_113521",
+   "_ref": "wp-page-113521",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Fully private · own licensed Egyptologist · air-conditioned vehicle · 220 km each way on the desert road · tiered pricing with optional entrance-fee and lunch bundles · minimum age 18"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Tour privado cultural · Exigente, con carretera larga y visitas densas"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "プライベート · ライセンスを持つエジプト学ガイド · 冷房付き車両 · 三段階の料金設定（入場料・昼食を任意で追加）· 18歳以上"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Around 14–16 hours, pre-dawn start, late return"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Dia completo muy largo"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "一日まるごと、ホテル送迎込みでおよそ14〜16時間"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Alexandria → Giza Plateau · Grand Egyptian Museum · Khan el-Khalili → Alexandria"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Alejandria, El Cairo, Guiza y regreso"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "アレクサンドリア → ギザ高原 → 大エジプト博物館 → ハーン・ハリーリ → アレクサンドリア"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "alexandria-to-cairo-private-day-tour-of-giza-pyramids-sphinx-egyptian-museum-khan-el-khalili"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "tour-de-dia-desde-alejandria-a-el-cairo-piramides-museo-y-jan-el-jalili"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "arekusandoria-hatsu-kairo-higaeri-tsua-piramiddo"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "There’s no gentle way to put it: Cairo and back from Alexandria in one day means about 220 kilometres of desert road at each end, a start before breakfast and a return in the evening. What it buys is the Giza Plateau, Tutankhamun’s treasure at the Grand Egyptian Museum and the old bazaar of Khan El Khalili, with your own car, driver and Egyptologist, and no night away from your Alexandria hotel."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "No hay forma suave de decirlo: ir a El Cairo y volver desde Alejandría en un día supone unos 220 kilómetros de carretera del desierto en cada sentido, salir antes del desayuno y regresar por la noche. A cambio tienes la meseta de Guiza, el tesoro de Tutankamón en el Gran Museo Egipcio y el viejo bazar del Jan el-Jalili, con tu propio coche, tu conductor y tu egiptólogo, y sin pasar ninguna noche fuera de tu hotel de Alejandría."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "正直に申し上げます。アレクサンドリアからカイロへ日帰りで往復するには、片道約220キロの砂漠道路を走り、朝食前に出発して、夜に戻ることになります。その代わりに手に入るのは、ギザ台地、大エジプト博物館のツタンカーメンの秘宝、そしてハーン・ハリーリの古いバザール。専用車とドライバー、専属のエジプト学者が同行し、アレクサンドリアのホテルを離れて泊まる必要もありません。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Cairo Day Tour from Alexandria: Pyramids, Museum & Khan el-Khalili"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Excursión de un día a El Cairo desde Alejandría: pirámides, museo y Jan el-Jalili"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "アレクサンドリア発カイロ日帰りツアー：ピラミッド、大エジプト博物館、ハーン・ハリーリ"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}

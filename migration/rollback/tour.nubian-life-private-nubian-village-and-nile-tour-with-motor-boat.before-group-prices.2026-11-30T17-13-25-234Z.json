@@ -1,0 +1,1407 @@
+{
+ "_createdAt": "2026-05-29T22:45:52Z",
+ "_id": "tour.nubian-life-private-nubian-village-and-nile-tour-with-motor-boat",
+ "_rev": "oQIoOuFCFepdOsaLW5wwkd",
+ "_system": {
+  "base": {
+   "id": "tour.nubian-life-private-nubian-village-and-nile-tour-with-motor-boat",
+   "rev": "RXaEis6GwtqqeghmdNLlNK"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-30T12:42:05Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers with a short Aswan window, families with older children, and guests who want a properly contextualised village visit rather than a staged folkloric performance"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros con un margen corto en Asuán, familias con niños mayores y huéspedes que prefieran una visita al pueblo correctamente contextualizada antes que una escenificación folklórica"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "アスワン滞在の短い隙間に、お子様連れで、演出された民俗ショーではなく、文脈のある村の訪問を望まれる方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Nubian Life: A Private Motor-Boat Visit to a Nubian Village from Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The Nubian villages around Aswan are not a heritage display. They are what the community rebuilt after the High Dam flooded its homeland. Two hours, properly framed, is how to understand that."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "The Nubian villages on the west bank of the Nile around Aswan — Gharb Soheil principally — are the result of one of the largest forced relocations in twentieth-century Egypt. When construction of the High Dam began in 1960 and Lake Nasser began to fill, the entire historic Nubian region between the First and Second Cataracts was submerged. Roughly fifty thousand people were resettled — some to Kom Ombo north of Aswan, some to villages closer to the city. The painted houses, the architectural style, the colour conventions, the language — Nubian is a distinct language family, not a dialect of Arabic — were carried out of the drowned villages and reconstituted on new ground."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "We run this as a private motor-boat trip with an English-speaking assistant. Departure is from the Aswan corniche; the boat is yours for the run. Minimum age is ten, which makes this one of the few Aswan trips that travels comfortably with children."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The motor boat leaves the Aswan corniche and runs upstream along the west bank. The crossing is short — fifteen to twenty minutes depending on river traffic — and the view back toward the cataract islands and the eastern bank is one of the better introductions to the geography of southern Egypt that you will get from water level."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "At the village landing, the assistant walks you up into the painted streets. The houses are domed and arched, painted in primary colours, frequently decorated with reliefs of crocodiles and protective symbols around the doorways — a Nubian convention that predates resettlement and that the community deliberately preserved. There is time to walk through the village, meet residents, see the school, and stop at a household for tea served in the traditional way. The assistant translates and contextualises — what the inscriptions over doorways mean, what was lost in the relocation, what the community kept."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "The return motor-boat run back to Aswan takes the same route in reverse, with the river opening south toward the Old Cataract and the eastern bank rising behind it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "A Note on the Format"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a short trip — roughly two hours total — and it is deliberately framed that way. A longer visit would either pad with tourist-shop time or interrupt village life. Two hours is enough to cross, walk, share tea, and return without staging a performance. For travellers who want a deeper read of Nubian history, the concierge can pair this with a separate morning at the Nubian Museum in Aswan, which holds the artefacts saved during the 1960s salvage campaign."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The houses are painted because the homeland was lost. That is the point of the colour."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "The trip pairs naturally with a Nubian Museum visit and a felucca afternoon on the river. The concierge can advise on which tier (and which combinations) make sense for your party and season."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Vida nubia: visita privada en lancha a un pueblo nubio desde Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Los pueblos nubios en torno a Asuán no son una exhibición patrimonial. Son lo que la comunidad reconstruyó después de que la presa Alta anegara su territorio originario. Dos horas, bien planteadas, son la manera de entenderlo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Los pueblos nubios de la orilla occidental del Nilo en torno a Asuán —Gharb Soheil principalmente— son resultado de uno de los mayores desplazamientos forzosos del Egipto del siglo XX. Cuando en 1960 comenzó la construcción de la presa Alta y el lago Nasser empezó a llenarse, toda la histórica región nubia entre la Primera y la Segunda Catarata quedó sumergida. Alrededor de cien mil personas fueron reubicadas: algunas en Kom Ombo, al norte de Asuán, otras en aldeas más próximas a la ciudad. Las casas pintadas, el estilo arquitectónico, las convenciones cromáticas y la lengua —el nubio es una familia lingüística distinta, no un dialecto del árabe— fueron sacados de los pueblos anegados y reconstituidos en suelo nuevo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Operamos esta visita en formato privado, en lancha a motor, con un asistente angloparlante. La salida es desde la corniche de Asuán; el barco es enteramente para su grupo. La edad mínima es de diez años, lo que hace de esta una de las pocas salidas de Asuán que viaja con holgura en familia."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "La lancha sale de la corniche de Asuán y remonta el río por la orilla occidental. La travesía es corta —entre quince y veinte minutos, según el tráfico fluvial— y la vista hacia las islas de la catarata y la orilla oriental es una de las mejores introducciones a la geografía del sur de Egipto que se obtienen desde el nivel del agua."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "En el embarcadero del pueblo, el asistente le acompaña por las calles pintadas. Las casas son abovedadas, de arcos, pintadas con colores primarios y a menudo decoradas con relieves de cocodrilos y símbolos protectores en torno a los vanos: una convención nubia anterior al desplazamiento que la comunidad conservó deliberadamente. Hay tiempo para recorrer el pueblo, conocer a los vecinos, ver la escuela y detenerse en una casa para tomar el té servido a la manera tradicional. El asistente traduce y contextualiza: qué significan las inscripciones sobre las puertas, qué se perdió con el realojo, qué consiguió mantener la comunidad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "El regreso en lancha hasta Asuán cubre el mismo trayecto a la inversa, con el río abriéndose hacia el sur en dirección al Old Cataract y la orilla oriental alzándose tras él."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Una nota sobre el formato"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Es una visita breve —unas dos horas en total— y está pensada así a propósito. Una estancia más larga acabaría rellenando con tiempos de bazar turístico o interrumpiendo la vida del pueblo. Dos horas bastan para cruzar, caminar, compartir el té y volver sin necesidad de montar un espectáculo. Para quien busque una lectura más profunda de la historia nubia, nuestro concierge puede combinarlo con una mañana aparte en el Museo Nubio de Asuán, que custodia los objetos rescatados durante la campaña de salvamento de los años sesenta."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Las casas están pintadas porque se perdió el territorio originario. Ese es el sentido del color."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "La salida combina bien con una visita al Museo Nubio y una tarde en feluca por el río. Nuestro concierge puede aconsejarle qué nivel —y qué combinaciones— tienen sentido según su grupo y la temporada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "ヌビアの暮らし：アスワン発、プライベート・モーターボートでヌビア村へ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "アスワン周辺のヌビアの村々は、観光のためのしつらえではありません。ハイダムが故郷を水に沈めたあと、コミュニティが手で築き直した場所です。二時間という長さは、それを正しい文脈で受け止めるための長さです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワン周辺、ナイル西岸のヌビアの村々——主にガルブ・ソヘイル——は、二十世紀エジプトで最大規模となった強制移住のひとつの結果です。一九六〇年、ハイダムの建設が始まり、ナセル湖が満ち始めたとき、第一急流から第二急流までの歴史的ヌビア地域は、すべて水没しました。アスワン・ハイダムは一九七〇年に完成。およそ十万人のヌビア人が移住を余儀なくされました——あるものはアスワン北方のコム・オンボへ、あるものは市の近くの村へ。彩色の家、建築様式、色彩の作法、言語——ヌビア語はアラビア語の方言ではなく、独立した語族です——これらは水没した村から運び出され、新しい土地に組み直されました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "私たちは、英語アシスタント同行の、プライベート・モーターボートで運用しています。出発はアスワン・コルニーシュから、ボートは行程のあいだあなたの組のためのもの。最低年齢は十歳。アスワン発の行程のなかで、お子様連れでも無理なく組み込める数少ない一つです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "モーターボートはアスワン・コルニーシュを離れ、西岸沿いに川を遡ります。渡河はおよそ十五〜二十分、川の交通状況によります。船上から見る、急流の島々と東岸の眺めは、水面の高さから南エジプトの地形を知るうえで、もっとも分かりやすい序章のひとつです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "着岸後、アシスタントが彩色の通りへとご案内します。家々はドームとアーチでかたちづくられ、原色で彩られ、戸口の周りには鰐や守護のシンボルの浮彫が施されていることが多くあります。移住の前から続くヌビアの慣習で、コミュニティが意識して残してきたものです。村を歩いて、住人に会い、学校を見て、伝統的なやり方で淹れられたお茶を一杯。アシスタントが通訳し、文脈を補います——戸口の上の文字が意味するもの、移住で失われたもの、コミュニティが残したもの。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "帰りのモーターボートは同じ航路を逆にたどります。川は南へ向けて広がり、オールド・カタラクトと東岸の街並みが船尾に立ち上がります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "この形式について、ひとこと"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "短い行程です——往復およそ二時間——そして、意図的にこの長さに留めています。これより長くすると、土産物店の時間で埋めるか、村の生活に踏み込みすぎるか、どちらかになります。二時間あれば、渡って、歩いて、お茶を分けあって、戻れます。演出にならずに。ヌビアの歴史をより深く読みたいということでしたら、コンシェルジュがアスワンのヌビア博物館の午前と組み合わせる組み立てをご提案できます。一九六〇年代の救出計画で守られた遺物が、そこに収められています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "家が彩色されているのは、故郷が失われたから。色には、その理由があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "ヌビア博物館の見学、夕方のフェルッカと、自然に組み合わせられる一行程です。組のかたちと季節に合わせて、どの段階のパッケージと組み合わせがふさわしいか、コンシェルジュからご案内します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58758",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Two hours is the honest length — this is a visit to a living village, not a monument, and it does not ask for more. Its brevity is its usefulness: it slots in before a cruise boards, into a free Aswan afternoon, or between the temple days either side. Tell us what your Aswan schedule looks like and we'll place it well."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Dos horas es la duración honesta: esto es una visita a un pueblo vivo, no a un monumento, y no pide más. Su brevedad es su virtud — cabe antes de embarcar en un crucero, en una tarde libre en Asuán o entre los días de templos. Cuéntanos cómo va tu calendario en Asuán y lo colocaremos bien."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "二時間という長さには理由があります。ここは遺跡ではなく、いまも人が暮らす村への訪問で、それ以上を求めない体験です。短いからこそ使いやすく、クルーズ乗船前のひととき、アスワンでの空いた午後、神殿巡りの合間にも収まります。アスワンでのご予定をお聞かせいただければ、いちばん収まりのよい場所に組み込みます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "od11op1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Go in the morning instead, or time it around your cruise boarding"
+  },
+  {
+   "_key": "od11op2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Pair it with the Nubian Museum and the local market for a full Nubian day"
+  },
+  {
+   "_key": "od11op3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Add a felucca sail on another day for the quieter side of the river"
+  },
+  {
+   "_key": "od11op1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Hazla por la mañana, o encájala en torno al embarque de tu crucero"
+  },
+  {
+   "_key": "od11op2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Combínala con el Museo Nubio y el mercado local para un día nubio completo"
+  },
+  {
+   "_key": "od11op3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Añade un paseo en falúa otro día, para conocer el lado más tranquilo del río"
+  },
+  {
+   "_key": "od11op1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "午前中に変更することも、クルーズ船の乗船時間に合わせることもできます"
+  },
+  {
+   "_key": "od11op2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ヌビア博物館や地元の市場と組み合わせて、ヌビアを丸1日味わうことも"
+  },
+  {
+   "_key": "od11op3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "別の日にファルーカでの帆走を加えて、川の静かな一面を楽しむことも"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "od11-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "Across the river to the village",
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "You meet your boatman and assistant at the landing on the Corniche. The boat is yours alone.",
+     "title": "The Corniche"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "South along the river, past Elephantine and the dark granite islands where the First Cataract begins, with the desert rising on the west bank.",
+     "title": "Upstream by motorboat"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Gharb Soheil"
+      }
+     ],
+     "text": "The assistant walks you up from the landing into the village: domed and vaulted houses painted in strong colours, often with crocodiles and protective symbols around the doorways. The people here are Nubian, with a language of their own, not a dialect of Arabic. Further south, the old Nubian homeland disappeared under Lake Nasser in the 1960s and its people were resettled; villages like this one keep the language, the building and the colour of that world. Your assistant explains what you’re seeing and translates.",
+     "title": "Gharb Soheil"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "text": "A stop at a family’s house for tea, served the traditional way.",
+     "title": "Tea in a Nubian home"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "text": "The same way by motorboat, with the river opening north towards the city.",
+     "title": "Back to Aswan"
+    }
+   ]
+  },
+  {
+   "_key": "od11-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "Al otro lado del río, hasta el pueblo",
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Te encuentras con tu barquero y tu asistente en el embarcadero de la Corniche. El barco es solo para vosotros.",
+     "title": "La Corniche"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "Hacia el sur por el río, dejando atrás Elefantina y las oscuras islas de granito donde empieza la Primera Catarata, con el desierto elevándose en la orilla oeste.",
+     "title": "Río arriba en lancha"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Gharb Soheil"
+      }
+     ],
+     "text": "El asistente te acompaña desde el embarcadero hasta el pueblo: casas con cúpulas y bóvedas pintadas con colores intensos, a menudo con cocodrilos y símbolos protectores alrededor de las puertas. La gente de aquí es nubia, con una lengua propia, no un dialecto del árabe. Más al sur, la antigua tierra nubia desapareció bajo el lago Nasser en la década de 1960 y su gente fue reasentada; pueblos como este conservan la lengua, la forma de construir y el color de aquel mundo. Tu asistente te explica lo que ves y te hace de intérprete.",
+     "title": "Gharb Soheil"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "text": "Una parada en casa de una familia para tomar el té, servido a la manera tradicional.",
+     "title": "Té en una casa nubia"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "text": "Por el mismo camino en lancha, con el río abriéndose hacia el norte, hacia la ciudad.",
+     "title": "Vuelta a Asuán"
+    }
+   ]
+  },
+  {
+   "_key": "od11-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "川を渡って村へ",
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "コルニッシュ通りの乗り場で、船頭とアシスタントがお待ちしています。ボートはお客様だけの貸し切りです。",
+     "title": "コルニッシュ通り"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "川を南へ。エレファンティネ島と、第1急流が始まるあたりの黒い花崗岩の島々を過ぎていきます。西岸には砂漠がせり上がっています。",
+     "title": "モーターボートで上流へ"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "ガルブ・ソヘイル"
+      }
+     ],
+     "text": "アシスタントの案内で、船着き場から村へ歩いて上がります。ドームやヴォールト屋根の家々は鮮やかな色で塗られ、戸口のまわりには、ワニや魔除けの印が描かれていることがよくあります。ここに暮らすのはヌビアの人々で、アラビア語の方言ではない、独自の言葉を話します。さらに南にあったかつてのヌビアの故郷は、1960年代にナセル湖の底に沈み、人々は移住を余儀なくされました。この村のような場所が、その世界の言葉、建築、そして色を今に受け継いでいます。目にするものはアシスタントが説明し、通訳もします。",
+     "title": "ガルブ・ソヘイル"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "text": "ご家族のお宅に立ち寄り、伝統的なやり方で淹れたお茶をいただきます。",
+     "title": "ヌビアのお宅でお茶"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "text": "帰りも同じ道をモーターボートで。北へ向かうにつれて川が開け、街が見えてきます。",
+     "title": "アスワンへ戻る"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "The colour on these walls is older than the dam. Seeing it lived in, rather than displayed, is the point of the visit.",
+   "fitFor": [
+    "have two free hours in Aswan and want to see how Nubians live today",
+    "are travelling with children: it’s short, and the boat is part of the fun"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "The Nubian villages around Aswan aren’t a heritage display. They’re where people live, speak their own language and paint their houses in colours you won’t see anywhere else in Egypt. This is a short private trip by motorboat to Gharb Soheil on the west bank: a walk through the village, tea in a family’s home, and back, in about two hours.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Children",
+     "text": "under 6 free · 6 to 11: 50% off"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Starting point",
+     "text": "the Corniche in Aswan, at a landing we confirm when you book"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "With you",
+     "text": "your boatman and an English-speaking assistant"
+    }
+   ],
+   "pickupLine": "the Corniche in Aswan, at a landing we confirm when you book",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000d",
+    "00000000000f",
+    "000000000011",
+    "000000000013",
+    "000000000015",
+    "000000000023",
+    "000000000026"
+   ],
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "whyThisOrder": "Two hours is the honest length. This is a visit to a living village, not a monument, and a longer one would mean either shop time or getting in the way of village life. Going by boat gives you the river too: the granite islands of the cataract and the city behind you. Because it’s short, it fits where you need it: a free afternoon, a morning before your cruise boards, or between temple days.",
+   "worthKnowing": [
+    "It’s a village where people live. Ask before you photograph anyone.",
+    "Families in the village may offer handicrafts; there’s no obligation to buy.",
+    "Your assistant speaks English and isn’t an Egyptologist. For Nubia’s history in depth, add the Nubian Museum."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "El color de estas paredes es más antiguo que la presa. Verlo habitado, y no expuesto, es el sentido de la visita.",
+   "fitFor": [
+    "tienes dos horas libres en Asuán y quieres ver cómo viven hoy los nubios",
+    "viajas con niños: es corta, y el barco forma parte de la diversión"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "Los pueblos nubios de los alrededores de Asuán no son una exposición de patrimonio. Son lugares donde la gente vive, habla su propia lengua y pinta sus casas con colores que no verás en ningún otro sitio de Egipto. Esta es una salida corta y privada en lancha hasta Gharb Soheil, en la orilla oeste: un paseo por el pueblo, un té en casa de una familia y la vuelta, en unas dos horas.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Niños",
+     "text": "menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Punto de salida",
+     "text": "la Corniche de Asuán, en un embarcadero que te confirmamos al reservar"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Contigo",
+     "text": "tu barquero y un asistente de habla inglesa"
+    }
+   ],
+   "pickupLine": "la Corniche de Asuán, en un embarcadero que te confirmamos al reservar",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000d",
+    "00000000000f",
+    "000000000011",
+    "000000000013",
+    "000000000015",
+    "000000000023",
+    "000000000026"
+   ],
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "whyThisOrder": "Dos horas es la duración honesta. Es la visita a un pueblo vivo, no a un monumento, y alargarla supondría tiempo de tiendas o estorbar la vida del pueblo. Ir en barco te da además el río: las islas de granito de la catarata y la ciudad a tu espalda. Como es corta, encaja donde la necesites: una tarde libre, una mañana antes de embarcar en tu crucero o entre días de templos.",
+   "worthKnowing": [
+    "Es un pueblo donde vive gente. Pide permiso antes de fotografiar a alguien.",
+    "Algunas familias del pueblo pueden ofrecerte artesanía; no tienes ninguna obligación de comprar.",
+    "Tu asistente habla inglés y no es egiptólogo. Para conocer a fondo la historia de Nubia, añade el Museo Nubio."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "この壁の色は、ダムよりも古いものです。展示としてではなく、暮らしの中にある色を見ることこそが、この訪問の意味です。",
+   "fitFor": [
+    "アスワンで2時間の空き時間があり、ヌビアの人々の今の暮らしを見てみたい方",
+    "お子様連れの方：短いツアーで、ボートに乗ること自体も楽しめます"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "アスワン周辺のヌビアの村は、文化遺産の展示ではありません。人々が暮らし、自分たちの言葉を話し、エジプトのほかの場所では見られない色で家を塗っている場所です。このツアーは、モーターボートで西岸のガルブ・ソヘイルへ向かう、短いプライベートの小旅行です。村を歩き、ご家族のお宅でお茶をいただいて戻るまで、約2時間です。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "お子様",
+     "text": "6歳未満は無料・6〜11歳は50%割引"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "出発地点",
+     "text": "アスワンのコルニッシュ通り。乗り場はご予約時にお知らせします"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "同行",
+     "text": "ボートの船頭と、英語を話すアシスタント"
+    }
+   ],
+   "pickupLine": "アスワンのコルニッシュ通り。乗り場はご予約時にお知らせします",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000d",
+    "00000000000f",
+    "000000000011",
+    "000000000013",
+    "000000000015",
+    "000000000023",
+    "000000000026"
+   ],
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "whyThisOrder": "2時間というのが、ちょうどよい長さです。訪れるのは遺跡ではなく、今も人が暮らす村です。これより長くなると、買い物の時間になるか、村の暮らしの邪魔になってしまいます。ボートで行けば、川の景色もついてきます。急流の花崗岩の島々、そして背後に広がる街。短いツアーなので、空いた午後、クルーズ船に乗る前の朝、遺跡巡りの日のあいだなど、ご都合のよいところに組み込めます。",
+   "worthKnowing": [
+    "人々が暮らす村です。人を撮影する前には、ひと言お声がけください。",
+    "村のご家族が手工芸品を勧めることがありますが、購入の義務はありません。",
+    "アシスタントは英語を話し、エジプト学者ではありません。ヌビアの歴史を深く知りたい方は、ヌビア博物館を追加してください。"
+   ]
+  }
+ ],
+ "durationDays": 1,
+ "durationHours": 2,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "約2時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "od11ex1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Transfers between your hotel and the Corniche"
+  },
+  {
+   "_key": "od11ex2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Anything you buy in the village"
+  },
+  {
+   "_key": "od11ex3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Tipping: not obligatory, and entirely up to you"
+  },
+  {
+   "_key": "od11ex1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Los traslados entre tu hotel y la Corniche"
+  },
+  {
+   "_key": "od11ex2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Lo que compres en el pueblo"
+  },
+  {
+   "_key": "od11ex3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Propinas: no son obligatorias y quedan totalmente a tu criterio"
+  },
+  {
+   "_key": "od11ex1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ホテルとコルニッシュ通りのあいだの送迎"
+  },
+  {
+   "_key": "od11ex2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "村でのお買い物"
+  },
+  {
+   "_key": "od11ex3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "チップ：義務ではなく、まったくお客様のお気持ち次第です"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 43,
+  "ja": 50
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Brightly painted Nubian houses with domed roofs, arched yellow doors and blue-washed steps in a riverside village"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Casas nubias de colores vivos con techos abovedados, puertas amarillas en arco y escaleras azules en una aldea ribereña"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ドーム屋根、黄色いアーチ扉、青く塗られた階段を持つ、色鮮やかなヌビアの家々が並ぶ川辺の村。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-17aad626d5700a2c586389f7e22c961f37a88131-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Painted houses line a Nubian village near Aswan."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Casas pintadas en una aldea nubia cerca de Asuán."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "アスワン近くのヌビアの村に並ぶ彩色の家々。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "od11in1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "A private motorboat for your party, from one traveller upward, there and back"
+  },
+  {
+   "_key": "od11in2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "An English-speaking assistant"
+  },
+  {
+   "_key": "od11in3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Tea in a Nubian home"
+  },
+  {
+   "_key": "od11in4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "od11in1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Una lancha privada para tu grupo, desde un viajero, ida y vuelta"
+  },
+  {
+   "_key": "od11in2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Un asistente de habla inglesa"
+  },
+  {
+   "_key": "od11in3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Té en una casa nubia"
+  },
+  {
+   "_key": "od11in4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "od11in1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "お客様だけのプライベートモーターボート（1名様から）、往復"
+  },
+  {
+   "_key": "od11in2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "英語を話すアシスタント"
+  },
+  {
+   "_key": "od11in3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "ヌビアのお宅でのお茶"
+  },
+  {
+   "_key": "od11in4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"nubian-life-private-nubian-village-and-nile-tour-with-motor-boat\" (EN/ES/JA), 28 Nov 2026 (old-format day-tour batch).",
+   "text": "お一人様につき水一本"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/nubian-life-private-nubian-village-and-nile-tour-with-motor-boat/"
+ },
+ "priceFrom": 32,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_private_tour_abu_simble_by_bus_from_aswan",
+   "_ref": "tour.private-tour-abu-simble-by-bus-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_abu_simble_by_plane_from_aswan",
+   "_ref": "tour.abu-simble-by-plane-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_abu_simbel_temples_day_tour_from_aswan",
+   "_ref": "tour.abu-simbel-temples-day-tour-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_aswan_airport_transfer",
+   "_ref": "tour.aswan-airport-transfer",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Fully private motor boat · English-speaking assistant · mineral water provided · tiered package options · minimum age 10"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Lancha a motor privada · asistente angloparlante · agua mineral incluida · paquetes por niveles · edad mínima 10 años"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "完全プライベートのモーターボート · 英語アシスタント · ミネラルウォーター付き · 段階別のパッケージ · 十歳以上"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Approximately two hours including both motor-boat legs"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Aproximadamente dos horas en total, ambos tramos de lancha incluidos"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "半日（モーターボート往復込みで約二時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Aswan corniche → motor boat → Nubian village on the west bank → motor boat → Aswan"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Corniche de Asuán → lancha a motor → pueblo nubio en la orilla occidental → lancha a motor → Asuán"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "アスワン・コルニーシュ → モーターボート → 西岸のヌビア村 → モーターボート → アスワン"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "nubian-life-private-nubian-village-and-nile-tour-with-motor-boat"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "vida-nubia-visita-privada-en-lancha-a-un-pueblo-nubio-desde-asuan"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "nubia-no-kurashi-asuwan-hatsu-puraibeto-motaboto-de-nubia"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "The Nubian villages around Aswan aren’t a heritage display. They’re where people live, speak their own language and paint their houses in colours you won’t see anywhere else in Egypt. This is a short private trip by motorboat to Gharb Soheil on the west bank: a walk through the village, tea in a family’s home, and back, in about two hours."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Los pueblos nubios de los alrededores de Asuán no son una exposición de patrimonio. Son lugares donde la gente vive, habla su propia lengua y pinta sus casas con colores que no verás en ningún otro sitio de Egipto. Esta es una salida corta y privada en lancha hasta Gharb Soheil, en la orilla oeste: un paseo por el pueblo, un té en casa de una familia y la vuelta, en unas dos horas."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "アスワン周辺のヌビアの村は、文化遺産の展示ではありません。人々が暮らし、自分たちの言葉を話し、エジプトのほかの場所では見られない色で家を塗っている場所です。このツアーは、モーターボートで西岸のガルブ・ソヘイルへ向かう、短いプライベートの小旅行です。村を歩き、ご家族のお宅でお茶をいただいて戻るまで、約2時間です。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Nubian Life: A Private Motor-Boat Visit to a Nubian Village from Aswan"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Vida nubia: visita privada en lancha a un pueblo nubio desde Asuán"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ヌビアの暮らし：アスワン発、モーターボートで訪ねるヌビアの村（プライベート）"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}
