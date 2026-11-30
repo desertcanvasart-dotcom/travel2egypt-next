@@ -61,6 +61,8 @@ export interface LeadCopy {
   /** Product forms (owner, 1 Dec 2026): "Get my exact price"; 9+ adults: "Customise this trip". */
   submitExact: string;
   submitNinePlus: string;
+  /** Product form with date, 1–8 adults and a valid email (owner, 1 Dec 2026). */
+  submitBook: string;
   /** Autoura price for the chosen group: per person, and in all when no children are added. */
   groupPrice: (perPerson: string, adults: number, total: string | null) => string;
   childPriceDay: (price: string) => string;
@@ -133,6 +135,7 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     submitDay: 'Get my exact price',
     submitExact: 'Get my exact price',
     submitNinePlus: 'Customise this trip',
+    submitBook: 'Book now',
     groupPrice: (p, n, total) =>
       `${p} per person for ${n} ${n === 1 ? 'traveller' : 'travellers'}${total ? `, ${total} in all` : ''}. We confirm the exact price with your date.`,
     childPriceDay: (p) => `Children aged 6 to 11: ${p} each; under 6 go free.`,
@@ -203,6 +206,7 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     submitDay: 'Quiero mi precio exacto',
     submitExact: 'Quiero mi precio exacto',
     submitNinePlus: 'Personaliza este viaje',
+    submitBook: 'Reservar ahora',
     groupPrice: (p, n, total) =>
       `${p} por persona para ${n} ${n === 1 ? 'viajero' : 'viajeros'}${total ? `, ${total} en total` : ''}. Te confirmamos el precio exacto con tu fecha.`,
     childPriceDay: (p) => `Niños de 6 a 11 años: ${p} cada uno; los menores de 6 van gratis.`,
@@ -276,6 +280,7 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     submitDay: '正確な料金を問い合わせる',
     submitExact: '正確な料金を問い合わせる',
     submitNinePlus: 'この旅をカスタマイズ',
+    submitBook: '今すぐ予約する',
     groupPrice: (p, n, total) => `${n}名様ご参加の場合、お一人様${p}${total ? `（合計${total}）` : ''}。ご希望の日程にあわせて正確な料金をご案内します。`,
     childPriceDay: (p) => `6〜11歳のお子さまはお一人様${p}、6歳未満は無料です。`,
     childPriceTrip: (p) => `2〜11歳のお子さまはお一人様${p}です。`,

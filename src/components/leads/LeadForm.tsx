@@ -130,6 +130,19 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const estimatedTotal: number | null = bandPP !== null && children === 0 ? bandPP * adults : null;
   const perPersonLabel = unitPrice ? formatConverted(unitPrice, currency, L) : '';
   const isProduct = !!prefill?.tourSlug;
+  // Owner, 1 Dec 2026: once a product form has a date (day tour) or a month / exact dates (trip), 1–8 adults and a
+  // valid email, the button reads "Book now": the request then carries everything we need to confirm the booking.
+  const [readyToBook, setReadyToBook] = useState(false);
+  function checkReady(form: HTMLFormElement) {
+    const val = (n: string) => {
+      const el = form.elements.namedItem(n);
+      return el instanceof HTMLInputElement || el instanceof HTMLSelectElement ? el.value.trim() : '';
+    };
+    const email = form.elements.namedItem('email');
+    const emailOk = email instanceof HTMLInputElement && email.value.trim() !== '' && email.validity.valid;
+    const dateOk = isDay || exact ? val('startDate') !== '' : val('travelMonth') !== '';
+    setReadyToBook(emailOk && dateOk);
+  }
   const journey = !isDay ? prefill?.journey : undefined;
   const sq = journey ? STYLE_QUESTIONS[journey][L] : null;
   const isSmallGroup = !isDay && prefill?.enquiryType === 'small_group';
@@ -268,7 +281,14 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const invalid = (name: string) => (fieldError === name ? true : undefined);
 
   return (
-    <form className={`lead-form lead-${tone}`} onSubmit={onSubmit} noValidate={false} aria-labelledby={headingId}>
+    <form
+      className={`lead-form lead-${tone}`}
+      onSubmit={onSubmit}
+      onInput={(e) => checkReady(e.currentTarget)}
+      onChange={(e) => checkReady(e.currentTarget)}
+      noValidate={false}
+      aria-labelledby={headingId}
+    >
       {journey && (
         <p className="lead-tour">
           {L === 'ja' ? 'ご関心：' : L === 'es' ? 'Te interesa: ' : 'Interested in: '}
@@ -390,7 +410,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           <div className="lead-row">
             <div className="lead-field">
               <label htmlFor={id('adults')}>{c.adults}</label>
-              <select id={id('adults')} name="adults" defaultValue={String(prefill?.adults ?? 2)}>
+              <select id={id('adults')} name="adults" value={adults} onChange={(e) => setAdults(Number(e.target.value))}>
                 {ADULT_OPTIONS.map((n) => (
                   <option key={n} value={n}>
                     {n === NINE_PLUS ? c.ninePlus : n}
@@ -547,9 +567,11 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           ? c.sending
           : (isDay || isProduct) && adults >= NINE_PLUS
             ? c.submitNinePlus
-            : isDay || isProduct
-              ? c.submitExact
-              : c.submitTrip}
+            : isProduct && readyToBook
+              ? c.submitBook
+              : isDay || isProduct
+                ? c.submitExact
+                : c.submitTrip}
       </button>
       <p className="lead-fine">{c.fine(full)}</p>
     </form>

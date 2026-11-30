@@ -1,0 +1,2031 @@
+{
+ "_createdAt": "2026-05-11T16:41:52Z",
+ "_id": "wp-page-87438",
+ "_rev": "22IkGKQVy2027PgseXtqYn",
+ "_system": {
+  "base": {
+   "id": "wp-page-87438",
+   "rev": "RXaEis6GwtqqeghmdLzBIp"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-19T13:05:26Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Independent travellers or cruise passengers ashore for a day who want expert company and the flexibility to swap an extra hour at the Nubian Museum for the gardens"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros independientes o pasajeros de crucero con una jornada en tierra que quieren compañía experta y libertad para cambiar una hora extra del Museo Nubio por el jardín"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "自力でアスワンへ着いた個人旅行者、上陸時間のあるクルーズ乗客、ルクソールに並ぶ本格的な扱いを街に求めるリピーター"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan, Privately: A Day With a Guide and the City to Yourself"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan is unlike anywhere else in Egypt. The light is different here — softer, more golden, refracted off the granite outcrops and the broad Nile that slides between them. The pace is different too: less frantic than Cairo, less monument-dense than Luxor, more legible as a city where people actually live. A day here, done properly, covers ancient quarries, a drowned temple rescued and rebuilt stone by stone, a Soviet-era dam that rewrote the life of the Nile, and a museum that gives Nubian civilisation — too often treated as a footnote — its proper chapter."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a private, flexible day tour of Aswan: one guide, one air-conditioned car, and an itinerary that belongs to you. The sites listed below represent the full menu; you and your guide decide the order and the emphasis before you set out. If you want to spend an extra hour at the Nubian Museum, that is a legitimate choice, and nobody will hurry you."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour operates from a pick-up point anywhere within Aswan city — hotel lobby, Nile-side corniche, wherever you are staying — and is not available as an airport transfer service. That distinction matters: this is a touring day, not a logistics day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "It suits independent travellers who have already reached Aswan under their own steam and want expert company for what they do with it. It also works well for cruise passengers with a day ashore, or for anyone who has done the standard Luxor run and wants Aswan given the same serious treatment."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private hire, operated for your party alone"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": " — a private, air-conditioned car, a "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "licensed Egyptologist guide in your language"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ", and "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ", with the day built around the sites you choose. Because it is private, it "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "takes bookings from a single traveller upward"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", with no minimum group; larger parties are accommodated in a suitable vehicle. "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": ""
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Families are welcome, though Aswan's dry heat is real, so plan around younger children. Site entrance fees are paid separately, since the day's sites are yours to choose (see the practical note below)."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The Unfinished Obelisk is the logical starting point, and not just for geographical reasons. It lies in the northern granite quarries on the eastern bank, and it answers — definitively — a question that no finished monument can: how did they do it? The obelisk was being cut directly from the bedrock when a fissure appeared in the stone, probably during the reign of Hatshepsut in the 15th century BC. The workers stopped, and the project was abandoned where it lay. It has been there ever since: 42 metres long, still attached along one side to the parent rock, with the tool marks of the ancient quarrymen still visible across its surface. It is the largest known obelisk ever attempted, and its failure is what makes it so instructive. Your guide can explain the logistics of obelisk production — the weeks of pounding with dolerite balls, the wooden sledges, the eventual river barge — in a way that a placard cannot."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "From the quarry, the route heads south to the landing for Philae. The Temple of Isis at Philae is one of the best-preserved Ptolemaic temple complexes in Egypt, begun under Nectanebo I in the 4th century BC, then substantially elaborated under the Ptolemies and into the Roman period. It was also the last active temple in the ancient world: Isis worship continued here until the 6th century AD, centuries after Christianity had become the official religion of the empire. What makes Philae unusual is its rescue: when the Aswan High Dam was completed in 1970, the island on which the temple stood was permanently flooded. Between 1972 and 1980, UNESCO and the Egyptian government dismantled every structure block by block and reassembled them on the higher ground of Agilkia Island nearby. The temple you walk through today is, architecturally, exactly what it always was — just 20 metres higher than its original position."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The High Dam itself is next, and it demands honest framing. It is not a beautiful site, and there is relatively little to see in the conventional sense: a wide concrete structure, a viewing platform, some interpretive panels. But it is one of the most consequential pieces of engineering of the 20th century, and understanding it changes how you read everything downstream — literally. Completed in 1970 after a decade of construction, the dam created Lake Nasser, one of the largest artificial lakes in the world, stretching over 500 kilometres south into Sudan. It ended the annual Nile flood that had structured Egyptian agriculture for six thousand years. It also displaced approximately 50,000 Nubian people from villages that now lie beneath the reservoir. Your guide's account of the dam's consequences — agricultural, political, and human — is the main reason to stop here."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The Nubian Museum, opened in 1997 and consistently undervisited by tourists focused on pharaonic Egypt, is where that human cost is addressed properly. Its collection covers Nubian history from prehistoric times to the present: flint tools, Christian frescoes, Meroitic inscriptions, gold jewellery, traditional house reconstructions, and — with particular weight — documents and artefacts related to the 20th-century displacement. Nubia produced literate, sophisticated, trading civilisations. Several of its rulers governed all of Egypt as the 25th Dynasty, around 750–650 BC. The museum makes that case clearly and at length. Allow at least an hour and a half."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Kitchener's Island — properly Gezira al-Nabatat, the Botanical Gardens — offers a different register entirely. The island in the middle of the Nile was gifted to the British Field Marshal Herbert Kitchener in the 1890s, and he used it to cultivate plants gathered during his campaigns across Africa and Asia. The result is a shaded, slightly overgrown garden of palm species, tropical trees, and flowering plants that has nothing pharaonic about it and is all the more pleasant for it. In the heat of a southern Egyptian afternoon, it functions as a breathing space between heavier stops. A short felucca or motor boat ride reaches the island; the garden asks nothing more of you than a slow walk."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Understanding Aswan's Position"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan sits at Egypt's First Cataract, the point where granite outcrops break the Nile into rapids and historically marked the southern boundary of pharaonic Egypt proper. The stone in those outcrops — pink Aswan granite — was among the most prized building materials in the ancient world. Many of Egypt’s obelisks and sarcophagi were quarried here and floated north. The city's modern significance as a dam site is, in that sense, a continuation of a very old pattern: this has always been a place that supplied the rest of the country with something essential."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The Nubian people who have lived in this region for millennia are ethnically and linguistically distinct from the Arab Egyptian majority further north. Nubian languages — Nobiin, Kenzi, and others — are still spoken, though the displacement of the 1960s and 1970s scattered communities across Egypt and complicated transmission. The Nubian Museum exists, in part, to address that rupture."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Aswan does not need to compete with Luxor or Cairo on monument density — it makes a different argument altogether, one about stone, water, and what happens when a civilisation decides to control a river."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "That argument is worth a full day of your time."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Entrance fees stay separate so you choose the sites — and the concierge can sketch a draft order (Nubian Museum first, before the afternoon heat builds; gardens late as a breathing space) before you meet your guide."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán, en privado: una jornada con guía y la ciudad para usted"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "El servicio flexible que pone a su disposición un egiptólogo y un coche para construir Asuán a su medida."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán no se parece a ningún otro lugar de Egipto. La luz aquí es distinta —más suave, más dorada, refractada en los afloramientos de granito y en el ancho Nilo que se desliza entre ellos—. El ritmo también es otro: menos frenético que el de El Cairo, menos denso en monumentos que el de Luxor, más legible como ciudad donde realmente vive la gente. Una jornada aquí, bien planteada, cubre canteras antiguas, un templo anegado y rescatado piedra a piedra, una presa de la era soviética que reescribió la vida del Nilo y un museo que reconoce a la civilización nubia —tratada con demasiada frecuencia como nota al pie— su capítulo en propiedad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Esta es una jornada privada y flexible por Asuán: un guía, un coche con aire acondicionado y un itinerario que le pertenece. Los yacimientos enumerados más abajo conforman el menú completo; usted y su guía deciden orden y énfasis antes de salir. Si quiere dedicar una hora extra al Museo Nubio, es una elección legítima y nadie le meterá prisa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "El tour opera desde un punto de recogida en cualquier lugar dentro de la ciudad de Asuán —vestíbulo de hotel, corniche ribereña, lo que corresponda al alojamiento— y no está disponible como servicio de traslado aeroportuario. Esa distinción importa: es una jornada de visitas, no una jornada logística."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Conviene al viajero independiente que ya ha llegado a Asuán por sus propios medios y desea compañía experta para lo que haga con el día. Funciona igual para el pasajero de crucero con una jornada en tierra o para quien ya ha hecho el recorrido estándar de Luxor y quiere que Asuán reciba el mismo tratamiento serio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Se trata de un "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "servicio estrictamente privado, operado en exclusiva para su grupo"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ": un coche privado con aire acondicionado, un "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "guía egiptólogo licenciado en su idioma"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " y "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", con el día construido en torno a los yacimientos que usted elija. Por su carácter privado, "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "se reserva desde un único viajero"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": ", sin tamaño mínimo de grupo; los grupos más amplios se acomodan en un vehículo adecuado. "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": ""
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Las familias son bienvenidas, aunque el calor seco de Asuán es real y conviene administrarlo con niños pequeños. Las entradas a los yacimientos se abonan por separado, dado que usted decide los sitios del día (véase la nota práctica más abajo)."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "El Obelisco Inacabado es el punto de partida lógico, y no solo por razones geográficas. Se halla en las canteras de granito del norte, en la orilla oriental, y responde —de manera definitiva— a una pregunta que ningún monumento terminado puede contestar: ¿cómo se hacían? El obelisco se estaba tallando directamente sobre la roca madre cuando apareció una fisura en la piedra, probablemente durante el reinado de Hatshepsut, en el siglo XV a. C. Los obreros pararon y el proyecto quedó abandonado donde estaba. Ahí lleva desde entonces: 42 metros de largo, todavía unido por un lateral a la roca madre, con las marcas de las herramientas de los antiguos canteros visibles a lo largo de toda su superficie. Es el mayor obelisco conocido jamás intentado, y su fracaso es lo que lo hace tan didáctico. Su guía puede explicarle la logística de la producción de obeliscos —las semanas de picar con bolas de dolerita, los trineos de madera, la gabarra fluvial final— de un modo que ningún cartel resume."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Desde la cantera, la ruta se dirige al sur, al embarcadero de Philae. El Templo de Isis en Philae es uno de los complejos templarios ptolemaicos mejor conservados de Egipto, iniciado bajo Nectanebo I en el siglo IV a. C., y elaborado de manera sustancial después por los Ptolomeos y bajo el periodo romano. Fue también el último templo activo del mundo antiguo: el culto a Isis siguió aquí hasta el siglo VI d. C., siglos después de que el cristianismo se hubiera convertido en la religión oficial del imperio. Lo que distingue a Philae es su rescate: cuando se completó la Alta Presa de Asuán en 1970, la isla sobre la que se alzaba el templo quedó permanentemente anegada. Entre 1972 y 1980, la UNESCO y el Gobierno egipcio desmontaron cada estructura bloque a bloque y la reensamblaron sobre el terreno más elevado de la cercana isla de Agilkia. El templo que se recorre hoy es, arquitectónicamente, exactamente lo que siempre fue, solo que veinte metros más alto que su posición original."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "A continuación, la propia Alta Presa, que pide un encuadre honesto. No es un yacimiento bonito y, en sentido convencional, hay relativamente poco que ver: una ancha estructura de hormigón, una plataforma de mirador, algunos paneles interpretativos. Pero es una de las piezas de ingeniería con más consecuencias del siglo XX, y entenderla cambia la manera de leer todo lo que queda aguas abajo —literalmente—. Completada en 1970 tras una década de obra, la presa creó el lago Nasser, uno de los mayores lagos artificiales del mundo, que se extiende más de 500 kilómetros al sur, hasta Sudán. Acabó con la inundación anual del Nilo que había estructurado la agricultura egipcia durante seis mil años. Desplazó también a unas 50.000 personas nubias de pueblos que hoy yacen bajo el embalse. El relato del guía sobre las consecuencias de la presa —agrícolas, políticas y humanas— es la razón principal de la parada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El Museo Nubio, inaugurado en 1997 y reiteradamente infravisitado por turistas centrados en el Egipto faraónico, es donde ese coste humano se aborda en propiedad. Su colección recorre la historia nubia desde la prehistoria hasta el presente: herramientas de sílex, frescos cristianos, inscripciones meroíticas, joyería de oro, reconstrucciones de casa tradicional y, con peso particular, documentos y objetos relacionados con el desplazamiento del siglo XX. Nubia produjo civilizaciones letradas, sofisticadas y comerciales. Varios de sus gobernantes administraron Egipto entero como Dinastía XXV, hacia el 750-650 a. C. El museo lo expone con claridad y a fondo. Reserve al menos una hora y media."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "La isla Kitchener —propiamente Gezirat al-Nabatat, el Jardín Botánico— juega en otro registro por completo. La isla en medio del Nilo fue cedida al mariscal de campo británico Herbert Kitchener en la década de 1890, y este la utilizó para cultivar plantas reunidas durante sus campañas por África y Asia. El resultado es un jardín sombreado y ligeramente desbordado de palmeras, árboles tropicales y plantas en flor, sin nada faraónico y, precisamente por eso, más agradable. En el calor de una tarde meridional, funciona como espacio de respiración entre paradas más densas. Un corto trayecto en faluca o lancha alcanza la isla; el jardín no pide más que un paseo lento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Entender la posición de Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán se asienta en la primera catarata del Nilo, el punto donde los afloramientos de granito rompen el río en rápidos y marcó históricamente el límite meridional del Egipto faraónico propio. La piedra de esos afloramientos —el granito rosa de Asuán— estuvo entre los materiales de construcción más codiciados del mundo antiguo. Muchos de los obeliscos y sarcófagos de Egipto se extrajeron aquí y se transportaron por el río al norte. La importancia moderna de la ciudad como emplazamiento de presa es, en ese sentido, una continuación de un patrón muy antiguo: ha sido siempre el lugar que suministraba algo esencial al resto del país."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El pueblo nubio que habita esta región desde hace milenios es étnica y lingüísticamente distinto de la mayoría árabe egipcia del norte. Las lenguas nubias —nobiin, kenzi y otras— se siguen hablando, aunque el desplazamiento de los años sesenta y setenta dispersó a las comunidades por Egipto y dificultó la transmisión. El Museo Nubio existe, en parte, para abordar esa fractura."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Asuán no necesita competir con Luxor o El Cairo en densidad de monumentos: ofrece un argumento diferente, sobre piedra, agua y lo que sucede cuando una civilización decide controlar un río."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Ese argumento merece una jornada completa de su tiempo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Las entradas se mantienen separadas porque es usted quien elige los yacimientos; el concierge puede esbozar un orden provisional (Museo Nubio temprano, antes del calor; jardín tardío como espacio de respiración) antes de que se reúna con su guía."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "プライベートで巡るアスワン：ガイドとともに、街を独り占めにする一日"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンはエジプトのどことも違います。ここの光は異なります——よりやわらかく、より金色で、花崗岩の岩山と、そのあいだを滑るように流れる広いナイルに反射しています。ペースも異なります——カイロほど慌ただしくなく、ルクソールほど記念建造物が密集しておらず、人々が実際に暮らす街として、より読み取りやすい。ここでの一日は、きちんと巡れば、古代の石切場、ブロックごとに救い出され再建された水没した神殿、ナイルの営みを書き換えたソビエト時代のダム、そして——あまりにしばしば脚注扱いされる——ヌビア文明に、しかるべき一章を与える博物館を取り込みます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "これはアスワンを巡るプライベートで融通の利く日帰りツアーです——ひとりのガイド、一台の冷房付きの車、そしてお客様のものである行程。以下に挙げる遺跡は全メニューを示すもので、出発前に、その順序と重点をお客様とガイドで決めます。ヌビア博物館でもう1時間過ごしたいなら、それは正当な選択で、誰も急かしません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーはアスワン市内のどこからでも——ホテルのロビー、ナイル河畔のコルニッシュ、ご滞在先のどこでも——お迎えして運行し、空港送迎サービスとしては提供されません。その区別は大切です——これは観光の一日であって、移動の一日ではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "すでに自力でアスワンへたどり着き、そこで何をするかに専門家の同行を求める個人旅行者に向いています。一日の上陸時間のあるクルーズの乗客や、定番のルクソール巡りを終え、アスワンにも同じ本格的な扱いを求める方にもよく合います。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "未完のオベリスクが論理的な出発点で、それは地理的な理由だけではありません。東岸の北の花崗岩石切場に横たわり、どんな完成した記念建造物も答えられない問い——彼らはどうやってやったのか？——に、決定的に答えてくれます。オベリスクは、おそらく紀元前15世紀のハトシェプストの治世に、岩盤から直接切り出されている最中、石に裂け目が現れたのです。職人たちは手を止め、計画はそのまま放棄されました。それ以来、ずっとそこにあります——長さ42メートル、いまも一辺で母岩につながり、古代の石工たちの道具の痕がその表面じゅうに見て取れます。これまでに試みられた最大の既知のオベリスクであり、その失敗こそが、それをこれほど示唆に富むものにしています。オベリスク製造の段取り——ドレライトの石球で何週間も叩き続けること、木のそり、最後の川の艀——を、掲示板にはできないやり方で、ガイドが説き明かしてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "石切場から、ルートは南へ向かい、フィラエへの船着き場へ。フィラエのイシス神殿は、エジプトで最もよく保存されたプトレマイオス朝の神殿複合体のひとつで、紀元前4世紀にネクタネボ1世のもとで建設が始まり、その後プトレマイオス朝、そしてローマ期にかけて大きく彫り上げられました。それはまた、古代世界で最後の現役の神殿でもありました——イシス信仰はここで紀元6世紀まで、キリスト教が帝国の公式宗教となったのちも何世紀も続いたのです。フィラエを特別にしているのは、その救出です——1970年にアスワン・ハイダムが完成すると、神殿の立つ島は永久に水没しました。1972年から1980年にかけて、ユネスコとエジプト政府はあらゆる構造をブロックごとに解体し、近くのアギルキア島の高台に組み直しました。今日歩く神殿は、建築としては、ずっとそうであったとおりのもの——ただ、もとの位置より20メートル高いだけです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "ハイダムそのものが次で、正直な説明が要ります。きらびやかな場所ではなく、従来の意味で見るものは比較的わずかです——広いコンクリートの構造物、展望台、いくつかの解説パネル。けれどそれは20世紀で最も重大な土木のひとつで、それを理解することが、下流のすべての読み方を——文字どおり——変えます。十年の建設を経て1970年に完成したこのダムは、南へスーダンまで500キロ以上のびる世界最大級の人工湖、ナセル湖を生みました。六千年にわたってエジプトの農業を律してきた、年に一度のナイルの氾濫を終わらせました。そしてまた、今は貯水池の下に沈む村々から、およそ5万人のヌビアの人々を立ち退かせました。このダムがもたらしたもの——農業の、政治の、そして人々の——についてのガイドの語りこそ、ここで立ち止まる主な理由です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "1997年に開館し、ファラオ時代のエジプトに目を向ける観光客にずっと訪問の少ないヌビア博物館は、その人的な代償がきちんと扱われる場所です。その収蔵は先史時代から現在までのヌビア史を覆います——燧石の道具、キリスト教のフレスコ、メロエ文字の碑文、金の装身具、伝統家屋の復元、そして——とりわけ重みをもって——20世紀の立ち退きにまつわる文書と遺物。ヌビアは、文字をもち、洗練された、交易する文明を生みました。その統治者の幾人かは、紀元前750〜650年ごろ、第二十五王朝としてエジプト全土を治めました。博物館はそれを、明快に、十分な紙幅で論じます。少なくとも1時間半を見込んでください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー島——正しくはゲジーラ・アル・ナバタート、植物園——は、まったく異なる調子を差し出します。ナイルの中ほどのこの島は、1890年代に英国の元帥ハーバート・キッチナーに贈られ、彼はそれを、アフリカとアジアの遠征で集めた植物の栽培に使いました。その結果が、ヤシの種、熱帯の樹木、花の咲く植物の、木陰の多い、少し生い茂った庭で、ファラオ的なところは何ひとつなく、それゆえいっそう快いものです。南エジプトの午後の暑さのなかで、それは重めの立ち寄りの合間の、息継ぎの場として働きます。短いフェルッカかモーターボートで島へ着き、庭はゆっくりとした散歩以上のものを求めません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンの位置を理解する"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンはエジプトの第一急湍——花崗岩の岩山がナイルを急流に砕き、歴史的にファラオ時代のエジプト本土の南の境界を画した地点——に位置します。それらの岩山の石——ピンクのアスワン花崗岩——は、古代世界で最も珍重された建材のひとつでした。エジプトのオベリスクや石棺の多くがここで切り出され、北へ流送されました。ダムの地としての近代の重要性は、その意味で、とても古い型の続きです——ここはつねに、国の残りに、何か欠かせないものを供給してきた場所なのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "この地域に千年紀にわたって暮らしてきたヌビアの人々は、さらに北のアラブ系エジプト人の多数派とは、民族的にも言語的にも異なります。ヌビアの諸言語——ノビーン語、ケンジ語など——は今も話されていますが、1960年代から1970年代の立ち退きが共同体をエジプト中に散らし、その継承を難しくしました。ヌビア博物館は、その断絶に向き合うために、ひとつにはあるのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "アスワンは、記念建造物の密度でルクソールやカイロと競う必要はありません——それはまったく別の論証をします。石と、水と、ひとつの文明が川を御そうと決めたときに何が起こるかについての論証です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "その論証は、お客様の一日をまるごと費やす価値があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "ヌビア博物館に厚く時間を取るか、ハイダムを軽く流すか、フィラエを夕方の光に合わせるか——コンシェルジュが、五か所のメニューを朝の段取りで取捨選択します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58758",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Five candidate sites and one unhurried day — the arithmetic means choosing, and choosing is what this format is for. Nothing needs deciding before you arrive; the day can settle itself over a first coffee with your guide. If one thing already calls you — the gardens, the museum — say so and we'll anchor the day there."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Cinco sitios candidatos y un solo día sin prisa: la aritmética obliga a elegir, y elegir es justamente la razón de ser de este formato. No hace falta decidir nada antes de llegar — el día puede acordarse con tu guía ante el primer café. Si algo te llama ya, los jardines o el museo, dilo y anclaremos el día ahí."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "候補は五つ、ゆとりある一日は一つ——この算術は「選ぶ」ことを意味し、選ぶことこそがこの形式の持ち味です。到着前に決めておく必要はなく、当日の最初のコーヒーを挟んでガイドと固めれば十分です。すでに心に決めた場所——植物園でも博物館でも——があるなら、お聞かせください。そこを軸に一日を組みます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "cgopt1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Tell us in advance which sites matter most, and we’ll send you a draft order"
+  },
+  {
+   "_key": "cgopt2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Spend the whole day on two or three places, or fit in all five"
+  },
+  {
+   "_key": "cgopt1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Dinos de antemano qué lugares te importan más y te enviaremos una propuesta de orden"
+  },
+  {
+   "_key": "cgopt2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Dedica el día entero a dos o tres lugares, o incluye los cinco"
+  },
+  {
+   "_key": "cgopt1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "特に大切にしたい見学地を事前にお知らせいただければ、回る順番の案をお送りします"
+  },
+  {
+   "_key": "cgopt2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "1日を2〜3か所に充てることも、5か所すべてを回ることもできます"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "dt-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "Ideas for your eight hours",
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-0",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "title": "These are suggestions, not a fixed route. Pick the ones that interest you."
+    },
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x110",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Unfinished Obelisk"
+      }
+     ],
+     "text": "In the northern granite quarries, cut straight from the bedrock until a crack appeared, probably under Hatshepsut, and abandoned where it lay: 42 metres long, still joined to the rock on one side, with the quarrymen’s marks all over it. It answers the question no finished monument can: how did they do it?",
+     "title": "The Unfinished Obelisk"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-philae-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Philae Temple"
+      }
+     ],
+     "text": "A short motorboat ride to the temple of Isis, where the old religion held out until the 6th century AD. Flooded after the dams were built, it was taken apart block by block between 1972 and 1980 and rebuilt on higher ground on Agilkia Island.",
+     "title": "Philae Temple"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Aswan High Dam"
+      }
+     ],
+     "text": "Finished in 1970, it created Lake Nasser, ended the annual flood that had shaped Egyptian farming for millennia, and displaced the Nubians from their villages. There isn’t much to look at; your guide’s account of what it changed is the reason to stop.",
+     "title": "The High Dam"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-nubian-museum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Nubian Museum"
+      }
+     ],
+     "text": "Opened in 1997 and too often skipped: Nubian history from flint tools to Christian frescoes, Meroitic inscriptions, gold, reconstructed houses and the story of the 20th-century displacement. Nubian kings ruled all of Egypt as the 25th Dynasty. Allow at least an hour and a half.",
+     "title": "The Nubian Museum"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x150",
+       "_type": "dayTourSite",
+       "name": "Aswan market"
+      }
+     ],
+     "text": "Aswan’s market, with its spices, baskets and the everyday life of the city: a good way to end the day.",
+     "title": "The local market"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "A suggested shape",
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "the Unfinished Obelisk, then the High Dam and Philae, which lie south of the city in the same direction",
+     "title": "Morning"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "the Nubian Museum, out of the midday sun",
+     "title": "Afternoon"
+    },
+    {
+     "_key": "s2-3",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "the local market",
+     "title": "Late afternoon"
+    },
+    {
+     "_key": "s2-4",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "at the end of your eight hours.",
+     "title": "Back to your hotel or ship"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "Ideas para tus ocho horas",
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-0",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "title": "Son sugerencias, no un recorrido fijo. Elige las que te interesen."
+    },
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x110",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Obelisco Inacabado"
+      }
+     ],
+     "text": "En las canteras de granito del norte, tallado directamente en la roca hasta que apareció una grieta, probablemente en tiempos de Hatshepsut, y abandonado donde estaba: 42 metros de largo, todavía unido a la roca por un lado, con las marcas de los canteros por todas partes. Responde a la pregunta que ningún monumento terminado puede responder: ¿cómo lo hacían?",
+     "title": "El Obelisco Inacabado"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-philae-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "templo de Filé"
+      }
+     ],
+     "text": "Un corto trayecto en lancha hasta el templo de Isis, donde la antigua religión resistió hasta el siglo VI d. C. Inundado tras la construcción de las presas, se desmontó bloque a bloque entre 1972 y 1980 y se reconstruyó en un terreno más alto, en la isla de Agilkia.",
+     "title": "El templo de Filé"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Gran Presa de Asuán"
+      }
+     ],
+     "text": "Terminada en 1970, creó el lago Nasser, acabó con la crecida anual que había marcado la agricultura egipcia durante milenios y desplazó a los nubios de sus pueblos. No hay mucho que ver; el relato de tu guía sobre lo que cambió es la razón para parar.",
+     "title": "La Gran Presa"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-nubian-museum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Museo Nubio"
+      }
+     ],
+     "text": "Inaugurado en 1997 y demasiadas veces olvidado: la historia de Nubia desde las herramientas de sílex hasta los frescos cristianos, inscripciones meroíticas, oro, casas reconstruidas y la historia del desplazamiento del siglo XX. Los reyes nubios gobernaron todo Egipto como la dinastía XXV. Calcula al menos una hora y media.",
+     "title": "El Museo Nubio"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x150",
+       "_type": "dayTourSite",
+       "name": "mercado de Asuán"
+      }
+     ],
+     "text": "El mercado de Asuán, con sus especias, sus cestas y la vida cotidiana de la ciudad: una buena forma de terminar el día.",
+     "title": "El mercado local"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "Una propuesta de recorrido",
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "el Obelisco Inacabado y, después, la Gran Presa y Filé, que están al sur de la ciudad, en la misma dirección",
+     "title": "Mañana"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "el Museo Nubio, lejos del sol del mediodía",
+     "title": "Tarde"
+    },
+    {
+     "_key": "s2-3",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "el mercado local",
+     "title": "Última hora de la tarde"
+    },
+    {
+     "_key": "s2-4",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "al final de tus ocho horas.",
+     "title": "Regreso a tu hotel o a tu barco"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "8時間の過ごし方のアイデア",
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-0",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "title": "決まったルートではなく、あくまでご提案です。興味のあるものをお選びください。"
+    },
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x110",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "切りかけのオベリスク"
+      }
+     ],
+     "text": "北の花崗岩の石切場で、岩盤から直接切り出されている途中にひびが入り、そのまま放棄されました。おそらくハトシェプスト女王の時代のものです。長さ42メートル、片側はまだ岩とつながったままで、石工たちの道具の跡が全体に残っています。完成した記念碑からはわからない「どうやって造ったのか」という問いに答えてくれます。",
+     "title": "切りかけのオベリスク"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-philae-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "フィラエ神殿"
+      }
+     ],
+     "text": "モーターボートで少し渡った先にあるイシス神殿。古代の宗教が紀元6世紀まで守られた場所です。ダムの建設後に水没し、1972年から1980年にかけてブロックごとに解体され、より高いアギルキア島に再建されました。",
+     "title": "フィラエ神殿"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "アスワン・ハイ・ダム"
+      }
+     ],
+     "text": "1970年に完成したこのダムは、ナセル湖を生み、何千年もエジプトの農業を形づくってきた毎年の洪水を終わらせ、ヌビアの人々を故郷の村から移住させました。見た目に楽しめるものは多くありません。立ち寄る理由は、このダムが何を変えたのかについての、ガイドの話にあります。",
+     "title": "アスワン・ハイ・ダム"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-nubian-museum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ヌビア博物館"
+      }
+     ],
+     "text": "1997年に開館した、見落とされがちな博物館です。石器からキリスト教時代のフレスコ画まで続くヌビアの歴史、メロエ文字の碑文、黄金の品々、復元された家屋、そして20世紀の移住の物語。ヌビアの王たちは、第25王朝としてエジプト全土を治めました。少なくとも1時間半は見ておいてください。",
+     "title": "ヌビア博物館"
+    },
+    {
+     "_key": "s1-5",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x150",
+       "_type": "dayTourSite",
+       "name": "アスワンの市場"
+      }
+     ],
+     "text": "スパイスやかご、街の日常が息づくアスワンの市場。1日の締めくくりにぴったりです。",
+     "title": "地元の市場"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "おすすめの回り方",
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "切りかけのオベリスク、続いて、同じく街の南にあるハイ・ダムとフィラエ神殿",
+     "title": "午前"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "昼の日差しを避けて、ヌビア博物館",
+     "title": "午後"
+    },
+    {
+     "_key": "s2-3",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "text": "地元の市場",
+     "title": "夕方"
+    },
+    {
+     "_key": "s2-4",
+     "_type": "dayTourStop",
+     "skipGlance": true,
+     "title": "8時間の終わりに、ホテルまたはクルーズ船へお送りします。"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "Aswan doesn’t compete with Luxor or Cairo on monuments. It makes a different argument, about stone, water and what happens when a civilisation decides to control a river.",
+   "closingRef": "000000000029",
+   "fitFor": [
+    "want to see Aswan your own way, with expert company",
+    "have a day ashore from a cruise",
+    "would rather choose your own sites than follow a set route"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "This isn’t a tour with a fixed programme. It’s a private car, a driver and your own Egyptologist for eight hours in Aswan, to use as you like. You choose where to go, in what order and for how long. If you’d like a starting point, below are the places most people fit into a day in the city, with a suggested shape. Take it, change it, or ignore it.",
+   "pickupLine": "anywhere in Aswan: your hotel, your cruise ship or the Corniche",
+   "skipRefs": [
+    "000000000021",
+    "00000000002b",
+    "000000000039",
+    "00000000003c"
+   ],
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "whyThisOrder": "The car and the guide are yours for eight hours, within the city, so the day follows you rather than a timetable. Aswan’s main sites are close together, and eight hours is enough for most or all of the five below, at an unhurried pace. Your guide can propose an order over a first coffee, or you can tell us in advance what matters most and we’ll anchor the day there.",
+   "worthKnowing": [
+    "The car and guide are booked for 8 hours, within the city of Aswan.",
+    "Entrance tickets and meals aren’t included, so you pay only for the sites you choose.",
+    "Aswan’s dry heat is real; plan the outdoor sites for the morning."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Asuán no compite con Luxor ni con El Cairo en monumentos. Plantea otra cosa: la piedra, el agua y lo que ocurre cuando una civilización decide controlar un río.",
+   "closingRef": "00000000002b",
+   "fitFor": [
+    "quieres ver Asuán a tu manera, con compañía experta",
+    "tienes un día en tierra durante un crucero",
+    "prefieres elegir tus propios lugares a seguir un recorrido fijo"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "Esto no es una excursión con un programa fijo. Es un coche privado, un conductor y tu propio egiptólogo durante ocho horas en Asuán, para usarlos como quieras. Tú eliges adónde ir, en qué orden y cuánto tiempo. Si quieres un punto de partida, abajo tienes los lugares que la mayoría de la gente encaja en un día en la ciudad, con una propuesta de recorrido. Úsala, cámbiala o ignórala.",
+   "pickupLine": "en cualquier punto de Asuán: tu hotel, tu crucero o la Corniche",
+   "skipRefs": [
+    "000000000023",
+    "00000000002d",
+    "00000000003d",
+    "000000000040"
+   ],
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "whyThisOrder": "El coche y el guía son tuyos durante ocho horas, dentro de la ciudad, así que el día te sigue a ti y no a un horario. Los principales lugares de Asuán están cerca unos de otros, y ocho horas bastan para la mayoría de los cinco que verás abajo, o para todos, sin prisas. Tu guía puede proponerte un orden con el primer café, o puedes decirnos de antemano qué es lo que más te importa y organizaremos el día en torno a ello.",
+   "worthKnowing": [
+    "El coche y el guía se reservan para 8 horas, dentro de la ciudad de Asuán.",
+    "Las entradas y las comidas no están incluidas, así que solo pagas los lugares que elijas.",
+    "El calor seco de Asuán es real; deja los lugares al aire libre para la mañana."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "アスワンは、遺跡の数でルクソールやカイロと競う街ではありません。石と水、そして文明が川を支配しようと決めたとき何が起きるのかという、別の物語を語る街です。",
+   "closingRef": "000000000023",
+   "fitFor": [
+    "専門家と一緒に、自分なりのやり方でアスワンを見たい方",
+    "クルーズの途中で、1日を陸で過ごす方",
+    "決まったルートより、自分で見学地を選びたい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "これは、決まった行程のあるツアーではありません。アスワンで8時間、専用車とドライバー、そしてお客様専属のエジプト学者ガイドを、自由にお使いいただくプランです。どこへ行くか、どんな順番で、どれくらいの時間をかけるかは、お客様が決めます。何から始めればよいか迷う方のために、多くの方が1日で訪れる街の見どころと、おすすめの回り方を下にご紹介します。そのまま使っても、変えても、参考にしなくてもかまいません。",
+   "pickupLine": "アスワン市内のどこでも（ホテル、クルーズ船、コルニッシュ通り）",
+   "skipRefs": [
+    "00000000001b",
+    "000000000025",
+    "000000000033",
+    "000000000036"
+   ],
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "whyThisOrder": "専用車とガイドは、市内で8時間、お客様のものです。時刻表ではなく、お客様に合わせて1日が進みます。アスワンの主な見どころは互いに近く、8時間あれば、下に挙げる5か所の多く、あるいはすべてを、急がずに回れます。最初のコーヒーを飲みながらガイドが順番を提案することもできますし、特に大切にしたいことを事前にお知らせいただければ、それを中心に1日を組み立てます。",
+   "worthKnowing": [
+    "専用車とガイドは、アスワン市内で8時間のご予約です。",
+    "入場料と食事は含まれていないので、お選びになった見学地の分だけお支払いいただきます。",
+    "アスワンの乾いた暑さは本物です。屋外の見学地は午前中に回るのがおすすめです。"
+   ]
+  }
+ ],
+ "durationDays": 1,
+ "durationHours": 8,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "8 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "8 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "8時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "cgout1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Entrance tickets to the sites you choose, and the boat to Philae"
+  },
+  {
+   "_key": "cgout2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Lunch and drinks"
+  },
+  {
+   "_key": "cgout3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Trips outside Aswan, and airport transfers"
+  },
+  {
+   "_key": "cgout4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Purchases at the market"
+  },
+  {
+   "_key": "cgout5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Tipping for your guide: not obligatory, but recommended"
+  },
+  {
+   "_key": "cgout1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Las entradas a los lugares que elijas y la lancha a Filé"
+  },
+  {
+   "_key": "cgout2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Almuerzo y bebidas"
+  },
+  {
+   "_key": "cgout3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Salidas fuera de Asuán y traslados al aeropuerto"
+  },
+  {
+   "_key": "cgout4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Compras en el mercado"
+  },
+  {
+   "_key": "cgout5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Propina para tu guía: no obligatoria, pero recomendada"
+  },
+  {
+   "_key": "cgout1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "お選びになった見学地の入場料と、フィラエ神殿へのボート"
+  },
+  {
+   "_key": "cgout2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "昼食と飲み物"
+  },
+  {
+   "_key": "cgout3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "アスワン市外へのお出かけ、空港への送迎"
+  },
+  {
+   "_key": "cgout4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "市場でのお買い物"
+  },
+  {
+   "_key": "cgout5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "ガイドへのチップ：任意ですが、お渡しいただくことをおすすめします"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 58,
+  "ja": 74
+ },
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Palm and reed hut on the Nile shore below golden sand dunes near Aswan at dusk"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Palmera y choza de cañas a orillas del Nilo bajo dunas doradas cerca de Asuán al atardecer"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "夕暮れのアスワン近郊、黄金の砂丘の下、ナイル河畔のヤシと葦の小屋"
+   }
+  ],
+  "asset": {
+   "_ref": "image-c310e58cf839c6cf44e1f00615bc84707f471a79-3000x2002-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The Nile slips past sand dunes and a lone palm near Aswan."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Nilo se desliza junto a dunas y una palmera solitaria cerca de Asuán."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ナイルが砂丘と一本のヤシのそばを静かに流れる、アスワン近郊。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "cgin1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "A private air-conditioned car and driver for your party, from one traveller upward, for 8 hours within Aswan"
+  },
+  {
+   "_key": "cgin2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese)"
+  },
+  {
+   "_key": "cgin3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Pickup and return anywhere in Aswan"
+  },
+  {
+   "_key": "cgin4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "cgin5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Tipping for your driver"
+  },
+  {
+   "_key": "cgin1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Un coche privado con aire acondicionado y conductor para tu grupo, desde una sola persona, durante 8 horas dentro de Asuán"
+  },
+  {
+   "_key": "cgin2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Un guía egiptólogo con licencia, en tu idioma (inglés, español o japonés)"
+  },
+  {
+   "_key": "cgin3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Recogida y regreso en cualquier punto de Asuán"
+  },
+  {
+   "_key": "cgin4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "cgin5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.es.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "Propina para tu conductor"
+  },
+  {
+   "_key": "cgin1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "お客様のグループだけのエアコン付き専用車とドライバー（1名様から）、アスワン市内で8時間"
+  },
+  {
+   "_key": "cgin2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "ご希望の言語（英語、スペイン語、日本語）を話す公認エジプト学者ガイド"
+  },
+  {
+   "_key": "cgin3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "アスワン市内のどこでもお迎え・お送り"
+  },
+  {
+   "_key": "cgin4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "お一人様1本のミネラルウォーター"
+  },
+  {
+   "_key": "cgin5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-private-car-and-guide-day-tour.ja.md (19 Nov 2026; price from Autoura T2E-DT-ASW-02 for 2 travellers).",
+   "text": "ドライバーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/aswan-private-car-and-guide/"
+ },
+ "priceFrom": 47,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_private_tour_abu_simble_by_bus_from_aswan",
+   "_ref": "tour.private-tour-abu-simble-by-bus-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_abu_simble_by_plane_from_aswan",
+   "_ref": "tour.abu-simble-by-plane-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_abu_simbel_temples_day_tour_from_aswan",
+   "_ref": "tour.abu-simbel-temples-day-tour-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_aswan_airport_transfer",
+   "_ref": "tour.aswan-airport-transfer",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Fully private hire · own licensed Egyptologist · air-conditioned vehicle · motorboat crossings to Philae and Kitchener's Island included · entrance fees paid separately on the day"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Servicio estrictamente privado · egiptólogo licenciado propio · vehículo con aire acondicionado · cruces en lancha a Philae y a la isla Kitchener incluidos · entradas abonadas por separado el día · Adaptable"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "完全プライベートの貸し切り・専属のエジプト学ガイド・冷房付き車両・行程はお客様が決定（入場料は別途）"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Full day, sequencing built around your interests"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Día completo, con la secuencia construida sobre sus intereses"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日、お客様の組み立て次第で柔軟に"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Aswan — sites chosen on the day (Unfinished Obelisk, Philae, High Dam, Nubian Museum, Kitchener's Island Botanical Gardens)"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Asuán: yacimientos elegidos en la jornada (Obelisco Inacabado, Philae, Alta Presa, Museo Nubio, Jardín Botánico de Kitchener)"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "アスワン市内（ご自由に選定：未完のオベリスク／フィラエ／ハイダム／ヌビア博物館／キッチナー島など）"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "aswan-private-car-and-guide"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "asuan-con-coche-privado-y-guia"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "asuwan-tambo-puraibeto-ka"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "One Egyptologist, one private car, five of Aswan's most significant sites. A flexible, unhurried day in Egypt's southernmost city."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Un egiptólogo, un coche privado y cinco de los yacimientos más significativos de Asuán. Un día flexible y sin prisas en la ciudad más meridional de Egipto."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ひとりのエジプト学者、一台のプライベートカー、アスワンで最も重要な五つの遺跡。エジプト最南の街で過ごす、融通の利く、急がない一日。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Private Car & Guide in Aswan: 8 Hours, Your Way"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Coche privado y guía en Asuán: 8 horas a tu manera"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "アスワンの専用車とガイド：8時間、お好きなように"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}
