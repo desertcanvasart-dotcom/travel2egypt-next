@@ -37,10 +37,15 @@ const MAP = {
   //   'luxor-highlights-group-day-tour-from-hurghada': 'tour/luxor-highlights-from-hurghada-karnak-luxor-temple-valley-kings'  (Sawa: no Valley of the Queens, Nefertari extra; ours: Valley of the Queens + Nefertari included)
   // Group packages (owner, 27 Nov: they follow Sawa's trips; rebuilt 28 Nov, PR #414).
   '9-day-egypt-group-tour-cairo-abu-simbel-nile': 'package/egypt-in-depth-9-day-nile-cruise-cairo',
-  // 12-day: switch on once Sawa's "Egypt End to End" has the owner's changes (dahabiya, Abu Simbel by air, Karnak on Day 7).
-  //   '12-day-egypt-group-tour-cairo-dahabiya-red-sea': 'package/egypt-end-to-end-cairo-nile-cruise-hurghada-12-days',
-  // 10-day: once it is created on Sawa.
-  //   '10-day-egypt-group-tour-cairo-nile-red-sea'
+  // Checked again 30 Nov: Sawa's "Egypt End to End" now has the owner's changes (dahabiya, Abu Simbel by air, Karnak on Day 7).
+  // (Sawa's new "cairo-nile-red-sea-12-day-small-group-tour" carries our title but a cruise ship, not the dahabiya: not used.)
+  '12-day-egypt-group-tour-cairo-dahabiya-red-sea': 'package/egypt-end-to-end-cairo-nile-cruise-hurghada-12-days',
+  // 10-day: created on Sawa 29 Nov, same day plan as ours.
+  '10-day-egypt-group-tour-cairo-nile-red-sea': 'package/ten-days-in-egypt-cairo-nile-cruise-red-sea-small-group-tour',
+  // Red Sea group tours created on Sawa 30 Nov from our pages (same inclusions):
+  'dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm': 'tour/dahab-wadi-qunai-blue-hole-desert-snorkel-day-from-sharm-el-sheikh',
+  'safaga-to-luxor-full-day-group-ancient-city-adventure': 'tour/luxor-day-trip-from-safaga-karnak-luxor-temple-valley-kings',
+  'mount-sinai-and-st-catherine-full-day-tour-from-sharm': 'tour/mount-sinai-at-sunrise-st-catherine-s-monastery-night-tour-from-sharm-el-sheikh',
   // Owner, 27 Nov: Esna, Edfu & Kom Ombo above is the same trip as Sawa's Luxor → Aswan road.
   //
   // Owner, 27 Nov: every T2E group tour not yet on Sawa will be created there. Add each line here
@@ -48,13 +53,9 @@ const MAP = {
   //   'luxor-highlights-group-day-tour-from-hurghada'
   //   'cairo-by-bus-group-day-tour-from-hurghada'
   //   'dolphins-dance-group-shared-seas-full-day-snorkeling-tour'
-  //   'giftun-island-shared-snorkeling-day-from-hurghada'
-  //   'safaga-to-luxor-full-day-group-ancient-city-adventure'
+  //   'giftun-island-shared-snorkeling-day-from-hurghada'  (Sawa's Orange Bay day, Sep 2026, is an older product: not checked as the same)
   //   'group-snorkeling-adventure-in-marsa-alam'  (our page is a private product today: needs group copy + tourMode group)
-  //   'dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm'
-  //   'jerusalem-dead-sea-bethlehem-group-day-tour-from-sharm'
-  //   'mount-sinai-sunrise-trek-group-day-tour'
-  //   'mount-sinai-and-st-catherine-full-day-tour-from-sharm'
+  //   'mount-sinai-sunrise-trek-group-day-tour'  (Sawa's Sinai night tour picks up in Sharm only; ours also Dahab)
 };
 
 // The owner-approved "Book this trip" paragraph (27 Nov), the same in every group package.
