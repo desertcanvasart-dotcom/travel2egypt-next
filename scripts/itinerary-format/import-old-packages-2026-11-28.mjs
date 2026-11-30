@@ -68,7 +68,7 @@ for (const [slug, cfg] of Object.entries(PKGS)) {
   const LOCKED = { en: `${base}.md`, es: `${base}-es.md`, ja: `${base}-ja.md` };
   for (const f of Object.values(LOCKED)) if (!existsSync(f)) throw new Error(`${slug}: ${f} missing`);
   const SRC = `Owner-reviewed copy "${slug}" (EN/ES/JA), 28 Nov 2026 (old-format package batch).`;
-  const P = Object.fromEntries(LANGS.map((l) => [l, parse(l, { locked: LOCKED, jaSites: cfg.jaSites ?? {} })]));
+  const P = Object.fromEntries(LANGS.map((l) => [l, parse(l, { locked: LOCKED, jaSites: cfg.jaSites ?? {}, ...(cfg.leadParas ? { leadParas: true } : {}) })]));
   for (const l of ['es', 'ja']) if (shape(P.en) !== shape(P[l])) throw new Error(`${slug} ${l} structure differs from EN:\n ${shape(P.en)}\n ${shape(P[l])}`);
   const ROUTE_LABEL = { en: 'Route', es: 'Ruta', ja: 'ルート' };
   const WHERE = Object.fromEntries(LANGS.map((l) => [l, P[l].panel[ROUTE_LABEL[l]]]));
