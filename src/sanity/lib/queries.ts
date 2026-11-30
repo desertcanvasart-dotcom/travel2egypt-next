@@ -336,6 +336,8 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     "sawaUrl": select(tourMode == "group" => sawaUrl),
     // Live prices from Autoura (price calculator; read only when PRICE_FORM_ENABLED).
     autouraSlug,
+    // Per-person price by group size for THIS page's guide language (Autoura engine, synced; 1 Dec 2026).
+    "groupBands": groupPrices[lang == "${locale}"][0].bands[]{minPax, maxPax, perPerson},
     "body": ${portableTextBodyProjection('body', locale)},
     // Locale-strict: no English fallback, so a language without its own
     // practical information shows none rather than English text.

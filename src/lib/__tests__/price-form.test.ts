@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { bandFor, fromPrice, quote, seasonFor, type Band, type Season } from '../pricing/travellers';
+import { bandFor, fromPrice, quote, seasonFor, usableBands, type Band, type Season } from '../pricing/travellers';
 
 const bands: Band[] = [
   { minPax: 1, maxPax: 1, perPerson: 120 },
@@ -51,5 +51,14 @@ assert.equal(seasonFor(seasons, '2027-01-06')?.name, 'Winter');
 assert.equal(seasonFor(seasons, '2027-03-01'), null);
 assert.equal(seasonFor(seasons, ''), null);
 assert.equal(seasonFor(seasons, 'not-a-date'), null);
+
+// Synced Autoura bands (1 Dec 2026): used only when 1–8 are all covered.
+const perPax: Band[] = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ minPax: n, maxPax: n, perPerson: 200 - n * 10 }));
+assert.equal(usableBands(perPax)?.length, 8);
+assert.equal(usableBands(perPax.filter((b) => b.minPax !== 5)), null, 'a gap at 5 travellers → no table');
+assert.equal(usableBands([]), null);
+assert.equal(usableBands(null), null);
+assert.equal(usableBands(perPax.map((b) => (b.minPax === 3 ? { ...b, perPerson: 0 } : b))), null, 'a zero price → no table');
+assert.equal(fromPrice(perPax), 120);
 
 console.log('price-form: ok');

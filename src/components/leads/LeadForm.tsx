@@ -14,10 +14,12 @@ import { readUtm } from './utm';
 import { sessionAttribution } from '@/lib/measure/session';
 import { useLead } from './LeadProvider';
 import { LEAD_COPY, leadLocale, type LeadCopy } from './copy';
+import { tourBandsFor } from './tourPriceBands';
+import { bandFor, CHILD_SHARE } from '@/lib/pricing/travellers';
 
 /**
  * The short itinerary form (homepage rebuild, spec §9) — and, with
- * kind="day_tour", the "Check this date" request for one day tour.
+ * kind="day_tour", the "Get my exact price" request for one day tour.
  *
  * English-first by design (spec: translate after two weeks of data). Copy
  * lives here, not in messages/*.json, so ES/JA never render half-English UI:
@@ -118,10 +120,16 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
     isDay && typeof prefill?.priceFromEur === 'number' && prefill.priceFromEur > 0
       ? convertPrice(prefill.priceFromEur, currency, rates)
       : null;
-  // Owner, 30 Nov 2026: no "price × adults" total — the stored price is the 2-traveller rate and larger groups pay
-  // less per person. Until a tour has tier prices, the form shows that per-person rate with a note instead.
-  const estimatedTotal: number | null = null;
+  // Owner, 1 Dec 2026: when the tour has Autoura's price per group size, the form prices the number of adults
+  // chosen (per person and in all). Without them (30 Nov rule) no "price × adults" total: the stored price is
+  // the 2-traveller rate, shown per person with a note.
+  const bands = tourBandsFor(prefill?.tourSlug);
+  const band = bands ? bandFor(bands, adults) : null;
+  const bandPP = band ? convertPrice(band.perPerson, currency, rates) : null;
+  const bandChildPP = bandPP !== null ? Math.round(bandPP * CHILD_SHARE * 100) / 100 : null;
+  const estimatedTotal: number | null = bandPP !== null && children === 0 ? bandPP * adults : null;
   const perPersonLabel = unitPrice ? formatConverted(unitPrice, currency, L) : '';
+  const isProduct = !!prefill?.tourSlug;
   const journey = !isDay ? prefill?.journey : undefined;
   const sq = journey ? STYLE_QUESTIONS[journey][L] : null;
   const isSmallGroup = !isDay && prefill?.enquiryType === 'small_group';
@@ -449,11 +457,25 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
         </>
       )}
 
-      {isDay && (adults >= NINE_PLUS || perPersonLabel) && (
+      {bands && (adults >= NINE_PLUS || bandPP !== null) ? (
         <p className="lead-estimate" aria-live="polite">
-          {adults >= NINE_PLUS ? c.ninePlusNote : c.perPersonFrom(perPersonLabel)}
-          {children > 0 && adults < NINE_PLUS && ` ${c.childrenNote}`}
+          {adults >= NINE_PLUS || bandPP === null
+            ? c.ninePlusNote
+            : c.groupPrice(
+                formatConverted(bandPP, currency, L),
+                adults,
+                estimatedTotal !== null ? formatConverted(estimatedTotal, currency, L) : null,
+              )}
+          {children > 0 && bandChildPP !== null && adults < NINE_PLUS && ` ${(isDay ? c.childPriceDay : c.childPriceTrip)(formatConverted(bandChildPP, currency, L))}`}
         </p>
+      ) : (
+        isDay &&
+        (adults >= NINE_PLUS || perPersonLabel) && (
+          <p className="lead-estimate" aria-live="polite">
+            {adults >= NINE_PLUS ? c.ninePlusNote : c.perPersonFrom(perPersonLabel)}
+            {children > 0 && adults < NINE_PLUS && ` ${c.childrenNote}`}
+          </p>
+        )
       )}
 
       <div className="lead-row">
@@ -521,7 +543,13 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
       )}
 
       <button type="submit" className="lead-submit" disabled={state.phase === 'sending'}>
-        {state.phase === 'sending' ? c.sending : isDay ? c.submitDay : c.submitTrip}
+        {state.phase === 'sending'
+          ? c.sending
+          : (isDay || isProduct) && adults >= NINE_PLUS
+            ? c.submitNinePlus
+            : isDay || isProduct
+              ? c.submitExact
+              : c.submitTrip}
       </button>
       <p className="lead-fine">{c.fine(full)}</p>
     </form>

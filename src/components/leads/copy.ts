@@ -58,6 +58,13 @@ export interface LeadCopy {
   notesPlaceholderDay: string;
   submitTrip: string;
   submitDay: string;
+  /** Product forms (owner, 1 Dec 2026): "Get my exact price"; 9+ adults: "Customise this trip". */
+  submitExact: string;
+  submitNinePlus: string;
+  /** Autoura price for the chosen group: per person, and in all when no children are added. */
+  groupPrice: (perPerson: string, adults: number, total: string | null) => string;
+  childPriceDay: (price: string) => string;
+  childPriceTrip: (price: string) => string;
   sending: string;
   fine: (full: string) => string;
   monthLabel: (d: Date) => string;
@@ -123,7 +130,13 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     notesPlaceholderTrip: 'Interests, must-sees, mobility',
     notesPlaceholderDay: 'Hotel, pickup time, anything else',
     submitTrip: 'Send me my itinerary',
-    submitDay: 'Check this date',
+    submitDay: 'Get my exact price',
+    submitExact: 'Get my exact price',
+    submitNinePlus: 'Customise this trip',
+    groupPrice: (p, n, total) =>
+      `${p} per person for ${n} ${n === 1 ? 'traveller' : 'travellers'}${total ? `, ${total} in all` : ''}. We confirm the exact price with your date.`,
+    childPriceDay: (p) => `Children aged 6 to 11: ${p} each; under 6 go free.`,
+    childPriceTrip: (p) => `Children aged 2 to 11: ${p} each.`,
     sending: 'Sending…',
     fine: (full) => `Free, no obligation. ${full} We use your details only to answer this request.`,
     monthLabel: (d) => d.toLocaleString('en-GB', { month: 'long', year: 'numeric' }),
@@ -187,7 +200,13 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     notesPlaceholderTrip: 'Intereses, visitas imprescindibles, movilidad',
     notesPlaceholderDay: 'Hotel, hora de recogida, cualquier otra cosa',
     submitTrip: 'Enviarme mi itinerario',
-    submitDay: 'Consultar esta fecha',
+    submitDay: 'Quiero mi precio exacto',
+    submitExact: 'Quiero mi precio exacto',
+    submitNinePlus: 'Personaliza este viaje',
+    groupPrice: (p, n, total) =>
+      `${p} por persona para ${n} ${n === 1 ? 'viajero' : 'viajeros'}${total ? `, ${total} en total` : ''}. Te confirmamos el precio exacto con tu fecha.`,
+    childPriceDay: (p) => `Niños de 6 a 11 años: ${p} cada uno; los menores de 6 van gratis.`,
+    childPriceTrip: (p) => `Niños de 2 a 11 años: ${p} cada uno.`,
     sending: 'Enviando…',
     fine: (full) => `Gratis y sin compromiso. ${full} Solo usamos tus datos para responder a esta solicitud.`,
     monthLabel: (d) => {
@@ -254,7 +273,12 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     notesPlaceholderTrip: '興味のあること、必ず訪れたい場所、移動で配慮が必要なことなど',
     notesPlaceholderDay: 'ホテル名、お迎えの時間、その他のご要望など',
     submitTrip: '旅程を受け取る',
-    submitDay: 'この日付で確認',
+    submitDay: '正確な料金を問い合わせる',
+    submitExact: '正確な料金を問い合わせる',
+    submitNinePlus: 'この旅をカスタマイズ',
+    groupPrice: (p, n, total) => `${n}名様ご参加の場合、お一人様${p}${total ? `（合計${total}）` : ''}。ご希望の日程にあわせて正確な料金をご案内します。`,
+    childPriceDay: (p) => `6〜11歳のお子さまはお一人様${p}、6歳未満は無料です。`,
+    childPriceTrip: (p) => `2〜11歳のお子さまはお一人様${p}です。`,
     sending: '送信中…',
     fine: (full) => `無料・義務なし。${full}いただいた情報は、このお問い合わせへの回答にのみ使用します。`,
     monthLabel: (d) => new Intl.DateTimeFormat('ja', { year: 'numeric', month: 'long' }).format(d),

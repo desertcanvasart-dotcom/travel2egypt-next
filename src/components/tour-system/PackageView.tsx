@@ -25,6 +25,7 @@ import { HOME_COPY, homeLocale } from '../home-sales/copy';
 import { buildProductOffer } from '@/lib/productOffer';
 import { getTourPricing } from '@/lib/autoura/tourPricing';
 import { PriceCalculatorBlock } from '../product/PriceCalculatorBlock';
+import { RegisterTourBands } from '../leads/tourPriceBands';
 import { buildDepartures, type RawDeparture } from './departures';
 import '@/styles/tour-system.css';
 
@@ -53,6 +54,7 @@ export interface PackageDoc {
   priceBasis?: 'perPerson' | 'perCar' | null;
   /** Live prices from Autoura (price calculator; off unless PRICE_FORM_ENABLED). */
   autouraSlug?: string | null;
+  groupBands?: Array<{ minPax: number; maxPax: number; perPerson: number }> | null;
   enSlug?: string | null;
   priceTiers?: Array<{ name?: string; sub?: string; price?: number; unit?: string }> | null;
   priceNote?: string;
@@ -490,6 +492,7 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
               heroed
               notes={tour.priceNote ? <p className="price-note">{tour.priceNote}</p> : null}
             />
+            {pricing && <RegisterTourBands slug={tour.slug} bands={pricing.bands} />}
             {pricing && (
               <PriceCalculatorBlock
                 locale={locale}

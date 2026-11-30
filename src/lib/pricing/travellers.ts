@@ -96,3 +96,13 @@ export function quote({
   const total = cents(adultPerPerson * adults + childPerPerson * kids);
   return { adultPerPerson, childPerPerson, total, overMax: false, upliftPercent: uplift };
 }
+
+/** Bands the calculator can use: whole numbers, 1–8 covered without gaps. */
+export function usableBands(bands: Band[] | null | undefined): Band[] | null {
+  if (!bands?.length) return null;
+  const ok = bands.filter(
+    (b) => Number.isInteger(b.minPax) && Number.isInteger(b.maxPax) && b.minPax >= 1 && b.maxPax >= b.minPax && b.perPerson > 0,
+  );
+  for (let n = 1; n <= MAX_ADULTS; n++) if (!ok.some((b) => b.minPax <= n && n <= b.maxPax)) return null;
+  return ok;
+}

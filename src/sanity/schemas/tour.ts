@@ -537,6 +537,55 @@ export const tourSchema = defineType({
         ),
     }),
 
+    defineField({
+      name: 'groupPrices',
+      title: 'Price per group size (from Autoura)',
+      description:
+        "Per-person price for 1–8 travellers, per guide language, computed by Autoura's pricing engine and written by scripts/autoura/sync-group-prices.mjs. Do not edit here: fix the rates in Autoura and re-run the sync. A language with no row shows no price table on that language's page.",
+      type: 'array',
+      group: 'pricing',
+      readOnly: true,
+      hidden: ({ document }) => document?.tourMode === 'group',
+      of: [
+        {
+          type: 'object',
+          name: 'groupPriceLang',
+          fields: [
+            defineField({ name: 'lang', title: 'Guide language', type: 'string' }),
+            defineField({
+              name: 'bands',
+              title: 'Per person by group size (EUR)',
+              type: 'array',
+              of: [
+                {
+                  type: 'object',
+                  name: 'groupPriceBand',
+                  fields: [
+                    defineField({ name: 'minPax', type: 'number' }),
+                    defineField({ name: 'maxPax', type: 'number' }),
+                    defineField({ name: 'perPerson', type: 'number' }),
+                  ],
+                  preview: {
+                    select: { a: 'minPax', b: 'maxPax', p: 'perPerson' },
+                    prepare: ({ a, b, p }: { a?: number; b?: number; p?: number }) => ({ title: a === b ? `${a} travellers` : `${a}–${b} travellers`, subtitle: p != null ? `€${p} per person` : '' }),
+                  },
+                },
+              ],
+            }),
+          ],
+          preview: { select: { lang: 'lang' }, prepare: ({ lang }: { lang?: string }) => ({ title: `Guide: ${lang ?? '?'}` }) },
+        },
+      ],
+    }),
+    defineField({
+      name: 'groupPricesSource',
+      title: 'Group prices: Autoura template and sync date',
+      type: 'string',
+      group: 'pricing',
+      readOnly: true,
+      hidden: ({ document }) => document?.tourMode === 'group',
+    }),
+
     // ── Scheduled departures (group packages only) ────────────────────
     defineField({
       name: 'basePrice',

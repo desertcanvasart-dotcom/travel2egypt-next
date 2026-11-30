@@ -164,7 +164,7 @@ const EN: HomeCopy = {
     intro: 'Every tour is private and can be changed: dates, hotels, pace and sites.',
     basis: 'per person, 2 sharing, 4★/5★ hotels',
     view: 'View tour',
-    customise: 'Customise',
+    customise: 'Get my exact price',
     seeAll: 'See all Egypt tours →',
     smallGroup: 'Small-group departures →',
     cards: {
@@ -197,7 +197,7 @@ const EN: HomeCopy = {
     intro:
       'Private or small-group, with a licensed Egyptologist guide. Every tour lists exactly what’s included. Pick a date and we confirm it.',
     tabsLabel: 'Day tours by city',
-    check: 'Check this date',
+    check: 'Get my exact price',
     private: 'Private',
     smallGroup: 'Small group',
     cities: {
@@ -318,7 +318,7 @@ const ES: HomeCopy = {
     intro: 'Todos los viajes son privados y se pueden cambiar: fechas, hoteles, ritmo y visitas.',
     basis: 'por persona, en habitación doble, hoteles de 4★/5★',
     view: 'Ver viaje',
-    customise: 'Personalizar',
+    customise: 'Quiero mi precio exacto',
     seeAll: 'Ver todos los viajes por Egipto →',
     smallGroup: 'Salidas en grupo reducido →',
     cards: {
@@ -357,7 +357,7 @@ const ES: HomeCopy = {
     intro:
       'Privadas o en grupo reducido, con un guía egiptólogo con licencia. Cada excursión indica exactamente qué incluye. Elige una fecha y te la confirmamos.',
     tabsLabel: 'Excursiones por ciudad',
-    check: 'Consultar esta fecha',
+    check: 'Quiero mi precio exacto',
     private: 'Privada',
     smallGroup: 'Grupo reducido',
     cities: {
@@ -506,7 +506,7 @@ const JA: HomeCopy = {
     intro: 'すべてプライベートツアーです。日程、ホテル、ペース、訪問地を自由に変更できます。',
     basis: '2名1室利用時の1名様料金・4つ星／5つ星ホテル',
     view: '詳細を見る',
-    customise: 'カスタマイズ',
+    customise: '正確な料金を問い合わせる',
     seeAll: 'エジプトツアーをすべて見る →',
     smallGroup: '少人数グループの出発日 →',
     cards: {
@@ -545,7 +545,7 @@ const JA: HomeCopy = {
     intro:
       'プライベートまたは少人数グループで、観光省認可のエジプト学者ガイドがご案内します。含まれるものは各ツアーのページに明記しています。日付を選んでいただければ、空き状況を確認してご連絡します。',
     tabsLabel: '都市別の日帰りツアー',
-    check: 'この日付で確認',
+    check: '正確な料金を問い合わせる',
     private: 'プライベート',
     smallGroup: '少人数グループ',
     cities: {

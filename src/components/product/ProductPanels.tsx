@@ -179,7 +179,7 @@ export async function MultiDayPanel({
       {extra && <div className="pdp-extra">{extra}</div>}
       <div className="pdp-actions">
         <ProductLeadButton location="product_panel" prefill={prefill} className="pdp-btn pdp-btn--primary">
-          {t('ctaCustomise')}
+          {t('ctaExactPrice')}
         </ProductLeadButton>
         <ProductWhatsApp href={waHref} location="product_panel" tourSlug={slug} className="pdp-btn pdp-btn--ghost">
           {t('ctaWhatsApp')}
@@ -268,7 +268,7 @@ export async function DayHeroFacts({
           </ProductSawaLink>
         ) : (
           <ProductLeadButton location="product_hero" prefill={prefill} className="pdp-btn pdp-btn--primary">
-            {multi ? t('ctaCustomise') : t('ctaCheckDate')}
+            {t('ctaExactPrice')}
           </ProductLeadButton>
         )}
         <ProductWhatsApp href={waHref} location="product_hero" tourSlug={slug} className="pdp-link">
@@ -392,7 +392,7 @@ export async function MidCta({ locale, kind, slug, title, waHref, durationDays, 
         </ProductSawaLink>
       ) : (
         <ProductLeadButton location="product_mid" prefill={prefill} className="pdp-btn pdp-btn--primary">
-          {kind === 'multi' ? t('ctaCustomise') : t('ctaCheckDate')}
+          {t('ctaExactPrice')}
         </ProductLeadButton>
       )}
       <ProductWhatsApp href={waHref} location="product_mid" tourSlug={slug} className="pdp-link">
@@ -430,7 +430,7 @@ export async function EndBlock({ locale, kind, slug, title, waHref, durationDays
               </ProductSawaLink>
             ) : (
               <ProductLeadButton location="product_end" prefill={prefill} className="cta-btn cta-btn--primary">
-                {kind === 'multi' ? t('ctaCustomise') : t('ctaCheckDate')} <span className="cta-arrow" aria-hidden>→</span>
+                {t('ctaExactPrice')} <span className="cta-arrow" aria-hidden>→</span>
               </ProductLeadButton>
             )}
             <ProductWhatsApp href={waHref} location="product_end" tourSlug={slug} className="cta-btn cta-btn--ghost">
