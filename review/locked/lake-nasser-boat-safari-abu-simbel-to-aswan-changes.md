@@ -24,3 +24,14 @@ New product, owner brief 29 Nov 2026. No old page, so no redirects. All sources 
 - **Naturalist in English,** as the birdwatching guides; the Egyptologist in your language. Asked in open items.
 - **Removed / not used:** the birdwatching file's 07:30 pickup, "about three hours" drive and the return to Abu Simbel (this trip flies in and sails north to Aswan); the two-boat option and "up to 4 guests" (different boat); "toilet and shower aboard" (unknown for the partner's boat); the cruise's "The ship is shared" lines (this boat is private); the cruise's "This is not a Nile cruise" opening (no comparisons with other trips).
 - No boat name, no partner name, no person's name, no timings beyond the approved Abu Simbel dates, no distances, no prices.
+
+## Owner's answers, 30 Nov 2026 (applied in EN, ES and JA)
+
+1. **Boat named Lazuli** (replaces the 10 Nov "Lake Nasser boats not named" rule for this page). Named in the Panel Nights row ("3 aboard Lazuli, a small private boat on Lake Nasser"), the Opening, Your stay → The boat, and the Included nights row. ES: "el Lazuli"; JA: ラズリ号 (as M/S サラ号 on the cruise pages).
+2. **Four cabins, at most 8 travellers.** Every "three or four cabins" is now "four cabins" (Panel, Opening, The boat). Panel Group size: "your party alone, up to 8 travellers, two to a cabin, four cabins"; The boat adds "so up to 8 travellers". JA says 8名様まで (not 最大, which the superlative lint flags).
+3. **Egyptologist aboard all three nights:** Your stay → Your guides now says the Egyptologist "stays aboard with you all three nights and guides you at the temples". Nothing added for the naturalist (not known).
+4. **Swimming:** confirmed; wording unchanged (crew decides, crocodiles named, never in "The day" rows).
+5. **Day 4 lunch included.** Day 4 Morning: after breakfast the motorboat takes you from the boat to New Kalabsha (Kalabsha, Beit el-Wali, Kertassi). New Day 4 **Midday** paragraph: back aboard for a last lunch, then you leave the boat near the High Dam for the transfer to Aswan. Meals row: Breakfast · lunch. Pace row adds "lunch aboard". "Full board … to breakfast on Day 4" → "to lunch on Day 4" in Your stay (Every day) and Included. Replaces the earlier "Day 4 meals: breakfast only" choice.
+6. **Price on request, permanently.** Panel From placeholder row left as it is (the site hides it and shows "price on request"). New last Worth-knowing bullet: "There is no fixed price: we quote each journey on your group size, your dates and the boat’s availability." (ES: "No hay un precio fijo: presupuestamos cada viaje según el tamaño de tu grupo, tus fechas y la disponibilidad del barco." JA: 「決まった料金はありません。人数、日程、ボートの空き状況に合わせて、旅ごとにお見積もりします。」)
+
+Importer dry run after the changes (30 Nov): numeric gate clean in ES and JA, verbatim pre-flight 144/144 ×3, content-lint 0 aborts (24 superlative flags, all in unchanged copy), Day 4 meals [bl] in all three languages. No config change needed.
