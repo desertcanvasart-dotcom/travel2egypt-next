@@ -6,8 +6,8 @@
 
 **Type:** Private, the whole boat for your party · **Duration:** 4 days, 3 nights
 **Route:** Abu Simbel · Qasr Ibrim · Amada · Wadi es-Sebua · Kalabsha · Aswan
-**Nights:** 3 aboard a small private boat on Lake Nasser
-**Group size:** your party alone, two to a cabin; the boat has three or four cabins
+**Nights:** 3 aboard Lazuli, a small private boat on Lake Nasser
+**Group size:** your party alone, up to 8 travellers, two to a cabin, four cabins
 **Season:** October to April
 **Dates:** any date, by arrangement
 **From:** {lowest per-person tier} per person · price depends on group size
@@ -19,7 +19,7 @@
 
 ## Opening
 
-This is Lake Nasser at a walking pace: three nights on a small boat with three or four cabins, all of them for your party, sailing north from Abu Simbel to Aswan. The temples of Lower Nubia were cut from their sites in the 1960s and rebuilt on higher ground before the water rose, and you reach them from the lake. Between them, the days belong to the lake itself: birds at dawn and dusk, walks where the water meets the desert, and nights on deck under a dark sky.
+This is Lake Nasser at a walking pace: three nights on Lazuli, a small boat with four cabins, all of them for your party, sailing north from Abu Simbel to Aswan. The temples of Lower Nubia were cut from their sites in the 1960s and rebuilt on higher ground before the water rose, and you reach them from the lake. Between them, the days belong to the lake itself: birds at dawn and dusk, walks where the water meets the desert, and nights on deck under a dark sky.
 
 ---
 
@@ -100,13 +100,15 @@ Starting at Abu Simbel puts Ramses II’s cliff temples first, then lets the lak
 
 **Early morning.** A last hour of birdwatching from the deck while the lake is quiet.
 
-**Morning.** Breakfast on board, and you leave the boat near the High Dam. A short motorboat crossing takes you to New Kalabsha island, where three monuments were rebuilt: the Temple of Kalabsha, built in the Roman period for the Nubian god Mandulis; Beit el-Wali, a rock-cut temple of Ramses II whose coloured reliefs show his campaigns; and the Kiosk of Kertassi, a small Roman structure with two Hathor-headed columns. Then the transfer to Aswan.
+**Morning.** Breakfast on board, then a short motorboat crossing takes you from the boat to New Kalabsha island, where three monuments were rebuilt: the Temple of Kalabsha, built in the Roman period for the Nubian god Mandulis; Beit el-Wali, a rock-cut temple of Ramses II whose coloured reliefs show his campaigns; and the Kiosk of Kertassi, a small Roman structure with two Hathor-headed columns.
+
+**Midday.** Back aboard for a last lunch. Then you leave the boat near the High Dam for the transfer to Aswan.
 
 **The day:** birdwatching from the deck · Temple of Kalabsha · Beit el-Wali · Kiosk of Kertassi
 **Overnight:** —
-**Meals:** Breakfast
+**Meals:** Breakfast · lunch
 **Travel:** Private transfers · motorboat to New Kalabsha · meet and assist at Aswan airport or station, or transfer to your Aswan hotel
-**Pace:** An early hour on deck, a morning of visits, then onward
+**Pace:** An early hour on deck, a morning of visits, lunch aboard, then onward
 
 ---
 
@@ -116,15 +118,15 @@ Starting at Abu Simbel puts Ramses II’s cliff temples first, then lets the lak
 
 ## Your stay and travel
 
-**The boat:** a small boat with three or four cabins, all of them for your party, two to a cabin, with a shaded deck. You sleep aboard all three nights. The crew prepares the meals, served aboard or from a supporting catering boat, depending on the vessel arrangement confirmed in your proposal. Photographs of the boat, the cabin layout and the bathroom arrangements are sent to you before you book.
+**The boat:** Lazuli, a small boat with four cabins, all of them for your party, two to a cabin, so up to 8 travellers, with a shaded deck. You sleep aboard all three nights. The crew prepares the meals, served aboard or from a supporting catering boat, depending on the vessel arrangement confirmed in your proposal. Photographs of the boat, the cabin layout and the bathroom arrangements are sent to you before you book.
 
-**Your guides:** a licensed Egyptologist in your language (English, Spanish or Japanese) at the temples, and a naturalist for the birds and the desert, in English.
+**Your guides:** a licensed Egyptologist in your language (English, Spanish or Japanese), who stays aboard with you all three nights and guides you at the temples, and a naturalist for the birds and the desert, in English.
 
 **Arriving and leaving:** meet and assist at Abu Simbel airport, and in Aswan for your onward journey by air or rail, or a transfer to your hotel.
 
 **On the lake:** short boat transfers to the landing sites, guided walks ashore, and a swim at sheltered spots when the crew says it is safe.
 
-**Every day:** full board from lunch on Day 1 to breakfast on Day 4, with drinking water, tea, coffee and soft drinks.
+**Every day:** full board from lunch on Day 1 to lunch on Day 4, with drinking water, tea, coffee and soft drinks.
 
 ---
 
@@ -134,7 +136,7 @@ Starting at Abu Simbel puts Ramses II’s cliff temples first, then lets the lak
 - Private journey: the whole boat for your party
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese) at the temples
 - A naturalist guide for the birds and the desert, in English
-- Three nights aboard a small private boat, full board from lunch on Day 1 to breakfast on Day 4
+- Three nights aboard Lazuli, a small private boat, full board from lunch on Day 1 to lunch on Day 4
 - Drinking water, tea, coffee and soft drinks
 - Crew and fuel for the agreed itinerary
 - Guided birdwatching, desert walks and dune exploration
@@ -177,6 +179,7 @@ Starting at Abu Simbel puts Ramses II’s cliff temples first, then lets the lak
 - Bring binoculars, comfortable walking shoes, sun protection, swimwear, a refillable water bottle and a warm layer for the cool mornings and evenings.
 - The anchorages and landing sites depend on permissions, weather, water levels and local conditions on the day.
 - Tipping the boat crew is customary and expected. Budget for it separately.
+- There is no fixed price: we quote each journey on your group size, your dates and the boat’s availability.
 
 ---
 

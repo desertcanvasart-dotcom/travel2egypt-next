@@ -6,8 +6,8 @@
 
 **Tipo:** privado, el barco entero para tu grupo · **Duración:** 4 días, 3 noches
 **Ruta:** Abu Simbel · Qasr Ibrim · Amada · Wadi es-Sebua · Kalabsha · Asuán
-**Noches:** 3 a bordo de un pequeño barco privado en el lago Nasser
-**Tamaño del grupo:** solo tu grupo, dos por camarote; el barco tiene tres o cuatro camarotes
+**Noches:** 3 a bordo del Lazuli, un pequeño barco privado en el lago Nasser
+**Tamaño del grupo:** solo tu grupo, hasta 8 viajeros, dos por camarote, cuatro camarotes
 **Temporada:** de octubre a abril
 **Fechas:** cualquier fecha, a convenir
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
@@ -19,7 +19,7 @@
 
 ## Apertura
 
-Este es el lago Nasser a paso tranquilo: tres noches en un barco pequeño de tres o cuatro camarotes, todos para tu grupo, navegando hacia el norte de Abu Simbel a Asuán. Los templos de la Baja Nubia se cortaron de sus emplazamientos en los años sesenta y se reconstruyeron en terreno más alto antes de que subiera el agua, y llegas a ellos desde el lago. Entre uno y otro, los días son del propio lago: aves al amanecer y al atardecer, paseos donde el agua se encuentra con el desierto y noches en cubierta bajo un cielo oscuro.
+Este es el lago Nasser a paso tranquilo: tres noches en el Lazuli, un barco pequeño de cuatro camarotes, todos para tu grupo, navegando hacia el norte de Abu Simbel a Asuán. Los templos de la Baja Nubia se cortaron de sus emplazamientos en los años sesenta y se reconstruyeron en terreno más alto antes de que subiera el agua, y llegas a ellos desde el lago. Entre uno y otro, los días son del propio lago: aves al amanecer y al atardecer, paseos donde el agua se encuentra con el desierto y noches en cubierta bajo un cielo oscuro.
 
 ---
 
@@ -100,13 +100,15 @@ Empezar en Abu Simbel pone primero los templos rupestres de Ramsés II y deja de
 
 **Primera hora.** Una última hora de observación de aves desde la cubierta, mientras el lago está en calma.
 
-**Mañana.** Desayuno a bordo, y dejas el barco cerca de la Gran Presa. Una breve travesía en lancha motora te lleva a la isla de Nueva Kalabsha, donde se reconstruyeron tres monumentos: el templo de Kalabsha, construido en época romana para el dios nubio Mandulis; Beit el-Wali, un templo rupestre de Ramsés II cuyos relieves de colores muestran sus campañas, y el quiosco de Kertassi, una pequeña construcción romana con dos columnas con cabeza de Hathor. Después, el traslado a Asuán.
+**Mañana.** Desayuno a bordo y, después, una breve travesía en lancha motora te lleva del barco a la isla de Nueva Kalabsha, donde se reconstruyeron tres monumentos: el templo de Kalabsha, construido en época romana para el dios nubio Mandulis; Beit el-Wali, un templo rupestre de Ramsés II cuyos relieves de colores muestran sus campañas, y el quiosco de Kertassi, una pequeña construcción romana con dos columnas con cabeza de Hathor.
+
+**Mediodía.** De vuelta a bordo para un último almuerzo. Después dejas el barco cerca de la Gran Presa para el traslado a Asuán.
 
 **El día:** observación de aves desde la cubierta · templo de Kalabsha · Beit el-Wali · quiosco de Kertassi
 **Noche:** —
-**Comidas:** desayuno
+**Comidas:** desayuno · almuerzo
 **Traslados:** traslados privados · lancha motora a Nueva Kalabsha · asistencia en el aeropuerto o la estación de Asuán, o traslado a tu hotel de Asuán
-**Ritmo:** una primera hora en cubierta, una mañana de visitas y, después, a seguir viaje
+**Ritmo:** una primera hora en cubierta, una mañana de visitas, el almuerzo a bordo y, después, a seguir viaje
 
 ---
 
@@ -116,15 +118,15 @@ Empezar en Abu Simbel pone primero los templos rupestres de Ramsés II y deja de
 
 ## Alojamiento y traslados
 
-**El barco:** un barco pequeño de tres o cuatro camarotes, todos para tu grupo, dos por camarote, con una cubierta a la sombra. Duermes a bordo las tres noches. La tripulación prepara las comidas, que se sirven a bordo o desde un barco de apoyo, según la configuración confirmada en tu propuesta. Antes de reservar te enviamos fotos del barco, la distribución de los camarotes y el aseo.
+**El barco:** el Lazuli, un barco pequeño de cuatro camarotes, todos para tu grupo, dos por camarote, es decir, hasta 8 viajeros, con una cubierta a la sombra. Duermes a bordo las tres noches. La tripulación prepara las comidas, que se sirven a bordo o desde un barco de apoyo, según la configuración confirmada en tu propuesta. Antes de reservar te enviamos fotos del barco, la distribución de los camarotes y el aseo.
 
-**Tus guías:** un egiptólogo con licencia en tu idioma (español) en los templos, y un naturalista para las aves y el desierto, en inglés.
+**Tus guías:** un egiptólogo con licencia en tu idioma (español), que se queda a bordo contigo las tres noches y te guía en los templos, y un naturalista para las aves y el desierto, en inglés.
 
 **Llegada y salida:** asistencia en el aeropuerto de Abu Simbel, y en Asuán para tu viaje en avión o en tren, o traslado a tu hotel.
 
 **En el lago:** breves traslados en barca a los puntos de desembarco, paseos guiados en tierra y un baño en rincones resguardados cuando la tripulación dice que es seguro.
 
-**Cada día:** pensión completa desde el almuerzo del día 1 hasta el desayuno del día 4, con agua potable, té, café y refrescos.
+**Cada día:** pensión completa desde el almuerzo del día 1 hasta el almuerzo del día 4, con agua potable, té, café y refrescos.
 
 ---
 
@@ -134,7 +136,7 @@ Empezar en Abu Simbel pone primero los templos rupestres de Ramsés II y deja de
 - Viaje privado: el barco entero para tu grupo
 - Un egiptólogo con licencia en tu idioma (español) en los templos
 - Un guía naturalista para las aves y el desierto, en inglés
-- Tres noches a bordo de un pequeño barco privado, en pensión completa desde el almuerzo del día 1 hasta el desayuno del día 4
+- Tres noches a bordo del Lazuli, un pequeño barco privado, en pensión completa desde el almuerzo del día 1 hasta el almuerzo del día 4
 - Agua potable, té, café y refrescos
 - Tripulación y combustible para el itinerario acordado
 - Observación de aves guiada, paseos por el desierto y exploración de dunas
@@ -177,6 +179,7 @@ Empezar en Abu Simbel pone primero los templos rupestres de Ramsés II y deja de
 - Lleva prismáticos, calzado cómodo para caminar, protección solar, bañador, una botella de agua reutilizable y algo de abrigo para las mañanas y las noches frescas.
 - Los fondeaderos y los puntos de desembarco dependen de los permisos, el tiempo, el nivel del agua y las condiciones locales de cada día.
 - La propina a la tripulación del barco es habitual y se espera. Calcúlala aparte.
+- No hay un precio fijo: presupuestamos cada viaje según el tamaño de tu grupo, tus fechas y la disponibilidad del barco.
 
 ---
 
