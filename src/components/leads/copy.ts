@@ -92,7 +92,7 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
   en: {
     tripTitle: 'Get your free itinerary',
     tripIntro: 'Tell us your dates. We send back a day-by-day plan and a firm price, free and with no obligation.',
-    dayTitle: 'Check a date',
+    dayTitle: 'Get your exact price',
     dayIntro:
       'Tell us the day and how many of you. We confirm availability and the price by email, by 8 PM Cairo time the same day or by 10 AM the next morning.',
     close: 'Close',
@@ -162,7 +162,7 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
   es: {
     tripTitle: 'Tu itinerario gratis',
     tripIntro: 'Cuéntanos tus fechas. Te enviamos un plan día a día y un precio cerrado, gratis y sin compromiso.',
-    dayTitle: 'Consulta una fecha',
+    dayTitle: 'Tu precio exacto',
     dayIntro:
       'Dinos el día y cuántas personas viajan. Te confirmamos la disponibilidad y el precio por correo electrónico antes de las 20:00 (hora de El Cairo) el mismo día, o antes de las 10:00 de la mañana siguiente.',
     close: 'Cerrar',
@@ -235,7 +235,7 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
   ja: {
     tripTitle: '無料で旅程を受け取る',
     tripIntro: '日程をお知らせください。日ごとのプランと確定料金を、無料・義務なしでお送りします。',
-    dayTitle: '日付を確認する',
+    dayTitle: '正確な料金を確認する',
     dayIntro:
       'ご希望の日付と人数をお知らせください。空き状況と料金を、カイロ時間の当日20時まで、または翌朝10時までにメールでご連絡します。',
     close: '閉じる',
