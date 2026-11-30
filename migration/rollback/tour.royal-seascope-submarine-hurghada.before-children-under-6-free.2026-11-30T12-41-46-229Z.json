@@ -1,0 +1,1824 @@
+{
+ "_createdAt": "2026-05-28T11:45:36Z",
+ "_id": "tour.royal-seascope-submarine-hurghada",
+ "_rev": "oQIoOuFCFepdOsaLW4SPZd",
+ "_type": "tour",
+ "_updatedAt": "2026-11-28T18:16:45Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Families with young children, older travellers, non-swimmers, and anyone wary of enclosed spaces who still wants the reef from below the line — not the same product as the Sindbad submarine, which fully dives to around 22 m"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Familias con niños pequeños, viajeros mayores, no nadadores y quienes recelan de los espacios cerrados pero aún quieren ver el arrecife desde abajo de la línea, no es el mismo producto que el submarino Sindbad, que sí se sumerge hasta unos 22 m"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "泳がず濡れずに、窓越しでサンゴ礁と魚群を見たいご家族・お子様連れ・ご高齢の旅人"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Seeing the Red Sea from the Inside Out"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Hurghada sits on one of the planet's most celebrated stretches of coral coastline, yet most visitors experience it only from the surface — a snorkelling mask here, a glass-bottomed boat there. The Royal Seascope semi-submarine changes that calculation. Passengers sit in an air-conditioned observation cabin set below the waterline, with the reef on the other side of a large window rather than a wetsuit. No swimming ability required, no certification, no gear. You simply board, take a seat, and watch."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a half-day excursion — relaxed in pace and genuinely accessible. It suits families with young children, travellers who are curious about the Red Sea but not ready to dive or snorkel, older visitors who want comfort without compromise, and anyone whose itinerary has one free morning or afternoon. It is not an adrenaline experience; it is an observational one, and the distinction matters."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "A practical note on what the Royal Seascope is: a "
+      },
+      {
+       "_key": "000000000007",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "semi-submarine"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": ", not a true submarine. The upper deck stays above the waterline; passengers descend a short stair into a glassed observation cabin that sits roughly three metres below the surface, viewing the reef in the shallow, sunlit water around the hull. (If you want a vessel that actually dives — down to around 22 metres — that is the separate Sindbad submarine, a different product.) The Seascope's shallow, near-surface design is exactly why it is comfortable for children, for anyone wary of enclosed spaces, and for those who simply want the view without the dive."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The hotel transfer is "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private to your party"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "; the semi-submarine itself is a "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "shared vessel"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": " carrying up to 44 passengers, run by its crew. The trip "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "takes bookings from a single seat upward"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ", with no minimum group, and "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": " is provided. There is "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "no minimum age"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": " — families are welcome, and the low, wide windows are positioned for children to see clearly from a seated position."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Hotel pickup comes first — a private, air-conditioned transfer from your Hurghada accommodation to the Sinbad pier, roughly 20 to 30 minutes depending on where you're staying in the resort strip. The pier itself is a working harbour rather than a polished marina, which gives it an honest character."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Once aboard the Royal Seascope, the vessel moves out over the reef and you descend the short stair into the observation cabin. From there the viewing windows are wide and positioned at seated eye level, giving a clear, unobstructed line of sight into the coral in the shallow water alongside. Coral formations here tend to vary between staghorn and brain corals, with sea fans and table corals where the reef shelves away. Fish movement around the vessel is often considerable — the hull attracts smaller species, which in turn attract larger ones, and the viewing window fills quickly if you pay attention to the layering of activity rather than waiting passively for something spectacular to swim past."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "After the underwater-viewing phase, the vessel returns to the pier and a transfer takes you back to your hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "A Note on the Trip"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a half-day outing — roughly two to three hours door to door, including the private transfers each way. The Seascope works close to shore over Hurghada's near-coast reefs, so there is no long open-water crossing; the underwater-viewing window itself runs around fifty minutes. Departures are typically in the morning, when the light through the water is strongest."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "The Red Sea Context"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The Red Sea is one of the world's northernmost tropical seas — a narrow, almost enclosed body of water that has been geologically isolated long enough to develop a high degree of endemic species, around a tenth of its fish found nowhere else on earth. The water temperature around Hurghada sits between 22°C and 28°C across the year, and visibility regularly exceeds 20 metres, which is what makes semi-submarine viewing viable: murky water would make the exercise pointless."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The reef systems directly off Hurghada have faced pressure from coastal development and tourism over the past three decades, and some degradation is visible if you know what healthy coral looks like. That context is worth holding alongside the genuine beauty. What remains is still substantive, and the Seascope's route is chosen to showcase the stronger sections."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Most of Hurghada's coastline is experienced at surface level — sun, salt, and a reef glimpsed through a mask."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "This is what lies just beneath it, seen clearly, from a seat."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "If you would rather actually descend rather than skim — fully enclosed cabin, around 22 metres of water above your head — ask about the Sindbad submarine instead. The Seascope is the right choice when comfort and ease are the brief."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Ver el mar Rojo desde dentro"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una hora cómoda con el arrecife al otro lado del cristal, sin equipo ni certificación."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Hurgada se asoma a uno de los tramos de costa coralina más celebrados del planeta, y sin embargo la mayoría de los visitantes lo experimentan solo desde la superficie: una máscara de snorkel por aquí, un barco con fondo de cristal por allá. El semisubmarino Royal Seascope cambia esa ecuación. Los pasajeros se sientan en una cabina de observación con aire acondicionado situada bajo la línea de flotación, con el arrecife al otro lado de una amplia ventana en vez de un neopreno. No hace falta saber nadar, ni tener certificación, ni equipo. Basta con embarcar, sentarse y mirar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Es una excursión de media jornada, de ritmo relajado y genuinamente accesible. Se ajusta a familias con niños pequeños, a viajeros con curiosidad por el mar Rojo que aún no están listos para bucear o hacer snorkel, a visitantes mayores que quieren confort sin sacrificios y a cualquiera que tenga una mañana o una tarde libre en su itinerario. No es una experiencia de adrenalina; es de observación, y la diferencia importa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Una nota práctica sobre qué es el Royal Seascope: un "
+      },
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "semisubmarino"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": ", no un submarino propiamente dicho. La cubierta superior permanece sobre la línea de flotación; los pasajeros bajan una escalera corta hasta una cabina acristalada situada a unos tres metros bajo la superficie, desde la que se ve el arrecife en el agua somera e iluminada por el sol alrededor del casco. (Si lo que busca es una embarcación que se sumerja de verdad —hasta unos 22 metros—, ese es el submarino Sindbad, un producto distinto.) El diseño somero y casi superficial del Seascope es exactamente lo que lo hace cómodo para los niños, para quien recele de los espacios cerrados y para quienes simplemente quieren la vista sin la inmersión."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "El traslado al hotel es "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "privado para su grupo"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "; el semisubmarino en sí es una "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "embarcación compartida"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " con capacidad de hasta 44 pasajeros, operada por su tripulación. La salida "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "acepta reservas desde una sola plaza"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", sin mínimo de grupo, y se incluye "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": ". "
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "No hay edad mínima"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": ": las familias son bienvenidas, y las ventanas bajas y anchas están colocadas para que los niños vean con claridad desde una posición sentada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "La recogida en el hotel es lo primero: un traslado privado con aire acondicionado desde su alojamiento en Hurgada hasta el muelle de Sinbad, de unos veinte a treinta minutos, según la zona en la franja hotelera. El muelle es un puerto operativo más que una marina pulida, y eso le da un carácter honesto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Una vez a bordo del Royal Seascope, la embarcación se desplaza sobre el arrecife y los pasajeros descienden la escalera corta hasta la cabina de observación. Desde allí, las "
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ventanas de visión"
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": " son anchas y están colocadas a la altura de los ojos en posición sentada, lo que ofrece una línea clara y sin obstáculos hacia el coral en el agua somera contigua. Las formaciones coralinas aquí suelen alternar entre coral cuerno de ciervo y coral cerebro, con abanicos de mar y corales mesa allí donde el arrecife se descuelga. El movimiento de peces alrededor de la embarcación suele ser considerable: el casco atrae especies pequeñas, que a su vez atraen a especies más grandes, y la ventana se llena enseguida si se presta atención al estratificado de la actividad antes que esperar pasivamente a que pase algo espectacular."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Tras la fase de visión bajo el agua, la embarcación regresa al muelle y un traslado devuelve al grupo al hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Una nota sobre la salida"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Es una salida de media jornada, de unas dos a tres horas de puerta a puerta, incluidos los traslados privados de ida y vuelta. El Seascope trabaja cerca de la costa, sobre los arrecifes próximos a Hurgada, así que no hay un cruce largo en mar abierto; la ventana de visión bajo el agua dura unos cincuenta minutos. Las salidas suelen ser por la mañana, cuando la luz a través del agua es más intensa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "El contexto del mar Rojo"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El mar Rojo es uno de los mares tropicales más septentrionales del mundo: una masa de agua estrecha y casi cerrada, geológicamente aislada durante el tiempo suficiente como para haber desarrollado un alto grado de especies endémicas; aproximadamente una décima parte de sus peces no se encuentra en ningún otro lugar de la tierra. La temperatura del agua en torno a Hurgada se mantiene entre los 22 y los 28 °C a lo largo del año, y la visibilidad supera con regularidad los 20 metros, que es lo que hace viable la visión desde semisubmarino: en aguas turbias, el ejercicio carecería de sentido."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Los sistemas de arrecife situados directamente frente a Hurgada han soportado la presión del desarrollo costero y del turismo en las tres últimas décadas, y se aprecia cierta degradación si se sabe qué aspecto tiene un coral sano. Ese contexto conviene tenerlo presente junto con la belleza real. Lo que queda es aún sustancial, y la ruta del Seascope está elegida para mostrar los tramos más fuertes."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "La mayor parte de la costa de Hurgada se vive a nivel de superficie: sol, sal y un arrecife entrevisto a través de una máscara."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Esto es lo que hay justo debajo, visto con claridad, desde un asiento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Si prefiere descender de verdad antes que rozar la superficie —cabina totalmente cerrada, unos 22 metros de agua sobre la cabeza—, pregunte por el submarino Sindbad. El Seascope es la elección adecuada cuando el confort y la sencillez son el encargo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "紅海を、内側から外へと見る"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "ハルガダは、地球上で最も名高い珊瑚の海岸線のひとつに面していますが、ほとんどの来訪者はそれを水面からしか体験しません——こちらでシュノーケルのマスク、あちらでガラス底のボート。ロイヤル・シースコープの半潜水艇は、その勘定を変えます。乗客は水面下に設けられた冷房付きの観覧キャビンに座り、ウェットスーツの代わりに大きな窓の向こうに礁を見ます。泳力は不要、資格も不要、装備も不要。ただ乗り込み、席に着き、眺めるだけです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "これは半日の遠出です——ペースはくつろいでおり、まぎれもなく利用しやすいものです。小さなお子様連れのご家族、紅海に興味はあってもダイビングやシュノーケルにはまだ踏み切れない旅行者、妥協なしの快適さを求めるご高齢の来訪者、そして行程に自由な午前か午後がひとつある、あらゆる方に向いています。これはアドレナリンの体験ではありません。観察の体験で、その区別は大切です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "ロイヤル・シースコープが何であるかについての実務的な注記。これは"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "半潜水艇"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "であって、本物の潜水艇ではありません。上のデッキは水面の上にとどまり、乗客は短い階段を下りて、水面のおよそ3メートル下にあるガラス張りの観覧キャビンに入り、船体のまわりの浅く日の差し込む水のなかの礁を眺めます。（実際に潜る——およそ22メートルまで下る——船をお求めなら、それは別商品のシンドバッド潜水艇です。）シースコープの浅い、ほぼ水面の設計こそが、お子様にも、囲まれた空間が苦手な方にも、そして単に潜らずに眺めを求める方にも快適である理由です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "ホテル送迎は"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "お客様のご一行だけのプライベート"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "です。半潜水艇そのものは、最大44名を乗せる"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "乗合の船"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "で、その乗組員が運航します。この遠出は"
+      },
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "一席から承り"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "、最少催行人数はなく、"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ミネラルウォーター1人1本"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "が用意されます。"
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "年齢制限はありません"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "——ご家族を歓迎します——低く幅広の窓は、お子様が座ったままはっきり見えるよう配されています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "まずホテルでのお迎えです——ハルガダのご宿泊先からシンバッド桟橋まで、リゾート一帯のどこにご滞在かによっておよそ20〜30分の、プライベートの冷房付き送迎です。桟橋そのものは、磨き上げられたマリーナというより稼働している港で、それが正直な趣を与えています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "ロイヤル・シースコープに乗り込むと、船は礁の上へと出ていき、短い階段を下りて観覧キャビンに入ります。そこから、観覧の窓は幅広く、座ったときの目の高さに配されていて、すぐ脇の浅い水のなかの珊瑚へと、さえぎられない明快な視界を与えてくれます。ここの珊瑚の形成は、ミドリイシ系とハマサンゴ系のあいだで変わる傾向にあり、礁が落ち込むところにはウミウチワやテーブル状の珊瑚が見られます。船のまわりの魚の動きはしばしば相当なものです——船体は小型の種を引き寄せ、それがさらに大型の種を引き寄せます。何か壮観なものが泳ぎ過ぎるのを受け身で待つよりも、活動の重なりに目を向ければ、観覧の窓はすぐに満たされます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "水中観覧の段階のあとは、船は桟橋へ戻り、送迎がホテルへとお連れします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "この遠出についての注記"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "これは半日の外出です——往復のプライベート送迎を含め、戸口から戸口までおよそ2〜3時間。シースコープはハルガダの近海の礁の上、岸の近くで動くので、長い外洋の横断はありません。水中観覧の窓そのものは、およそ50分です。出発は通常、水を通る光が最も強い午前です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "紅海の文脈"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "紅海は、世界で最も北に位置する熱帯の海のひとつ——細長く、ほとんど閉ざされた水域で、固有種を高い度合いで育むのに足るほど長く地質的に孤立してきました。その魚のおよそ十分の一は地球上のほかのどこにも見られません。ハルガダ周辺の水温は一年を通して22℃から28℃のあいだにあり、透明度はしばしば20メートルを超えます。これこそが半潜水艇の観覧を成り立たせるものです——濁った水ではこの試みは無意味になってしまうからです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "ハルガダの真沖の礁の系は、過去三十年にわたって沿岸開発と観光の圧にさらされてきており、健康な珊瑚がどう見えるかを知っていれば、いくらかの劣化が見て取れます。その文脈は、まぎれもない美しさと並べて心に留めておく価値があります。残っているものはなお実質的で、シースコープのルートは、より状態のよい区画を見せるよう選ばれています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ハルガダの海岸線の多くは、水面の高さで体験されます——陽と、塩と、マスク越しに垣間見る礁。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "これは、そのすぐ下にあるものを、ひとつの席から、はっきりと見たものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58859",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "A gentle truth: of the two to three hours, the underwater viewing itself runs about fifty minutes — the rest is pier, boarding, and the ride out. For most children and unhurried adults, that is exactly enough. If you'd like it folded into a fuller morning or set before a beach afternoon, tell our concierge."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Una verdad amable: de las dos o tres horas, la observación submarina en sí dura unos cincuenta minutos; el resto es muelle, embarque y travesía. Para la mayoría de los niños y de los adultos sin prisa, es justo lo suficiente. Si quieres encajarla en una mañana más completa o antes de una tarde de playa, díselo a nuestro concierge."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "正直に申し上げると、二〜三時間のうち水中観察そのものは五十分ほどで、残りは桟橋と乗船、沖までの航行です。小さなお子様や急がない大人の方には、それがちょうどよい長さでもあります。充実した午前に組み込みたい、午後はビーチで——そんなご希望はコンシェルジュにお知らせください。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "rs35op1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Fold it into a fuller morning, or set it before a beach afternoon"
+  },
+  {
+   "_key": "rs35op2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "For the swimmers in your party, add a snorkelling day on another morning"
+  },
+  {
+   "_key": "rs35op1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Intégralo en una mañana más completa o colócalo antes de una tarde de playa"
+  },
+  {
+   "_key": "rs35op2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Para los que nadan en tu grupo, añade un día de esnórquel otra mañana"
+  },
+  {
+   "_key": "rs35op1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "もっと充実した午前の一部にしても、ビーチで過ごす午後の前に入れても"
+  },
+  {
+   "_key": "rs35op2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "泳ぐ方がいれば、別の朝にシュノーケリングの1日を追加"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "rs35-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Below the waterline",
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "A private air-conditioned car takes you to the Sinbad pier, 20 to 30 minutes depending on where you’re staying. The pier is a working harbour, not a polished marina.",
+     "title": "Pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "The vessel moves out over the reef, and you go down into the observation cabin.",
+     "title": "Boarding the Royal Seascope"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "The windows sit at seated eye level. Staghorn and brain corals, sea fans and table corals where the reef shelves away. The hull draws small fish, and the small fish draw larger ones: watch the layers of movement rather than waiting for one big moment.",
+     "title": "About 50 minutes of underwater viewing"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "text": "The vessel returns to the pier, and the car takes you back.",
+     "title": "Back to the pier, and to your hotel"
+    }
+   ]
+  },
+  {
+   "_key": "rs35-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Bajo la línea de flotación",
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Un coche privado con aire acondicionado te lleva al muelle de Sinbad, a 20 o 30 minutos según dónde te alojes. El muelle es un puerto de trabajo, no un puerto deportivo de postal.",
+     "title": "Recogida en tu hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "La embarcación se adentra sobre el arrecife y tú bajas a la cabina de observación.",
+     "title": "Embarque en el Royal Seascope"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "Las ventanas quedan a la altura de los ojos cuando estás sentado. Corales cuerno de ciervo y corales cerebro, gorgonias y corales de mesa donde el arrecife desciende. El casco atrae a los peces pequeños, y los peces pequeños atraen a los más grandes: fíjate en las capas de movimiento en lugar de esperar un gran momento.",
+     "title": "Unos 50 minutos de observación submarina"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "text": "La embarcación vuelve al muelle y el coche te lleva de vuelta.",
+     "title": "Regreso al muelle y a tu hotel"
+    }
+   ]
+  },
+  {
+   "_key": "rs35-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "喫水線の下へ",
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "冷房付きの専用車で、シンドバッド桟橋までお送りします。滞在先によって20〜30分です。桟橋はきれいに整ったマリーナではなく、実際に使われている港です。",
+     "title": "ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "船がサンゴ礁の上へ進み、観察キャビンへ下ります。",
+     "title": "ロイヤル・シースコープに乗船"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "窓は座ったときの目の高さにあります。エダサンゴやノウサンゴ、ウミウチワ、礁が深みへ落ちていくあたりにはテーブルサンゴ。船体に小魚が集まり、その小魚を目当てに大きな魚がやって来ます。大きな見せ場を待つより、幾重にも重なる動きを眺めてください。",
+     "title": "約50分の海中観察"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "text": "船が桟橋へ戻り、専用車でホテルへお送りします。",
+     "title": "桟橋へ戻り、ホテルへ"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "Most of Hurghada’s coast is seen from the surface. This is what lies just beneath it, seen clearly, from a seat.",
+   "fitFor": [
+    "want to see the reef but don’t swim, snorkel or dive",
+    "are travelling with young children or older relatives",
+    "have one free morning and want something calm"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "The Royal Seascope is a semi-submarine, not a submarine. It doesn’t dive. Its upper deck stays above the water, and you go down a short stair into an air-conditioned cabin below the waterline, where wide windows look straight into the reef. No swimming, no equipment, no certificate. Of the two to three hours, the underwater viewing is about fifty minutes, and for children and unhurried adults that is usually exactly enough.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "From",
+     "text": "price on request"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Children under 12",
+     "text": "50% off"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "usually in the morning, from your hotel in Hurghada, at a time we confirm when you book"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Departs from",
+     "text": "the Sinbad pier, Hurghada"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "With you",
+     "text": "the vessel’s crew, our driver, and an assistant from our team"
+    }
+   ],
+   "pickupLine": "usually in the morning, from your hotel in Hurghada, at a time we confirm when you book",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000009",
+    "000000000015",
+    "000000000017",
+    "000000000019",
+    "00000000001b",
+    "00000000001d",
+    "00000000001f",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000027",
+    "000000000029",
+    "00000000002b",
+    "000000000039",
+    "00000000003c"
+   ],
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "Departures are usually in the morning, when the light through the water is strongest. The Seascope works close to shore over Hurghada’s near-coast reefs, so there is no long crossing; most of the outing is the drive, the pier and boarding. The car is private to your party; the vessel itself is shared, with up to 44 passengers, and runs to its own timetable.",
+   "worthKnowing": [
+    "It’s a semi-submarine: the cabin sits just below the surface and never dives. For a vessel that descends, see the Sindbad submarine.",
+    "The vessel is shared, with up to 44 passengers.",
+    "The reefs close to Hurghada have suffered from coastal development and tourism, and some damage is visible if you know what healthy coral looks like. The route is chosen for the stronger sections."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "La mayor parte de la costa de Hurghada se ve desde la superficie. Esto es lo que hay justo debajo, visto con claridad y desde un asiento.",
+   "fitFor": [
+    "quieres ver el arrecife pero no nadas, ni haces esnórquel ni buceas",
+    "viajas con niños pequeños o con familiares mayores",
+    "tienes una mañana libre y buscas algo tranquilo"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "El Royal Seascope es un semisumergible, no un submarino. No se sumerge. Su cubierta superior queda por encima del agua, y bajas por una escalera corta a una cabina con aire acondicionado bajo la línea de flotación, donde unas ventanas amplias dan directamente al arrecife. Sin nadar, sin equipo, sin titulación. De las dos a tres horas, la observación submarina dura unos cincuenta minutos, y para los niños y los adultos sin prisa suele ser justo lo que hace falta.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Desde",
+     "text": "a consultar"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Niños menores de 12 años",
+     "text": "50 % de descuento"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "normalmente por la mañana, en tu hotel de Hurghada, a la hora que te confirmamos al reservar"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Salida desde",
+     "text": "el muelle de Sinbad, Hurghada"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Te acompañan",
+     "text": "la tripulación de la embarcación, nuestro conductor y un asistente de nuestro equipo"
+    }
+   ],
+   "pickupLine": "normalmente por la mañana, en tu hotel de Hurghada, a la hora que te confirmamos al reservar",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "00000000000b",
+    "000000000017",
+    "000000000019",
+    "00000000001b",
+    "00000000001f",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000027",
+    "000000000029",
+    "00000000002b",
+    "00000000002d",
+    "00000000002f",
+    "000000000040"
+   ],
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "Las salidas suelen ser por la mañana, cuando la luz atraviesa el agua con más fuerza. El Seascope trabaja cerca de la costa, sobre los arrecifes próximos de Hurghada, así que no hay una travesía larga; la mayor parte de la salida es el trayecto en coche, el muelle y el embarque. El coche es privado para tu grupo; la embarcación es compartida, con hasta 44 pasajeros, y sigue su propio horario.",
+   "worthKnowing": [
+    "Es un semisumergible: la cabina queda justo bajo la superficie y nunca se sumerge. Si buscas una embarcación que descienda, mira el submarino Sindbad.",
+    "La embarcación es compartida, con hasta 44 pasajeros.",
+    "Los arrecifes cercanos a Hurghada han sufrido por el desarrollo costero y el turismo, y se ven algunos daños si sabes cómo es un coral sano. La ruta se elige por los tramos en mejor estado."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "ハルガダの海岸の大部分は、水面から眺めるものです。これは、そのすぐ下にあるものを、座ったまま、はっきりと見る時間です。",
+   "fitFor": [
+    "サンゴ礁を見たいけれど、泳ぎもシュノーケリングもダイビングもしない方",
+    "小さなお子様やご年配のご家族と旅行中の方",
+    "午前が空いている日があり、穏やかに過ごしたい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "ロイヤル・シースコープは半潜水艇で、潜水艦ではありません。潜航はしません。上のデッキは水面の上にあり、短い階段を下りると、喫水線より下に冷房の効いたキャビンがあります。大きな窓の向こうは、すぐサンゴ礁です。泳ぐ必要も、用具も、ライセンスもいりません。2〜3時間のうち、海中を眺める時間は約50分。お子様や、ゆったり過ごしたい大人には、たいていちょうどよい長さです。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "料金",
+     "text": "お問い合わせください"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "12歳未満のお子様",
+     "text": "50%割引"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "通常は午前、ハルガダのホテルにて（時刻はご予約時にお知らせします）"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "出発地",
+     "text": "ハルガダのシンドバッド桟橋"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "同行スタッフ",
+     "text": "船のクルー、当社のドライバー、当社のアシスタント"
+    }
+   ],
+   "pickupLine": "通常は午前、ハルガダのホテルにて（時刻はご予約時にお知らせします）",
+   "skipRefs": [
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000f",
+    "00000000001b",
+    "00000000001d",
+    "00000000001f",
+    "000000000021",
+    "000000000023",
+    "000000000025",
+    "000000000027",
+    "000000000029",
+    "00000000002b",
+    "00000000002d",
+    "00000000002f",
+    "000000000031",
+    "000000000040"
+   ],
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "出航はたいてい午前中で、水中に差し込む光がいちばん強い時間です。シースコープはハルガダの岸近くのサンゴ礁の上を進むので、長い航海はありません。時間の大半は、車での移動、桟橋、乗船です。車はお客様専用ですが、船は最大44名の乗り合いで、船独自の時刻表で運航します。",
+   "worthKnowing": [
+    "半潜水艇なので、キャビンは水面のすぐ下にあり、潜航することはありません。深く潜る船をお望みなら、シンドバッド潜水艦をご覧ください。",
+    "船は乗り合いで、最大44名が乗船します。",
+    "ハルガダ近くのサンゴ礁は沿岸開発と観光の影響を受けており、健康なサンゴを知っている方には傷みがわかる場所もあります。ルートは状態のよい区間を選んでいます。"
+   ]
+  }
+ ],
+ "durationHours": 2,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2–3 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2–3 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "約2〜3時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "rs35ex1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Food and drinks beyond your bottle of water"
+  },
+  {
+   "_key": "rs35ex1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Comida y bebida, aparte de tu botella de agua"
+  },
+  {
+   "_key": "rs35ex1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "お渡しする水以外の飲食"
+  }
+ ],
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The yellow Royal Seascope semi-submarine cruising on the deep-blue Red Sea with passengers aboard"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El semisumergible amarillo Royal Seascope navegando por el mar Rojo azul intenso con pasajeros a bordo"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "乗客を乗せ、濃い青の紅海を進む黄色いロイヤル・シースコープの半潜水艇。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-234f24aacd8b1ae7585f25fcd8388edef5167d73-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The Royal Seascope cruises the Red Sea over the reef."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Royal Seascope navega por el mar Rojo sobre el arrecife."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "礁の上、紅海を進むロイヤル・シースコープ。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "rs35in1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Your seats on the Royal Seascope, a shared vessel"
+  },
+  {
+   "_key": "rs35in2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A private air-conditioned car between your hotel and the pier, both ways"
+  },
+  {
+   "_key": "rs35in3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "rs35in4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "An assistant from our team"
+  },
+  {
+   "_key": "rs35in5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Tipping for your driver and the assistant"
+  },
+  {
+   "_key": "rs35in1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Tus plazas en el Royal Seascope, una embarcación compartida"
+  },
+  {
+   "_key": "rs35in2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un coche privado con aire acondicionado entre tu hotel y el muelle, ida y vuelta"
+  },
+  {
+   "_key": "rs35in3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "rs35in4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un asistente de nuestro equipo"
+  },
+  {
+   "_key": "rs35in5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Propina del conductor y del asistente"
+  },
+  {
+   "_key": "rs35in1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ロイヤル・シースコープ（乗り合いの船）の座席"
+  },
+  {
+   "_key": "rs35in2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ホテルと桟橋のあいだの冷房付き専用車（往復）"
+  },
+  {
+   "_key": "rs35in3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "お一人様につき水一本"
+  },
+  {
+   "_key": "rs35in4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "当社のアシスタント"
+  },
+  {
+   "_key": "rs35in5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"royal-seascope-submarine-hurghada\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "ドライバーとアシスタントへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/royal-seascope-submarine-hurghada/"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel_wp_page_121071",
+   "_ref": "wp-page-121071",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_cairo_by_bus_group_day_tour_from_hurghada",
+   "_ref": "tour.cairo-by-bus-group-day-tour-from-hurghada",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_116301",
+   "_ref": "wp-page-116301",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_dendera_and_abydos_temple_day_tour_from_hurghada",
+   "_ref": "tour.dendera-and-abydos-temple-day-tour-from-hurghada",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Private hotel transfer · shared semi-submarine (up to 44 passengers) · observation cabin sits about three metres below the surface · no swimming, no certification, no minimum age"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Traslado privado al hotel, semisubmarino compartido (hasta 44 pasajeros), cabina de observación a unos tres metros bajo la superficie, sin nado, sin certificación, sin edad mínima"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "フル・プライベート催行・専用車両・半日・半潜水艇の客室内（濡れない見学）・お子様・ご高齢の方に対応"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Half day, roughly two to three hours door-to-door — the underwater-viewing segment runs around fifty minutes"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Media jornada, unas dos a tres horas de puerta a puerta, con el segmento de visión bajo el agua de unos 50 minutos"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "半日（およそ4〜5時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Hurghada hotel → Sinbad pier → Royal Seascope semi-submarine over Hurghada's near-shore reefs"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Hotel en Hurgada al muelle de Sinbad y semisubmarino Royal Seascope sobre los arrecifes cercanos a Hurgada"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "ハルガダ → ロイヤル・シースコープ半潜水艇でサンゴ礁を周遊 → ハルガダ"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "royal-seascope-submarine-hurghada"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "semisubmarino-royal-seascope-en-hurgada-bajo-el-mar-rojo"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "furugada-no-roiyaru-shisu-kopu-han-sensui-tei-kokai-no"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "The Royal Seascope is a semi-submarine, not a submarine. It doesn’t dive. Its upper deck stays above the water, and you go down a short stair into an air-conditioned cabin below the waterline, where wide windows look straight into the reef. No swimming, no equipment, no certificate. Of the two to three hours, the underwater viewing is about fifty minutes, and for children and unhurried adults that is usually exactly enough."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "El Royal Seascope es un semisumergible, no un submarino. No se sumerge. Su cubierta superior queda por encima del agua, y bajas por una escalera corta a una cabina con aire acondicionado bajo la línea de flotación, donde unas ventanas amplias dan directamente al arrecife. Sin nadar, sin equipo, sin titulación. De las dos a tres horas, la observación submarina dura unos cincuenta minutos, y para los niños y los adultos sin prisa suele ser justo lo que hace falta."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ロイヤル・シースコープは半潜水艇で、潜水艦ではありません。潜航はしません。上のデッキは水面の上にあり、短い階段を下りると、喫水線より下に冷房の効いたキャビンがあります。大きな窓の向こうは、すぐサンゴ礁です。泳ぐ必要も、用具も、ライセンスもいりません。2〜3時間のうち、海中を眺める時間は約50分。お子様や、ゆったり過ごしたい大人には、たいていちょうどよい長さです。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Royal Seascope Semi-Submarine from Hurghada: The Reef Without Getting Wet"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Semisumergible Royal Seascope desde Hurghada: el arrecife sin mojarte"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "ハルガダ発ロイヤル・シースコープ半潜水艇：濡れずに見るサンゴ礁"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}

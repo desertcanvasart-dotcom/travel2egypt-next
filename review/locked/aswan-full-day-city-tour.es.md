@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas 8 horas
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** por la mañana, en tu hotel o tu crucero en Asuán
 **Regreso:** a media tarde
 **Almuerzo:** incluido, en un restaurante local

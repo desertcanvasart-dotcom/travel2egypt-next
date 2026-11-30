@@ -22,6 +22,8 @@ import { DayTourFormat, dayTourFormatReady, glanceItems, type DayTourFormatData 
 import { ProductViewTracker } from '../product/ProductActions';
 import { HOME_COPY, homeLocale } from '../home-sales/copy';
 import { buildProductOffer } from '@/lib/productOffer';
+import { getTourPricing } from '@/lib/autoura/tourPricing';
+import { PriceCalculatorBlock } from '../product/PriceCalculatorBlock';
 import '@/styles/tour-system.css';
 
 import { WHATSAPP_LINK as WHATSAPP, waTourTitle } from '@/lib/concierge/constants';
@@ -68,6 +70,9 @@ export interface SingleTour {
   guidePriced?: boolean | null;
   /** Owner, 2026-11-18: transfers and private car (and guide) days are priced per car. */
   priceBasis?: 'perPerson' | 'perCar' | null;
+  /** Live prices from Autoura (price calculator; off unless PRICE_FORM_ENABLED). */
+  autouraSlug?: string | null;
+  enSlug?: string | null;
   trustSignals?: string[] | null;
   accreditations?: string;
   relatedTours?: Array<{ _id: string; title: string; slug: string; durationLabel?: string; cities?: CityRef[]; priceFrom?: number | null }> | null;
@@ -115,9 +120,14 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
       ])
     : [null, null];
 
-  // Meta row "from" price (EUR, per person): explicit → first tier. Numeric → formatPrice.
+  // Price calculator (ships off): null unless PRICE_FORM_ENABLED and the tour
+  // is private, per person, has an Autoura slug and the feed has a rate.
+  const pricing = await getTourPricing(tour, locale);
+
+  // Meta row "from" price (EUR, per person): Autoura's lowest band when the
+  // calculator shows, else explicit → first tier. Numeric → formatPrice.
   const tier0 = tour.priceTiers?.[0];
-  const fromAmount = typeof tour.priceFrom === 'number' ? tour.priceFrom : tier0?.price;
+  const fromAmount = pricing ? pricing.fromEur : typeof tour.priceFrom === 'number' ? tour.priceFrom : tier0?.price;
   const fromEl = typeof fromAmount === 'number' ? <Price eur={fromAmount} unit="pp" /> : null;
 
 
@@ -319,6 +329,9 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
 
           <div className="pdp-side">
             <DayTourPanel locale={locale} facts={panelFacts} tiers={tiers} />
+            {pricing && (
+              <PriceCalculatorBlock locale={locale} pricing={pricing} kind="day" slug={tour.slug} title={tour.title} durationDays={null} />
+            )}
             {dayFormat && <YourDayAtAGlance locale={locale} items={glanceItems(dayFormat)} />}
             <MakeItYourOwn
               locale={locale}
@@ -509,7 +522,7 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
           title: tour.title,
           type: tour.type ?? 'dayTour',
           durationDays: tour.durationDays ?? null,
-          priceFromEur: typeof tour.priceFrom === 'number' ? tour.priceFrom : null,
+          priceFromEur: pricing ? pricing.fromEur : typeof tour.priceFrom === 'number' ? tour.priceFrom : null,
         }}
       />
       <LazyFloatingConcierge tourSlug={tour.slug} />

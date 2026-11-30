@@ -6,7 +6,7 @@
 
 **Type:** Private · **Duration:** Half day, about 5 hours, with a 40-minute flight each way
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off the published tour price
+**Children:** under 6 free · 6 to 11: 50% off the published tour price
 **Flights:** not included; the fare depends on the date and availability
 **Pickup:** early morning, from your hotel in Aswan; time set by the flight schedule
 **Back:** to your hotel in Aswan, with most of the day still yours

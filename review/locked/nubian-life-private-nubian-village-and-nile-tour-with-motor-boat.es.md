@@ -6,7 +6,7 @@
 
 **Tipo:** barco privado · **Duración:** unas 2 horas, con los dos trayectos en barco
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Punto de salida:** la Corniche de Asuán, en un embarcadero que te confirmamos al reservar
 **Contigo:** tu barquero y un asistente de habla inglesa
 

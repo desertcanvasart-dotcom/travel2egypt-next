@@ -7,7 +7,7 @@
 
 **Type:** Private transfers, shared boat · **Duration:** Long full day, about 12 hours, with about two hours on the road and two hours at sea each way
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, around first light, from your hotel in the Marsa Alam area; time confirmed with your booking
 **Back:** to your hotel in the evening
 **Meals:** breakfast and lunch on board

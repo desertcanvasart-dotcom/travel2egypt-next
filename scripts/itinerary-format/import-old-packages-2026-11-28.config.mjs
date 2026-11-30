@@ -29,4 +29,7 @@ export const PKGS = {
   '10-days-felucca-journey-through-egypt': { key: 'op21', price: 'unset', jaSites: {3:['アスワン・ハイ・ダム','未完成のオベリスク','エレファンティネ島を巡るファルーカ'], 5:['ハルベヤブ島','バロリー島','コム・オンボ神殿','ワニ博物館'], 7:['ゲベル・エル・シルシラ','ホルエムヘブの岩窟神殿','岩窟の祠堂'], 10:['メンフィス','サッカラ','イムホテプ博物館','貴族の墓','ジェセル王の階段ピラミッド','屈折ピラミッド','赤のピラミッド','ハーン・ハリーリ']}, sameMeaning: { es: ['wk2'], ja: ['wk2'] } },
   // Owner, 29 Nov: "Yes, finish and publish" (property: Solei Retreat).
   'siwa-oasis-adventure-tour': { key: 'op22', price: 'unset', jaSites: {2: ['ブラック・ライオンズ図書館','死者の山','アモンのオラクル神殿','シワ・ハウス博物館','シャーリー砦']}, sameMeaning: { es: ['d2.b0'], ja: ['d2.b0'] } },
+  // Owner, 29–30 Nov: the new Lake Nasser small-boat safari (page created by create-lake-nasser-boat-safari-2026-11-30.mjs).
+  // Owner, 30 Nov: price ON REQUEST permanently (no fixed price: group size, dates, availability). Keep 'unset'.
+  'lake-nasser-boat-safari-abu-simbel-to-aswan': { key: 'op23', price: 'unset', leadParas: true, jaSites: {1:['アブ・シンベル大神殿','ネフェルタリ神殿','夕暮れのバードウォッチング','デッキから眺める夜空'], 2:['夜明けのバードウォッチング','カスル・イブリム（ボートから）','アマダ神殿','デル神殿','ペンヌトの墓','夕暮れの砂漠ウォーク'], 3:['夜明けの散策と野生動物の足跡たどり','ワディ・エス・セブア神殿','ダッカ神殿','マハラッカ','夕暮れの砂丘ウォーク'], 4:['デッキからのバードウォッチング','カラブシャ神殿','ベイト・エル・ワリ','ケルタシのキオスク']}, sameMeaning: { es: ['d2.b3', 'panel1', 'wk2'], ja: ['panel1', 'wk2'] } },
 };

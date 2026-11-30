@@ -6,7 +6,7 @@
 
 **Type:** Private transfers · **Duration:** At least 3 hours from pickup to return, with a show of about 90 minutes
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early evening, from your hotel in Cairo or Giza, including the airport hotels
 **Pickup areas with an extra charge:** New Cairo, the New Administrative Capital, Sheikh Zayed and 6th of October
 **Back:** to your hotel after the show

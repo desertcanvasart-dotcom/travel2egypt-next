@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** casi todo el día: unas cuatro horas de carretera, más los dos templos y el almuerzo
 **Desde:** {tramo por persona más bajo} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a primera hora, en tu hotel o tu crucero en Asuán
 **Destino:** tu hotel, tu crucero o el aeropuerto de Luxor
 **Almuerzo:** incluido, en un restaurante local al llegar a Luxor

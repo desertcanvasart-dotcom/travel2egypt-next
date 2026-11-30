@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, unas 14 horas, con unas cuatro horas de carretera en cada sentido
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** antes de las 06:00, en tu hotel de Hurghada
 **Regreso:** ya entrada la noche
 **Almuerzo:** incluido, en un restaurante local

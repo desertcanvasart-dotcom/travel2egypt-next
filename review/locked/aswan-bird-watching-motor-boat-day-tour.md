@@ -7,7 +7,7 @@
 **Type:** Private boat · **Duration:** About 2 to 3 hours on the water
 **Where:** your choice of two waters: the Nile among Aswan’s islands, or the calm lake around Philae
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** before sunrise, from your hotel in Aswan
 **Back:** to your hotel by private car, with the whole day ahead
 **Binoculars:** provided

@@ -6,7 +6,7 @@
 
 **Tipo:** privada: tu propio coche · ruta y poblado compartidos · **Duración:** de la tarde a la noche, unas 4 horas
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** por la tarde, en tu hotel de Hurghada
 **Regreso:** por la noche
 **Cena:** incluida, una barbacoa en el poblado beduino

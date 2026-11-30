@@ -6,7 +6,7 @@
 
 **Tipo:** privada: tu propio coche · actividades compartidas en el campamento · **Duración:** de última hora de la tarde a la noche, unas 6 horas
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a última hora de la tarde, en tu hotel de Hurghada
 **Regreso:** ya entrada la noche
 **Cena:** incluida, un bufé egipcio en el campamento

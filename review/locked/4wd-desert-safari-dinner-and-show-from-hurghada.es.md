@@ -6,7 +6,7 @@
 
 **Tipo:** privada: tu propio 4×4 · campamento y espectáculo compartidos · **Duración:** de la tarde a la noche, unas 6–7 horas
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** por la tarde, en tu hotel de Hurghada
 **Regreso:** ya entrada la noche
 **Cena:** incluida, un bufé libre en el campamento del desierto, con refrescos

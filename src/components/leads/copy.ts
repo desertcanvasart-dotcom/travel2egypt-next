@@ -43,6 +43,11 @@ export interface LeadCopy {
   childAges: string;
   childAgesPlaceholder: string;
   estimate: (total: string, adults: number) => string;
+  /** Owner, 30 Nov: no multiplied total until a tour has tier prices; the 2-traveller rate per person instead. */
+  perPersonFrom: (price: string) => string;
+  /** The 9+ option's label, and the note it shows (owner rule: 1–8 priced, 9 or more on request). */
+  ninePlus: string;
+  ninePlusNote: string;
   childrenNote: string;
   email: string;
   whatsapp: string;
@@ -106,6 +111,9 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     childAges: 'Their ages',
     childAgesPlaceholder: 'e.g. 6, 11',
     estimate: (total, n) => `Estimated: ${total} for ${n} adult${n === 1 ? '' : 's'}.`,
+    perPersonFrom: (p) => `From ${p} per person for 2 travellers. The price per person drops for larger groups; we confirm it with your date.`,
+    ninePlus: '9+',
+    ninePlusNote: "9 or more? Tell us your numbers and we'll quote for your group.",
     childrenNote: "Children's prices are confirmed in our reply.",
     email: 'Email',
     whatsapp: 'WhatsApp',
@@ -167,6 +175,9 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     childAges: 'Edades de los niños',
     childAgesPlaceholder: 'p. ej., 6, 11',
     estimate: (total, n) => `Estimado: ${total} para ${n} ${n === 1 ? 'adulto' : 'adultos'}.`,
+    perPersonFrom: (p) => `Desde ${p} por persona para 2 viajeros. El precio por persona baja en grupos más grandes; te lo confirmamos con tu fecha.`,
+    ninePlus: '9+',
+    ninePlusNote: '¿9 o más? Dinos cuántos sois y te preparamos un presupuesto para tu grupo.',
     childrenNote: 'Los precios para niños se confirman en nuestra respuesta.',
     email: 'Correo electrónico',
     whatsapp: 'WhatsApp',
@@ -231,6 +242,9 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     childAges: 'お子さまの年齢',
     childAgesPlaceholder: '例：6歳、11歳',
     estimate: (total, n) => `概算：大人${n}名で${total}`,
+    perPersonFrom: (p) => `2名様ご参加の場合、お一人様${p}から。人数が多いほど、お一人様あたりの料金は下がります。日程とあわせて料金をご案内します。`,
+    ninePlus: '9名以上',
+    ninePlusNote: '9名様以上のご参加は、人数をお知らせください。グループ向けにお見積もりします。',
     childrenNote: 'お子さまの料金は、ご返信時にお知らせします。',
     email: 'メールアドレス',
     whatsapp: 'WhatsApp',

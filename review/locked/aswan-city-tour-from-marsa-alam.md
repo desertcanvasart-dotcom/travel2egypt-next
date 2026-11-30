@@ -7,7 +7,7 @@
 
 **Type:** Private · **Duration:** Extended day, about 13 to 14 hours, with about 4 to 5 hours on the road each way
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** between about 05:00 and 06:00, from your hotel in the Marsa Alam area; time confirmed with your booking
 **Back:** to your hotel around 19:00–20:00
 **Lunch:** included, at a local restaurant

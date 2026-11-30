@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** día completo, unas 8 horas de hotel a hotel
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** a primera hora de la mañana, en tu hotel de Hurghada
 **El barco:** solo para tu grupo, desde un viajero
 **Te acompañan:** la tripulación del barco, un guía de esnórquel en el agua en cada punto y un asistente de nuestro equipo

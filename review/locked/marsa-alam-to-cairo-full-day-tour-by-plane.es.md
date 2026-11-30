@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, unas 18 horas de puerta a puerta, con un vuelo en cada sentido
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento sobre el precio de la excursión (los vuelos van aparte)
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento sobre el precio de la excursión (los vuelos van aparte)
 **Recogida:** antes del amanecer, en tu hotel de la zona de Marsa Alam, según el horario de tu vuelo
 **Regreso:** a tu hotel, de madrugada
 **Vuelos:** no incluidos; te asesoramos sobre los horarios

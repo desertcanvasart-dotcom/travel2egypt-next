@@ -6,7 +6,7 @@
 
 **Tipo:** traslados privados · **Duración:** el espectáculo dura alrededor de 1 hora, más los traslados y el tiempo para acomodarte
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** por la tarde-noche, en tu hotel de El Cairo o Guiza, incluidos los hoteles del aeropuerto
 **Zonas de recogida con suplemento:** Nuevo Cairo, la Nueva Capital Administrativa, Sheikh Zayed y 6 de Octubre
 **Regreso:** a tu hotel después del espectáculo

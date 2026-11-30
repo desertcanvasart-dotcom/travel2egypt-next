@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado, embarcación compartida · **Duración:** unas 2 horas en el agua, medio día con los traslados
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Salida:** a las 10:00 desde el puerto deportivo, con regreso hacia las 12:00
 **Recogida:** en tu hotel de Sharm el-Sheij, según la hora de salida
 **A bordo:** la tripulación comenta el arrecife desde la cabina de observación

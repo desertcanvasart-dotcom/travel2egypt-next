@@ -44,5 +44,7 @@ jobs:
         run: npm run test:linkmap
       - name: Analytics + lead form tests
         run: npm run test:analytics
+      - name: Price calculator rules (tier pricing)
+        run: npm run test:price-form
       - name: Monastery hours data
         run: npm run test:monastery-hours

@@ -6,7 +6,7 @@
 
 **Type:** Private car, driver and Egyptologist guide · **Duration:** 8 hours, within Aswan
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** anywhere in Aswan: your hotel, your cruise ship or the Corniche
 **Your guide speaks:** English *(ES: español · JA: 日本語)*
 

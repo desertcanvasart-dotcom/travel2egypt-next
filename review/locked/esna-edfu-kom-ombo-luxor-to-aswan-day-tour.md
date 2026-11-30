@@ -6,7 +6,7 @@
 
 **Type:** Private, one way · **Duration:** Full day, about 10 hours
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** early morning, wherever you’re staying in Luxor: your hotel or your cruise ship
 **Drop-off:** wherever you’re staying in Aswan, by early evening
 **Lunch:** included, at a local restaurant

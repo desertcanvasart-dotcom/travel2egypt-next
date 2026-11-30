@@ -7,7 +7,7 @@
 
 **Type:** Private transfer, shared facility · **Duration:** Half day, morning or afternoon slot
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel in Sharm El Sheikh, timed to your slot
 **Back:** to your hotel after the swim session
 **Where:** Dolphinella, in the Hadaba district

@@ -6,7 +6,7 @@
 
 **Tipo:** privada · **Duración:** jornada larga, unas 13 a 14 horas, con unas 4 a 5 horas de carretera en cada sentido
 **Desde:** {lowest per-person tier} por persona · el precio depende del tamaño del grupo
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** entre las 05:00 y las 06:00, aproximadamente, en tu hotel de la zona de Marsa Alam; la hora se confirma con tu reserva
 **Regreso:** a tu hotel hacia las 19:00–20:00
 **Almuerzo:** incluido, en un restaurante local

@@ -6,7 +6,7 @@
 
 **Tipo:** traslado privado · semisumergible compartido · **Duración:** unas 2 a 3 horas de hotel a hotel, con unos 50 minutos de observación submarina
 **Desde:** a consultar
-**Niños menores de 12 años:** 50 % de descuento
+**Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento
 **Recogida:** normalmente por la mañana, en tu hotel de Hurghada, a la hora que te confirmamos al reservar
 **Salida desde:** el muelle de Sinbad, Hurghada
 **Te acompañan:** la tripulación de la embarcación, nuestro conductor y un asistente de nuestro equipo

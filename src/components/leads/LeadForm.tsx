@@ -24,6 +24,10 @@ import { LEAD_COPY, leadLocale, type LeadCopy } from './copy';
  * the form is only reachable from EN surfaces until the translation pass.
  */
 
+
+/** Owner rule (15 Nov, applied 30 Nov): prices for 1–8 adults; 9 or more is on request (sent as 9). */
+const NINE_PLUS = 9;
+const ADULT_OPTIONS = [1, 2, 3, 4, 5, 6, 7, 8, NINE_PLUS];
 export interface LeadPrefill {
   kind?: 'trip' | 'day_tour';
   tourSlug?: string;
@@ -46,6 +50,11 @@ export interface LeadPrefill {
   enquiryType?: EnquiryType;
   /** The departures the "Which departure?" select lists (EN slug → label). */
   departureOptions?: DepartureOption[];
+  /** Price calculator (2026-11-29, ships off): pre-sets adults / children and the date. */
+  adults?: number;
+  children?: number;
+  /** YYYY-MM-DD: the day-tour date (trips get travelMonth from the caller). */
+  startDate?: string;
 }
 
 export interface DepartureOption {
@@ -101,16 +110,18 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const { responseTime } = useLead();
   const full = responseTime.full;
   const [exact, setExact] = useState(false);
-  const [children, setChildren] = useState(0);
-  const [adults, setAdults] = useState(2);
+  const [children, setChildren] = useState(prefill?.children ?? 0);
+  const [adults, setAdults] = useState(prefill?.adults ?? 2);
   // Day-tour estimate: the product's own "from" price in the viewer's
   // currency, converted the same way the cards render it, times adults.
   const unitPrice =
     isDay && typeof prefill?.priceFromEur === 'number' && prefill.priceFromEur > 0
       ? convertPrice(prefill.priceFromEur, currency, rates)
       : null;
-  const estimatedTotal = unitPrice ? unitPrice * adults : null;
-  const estimateLabel = estimatedTotal !== null ? formatConverted(estimatedTotal, currency, L) : '';
+  // Owner, 30 Nov 2026: no "price × adults" total — the stored price is the 2-traveller rate and larger groups pay
+  // less per person. Until a tour has tier prices, the form shows that per-person rate with a note instead.
+  const estimatedTotal: number | null = null;
+  const perPersonLabel = unitPrice ? formatConverted(unitPrice, currency, L) : '';
   const journey = !isDay ? prefill?.journey : undefined;
   const sq = journey ? STYLE_QUESTIONS[journey][L] : null;
   const isSmallGroup = !isDay && prefill?.enquiryType === 'small_group';
@@ -268,14 +279,14 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
         <div className="lead-row">
           <div className="lead-field">
             <label htmlFor={id('startDate')}>{c.date}</label>
-            <input id={id('startDate')} name="startDate" type="date" required min={todayIso()} aria-invalid={invalid('startDate')} />
+            <input id={id('startDate')} name="startDate" type="date" required min={todayIso()} defaultValue={prefill?.startDate} aria-invalid={invalid('startDate')} />
           </div>
           <div className="lead-field">
             <label htmlFor={id('adults')}>{c.adults}</label>
             <select id={id('adults')} name="adults" value={adults} onChange={(e) => setAdults(Number(e.target.value))}>
-              {Array.from({ length: 12 }, (_, i) => i + 1).map((n) => (
+              {ADULT_OPTIONS.map((n) => (
                 <option key={n} value={n}>
-                  {n}
+                  {n === NINE_PLUS ? c.ninePlus : n}
                 </option>
               ))}
             </select>
@@ -371,10 +382,10 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           <div className="lead-row">
             <div className="lead-field">
               <label htmlFor={id('adults')}>{c.adults}</label>
-              <select id={id('adults')} name="adults" defaultValue="2">
-                {Array.from({ length: 12 }, (_, i) => i + 1).map((n) => (
+              <select id={id('adults')} name="adults" defaultValue={String(prefill?.adults ?? 2)}>
+                {ADULT_OPTIONS.map((n) => (
                   <option key={n} value={n}>
-                    {n}
+                    {n === NINE_PLUS ? c.ninePlus : n}
                   </option>
                 ))}
               </select>
@@ -438,10 +449,10 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
         </>
       )}
 
-      {isDay && estimatedTotal !== null && (
+      {isDay && (adults >= NINE_PLUS || perPersonLabel) && (
         <p className="lead-estimate" aria-live="polite">
-          <EstimateLine text={c.estimate('\u0000', adults)} total={estimateLabel} />
-          {children > 0 && ` ${c.childrenNote}`}
+          {adults >= NINE_PLUS ? c.ninePlusNote : c.perPersonFrom(perPersonLabel)}
+          {children > 0 && adults < NINE_PLUS && ` ${c.childrenNote}`}
         </p>
       )}
 

@@ -7,7 +7,7 @@
 
 **Type:** Private transfer · shared submarine · **Duration:** About 3 hours from hotel to hotel, with about 40 minutes underwater
 **From:** price on request
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Pickup:** from your hotel in Hurghada, timed to your departure slot; we confirm the time the evening before
 **Departs from:** the marina, Hurghada
 **Depth:** down to about 22 metres

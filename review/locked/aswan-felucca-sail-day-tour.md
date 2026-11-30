@@ -6,7 +6,7 @@
 
 **Type:** Private boat · **Duration:** About 3 hours on the river, including lunch
 **From:** {lowest per-person tier} per person · price depends on group size
-**Children under 12:** 50% off
+**Children:** under 6 free · 6 to 11: 50% off
 **Starting point:** the boat dock in front of the EgyptAir office on the Corniche, Aswan
 **Lunch:** included, at a table on a sandy beach by the river, after the sail
 **With you:** your Nubian captain and an English-speaking assistant
