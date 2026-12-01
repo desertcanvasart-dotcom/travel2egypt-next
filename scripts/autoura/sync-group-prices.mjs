@@ -60,8 +60,14 @@ export const MAP = {
   'T2E-DT-LXR-10': 'private-tour-full-day-to-grand-west-bank',
   'T2E-DT-LXR-11': 'the-ultimate-luxor-day-tour',
   'T2E-DT-LXR-12': 'esna-el-kab-and-gebel-silsila-from-luxor',
-  // No website page matched (reported): CAI-09 Giza + Citadel mosques + Khan, LXR-01 Ultimate Luxor "six
-  // monuments" (LXR-11 is the live one), LXR-04 West Bank full day, PKG-07-SLP Egypt in 7 days by sleeper train.
+  // Mapped 1 Dec 2026 (owner: "map the 4 Autoura tours to pages"): same sites, same day plan.
+  'T2E-DT-CAI-09': 'giza-pyramids-sultan-hassan-and-khan-el-khalili',
+  // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
+  // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
+  'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
+  // Not mapped (no page, owner to decide in Autoura): LXR-01 "six monuments" is an older copy of LXR-11 (the live
+  // Ultimate Luxor page); LXR-04 is the Grand West Bank (LXR-10) with Tutankhamun's and Nefertari's tombs included —
+  // the page sells both as extras, and Nefertari's tomb is closed at present.
 };
 const LANGS = ['en', 'es', 'ja'];
 
