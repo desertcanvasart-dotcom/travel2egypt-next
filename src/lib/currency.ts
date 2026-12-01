@@ -78,6 +78,18 @@ export function convertPrice(amountEur: number, currency?: string | null, rates?
 }
 
 /**
+ * Same conversion, rounded to the whole unit (¥10 for yen) instead of the card rounding ($10, ¥1,000). For the
+ * price dialog and the tour-page calculator, where the per-person rate and the total must add up (owner, 1 Dec).
+ */
+export function convertPriceExact(amountEur: number, currency?: string | null, rates?: Rates | null): number {
+  const c = currencyConf(currency);
+  const live = c.code === 'EUR' ? 1 : rates?.[c.code];
+  const raw = amountEur * (typeof live === 'number' && live > 0 ? live : c.rate);
+  const step = c.code === 'JPY' ? 10 : 1;
+  return Math.round(raw / step) * step;
+}
+
+/**
  * Format a stored EUR price in the given currency code.
  *   formatPrice(2350, 'USD')              → "$2,540"
  *   formatPrice(2350, 'JPY')              → "¥400,000"

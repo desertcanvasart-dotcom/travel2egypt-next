@@ -3,7 +3,7 @@
 import { useId, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 
 import { track } from '@/lib/analytics';
-import { convertPrice, formatConverted } from '@/lib/currency';
+import { convertPrice, convertPriceExact, formatConverted } from '@/lib/currency';
 import { useCurrency } from '@/lib/currency-context';
 import { WHATSAPP_LINK } from '@/lib/concierge/constants';
 import { BUDGET_BANDS, DAY_BANDS, dayBandFor, type EnquiryType, type LeadSource } from '@/lib/leads/schema';
@@ -128,8 +128,11 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   // the 2-traveller rate, shown per person with a note.
   const bands = tourBandsFor(prefill?.tourSlug) ?? usableBands(prefill?.groupBands);
   const band = bands ? bandFor(bands, adults) : null;
-  const bandPP = band ? convertPrice(band.perPerson, currency, rates) : null;
-  const bandChildPP = bandPP !== null ? Math.round(bandPP * CHILD_SHARE * 100) / 100 : null;
+  // Group prices to the whole unit (owner, 1 Dec): the per-person rate and the total must add up.
+  const bandPP = band ? convertPriceExact(band.perPerson, currency, rates) : null;
+  const bandChildPP = band ? convertPriceExact(band.perPerson * CHILD_SHARE, currency, rates) : null;
+  // Per-person × adults, both to the whole unit, so the line adds up (owner, 1 Dec). Before, a per-person rate rounded
+  // to $10 was multiplied, and 7 travellers ($40 × 7 = $280) looked cheaper than 6 ($50 × 6 = $300).
   const estimatedTotal: number | null = bandPP !== null && children === 0 ? bandPP * adults : null;
   const perPersonLabel = unitPrice ? formatConverted(unitPrice, currency, L) : '';
   const isProduct = !!prefill?.tourSlug;
