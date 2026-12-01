@@ -4,7 +4,7 @@ import { useId, useMemo, useState, type ReactNode } from 'react';
 import { useTranslations } from 'next-intl';
 
 import { track } from '@/lib/analytics';
-import { convertPrice, formatConverted } from '@/lib/currency';
+import { convertPriceExact, formatConverted } from '@/lib/currency';
 import { useCurrency } from '@/lib/currency-context';
 import { useLead } from '@/components/leads/LeadProvider';
 import type { LeadPrefill } from '@/components/leads/LeadForm';
@@ -101,10 +101,10 @@ export function PriceCalculator({
 
   const season = useMemo(() => seasonFor(seasons, date), [seasons, date]);
   const q = quote({ bands, adults, children, infants, upliftPercent: season?.upliftPercent ?? 0 });
-  // Display in the visitor's currency, the way the lead form's estimate does:
-  // convert each per-person rate, then multiply (so the lines add up).
-  const adultC = q.adultPerPerson !== null ? convertPrice(q.adultPerPerson, currency, rates) : null;
-  const childC = q.childPerPerson !== null ? convertPrice(q.childPerPerson, currency, rates) : null;
+  // Display in the visitor's currency to the whole unit (owner, 1 Dec), then multiply, so the lines add up. Rounding
+  // to $10 first made 7 travellers look cheaper than 6.
+  const adultC = q.adultPerPerson !== null ? convertPriceExact(q.adultPerPerson, currency, rates) : null;
+  const childC = q.childPerPerson !== null ? convertPriceExact(q.childPerPerson, currency, rates) : null;
   const totalC = adultC !== null && childC !== null ? adultC * adults + childC * children : null;
   const fmt = (n: number) => formatConverted(n, currency, locale);
 
