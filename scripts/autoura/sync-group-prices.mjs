@@ -65,9 +65,10 @@ export const MAP = {
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
+  // Never map LXR-04 (owner, 1 Dec; deactivated in Autoura the same day): it is the Grand West Bank (LXR-10) with Tutankhamun's and Nefertari's tomb
+  // tickets inside the price. Both tombs are extras, bought at the site, so the Grand West Bank page stays on LXR-10.
   // Not mapped (no page, owner to decide in Autoura): LXR-01 "six monuments" is an older copy of LXR-11 (the live
-  // Ultimate Luxor page); LXR-04 is the Grand West Bank (LXR-10) with Tutankhamun's and Nefertari's tombs included —
-  // the page sells both as extras, and Nefertari's tomb is closed at present.
+  // Ultimate Luxor page).
 };
 const LANGS = ['en', 'es', 'ja'];
 
