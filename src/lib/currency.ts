@@ -35,14 +35,16 @@ export interface CurrencyConf {
  * Fallback exchange rates — used only when the live ECB rates can't be had
  * (lib/fx.ts). Prices are authored in EUR in Sanity.
  */
+// Owner, 1 Dec 2026: every price to the whole unit (yen to ¥10), so a card's "from" matches the dialog and the
+// calculator exactly (was $10 / ¥1,000).
 export const CURRENCIES: Record<string, CurrencyConf> = {
   EUR: { code: 'EUR', symbol: '€', rate: 1, roundTo: 0 },
   // Fallback rates = ECB reference rates of 2026-11-06 (refresh occasionally).
-  USD: { code: 'USD', symbol: '$', rate: 1.1165, roundTo: 10 },
-  GBP: { code: 'GBP', symbol: '£', rate: 0.83415, roundTo: 10 },
-  AUD: { code: 'AUD', symbol: 'A$', rate: 1.625, roundTo: 10 },
-  CAD: { code: 'CAD', symbol: 'C$', rate: 1.5705, roundTo: 10 },
-  JPY: { code: 'JPY', symbol: '¥', rate: 176.77, roundTo: 1000 },
+  USD: { code: 'USD', symbol: '$', rate: 1.1165, roundTo: 1 },
+  GBP: { code: 'GBP', symbol: '£', rate: 0.83415, roundTo: 1 },
+  AUD: { code: 'AUD', symbol: 'A$', rate: 1.625, roundTo: 1 },
+  CAD: { code: 'CAD', symbol: 'C$', rate: 1.5705, roundTo: 1 },
+  JPY: { code: 'JPY', symbol: '¥', rate: 176.77, roundTo: 10 },
 };
 
 /** Display order for the currency switcher. */
@@ -77,23 +79,17 @@ export function convertPrice(amountEur: number, currency?: string | null, rates?
   return Math.round(raw);
 }
 
-/**
- * Same conversion, rounded to the whole unit (¥10 for yen) instead of the card rounding ($10, ¥1,000). For the
- * price dialog and the tour-page calculator, where the per-person rate and the total must add up (owner, 1 Dec).
- */
+/** Whole-unit conversion for the dialog and the calculator. Since 1 Dec every currency rounds to the whole unit,
+ *  so this is convertPrice; kept as the name those callers rely on. */
 export function convertPriceExact(amountEur: number, currency?: string | null, rates?: Rates | null): number {
-  const c = currencyConf(currency);
-  const live = c.code === 'EUR' ? 1 : rates?.[c.code];
-  const raw = amountEur * (typeof live === 'number' && live > 0 ? live : c.rate);
-  const step = c.code === 'JPY' ? 10 : 1;
-  return Math.round(raw / step) * step;
+  return convertPrice(amountEur, currency, rates);
 }
 
 /**
  * Format a stored EUR price in the given currency code.
- *   formatPrice(2350, 'USD')              → "$2,540"
- *   formatPrice(2350, 'JPY')              → "¥400,000"
- *   formatPrice(2350, 'AUD', 'pp')        → "A$3,880 pp"
+ *   formatPrice(2350, 'USD')              → "$2,624"
+ *   formatPrice(2350, 'JPY')              → "¥415,410"
+ *   formatPrice(2350, 'AUD', 'pp')        → "A$3,819 pp"
  *   formatPrice(1290, 'EUR', null, 'es')  → "1290 €"   (Spanish convention:
  *     symbol after the number, "." grouping from five digits — "12.900 €")
  * Returns '' for non-finite input so callers can omit empty prices cleanly.
