@@ -9,7 +9,7 @@ Priced on the website: 36 tours (CAI-09 added 1 Dec). Needs attention: 2.
   - Applied 1 Dec. EN 142/88/73/63/57/53/50/48 (1–8 travellers). From €48 (ES €51, JA €55).
   - Rollback: `migration/rollback/wp-page-87829.before-group-prices.2026-12-01T14-02-51-804Z.json`.
 
-- **T2E-DT-LXR-04 Full Day on Luxor's West Bank:** owner ruled on 1 Dec that the tombs of Tutankhamun and Nefertari are extras. LXR-04 puts both tickets in the price, so it stays unmapped. The Grand West Bank page (`/private-tour-full-day-to-grand-west-bank`) stays priced from LXR-10, which has neither tomb.
+- **T2E-DT-LXR-04 Full Day on Luxor's West Bank:** owner ruled on 1 Dec that the tombs of Tutankhamun and Nefertari are extras. LXR-04 puts both tickets in the price, so it stays unmapped. Owner deactivated LXR-04 in Autoura on 1 Dec (16:12 UTC); nothing else in Autoura used it. The Grand West Bank page (`/private-tour-full-day-to-grand-west-bank`) stays priced from LXR-10, which has neither tomb.
   - Checked live in EN/ES/JA: both tombs are under Not included and shown as optional stops; Nefertari's is marked closed at present. No site change needed.
 
 ## Waiting on Autoura (owner)
