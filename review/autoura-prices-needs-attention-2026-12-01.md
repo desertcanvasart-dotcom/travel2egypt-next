@@ -1,6 +1,6 @@
 # Autoura prices: needs attention (updated 1 Dec 2026, afternoon)
 
-Priced on the website: 36 tours (CAI-09 added 1 Dec). Needs attention: 3.
+Priced on the website: 36 tours (CAI-09 added 1 Dec). Needs attention: 2.
 
 ## Done
 - **T2E-DT-ASW-02 Aswan by Private Car & Guide:** owner chose the Town Tour car card. Repriced and applied on 30 Nov.
@@ -8,6 +8,9 @@ Priced on the website: 36 tours (CAI-09 added 1 Dec). Needs attention: 3.
   - Same sites: the plateau, one pyramid interior (Khafre), Sultan Hassan, Khan el-Khalili.
   - Applied 1 Dec. EN 142/88/73/63/57/53/50/48 (1–8 travellers). From €48 (ES €51, JA €55).
   - Rollback: `migration/rollback/wp-page-87829.before-group-prices.2026-12-01T14-02-51-804Z.json`.
+
+- **T2E-DT-LXR-04 Full Day on Luxor's West Bank:** owner ruled on 1 Dec that the tombs of Tutankhamun and Nefertari are extras. LXR-04 puts both tickets in the price, so it stays unmapped. The Grand West Bank page (`/private-tour-full-day-to-grand-west-bank`) stays priced from LXR-10, which has neither tomb.
+  - Checked live in EN/ES/JA: both tombs are under Not included and shown as optional stops; Nefertari's is marked closed at present. No site change needed.
 
 ## Waiting on Autoura (owner)
 - **T2E-PKG-07-SLP Egypt in 7 Days: Cairo, the Sleeper Train & a Three-Night Nile Cruise:** mapped to `/epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs`. Same 7 days: Cairo, sleeper train, Aswan cruise, Kom Ombo, Edfu, Luxor both banks, flight to Cairo. Not priced yet, for two reasons:
@@ -18,4 +21,3 @@ Priced on the website: 36 tours (CAI-09 added 1 Dec). Needs attention: 3.
 
 ## No website page: decide in Autoura (owner)
 - **T2E-DT-LXR-01 The Ultimate Luxor Day Tour: Six Monuments:** an older copy of LXR-11, which is the live Ultimate Luxor page (LXR-01 adds the Valley of the Queens). Suggest: deactivate.
-- **T2E-DT-LXR-04 Full Day on Luxor's West Bank:** the Grand West Bank (LXR-10, live page) plus Tutankhamun's and Nefertari's tombs. The page sells Tutankhamun as an extra ticket, and Nefertari's tomb is closed at present. Suggest: deactivate, or drop Nefertari and keep it as the "with Tutankhamun" option inside Autoura only.
