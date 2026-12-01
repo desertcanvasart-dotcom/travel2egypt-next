@@ -46,3 +46,16 @@ export const guidePricedParam = `select(
     $locale == "ja" => defined(guideLanguagePrices.ja),
     false
   )`;
+
+/**
+ * Autoura's per-person price by group size for one guide language (owner, 1 Dec 2026), e.g.
+ * `"groupBands": ${groupBands('es')}`. Cards carry it so the enquiry dialog prices the adults chosen
+ * whichever button opens it (hub card, related tour, homepage), not only on the tour page.
+ */
+export function groupBands(locale: Locale | string, base = ''): string {
+  const p = base ? `${base}.` : '';
+  return `${p}groupPrices[lang == "${locale}"][0].bands[]{minPax, maxPax, perPerson}`;
+}
+
+/** Same, for queries that take the language as the $locale parameter. */
+export const groupBandsParam = `groupPrices[lang == $locale][0].bands[]{minPax, maxPax, perPerson}`;

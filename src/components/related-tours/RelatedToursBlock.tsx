@@ -115,6 +115,7 @@ export function RelatedToursBlock({
                   type={p.type}
                   durationDays={p.durationDays}
                   priceFromEur={p.priceFrom}
+                  groupBands={p.groupBands}
                   label={isDay ? t.check : t.customise}
                   className="rt-btn"
                 />

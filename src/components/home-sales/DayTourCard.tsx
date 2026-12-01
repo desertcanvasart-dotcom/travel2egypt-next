@@ -4,6 +4,7 @@ import { Price } from '@/components/Price';
 import { JourneyImage } from '@/components/tour-system/JourneyImage';
 import { LeadButton } from '@/components/leads/LeadProvider';
 import type { LeadSource } from '@/lib/leads/schema';
+import type { Band } from '@/lib/pricing/travellers';
 
 import { TrackedLink } from './TrackedLink';
 
@@ -21,6 +22,8 @@ export interface DayTourCardProduct {
   href: string;
   title: string;
   priceFrom?: number | null;
+  /** Autoura price per person by group size (1 Dec 2026): the dialog prices the adults chosen. */
+  groupBands?: Band[] | null;
   heroImage?: { asset?: unknown; alt?: string } | null;
 }
 
@@ -100,7 +103,7 @@ export function DayTourCard({
         )}
         <LeadButton
           source={source}
-          prefill={{ kind: 'day_tour', tourSlug: p.slug, tourTitle: p.title, priceFromEur: p.priceFrom, ...(hub ? { hub } : {}) }}
+          prefill={{ kind: 'day_tour', tourSlug: p.slug, tourTitle: p.title, priceFromEur: p.priceFrom, groupBands: p.groupBands, ...(hub ? { hub } : {}) }}
           itemListName={listName}
           openEvent={hub ? { name: 'form_open', params: { location: 'hub_card', hub } } : undefined}
           className="btn-outline"

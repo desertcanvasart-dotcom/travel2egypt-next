@@ -1,3 +1,4 @@
+import type { Band } from '@/lib/pricing/travellers';
 import { DAY_TOUR_CITIES } from '@/components/home-sales/config';
 import { bucketKey } from '@/components/tour-system/lengthBucket';
 
@@ -46,6 +47,8 @@ export interface RawHubTour {
   durationHours?: number | null;
   durationLabel?: string | null;
   priceFrom?: number | null;
+  /** Autoura price per person by group size, this language (1 Dec 2026). */
+  groupBands?: Band[] | null;
   heroImage?: { asset?: unknown; alt?: string } | null;
   cities?: Array<{ _id: string; name: string; slug: string; enSlug?: string }> | null;
 }

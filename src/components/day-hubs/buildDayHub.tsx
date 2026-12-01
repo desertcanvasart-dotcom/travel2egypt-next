@@ -88,7 +88,7 @@ export async function dayCardRenderer(locale: Locale) {
     return (
       <DayTourCard
         key={tour._id}
-        p={{ slug: tour.enSlug ?? tour.slug, href: tour.slug, title: tour.title, priceFrom: tour.priceFrom, heroImage: tour.heroImage }}
+        p={{ slug: tour.enSlug ?? tour.slug, href: tour.slug, title: tour.title, priceFrom: tour.priceFrom, groupBands: tour.groupBands, heroImage: tour.heroImage }}
         meta={meta}
         city={opts.showCity === false ? undefined : primaryCity(tour).name}
         summary={tour.summary}

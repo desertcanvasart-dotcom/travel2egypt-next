@@ -15,7 +15,7 @@ import { sessionAttribution } from '@/lib/measure/session';
 import { useLead } from './LeadProvider';
 import { LEAD_COPY, leadLocale, type LeadCopy } from './copy';
 import { tourBandsFor } from './tourPriceBands';
-import { bandFor, CHILD_SHARE } from '@/lib/pricing/travellers';
+import { bandFor, CHILD_SHARE, usableBands, type Band } from '@/lib/pricing/travellers';
 
 /**
  * The short itinerary form (homepage rebuild, spec §9) — and, with
@@ -40,6 +40,9 @@ export interface LeadPrefill {
   durationDays?: number | null;
   /** Product "from" price (EUR, as stored) — drives the day-tour estimate (item 8). */
   priceFromEur?: number | null;
+  /** Autoura price per person by group size (1 Dec 2026), passed by cards that open the dialog away from the
+   *  tour page; the tour page registers its own (tourPriceBands). */
+  groupBands?: Band[] | null;
   /** Pre-filled "Anything we should know?" text, e.g. "Interested in: Nile cruise". */
   notes?: string;
   /** Day-tour hub slug the request came from (GA4 `hub`, 2026-11-09). */
@@ -123,7 +126,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   // Owner, 1 Dec 2026: when the tour has Autoura's price per group size, the form prices the number of adults
   // chosen (per person and in all). Without them (30 Nov rule) no "price × adults" total: the stored price is
   // the 2-traveller rate, shown per person with a note.
-  const bands = tourBandsFor(prefill?.tourSlug);
+  const bands = tourBandsFor(prefill?.tourSlug) ?? usableBands(prefill?.groupBands);
   const band = bands ? bandFor(bands, adults) : null;
   const bandPP = band ? convertPrice(band.perPerson, currency, rates) : null;
   const bandChildPP = bandPP !== null ? Math.round(bandPP * CHILD_SHARE * 100) / 100 : null;

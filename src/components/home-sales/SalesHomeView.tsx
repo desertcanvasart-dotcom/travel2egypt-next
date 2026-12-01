@@ -194,7 +194,7 @@ export function SalesHomeView({
                       {city.tours.map(({ slug, format, p }) => (
                         <DayTourCard
                           key={slug}
-                          p={{ slug, href: p.href, title: p.title, priceFrom: p.priceFrom, heroImage: p.heroImage }}
+                          p={{ slug, href: p.href, title: p.title, priceFrom: p.priceFrom, groupBands: p.groupBands, heroImage: p.heroImage }}
                           displayTitle={c.dayTours.labels[slug] ?? p.title}
                           meta={[formatLabel(format), p.type === 'dayTour' && p.durationHours ? c.hours(p.durationHours) : null]
                             .filter(Boolean)
