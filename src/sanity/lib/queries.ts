@@ -14,7 +14,7 @@ import { pickedToursProjection, pickedToursProjectionParam } from '@/lib/article
 
 import type { Locale } from '@/i18n/routing';
 
-import { guidePrice, guidePriced, guideTierPrice } from './guidePrice';
+import { groupBands, guidePrice, guidePriced, guideTierPrice } from './guidePrice';
 import { ONE_DAY_CHECK_FIELDS } from '@/lib/products/multiDay';
 import {
   localizedField,
@@ -266,6 +266,7 @@ const tourCardProjection = (locale: Locale) => `
   basePrice,
   "priceFrom": ${guidePrice(locale)},
   "guidePriced": ${guidePriced(locale)},
+  "groupBands": ${groupBands(locale)},
   priceBasis,
   "enSlug": slug[_key=="en"][0].value.current,
   peakUpliftPct,
@@ -336,8 +337,6 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     "sawaUrl": select(tourMode == "group" => sawaUrl),
     // Live prices from Autoura (price calculator; read only when PRICE_FORM_ENABLED).
     autouraSlug,
-    // Per-person price by group size for THIS page's guide language (Autoura engine, synced; 1 Dec 2026).
-    "groupBands": groupPrices[lang == "${locale}"][0].bands[]{minPax, maxPax, perPerson},
     "body": ${portableTextBodyProjection('body', locale)},
     // Locale-strict: no English fallback, so a language without its own
     // practical information shows none rather than English text.
@@ -2399,7 +2398,7 @@ export const tourLandingBySlugQuery = (locale: Locale) => groq`
     "tours": select(
       count(relatedTours[@->_id != null && !(@->_id in path("drafts.**"))]) > 0 =>
         relatedTours[]->{
-      _id, type, tourMode, durationDays, durationHours, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)},
+      _id, type, tourMode, durationDays, durationHours, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)}, "groupBands": ${groupBands(locale)},
       "enSlug": slug[_key=="en"][0].value.current,
       "cities": cities[]->{ _id, "name": ${localizedField('name', locale)}, "slug": ${localizedSlug('slug', locale)}, "enSlug": slug[_key=="en"][0].value.current },
       "title": ${localizedField('title', locale)},
@@ -2428,7 +2427,7 @@ export const tourLandingBySlugQuery = (locale: Locale) => groq`
         (^.category->key == "group-package"    && type == "package" && tourMode == "group")
       )
     ] | order(durationDays asc, _createdAt desc){
-      _id, type, tourMode, durationDays, durationHours, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)},
+      _id, type, tourMode, durationDays, durationHours, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)}, "groupBands": ${groupBands(locale)},
       ${ONE_DAY_CHECK_FIELDS},
       "enSlug": slug[_key=="en"][0].value.current,
       "cities": cities[]->{ _id, "name": ${localizedField('name', locale)}, "slug": ${localizedSlug('slug', locale)}, "enSlug": slug[_key=="en"][0].value.current },

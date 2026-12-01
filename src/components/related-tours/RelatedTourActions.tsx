@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { track } from '@/lib/analytics';
 import { useLead } from '@/components/leads/LeadProvider';
 import type { LeadSource } from '@/lib/leads/schema';
+import type { Band } from '@/lib/pricing/travellers';
 
 /**
  * Client bits of a RelatedToursBlock card: the "View tour" link and the
@@ -38,6 +39,7 @@ export function TourRequestButton({
   type,
   durationDays,
   priceFromEur,
+  groupBands,
   label,
   className,
 }: Common & {
@@ -45,6 +47,7 @@ export function TourRequestButton({
   type?: string | null;
   durationDays?: number | null;
   priceFromEur?: number | null;
+  groupBands?: Band[] | null;
   label: string;
   className?: string;
 }) {
@@ -59,7 +62,7 @@ export function TourRequestButton({
         const source: LeadSource = isDay ? 'day_tour_card' : 'tour_card';
         open(
           isDay
-            ? { source, kind: 'day_tour', tourSlug, tourTitle, priceFromEur }
+            ? { source, kind: 'day_tour', tourSlug, tourTitle, priceFromEur, groupBands }
             : { source, kind: 'trip', tourSlug, tourTitle, durationDays },
         );
       }}

@@ -1,5 +1,6 @@
+import type { Band } from '@/lib/pricing/travellers';
 import { groq } from 'next-sanity';
-import { guidePriceParam, guidePricedParam } from '@/sanity/lib/guidePrice';
+import { groupBandsParam, guidePriceParam, guidePricedParam } from '@/sanity/lib/guidePrice';
 
 import { EN_SLUG, LOCAL_SLUG, PRODUCTS_BY_SLUGS_FILTER } from '@/lib/products/bySlug';
 
@@ -20,6 +21,7 @@ export const salesHomeQuery = groq`{
     type,
     "priceFrom": ${guidePriceParam},
     "guidePriced": ${guidePricedParam},
+    "groupBands": ${groupBandsParam},
     durationDays,
     durationHours,
     "included": includedItems[_key==$locale][0].value[0...3],
@@ -53,6 +55,8 @@ export interface SalesProduct {
   priceFrom?: number | null;
   /** ES/JA: the price is the Spanish/Japanese-speaking-guide price. */
   guidePriced?: boolean | null;
+  /** Autoura price per person by group size, this language (1 Dec 2026). */
+  groupBands?: Band[] | null;
   durationDays?: number | null;
   durationHours?: number | null;
   included?: string[] | null;
