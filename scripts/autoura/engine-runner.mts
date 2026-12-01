@@ -126,7 +126,10 @@ const req = createRequire(`${process.cwd()}/package.json`)
 const { createClient } = req('@supabase/supabase-js')
 const { calculateMultiTierPricing } = await import('@/lib/auto-pricing-service')
 const { tierLadderForTenant, vehicleBandsForTenant } = await import('@/lib/vocabulary-server')
-const { houseMarginPercent } = await import('@/lib/publish/public-rate')
+// The public rate's own options (house margin, guide language, land-only — Autoura migration 482): asked of
+// Autoura, never rebuilt here, so this mirror cannot drift from Publish.
+const { publicRateEngineOptions } = await import('@/lib/publish/public-rate')
+if (typeof publicRateEngineOptions !== 'function') throw new Error('This Autoura checkout has no publicRateEngineOptions (land-only public rate): pull Autoura main first.')
 
 // Keep stdout to one JSON line per template: the engine's own logging goes to stderr.
 // Results go to a file (outPath): a large stdout pipe write can be cut off by process.exit on macOS.
@@ -136,7 +139,7 @@ console.info = console.log
 console.warn = console.log
 
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
-const marginPercent = await houseMarginPercent(db, tenantId)
+const { marginPercent, flightsNotIncluded } = await publicRateEngineOptions(db, tenantId)
 const tiers: string[] = await tierLadderForTenant(db as never, tenantId)
 const vehicleBands = await vehicleBandsForTenant(db as never, tenantId)
 
@@ -150,23 +153,24 @@ const slim = (r: any) => r && ({
     .map((p: any) => [p.numPax, { pricePerPerson: p.withoutLeader.pricePerPerson, totalCost: p.withoutLeader.totalCost, sellingPrice: p.withoutLeader.sellingPrice }])),
   holes: r.holes ?? [],
   warnings: r.warnings ?? [],
-  services: (r.services ?? []).map((s: any) => ({ day: s.dayNumber, type: s.serviceType, name: s.serviceName, qty: s.quantity, unit: s.unitCost, line: s.lineTotal, perPax: s.isPerPax, unpriced: !!s.unpriced, issue: s.issue })),
+  services: (r.services ?? []).map((s: any) => ({ day: s.dayNumber, type: s.serviceType, name: s.serviceName, qty: s.quantity, unit: s.unitCost, line: s.lineTotal, perPax: s.isPerPax, unpriced: !!s.unpriced, issue: s.issue, excluded: !!s.excluded })),
 })
 
 for (const templateId of templateIds) {
   const byLanguage: Record<string, any> = {}
   try {
     for (const [code, language] of Object.entries(languages) as [string, string][]) {
-      // As public-rate runEngine: house margin, guide by language name, HEADLINE_PAX = 2 (the engine
-      // prices the whole 1..40 sheet in the same run), no travel date (= lowest season), both bases.
-      const options = { marginPercent, language }
+      // As public-rate runEngine: its options (house margin, guide by language name, land-only when the
+      // company says so), HEADLINE_PAX = 2 (the engine prices the whole 1..40 sheet in the same run), no
+      // travel date (= lowest season), both bases.
+      const options = { ...(await publicRateEngineOptions(db, tenantId, code)), language }
       const [eu, other] = await Promise.all([true, false].map((isEu) => calculateMultiTierPricing(templateId, tenantId, tiers as never, 2, isEu, options)))
       byLanguage[code] = {
         eu: Object.fromEntries(tiers.map((t) => [t, slim(eu.get(t as never))])),
         other: Object.fromEntries(tiers.map((t) => [t, slim(other.get(t as never))])),
       }
     }
-    out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, byLanguage }))
+    out(JSON.stringify({ templateId, marginPercent, flightsNotIncluded, tiers, vehicleBands, byLanguage }))
   } catch (e: any) {
     out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, error: String(e?.message ?? e) }))
   }
