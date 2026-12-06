@@ -6,6 +6,7 @@ import { LeadButton } from '@/components/leads/LeadProvider';
 import type { LeadPrefill } from '@/components/leads/LeadForm';
 import type { LeadSource } from '@/lib/leads/schema';
 import type { JourneyKey } from '@/lib/journeys/registry';
+import { usableBands } from '@/lib/pricing/travellers';
 
 import { HOME_COPY, type HomeLocale } from './copy';
 import { TrackedLink } from './TrackedLink';
@@ -102,7 +103,7 @@ export function TourCard({
           <p className="price">
             <span className="price-from">{c.from(<Price eur={p.priceFrom} />)}</span>
             <span className="price-basis">
-              {basis ?? c.tours.basis}
+              {basis ?? (p.type !== 'dayTour' && usableBands(p.groupBands) ? c.tours.basisGroupOf8 : c.tours.basis)}
               {p.guidePriced && c.guideNote ? `${locale === 'ja' ? '・' : ', '}${c.guideNote}` : ''}
             </span>
           </p>
@@ -135,7 +136,7 @@ export function TourCard({
             </TrackedLink>
             <LeadButton
               source={source}
-              prefill={{ kind: 'trip', tourSlug: slug, tourTitle: p.title, durationDays: p.durationDays, journey }}
+              prefill={{ kind: 'trip', tourSlug: slug, tourTitle: p.title, durationDays: p.durationDays, groupBands: p.groupBands, journey }}
               itemListName={listName}
               itemParams={trackParams}
               className="btn-outline"

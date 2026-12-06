@@ -538,6 +538,7 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     "departsFrom": ${localizedField('departsFrom', locale)},
     "priceFrom": ${guidePrice(locale)},
     "guidePriced": ${guidePriced(locale)},
+    "groupBands": ${groupBands(locale)},
     priceBasis,
     "timeline": timeline[]{
       "time": ${localizedField('time', locale)},

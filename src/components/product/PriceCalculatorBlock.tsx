@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 
 import type { Locale } from '@/i18n/routing';
 import { Price } from '@/components/Price';
-import { MAX_ADULTS } from '@/lib/pricing/travellers';
+import { MAX_ADULTS, sharedRoomsOnly } from '@/lib/pricing/travellers';
 import type { TourPricing } from '@/lib/autoura/tourPricing';
 import { PriceCalculator } from './PriceCalculator';
 
@@ -43,6 +43,12 @@ export async function PriceCalculatorBlock({
             </span>
           </li>
         ))}
+        {sharedRoomsOnly(pricing.bands) && (
+          <li>
+            <span>{t('priceCalcOddRow')}</span>
+            <span>{t('priceCalcOddValue')}</span>
+          </li>
+        )}
       </ul>
     </div>
   );

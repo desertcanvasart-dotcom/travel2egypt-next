@@ -48,6 +48,10 @@ export interface LeadCopy {
   /** The 9+ option's label, and the note it shows (owner rule: 1–8 priced, 9 or more on request). */
   ninePlus: string;
   ninePlusNote: string;
+  /** Packages priced two to a room: 1, 3, 5 or 7 adults. */
+  oddAdultsNote: string;
+  /** Packages with group prices: they use summer hotel rates. */
+  winterNote: string;
   childrenNote: string;
   email: string;
   whatsapp: string;
@@ -122,6 +126,8 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     estimate: (total, n) => `Estimated: ${total} for ${n} adult${n === 1 ? '' : 's'}.`,
     perPersonFrom: (p) => `From ${p} per person for 2 travellers. The price per person drops for larger groups; we confirm it with your date.`,
     ninePlus: '9+',
+    oddAdultsNote: "With an odd number, one person has a room alone. We'll send you the price with a single room.",
+    winterNote: "These prices use summer hotel rates. From October to April, hotels cost more.",
     ninePlusNote: "9 or more? Tell us your numbers and we'll quote for your group.",
     childrenNote: "Children's prices are confirmed in our reply.",
     email: 'Email',
@@ -193,6 +199,8 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     estimate: (total, n) => `Estimado: ${total} para ${n} ${n === 1 ? 'adulto' : 'adultos'}.`,
     perPersonFrom: (p) => `Desde ${p} por persona para 2 viajeros. El precio por persona baja en grupos más grandes; te lo confirmamos con tu fecha.`,
     ninePlus: '9+',
+    oddAdultsNote: "Con un número impar, una persona duerme sola. Te enviamos el precio con habitación individual.",
+    winterNote: "Estos precios se basan en las tarifas de hotel de verano. De octubre a abril, los hoteles cuestan más.",
     ninePlusNote: '¿9 o más? Dinos cuántos sois y te preparamos un presupuesto para tu grupo.',
     childrenNote: 'Los precios para niños se confirman en nuestra respuesta.',
     email: 'Correo electrónico',
@@ -267,6 +275,8 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     estimate: (total, n) => `概算：大人${n}名で${total}`,
     perPersonFrom: (p) => `2名様ご参加の場合、お一人様${p}から。人数が多いほど、お一人様あたりの料金は下がります。日程とあわせて料金をご案内します。`,
     ninePlus: '9名以上',
+    oddAdultsNote: "奇数の人数では、お一人様が1名1室のご利用となります。シングルルームを含めた料金をご案内します。",
+    winterNote: "夏季のホテル料金に基づく料金です。10月から4月はホテル料金が高くなります。",
     ninePlusNote: '9名様以上のご参加は、人数をお知らせください。グループ向けにお見積もりします。',
     childrenNote: 'お子さまの料金は、ご返信時にお知らせします。',
     email: 'メールアドレス',

@@ -97,12 +97,23 @@ export function quote({
   return { adultPerPerson, childPerPerson, total, overMax: false, upliftPercent: uplift };
 }
 
-/** Bands the calculator can use: whole numbers, 1–8 covered without gaps. */
+/**
+ * Bands the calculator can use: whole numbers, 1–8 covered without gaps. Packages may leave out 1, 3, 5 and 7
+ * (owner, 6 Dec 2026): someone then has a room alone and there is no single supplement yet, so those are "ask us".
+ * Every even number must still be there.
+ */
 export function usableBands(bands: Band[] | null | undefined): Band[] | null {
   if (!bands?.length) return null;
   const ok = bands.filter(
     (b) => Number.isInteger(b.minPax) && Number.isInteger(b.maxPax) && b.minPax >= 1 && b.maxPax >= b.minPax && b.perPerson > 0,
   );
-  for (let n = 1; n <= MAX_ADULTS; n++) if (!ok.some((b) => b.minPax <= n && n <= b.maxPax)) return null;
-  return ok;
+  const missing = [1, 2, 3, 4, 5, 6, 7, 8].filter((n) => !bandFor(ok, n));
+  return missing.length === 0 || isSharedRooms(missing) ? ok : null;
+}
+
+const isSharedRooms = (missing: number[]) => missing.join() === '1,3,5,7';
+
+/** True when the tour is priced for 2, 4, 6 and 8 adults only (two to a room). */
+export function sharedRoomsOnly(bands: Band[]): boolean {
+  return isSharedRooms([1, 2, 3, 4, 5, 6, 7, 8].filter((n) => !bandFor(bands, n)));
 }

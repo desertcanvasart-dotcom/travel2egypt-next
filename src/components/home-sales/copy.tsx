@@ -59,6 +59,8 @@ export interface HomeCopy {
     h2: string;
     intro: string;
     basis: string;
+    /** Packages whose From is the 8-person price (owner, 6 Dec 2026). */
+    basisGroupOf8: string;
     view: string;
     customise: string;
     seeAll: string;
@@ -163,6 +165,7 @@ const EN: HomeCopy = {
     h2: 'Egypt tours to start with',
     intro: 'Every tour is private and can be changed: dates, hotels, pace and sites.',
     basis: 'per person, 2 sharing, 4★/5★ hotels',
+    basisGroupOf8: 'per person, group of 8, two to a room',
     view: 'View tour',
     customise: 'Get my exact price',
     seeAll: 'See all Egypt tours →',
@@ -317,6 +320,7 @@ const ES: HomeCopy = {
     h2: 'Viajes por Egipto para empezar',
     intro: 'Todos los viajes son privados y se pueden cambiar: fechas, hoteles, ritmo y visitas.',
     basis: 'por persona, en habitación doble, hoteles de 4★/5★',
+    basisGroupOf8: 'por persona, grupo de 8, en habitación doble',
     view: 'Ver viaje',
     customise: 'Quiero mi precio exacto',
     seeAll: 'Ver todos los viajes por Egipto →',
@@ -505,6 +509,7 @@ const JA: HomeCopy = {
     h2: 'まずはここから、エジプトツアー',
     intro: 'すべてプライベートツアーです。日程、ホテル、ペース、訪問地を自由に変更できます。',
     basis: '2名1室利用時の1名様料金・4つ星／5つ星ホテル',
+    basisGroupOf8: '8名様ご参加・2名1室利用時の1名様料金',
     view: '詳細を見る',
     customise: '正確な料金を問い合わせる',
     seeAll: 'エジプトツアーをすべて見る →',
