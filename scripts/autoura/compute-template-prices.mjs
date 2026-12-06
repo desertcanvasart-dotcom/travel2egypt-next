@@ -170,6 +170,7 @@ for (const t of templates) {
   }
   const per = Object.fromEntries(Object.keys(LANGS).map((l) => [l, priceLanguage(run, l)]))
   for (const l of Object.keys(LANGS)) row.prices[l] = per[l].prices
+  row.lunch = run.lunch ?? null
   // A hole every language shares is listed once, plainly; one only some languages have is prefixed.
   const all = new Map()
   for (const l of Object.keys(LANGS)) for (const m of per[l].missing) { if (!all.has(m)) all.set(m, new Set()); all.get(m).add(l) }

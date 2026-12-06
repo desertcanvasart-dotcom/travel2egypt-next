@@ -110,7 +110,18 @@ globalThis.fetch = (async (input: any, init?: any) => {
   if (url && url.host === SUPA && method !== 'GET' && method !== 'HEAD') {
     throw new Error(`READ-ONLY GUARD: blocked ${method} ${url.pathname}`)
   }
-  const res = await realFetch(input, init)
+  const res0 = await realFetch(input, init)
+  let res = res0
+  if (lunchCity && url && url.host === SUPA && method === 'GET' && res0.ok && url.pathname === '/rest/v1/meal_rates') {
+    const body = await res0.json()
+    const city = LUNCH_NEAR[lunchCity] ?? lunchCity
+    const pick = (await lunchRows()).find((r) => String(r.city).toLowerCase() === city && r.restaurant_name === LUNCH_PICK[city])
+    if (!pick) throw new Error(`no standard lunch for ${lunchCity}`)
+    const tier = url.searchParams.get('tier')?.replace(/^eq\./, '') ?? 'budget'
+    const rows = Array.isArray(body) ? body.filter((r: any) => !isLunch(r)).concat([{ ...pick, tier, is_preferred: true }]) : body
+    lunchLog[lunchCity] = `${pick.restaurant_name} ${pick.base_rate_eur} ${pick.rate_currency}`
+    res = new Response(JSON.stringify(rows), { status: res0.status, statusText: res0.statusText, headers: res0.headers })
+  }
   if (!asOf || !url || url.host !== SUPA || method !== 'GET' || !res.ok) return res
   const m = url.pathname.match(/^\/rest\/v1\/([^/]+)$/)
   if (!m) return res
@@ -121,6 +132,24 @@ globalThis.fetch = (async (input: any, init?: any) => {
   try { body = JSON.parse(text) } catch { return new Response(text, { status: res.status, headers: res.headers }) }
   return new Response(JSON.stringify(overlay(table, url, body)), { status: res.status, statusText: res.statusText, headers: res.headers })
 }) as typeof fetch
+
+
+// ---------- day-tour lunch = the city's STANDARD restaurant (owner, 6 Dec 2026: "Use standard restaurants";
+// Cairo = El Dar Darak). Read-only: rewrites the engine's GET of meal_rates so its lunch rows are the one
+// standard row for the tour's lunch city, whatever tier it asks for. Cities without one use the nearest.
+const LUNCH_PICK: Record<string, string> = { cairo: 'El Dar Darak', luxor: 'Sofra Restaurant', aswan: 'Duka', alexandria: 'Fish Market Restaurant', giza: 'Saqqara Restaurant' }
+const LUNCH_NEAR: Record<string, string> = { 'abu simbel': 'aswan', edfu: 'aswan', 'kom ombo': 'aswan', elkab: 'aswan', abydos: 'luxor', dendera: 'luxor', minya: 'cairo', fayoum: 'cairo' }
+let lunchCity: string | null = null
+const lunchLog: Record<string, string> = {}
+const isLunch = (r: any) => r && (r.meal_type === 'lunch' || (Array.isArray(r.other_meal_types) && r.other_meal_types.includes('lunch')))
+let standardLunch: any[] | null = null
+async function lunchRows(): Promise<any[]> {
+  if (standardLunch) return standardLunch
+  const u = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/meal_rates?select=*&tenant_id=eq.${tenantId}&tier=eq.standard&is_active=eq.true`
+  const k = process.env.SUPABASE_SERVICE_ROLE_KEY!
+  standardLunch = (await (await realFetch(u, { headers: { apikey: k, Authorization: `Bearer ${k}` } })).json()).filter(isLunch)
+  return standardLunch!
+}
 
 const req = createRequire(`${process.cwd()}/package.json`)
 const { createClient } = req('@supabase/supabase-js')
@@ -155,6 +184,11 @@ const slim = (r: any) => r && ({
 
 for (const templateId of templateIds) {
   const byLanguage: Record<string, any> = {}
+  {
+    const { data } = await db.from('tour_templates').select('itinerary').eq('id', templateId).single()
+    const d = (data?.itinerary ?? []).find((x: any) => x?.meals?.lunch === 'external')
+    lunchCity = d ? String(d.city ?? '').trim().toLowerCase() : null
+  }
   try {
     for (const [code, language] of Object.entries(languages) as [string, string][]) {
       // As public-rate runEngine: house margin, guide by language name, HEADLINE_PAX = 2 (the engine
@@ -166,7 +200,7 @@ for (const templateId of templateIds) {
         other: Object.fromEntries(tiers.map((t) => [t, slim(other.get(t as never))])),
       }
     }
-    out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, byLanguage }))
+    out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, byLanguage, lunch: lunchCity ? `${lunchCity}: ${lunchLog[lunchCity] ?? '?'}` : null }))
   } catch (e: any) {
     out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, error: String(e?.message ?? e) }))
   }

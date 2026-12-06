@@ -1,0 +1,3411 @@
+{
+ "_createdAt": "2026-05-13T22:24:50Z",
+ "_id": "wp-page-87835",
+ "_rev": "z7k7N4gWqKgVPFAnszI2AF",
+ "_system": {
+  "base": {
+   "id": "wp-page-87835",
+   "rev": "WARbvYUZNjQADgogAemwi0"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-30T17:13:52Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Repeat visitors and history-minded travellers wanting Old Kingdom and Middle Kingdom pyramid evolution outside the Giza crowds, paired with a genuine Fayoum landscape"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros que ya conocen Guiza o buscan una ruta menos masiva"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "ギザの定番を済ませ、ピラミッド伝統の実験と失敗の側を、人混みのない場で読みたい方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "One Day, Three Eras: Meidum, a Village Monastery and Hawara"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Egypt's pyramid belt does not end at Giza. Drive roughly 100 kilometres south-west of Cairo and you enter a stretch of desert and cultivated depression that contains some of the country's least-visited and most architecturally candid monuments — structures that failed, were abandoned, or simply outlived the civilisations that built them. This tour strings three of those sites together in a single long day, bookended by an early hotel pick-up and an evening return."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "The Fayoum is not a marketing invention. It is a genuine oasis depression — fed by a Nile branch, farmed since at least the Middle Kingdom, and home to Lake Qarun, a saltwater remnant of a far larger prehistoric lake. The region sits about 80 metres below sea level at its lowest point, which gives the landscape a particular quality of light: flat, wide, and noticeably quieter than anywhere in greater Cairo. You will spend the first part of the morning here before the day pivots to stone."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Meidum and Hawara are the two pyramids on the itinerary, and they reward visitors precisely because they are incomplete or compromised. Meidum looks, from a distance, like a medieval tower rising from a rubble skirt; Hawara is a low, eroded mound that betrays almost nothing of its original scale. Neither is glamorous in the Giza sense, and that is the point. They show the pyramid tradition from the inside out — the experiments, the structural failures, the ambition that outpaced the engineering."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "This day suits travellers with a genuine interest in Egyptian history beyond the canonical sites, or anyone who has already done Cairo's main circuit and wants a longer view. It is a physically moderate day but a long one in terms of driving. Come prepared to spend several hours in a vehicle; the reward is access to monuments that most visitors to Egypt never see."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The day begins early, with a hotel pick-up in Cairo before the city's traffic has fully assembled. The drive south-west towards Fayoum takes approximately 90 minutes on a good day — longer if you leave after rush hour builds. The road crosses the desert plateau before dropping into the oasis depression, where the air changes and the date palms begin."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "The first stop is "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Lake Qarun"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": ", the saline lake at the northern edge of the oasis. It is one of Egypt's oldest lakes, and in the New Kingdom period it was substantially larger and far more ecologically rich — Ptolemaic-era settlements along its shores testify to the importance of its fisheries. Today it is quieter and somewhat diminished, but the scale of the water against the desert is striking in a way that is difficult to anticipate. The route then continues into "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Wadi El Rayan"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", a protected area of interconnected lakes formed by agricultural drainage in the twentieth century. The lower lake feeds the upper via a modest waterfall — notable less for its size than for the fact that it is Egypt's only significant natural waterfall, which in this landscape counts for something."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "A brief passage through local villages and monasteries follows. The Fayoum has a long Coptic Christian history — several monasteries in the area predate the Arab conquest by centuries — and even a short walk through the neighbourhood gives a sense of the oasis as a lived-in place rather than a tourist site."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Meidum"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " lies on the desert edge. The pyramid at Meidum was begun during the reign of Huni, last pharaoh of the Third Dynasty (c. 2600 BC), and completed or modified by Sneferu, founder of the Fourth. Its current form — a three-stepped tower surrounded by an enormous cone of collapsed casing stones — is the result of a structural failure, probably ancient rather than modern, that stripped away the outer skin and left the inner steps exposed. The guided tour of the site covers this structural history, and a descent into the internal corridor is possible (a low, sloping passage, not recommended for those with claustrophobia or mobility limitations). The mastaba tombs around the pyramid, including that of Rahotep and Nofret, are closed to visitors; their statues and the Meidum Geese are in the Egyptian Museum in Cairo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "After Meidum, the day pauses for lunch at a local restaurant — traditional Egyptian cooking, timing and venue approximate to local availability."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon is given to "
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Hawara"
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": ". This pyramid was built by Amenemhat III of the Twelfth Dynasty, c. 1850 BC, and was once the centrepiece of a mortuary complex so vast that Herodotus called it the Labyrinth and declared it more impressive than the pyramids themselves. The labyrinth is gone — stripped for building material over millennia — but the site retains considerable archaeological weight. The pyramid itself is constructed from mud brick rather than stone, which is why it has eroded so dramatically; from the outside it looks more like a natural hill than a monument. The guided overview covers both the pyramid's construction method and the historical significance of the Labyrinth, including what the Greek and later Roman accounts suggest about its scale."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "By late afternoon the return journey to Cairo is underway. Expect arrival back at your hotel in the early evening, depending on traffic."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "The Fayoum in Context"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The oasis has been continuously inhabited for a very long time — Palaeolithic and Neolithic sites ring its edges, and a series of Ptolemaic towns (Karanis, Medinet Madi, Bakchias) have been excavated across the depression. The famous Fayoum portraits, found in Roman-period cemeteries here and now held in collections worldwide, are among the most lifelike paintings to survive from antiquity. None of those sites are on this particular itinerary, but they form part of the background density that makes the region worth more than a single visit."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The two pyramids belong to different periods and represent different approaches to the same basic problem. Meidum is a transitional monument — architecturally between the step pyramids of the Third Dynasty and the true pyramids of the Fourth. Hawara belongs to the Middle Kingdom revival of pyramid building, some seven centuries later, when the form had returned to fashion but the resources and engineering tradition had shifted. Read against each other in a single afternoon, they compress a thousand years of royal funerary thinking into something comprehensible."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Egypt's most visited monuments survive partly because they were too large to dismantle. The sites in this day — a collapsed pyramid, an eroded mud-brick mound, a desert lake — endure for stranger, quieter reasons."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "That is what makes them worth the drive."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "The interior corridor at Meidum involves a steep descent and low ceiling — fine for most adults but worth flagging if mobility or claustrophobia is a concern. Tell us whether you want the full corridor descent included or skipped, and we will pace the day accordingly."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día, tres épocas: Meidum, un monasterio de pueblo y Hawara"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una salida privada al suroeste de El Cairo, donde oasis, lago y arquitectura experimental cambian la idea de las pirámides."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "El cinturón de pirámides de Egipto no termina en Guiza. Conduciendo unos 100 kilómetros al suroeste de El Cairo se entra en un tramo de desierto y depresión cultivada que reúne algunos de los monumentos menos visitados y más arquitectónicamente sinceros del país: estructuras que fracasaron, fueron abandonadas o sencillamente sobrevivieron a las civilizaciones que las construyeron. Este tour hilvana tres de esos sitios en una sola jornada larga, abierta con una recogida temprana en el hotel y cerrada con un regreso al anochecer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "El Fayoum no es un invento de marketing. Es un oasis genuino en depresión —alimentado por un brazo del Nilo, cultivado al menos desde el Imperio Medio y sede del lago Qarún, un resto salobre de un lago prehistórico mucho mayor—. La región se sitúa unos 80 metros por debajo del nivel del mar en su punto más bajo, lo que da al paisaje una cualidad lumínica particular: plana, ancha y notablemente más silenciosa que cualquier punto del Gran Cairo. Aquí se pasará la primera parte de la mañana antes de que el día gire hacia la piedra."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Meidum y Hawara son las dos pirámides del itinerario, y recompensan al visitante precisamente porque están incompletas o comprometidas. Meidum parece, desde lejos, una torre medieval que se eleva sobre una falda de cascotes; Hawara es un montículo bajo y erosionado que apenas insinúa su escala original. Ninguna es glamurosa al estilo de Guiza, y ese es el punto. Muestran la tradición piramidal desde dentro: los experimentos, los fracasos estructurales, la ambición que se adelantó a la ingeniería."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Este día conviene a viajeros con un interés genuino en la historia egipcia más allá de los sitios canónicos, o a quienes ya hayan completado el circuito principal del Cairo y quieran ampliar la perspectiva. Es una jornada físicamente moderada pero larga en términos de conducción. Hay que prepararse para varias horas en vehículo; la recompensa es el acceso a monumentos que la mayoría de los visitantes de Egipto nunca ven."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "El día comienza temprano, con recogida en el hotel del Cairo antes de que el tráfico se haya cuajado del todo. El trayecto hacia el suroeste, hacia el Fayoum, dura aproximadamente 90 minutos un buen día —más si se sale después de la hora punta—. La carretera cruza la meseta desértica antes de descender a la depresión del oasis, donde el aire cambia y empiezan las palmeras datileras."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "La primera parada es el "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "lago Qarún"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", el lago salino del extremo norte del oasis. Es uno de los lagos más antiguos de Egipto y, en el Imperio Nuevo, fue sustancialmente mayor y ecológicamente mucho más rico: los asentamientos de época ptolemaica a lo largo de sus orillas dan fe de la importancia de su pesca. Hoy es más silencioso y algo disminuido, pero la escala del agua frente al desierto resulta impactante de un modo difícil de anticipar. La ruta continúa después hacia "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Wadi el-Rayan"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": ", un área protegida de lagos interconectados formados por drenaje agrícola en el siglo XX. El lago inferior alimenta al superior a través de una cascada modesta —notable menos por su tamaño que por ser la única cascada natural significativa de Egipto, lo cual en este paisaje cuenta para algo—."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Sigue un breve paso por aldeas y monasterios locales. El Fayoum tiene una larga historia cristiana copta —varios monasterios de la zona son anteriores a la conquista árabe en siglos— e incluso una caminata corta por el barrio da la sensación de un oasis habitado, no de un sitio turístico."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Meidum"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " se levanta en el borde del desierto. La pirámide de Meidum se inició en el reinado de Huni, último faraón de la III dinastía (h. 2600 a. C.), y fue completada o modificada por Snefru, fundador de la IV. Su forma actual —una torre de tres escalones rodeada de un enorme cono de revestimiento colapsado— es resultado de un fallo estructural, probablemente antiguo más que moderno, que despojó la piel exterior y dejó al descubierto los escalones interiores. La visita guiada del sitio cubre esta historia estructural, y es posible descender al corredor interior (un pasaje bajo e inclinado, no recomendable para personas con claustrofobia o problemas de movilidad). Las mastabas que rodean la pirámide, entre ellas la de Rahotep y Nofret, están cerradas al público; sus estatuas y las Ocas de Meidum se encuentran en el Museo Egipcio de El Cairo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Tras Meidum, el día se detiene para almorzar en un restaurante local —cocina egipcia tradicional, horario y lugar aproximados a la disponibilidad—."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde se entrega a "
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Hawara"
+      },
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": ". Esta pirámide fue construida por Amenemhat III, de la XII dinastía, hacia el 1850 a. C., y fue en su día el centro de un complejo funerario tan vasto que Heródoto lo llamó el Laberinto y lo declaró más impresionante que las propias pirámides. El Laberinto ha desaparecido —despojado de su material durante milenios—, pero el sitio conserva un peso arqueológico considerable. La pirámide está construida en ladrillo de barro en lugar de piedra, lo cual explica su dramática erosión; desde fuera parece más una colina natural que un monumento. La visita guiada cubre tanto el método constructivo de la pirámide como el significado histórico del Laberinto, incluido lo que las fuentes griegas y romanas posteriores sugieren sobre su escala."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "A última hora de la tarde se inicia el regreso a El Cairo. La llegada al hotel se produce a primera hora de la tarde-noche, según el tráfico."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "El Fayoum en contexto"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "El oasis ha estado habitado de forma continua durante un tiempo muy largo —yacimientos paleolíticos y neolíticos rodean sus bordes y una serie de poblaciones ptolemaicas (Karanis, Medinet Madi, Bakchias) han sido excavadas en la depresión—. Los célebres retratos del Fayoum, hallados en cementerios de época romana de la zona y hoy conservados en colecciones de todo el mundo, figuran entre las pinturas más realistas que sobreviven de la antigüedad. Ninguno de esos sitios figura en este itinerario, pero forman parte de la densidad de fondo que hace que la región merezca más de una visita."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Las dos pirámides pertenecen a períodos distintos y representan enfoques diferentes ante el mismo problema básico. Meidum es un monumento de transición —arquitectónicamente situado entre las pirámides escalonadas de la III dinastía y las pirámides verdaderas de la IV—. Hawara pertenece al renacer del construir piramidal en el Imperio Medio, unos siete siglos después, cuando la forma había vuelto a la moda pero los recursos y la tradición ingeniera habían cambiado. Leídas una contra la otra en una sola tarde, comprimen mil años de pensamiento funerario regio en algo comprensible."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Los monumentos más visitados de Egipto sobreviven en parte porque eran demasiado grandes para desmontarlos. Los sitios de esta jornada —una pirámide colapsada, un montículo de adobe erosionado, un lago en el desierto— perduran por razones más extrañas y más calladas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Eso es lo que justifica el viaje."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "El corredor interior de Meidum implica un descenso pronunciado y techo bajo —llevadero para la mayoría de los adultos, pero conviene avisar si la movilidad o la claustrofobia son una preocupación—. Cuéntanos si quieres incluir o saltarte el descenso completo y ajustaremos el ritmo del día en consecuencia."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "一日、三つの時代：メイドゥム、村の修道院、ハワーラ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "エジプトのピラミッド地帯はギザで終わりません。カイロから南西へおよそ100キロ走れば、砂漠と耕作されたくぼ地の一帯に入ります——そこには、国でも最も訪れる人の少ない、最も建築的に率直な記念建造物のいくつかがあります。それらを築いた文明の手で失敗し、棄てられ、あるいは単にその文明より長く生き延びた構造物です。このツアーは、そうした遺跡のうちの三つを、早朝のホテルへのお迎えと夕方の帰着に挟まれたひとつの長い一日のうちに連ねます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "ファイユームはマーケティングの発明ではありません。本物のオアシスのくぼ地です——ナイルの支流に養われ、少なくとも中王国時代から耕され、はるかに大きかった先史時代の湖の塩水の名残であるカルーン湖を擁します。この地域は、最も低い地点で海面下およそ80メートルに位置し、そのことが風景に独特の光の質を与えています——平らで、広く、そして大カイロのどこよりもいちじるしく静かです。午前のはじめの部分をここで過ごしてから、一日は石へと軸を移します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "メイドゥムとハワーラは行程の二つのピラミッドで、まさにそれらが未完成または損なわれているがゆえに訪問者に報います。メイドゥムは、遠くからは、瓦礫の裾から立ち上がる中世の塔のように見えます。ハワーラは、もとの規模をほとんど何も明かさない、低く浸食された塚です。どちらもギザ的な意味では華やかではなく、そこにこそ妙味があります。それらはピラミッドの伝統を内側から外へと見せてくれます——実験、構造上の失敗、工学を追い越した野心を。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "この一日は、定番の遺跡を超えてエジプト史に本物の関心を寄せる旅行者、あるいはカイロの主要な周遊をすでに済ませ、より長い視野を求める方に向いています。身体的には穏やかな一日ですが、運転という点では長い一日です。車中で数時間を過ごす覚悟をもってお越しください。その見返りは、エジプトを訪れる大半の人が決して見ない記念建造物への接近です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "一日は早くにはじまります——街の交通がすっかり立ち込める前に、カイロでホテルへのお迎えを。ファイユームへの南西のドライブは、調子のよい日でおよそ90分です——ラッシュアワーがたまったあとに出れば、より長くかかります。道は砂漠の台地を越え、オアシスのくぼ地へと降り、そこで空気が変わり、ナツメヤシがはじまります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "最初の立ち寄りはカルーン湖です——オアシスの北の縁の塩水湖です。エジプトでも最も古い湖のひとつで、新王国時代にはずっと大きく、はるかに生態的に豊かでした——その岸辺のプトレマイオス朝の集落が、その漁業の重要さを物語っています。今日はより静かで、いくらか縮小していますが、砂漠を背にした水の規模は、予期しがたい仕方で印象的です。ルートはそれからワディ・エル・ラヤンへと続きます——20世紀に農業排水によって形成された、つながり合う湖の保護区です。下の湖が、ささやかな滝を通じて上の湖を養っています——その大きさよりも、エジプト唯一の主立った自然の滝であるという事実において注目に値します。この風景のなかでは、それはなにがしかの意味をもつのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "地元の村々と修道院を通る短い行程が続きます。ファイユームには長いコプト・キリスト教の歴史があり——この地域のいくつかの修道院はアラブの征服より幾世紀も前にさかのぼります——短く界隈を歩くだけでも、観光地ではなく人の暮らす場所としてのオアシスの感じが伝わります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "メイドゥムは砂漠の縁にあります。メイドゥムのピラミッドは、第三王朝の最後のファラオ、フニの治世（紀元前2600年ごろ）に着工され、第四王朝の創始者スネフェルによって完成または改変されました。その現在の形——崩れた化粧石の巨大な円錐に取り囲まれた三段の塔——は、おそらく近代ではなく古代の構造上の失敗の結果で、外皮を剥ぎ取り、内側の段を露わにしました。この遺跡のガイド付き見学は、この構造の歴史を取り上げ、内部の通路への下り（低く、傾いた通路で、閉所恐怖や移動に制限のある方にはおすすめしません）も可能です。ラホテプとノフレトの墓をはじめ、ピラミッドの周囲のマスタバ墓は公開されていません。その彫像と「メイドゥームの鵞鳥」は、カイロのエジプト考古学博物館にあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "メイドゥムのあと、一日は地元のレストランでの昼食のために小休止します——伝統的なエジプト料理で、時間と会場は現地の都合におおむね合わせます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "午後はハワーラに充てられます。このピラミッドは第十二王朝のアメンエムハト3世によって紀元前1850年ごろに築かれ、かつてはあまりに広大な葬祭複合体の中心であったため、ヘロドトスはそれを「迷宮（ラビュリントス）」と呼び、ピラミッドそのものよりも見事だと断じました。迷宮は失われています——幾千年にもわたって建材として剥ぎ取られました——けれど遺跡はかなりの考古学的な重みをとどめています。ピラミッドそのものは石ではなく日干し煉瓦で造られており、それゆえこれほど劇的に浸食されました——外から見ると、記念建造物というよりむしろ自然の丘のように見えます。ガイド付きの概観は、ピラミッドの建造法と、「迷宮」の歴史的意義の双方を取り上げ、その規模についてギリシアやのちのローマの記述が示唆するものも含みます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "午後の遅くには、カイロへの帰路が進んでいます。交通状況により、夕方の早い時間にホテルへの帰着を見込んでください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "ファイユームの文脈"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "このオアシスは、たいへん長いあいだ絶えず人が住んできました——旧石器時代と新石器時代の遺跡がその縁を取り巻き、一連のプトレマイオス朝の町（カラニス、メディネット・マディ、バクキアス）がくぼ地のあちこちで発掘されてきました。名高いファイユームの肖像画は、ここのローマ時代の墓地で見つかり、いまや世界中のコレクションに収められていますが、古代から残る最も生き生きとした絵画のうちにあります。それらの遺跡はこの特定の行程には入っていませんが、この地域が一度の訪問以上の値打ちをもつ、背景の密度の一部をなしています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "二つのピラミッドは異なる時代に属し、同じ基本的な問いへの異なる取り組み方を表しています。メイドゥムは過渡期の記念建造物です——建築的には、第三王朝の階段ピラミッドと第四王朝の真正ピラミッドのあいだにあります。ハワーラは、それからおよそ七世紀のちの、中王国時代のピラミッド建造の復興に属します——その形が再び流行に返ったものの、資源と工学の伝統は移り変わっていた時代です。ひとつの午後のうちに互いに照らし合わせて読めば、両者は千年にわたる王の葬祭の思想を、把握できる何かへと圧縮してくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "エジプトで最も多く訪れられる記念建造物は、ひとつには、解体するには大きすぎたからこそ生き延びました。この一日の遺跡——崩れたピラミッド、浸食された日干し煉瓦の塚、砂漠の湖——は、もっと奇妙で、もっと静かな理由で残り続けています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "それこそが、それらをこのドライブに値するものにしているのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000038",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "メイドゥム内部の通路に下りるかどうか、ワディ・エル・ラヤンの滞在時間、修道院を含めるかなど、体力とご関心に合わせて段取りを整えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-83284",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "This day splits its attention between water and stone — Lake Qarun and Wadi El Rayan on one side, Meidum and Hawara on the other — and about ten hours only just holds both. If your party leans toward the desert lakes or toward the archaeology, tell our concierge and we'll weight the hours accordingly."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Este día reparte su atención entre el agua y la piedra — el lago Qarun y Wadi El Rayan por un lado, Meidum y Hawara por el otro — y unas diez horas apenas alcanzan para ambos. Si tu grupo se inclina por los lagos del desierto o por la arqueología, díselo a nuestro concierge y ajustaremos las horas en consecuencia."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "この一日は、カルーン湖とワディ・エル・ラヤンの水辺と、メイドゥムとハワラの石の遺跡——そのふたつに時間を分け合う行程で、十時間から十二時間でもぎりぎりの器です。砂漠の湖に心が傾くか、それとも考古学の側か、ご希望をコンシェルジュにお聞かせいただければ、時間の配分をそのように整えます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "mhopt1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Include or skip the Meidum corridor"
+  },
+  {
+   "_key": "mhopt2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "See the Meidum statues and the Meidum Geese at the Egyptian Museum on another day; we’ll sequence the two"
+  },
+  {
+   "_key": "mhopt3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "linkRef": {
+    "_ref": "wp-page-156014",
+    "_type": "reference",
+    "_weak": true
+   },
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "For the Fayoum’s lakes, waterfalls and Valley of the Whales, see our two-day Fayoum desert trip"
+  },
+  {
+   "_key": "mhopt1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Incluye o sáltate el corredor de Meidum"
+  },
+  {
+   "_key": "mhopt2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Ve las estatuas de Meidum y las Ocas de Meidum en el Museo Egipcio otro día; nosotros encajamos las dos visitas"
+  },
+  {
+   "_key": "mhopt3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "linkRef": {
+    "_ref": "wp-page-156014",
+    "_type": "reference",
+    "_weak": true
+   },
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Para los lagos, las cascadas y el Valle de las Ballenas de El Fayum, mira nuestro viaje de dos días por el desierto de El Fayum"
+  },
+  {
+   "_key": "mhopt1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "メイドゥームの内部通路を見学するかどうかを選べます"
+  },
+  {
+   "_key": "mhopt2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "メイドゥームの彫像や「メイドゥームの鵞鳥」は、別の日にエジプト考古学博物館で。順番は私たちが組みます"
+  },
+  {
+   "_key": "mhopt3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "linkRef": {
+    "_ref": "wp-page-156014",
+    "_type": "reference",
+    "_weak": true
+   },
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ファイユームの湖や滝、クジラの谷をご覧になるなら、二日間のファイユーム砂漠の旅をどうぞ"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "dt-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Meidum",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Your driver and Egyptologist collect you early in a private air-conditioned car for the drive south.",
+     "title": "Pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.beni-suef.pyramid-of-meidum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Meidum Pyramid"
+      }
+     ],
+     "text": "Begun under Huni at the end of the Third Dynasty, around 2600 BC, and finished or altered by Snefru. What stands is a three-stepped tower in a skirt of fallen casing: the result of an ancient structural failure. If you like, descend the low, sloping corridor inside.",
+     "title": "The Meidum Pyramid"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "Around the pyramid lie the mastaba tombs of the court, including that of Rahotep and Nofret. The tombs aren’t open to visitors. Their treasures are in Cairo: the painted statues of Rahotep and Nofret and the Meidum Geese are in the Egyptian Museum on Tahrir Square, and your guide explains where each piece came from.",
+     "title": "The mastabas of Meidum"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Lunch and a village monastery",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Drinks aren’t included.",
+     "title": "Lunch at a local restaurant (included)"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "text": "A short stop at one of the small monasteries in the villages along the way. They aren’t on the tourist map, but they are places of real devotion, and we’ve known them for years. The visit is brief and quiet.",
+     "title": "A village monastery"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "Hawara",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.al-fayoum.the-pyramid-of-hawara",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Hawara Pyramid"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "article.hawara-labyrinth-en",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "the Labyrinth"
+      }
+     ],
+     "text": "Built by Amenemhat III of the Twelfth Dynasty, around 1850 BC, in mud brick, which is why it now looks more like a hill than a monument. Its mortuary temple was so vast that Herodotus called it the Labyrinth and rated it above the pyramids. The Labyrinth is gone, quarried away over the centuries; your guide explains what the Greek and Roman accounts suggest about its scale.",
+     "title": "The Hawara Pyramid"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "Back at your hotel in the early evening, depending on traffic.",
+     "title": "The drive back to Cairo"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Meidum",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Tu conductor y tu egiptólogo te recogen temprano en un coche privado con aire acondicionado para el trayecto hacia el sur.",
+     "title": "Recogida en tu hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.beni-suef.pyramid-of-meidum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Pirámide de Meidum"
+      }
+     ],
+     "text": "Iniciada bajo Huni a finales de la III dinastía, hacia el 2600 a. C., y terminada o modificada por Snefru. Lo que queda en pie es una torre de tres escalones rodeada por una falda de revestimiento caído: el resultado de un fallo estructural en la Antigüedad. Si quieres, baja por el corredor inclinado y bajo que lleva al interior.",
+     "title": "La pirámide de Meidum"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "Alrededor de la pirámide están las mastabas de la corte, entre ellas la de Rahotep y Nofret. Las tumbas no están abiertas al público. Sus tesoros están en El Cairo: las estatuas pintadas de Rahotep y Nofret y las Ocas de Meidum se encuentran en el Museo Egipcio de la plaza Tahrir, y tu guía te explica de dónde procede cada pieza.",
+     "title": "Las mastabas de Meidum"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Almuerzo y un monasterio de pueblo",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Las bebidas no están incluidas.",
+     "title": "Almuerzo en un restaurante local (incluido)"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "text": "Una parada corta en uno de los pequeños monasterios de los pueblos del camino. No aparecen en el mapa turístico, pero son lugares de devoción auténtica, y los conocemos desde hace años. La visita es breve y tranquila.",
+     "title": "Un monasterio de pueblo"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "Hawara",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.al-fayoum.the-pyramid-of-hawara",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Pirámide de Hawara"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "article.hawara-labyrinth-es",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "el Laberinto"
+      }
+     ],
+     "text": "Construida por Amenemhat III, de la XII dinastía, hacia el 1850 a. C., en adobe; por eso hoy parece más una colina que un monumento. Su templo funerario era tan enorme que Heródoto lo llamó el Laberinto y lo situó por encima de las pirámides. El Laberinto ya no existe, desmontado como cantera a lo largo de los siglos; tu guía te explica lo que los relatos griegos y romanos sugieren sobre su escala.",
+     "title": "La pirámide de Hawara"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "De vuelta en tu hotel a primera hora de la tarde-noche, según el tráfico.",
+     "title": "Regreso a El Cairo"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "メイドゥーム",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "ドライバーとエジプト学ガイドが、早朝に冷房付きの専用車でお迎えにあがり、南へ向かいます。",
+     "title": "ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.beni-suef.pyramid-of-meidum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "メイドゥームのピラミッド"
+      }
+     ],
+     "text": "第3王朝末のフニ王の時代、紀元前2600年ごろに建設が始まり、スネフェル王が完成させたか改修したとされます。今残っているのは、崩れ落ちた外装に裾を囲まれた三段の塔。古代に起きた構造上の崩壊の結果です。ご希望なら、内部へ続く低く傾斜した通路を下ることもできます。",
+     "title": "メイドゥームのピラミッド"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "text": "ピラミッドの周囲には、ラーホテプとネフェルトの墓をはじめ、廷臣たちのマスタバ墓が並びます。墓の内部は公開されていません。その名品はカイロにあり、ラーホテプとネフェルトの彩色像と「メイドゥームの鵞鳥」は、タハリール広場のエジプト考古学博物館に収められています。それぞれの品がどこから来たのかは、ガイドがご説明します。",
+     "title": "メイドゥームのマスタバ墓"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "昼食と村の修道院",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "飲み物は含まれません。",
+     "title": "地元のレストランで昼食（含まれます）"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "text": "道中の村にある小さな修道院の一つに短く立ち寄ります。観光地図には載っていませんが、篤い信仰の息づく場所で、私たちとは長年のご縁があります。静かな、短い訪問です。",
+     "title": "村の修道院"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "ハワラ",
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.al-fayoum.the-pyramid-of-hawara",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ハワラのピラミッド"
+      },
+      {
+       "_key": "x311",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "article.hawara-labyrinth-ja",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "迷宮"
+      }
+     ],
+     "text": "第12王朝のアメンエムハト3世が紀元前1850年ごろに日干しれんがで築いたため、今では建造物というより丘のように見えます。葬祭殿はあまりに巨大で、ヘロドトスはこれを「迷宮」と呼び、ピラミッド以上だと評しました。迷宮は何世紀にもわたって石材として持ち去られ、今は残っていません。ギリシアやローマの記録からその規模がどう読み取れるのかを、ガイドがご説明します。",
+     "title": "ハワラのピラミッド"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "text": "交通事情にもよりますが、夕方にホテルへお戻りになります。",
+     "title": "カイロへ"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "Egypt’s most visited monuments survive partly because they were too big to take apart. These endure for stranger, quieter reasons. That’s what makes them worth the drive.",
+   "closingRef": "000000000029",
+   "fitFor": [
+    "have done Cairo’s main sites and want the pyramid story outside the Giza crowds",
+    "want to see how pyramid-building was learned, by trial and error"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "included",
+    "text": "included, at a local restaurant"
+   },
+   "needsReview": false,
+   "opening": "Egypt’s pyramids don’t end at Giza. South of Cairo lie two of the least-visited and most candid: Meidum, which collapsed, and Hawara, a mud-brick mound that once anchored the complex Herodotus called the Labyrinth. This private day is given entirely to them, with a quiet stop at a small village monastery in between. Neither pyramid is glamorous, and that’s the point: they show the tradition from the inside, experiments, failures and all.",
+   "pickupLine": "early morning, from your hotel in Cairo or Giza, including the airport hotels",
+   "returnNote": "early evening",
+   "skipRefs": [
+    "000000000003",
+    "000000000005",
+    "00000000000d",
+    "000000000013",
+    "000000000015",
+    "00000000002b",
+    "00000000003a"
+   ],
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "whyThisOrder": "You leave early, before Cairo’s traffic assembles, and drive south. Meidum comes first, in the morning light; then lunch, a short stop at a village monastery, and Hawara in the afternoon. With the day given only to the two pyramids, there’s time to walk each site properly rather than glance at it from the car. It’s a physically moderate day, but a long one on the road.",
+   "worthKnowing": [
+    "Several hours in the car.",
+    "The Meidum corridor is steep and low: not for anyone with claustrophobia or limited mobility. It’s optional.",
+    "The mastaba tombs at Meidum are closed; their statues and paintings are in the Egyptian Museum in Cairo."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Los monumentos más visitados de Egipto sobreviven, en parte, porque eran demasiado grandes para desmontarlos. Estos perduran por razones más extrañas y más discretas. Por eso merecen el viaje.",
+   "closingRef": "00000000002b",
+   "fitFor": [
+    "ya has visto los grandes lugares de El Cairo y quieres la historia de las pirámides lejos de las multitudes de Guiza",
+    "quieres ver cómo se aprendió a construir pirámides, a base de ensayo y error"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "included",
+    "text": "incluido, en un restaurante local"
+   },
+   "needsReview": false,
+   "opening": "Las pirámides de Egipto no terminan en Guiza. Al sur de El Cairo hay dos de las menos visitadas y más sinceras: Meidum, que se derrumbó, y Hawara, un montículo de adobe que en su día presidía el complejo que Heródoto llamó el Laberinto. Este día privado está dedicado por completo a ellas, con una parada tranquila en un pequeño monasterio de pueblo entre las dos. Ninguna de las dos pirámides es glamurosa, y de eso se trata: muestran la tradición desde dentro, con sus experimentos, sus fracasos y todo lo demás.",
+   "pickupLine": "a primera hora de la mañana, en tu hotel de El Cairo o Guiza, incluidos los hoteles del aeropuerto",
+   "returnNote": "a primera hora de la tarde-noche",
+   "skipRefs": [
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "00000000000f",
+    "000000000015",
+    "000000000017",
+    "00000000002d",
+    "00000000003e"
+   ],
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "whyThisOrder": "Sales temprano, antes de que se forme el tráfico de El Cairo, y conduces hacia el sur. Meidum va primero, con la luz de la mañana; después, el almuerzo, una parada corta en un monasterio de pueblo y Hawara por la tarde. Como el día se dedica solo a las dos pirámides, hay tiempo para recorrer cada lugar como es debido, en lugar de verlo de pasada desde el coche. Es un día de esfuerzo físico moderado, pero largo en carretera.",
+   "worthKnowing": [
+    "Varias horas en coche.",
+    "El corredor de Meidum es empinado y bajo: no es para quien sufre claustrofobia o tiene movilidad reducida. Es opcional.",
+    "Las mastabas de Meidum están cerradas; sus estatuas y pinturas están en el Museo Egipcio de El Cairo."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "エジプトでもっとも多くの人が訪れる遺跡が残ったのは、一つには、大きすぎて解体できなかったからです。この二つが残ったのは、もっと不思議で、もっと静かな理由によります。だからこそ、足を運ぶ価値があるのです。",
+   "closingRef": "000000000027",
+   "fitFor": [
+    "カイロの主要な見どころはすでに訪れ、ギザの人混みから離れてピラミッドの物語をたどりたい方",
+    "ピラミッド建設が試行錯誤のなかでどう身につけられていったのかを見たい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "included",
+    "text": "地元のレストランにて（含まれます）"
+   },
+   "needsReview": false,
+   "opening": "エジプトのピラミッドはギザで終わりではありません。カイロの南には、訪れる人がとりわけ少なく、そして飾らない姿を見せる二つのピラミッドがあります。崩れ落ちたメイドゥームと、かつてヘロドトスが「迷宮」と呼んだ複合施設の中心にあった日干しれんがの丘、ハワラです。このプライベートな1日はこの二つだけに捧げ、そのあいだに小さな村の修道院に静かに立ち寄ります。どちらのピラミッドも華やかではありません。そこにこそ意味があります。試行錯誤も失敗も含めて、ピラミッド建設の伝統を内側から見せてくれるのです。",
+   "pickupLine": "早朝、カイロまたはギザのホテル（空港周辺のホテルを含む）",
+   "returnNote": "夕方",
+   "skipRefs": [
+    "000000000009",
+    "00000000000b",
+    "000000000013",
+    "000000000015",
+    "000000000017",
+    "000000000029",
+    "000000000038"
+   ],
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "whyThisOrder": "カイロの渋滞が始まる前に早朝出発し、南へ向かいます。朝の光の中でまずメイドゥームへ。続いて昼食、村の修道院への短い立ち寄り、そして午後にハワラ。二つのピラミッドだけに1日を使うので、車窓から眺めるのではなく、それぞれの遺跡をしっかり歩く時間があります。体力的な負担は中程度ですが、移動の長い1日です。",
+   "worthKnowing": [
+    "車での移動が数時間あります。",
+    "メイドゥームの内部通路は急で天井が低く、閉所が苦手な方や足腰に不安のある方には向きません。見学は任意です。",
+    "メイドゥームのマスタバ墓は公開されていません。その彫像や絵画は、カイロのエジプト考古学博物館で見られます。"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "_key": "day-1",
+   "_type": "tourDay",
+   "dayNumber": 1,
+   "morning": [
+    {
+     "_key": "en",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000001",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [],
+         "text": "Discover Egypt’s hidden treasures with our streamlined one-day tour, perfect for those seeking a memorable yet efficient adventure."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000003",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Morning"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000005",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Departure from Cairo Early Morning"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000006",
+         "_type": "span",
+         "marks": [],
+         "text": "Comfortable transfer from your hotel to "
+        },
+        {
+         "_key": "000000000008",
+         "_type": "span",
+         "marks": [
+          "000000000007"
+         ],
+         "text": "AL-Fayoum"
+        },
+        {
+         "_key": "000000000009",
+         "_type": "span",
+         "marks": [],
+         "text": " Oasis."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000007",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/al-fayoum-travel-guide/"
+         },
+         "_type": "externalLink",
+         "href": "/guide/al-fayoum",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000b",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Explore AL-Fayoum Oasis"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000d",
+         "_type": "span",
+         "marks": [],
+         "text": "Visit Lake Qarun and Wadi El Rayan."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [],
+         "text": "Brief walk through local villages and monasteries."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000011",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Late Morning"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000013",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Travel to "
+        },
+        {
+         "_key": "000000000015",
+         "_type": "span",
+         "marks": [
+          "strong",
+          "000000000014"
+         ],
+         "text": "Meidum"
+        },
+        {
+         "_key": "000000000016",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": " Pyramid"
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000014",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/beni-suef-travel-guide/meidum-necropolis/"
+         },
+         "_type": "externalLink",
+         "href": "/guide/beni-suef/meidum-necropolis",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000019",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000018",
+         "_type": "span",
+         "marks": [],
+         "text": "Quick drive to the ancient Meidum Pyramid."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001a",
+         "_type": "span",
+         "marks": [],
+         "text": "Short guided tour of this early pyramid structure."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001c",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Afternoon"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001e",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Lunch Break"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000021",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000020",
+         "_type": "span",
+         "marks": [],
+         "text": "Enjoy traditional Egyptian cuisine at a local restaurant."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000023",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000022",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Visit Hawara Pyramids"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000025",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000024",
+         "_type": "span",
+         "marks": [],
+         "text": "Explore the remains of the Hawara Pyramid and learn about the legendary Labyrinth."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000026",
+         "_type": "span",
+         "marks": [],
+         "text": "Insightful overview of Middle Kingdom architecture."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000029",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000028",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Evening"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000002b",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000002a",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Return to Cairo"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000002c",
+         "_type": "span",
+         "marks": [],
+         "text": "Depart Hawara Pyramids and arrive back at your hotel in the evening."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000001",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Itinerario detallado:"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Recogida en tu hotel:"
+        },
+        {
+         "_key": "000000000003",
+         "_type": "span",
+         "marks": [],
+         "text": " Comienza tu velada con un cómodo viaje desde tu "
+        },
+        {
+         "_key": "000000000005",
+         "_type": "span",
+         "marks": [
+          "000000000004"
+         ],
+         "text": "hotel en El Cairo"
+        },
+        {
+         "_key": "000000000006",
+         "_type": "span",
+         "marks": [],
+         "text": "."
+        },
+        {
+         "_key": "000000000007",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000008",
+         "_type": "span",
+         "marks": [],
+         "text": "Nuestros modernos vehículos con aire acondicionado garantizan un viaje agradable a "
+        },
+        {
+         "_key": "00000000000a",
+         "_type": "span",
+         "marks": [
+          "000000000009"
+         ],
+         "text": "Wikala"
+        },
+        {
+         "_key": "00000000000b",
+         "_type": "span",
+         "marks": [],
+         "text": " El Ghoury."
+        },
+        {
+         "_key": "00000000000c",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "00000000000d",
+         "_type": "span",
+         "marks": [],
+         "text": "Reúnete con tu "
+        },
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [
+          "00000000000e"
+         ],
+         "text": "guía en el vestíbulo del hotel"
+        },
+        {
+         "_key": "000000000010",
+         "_type": "span",
+         "marks": [],
+         "text": " 15 minutos antes de la salida para comenzar tu aventura sin contratiempos."
+        }
+       ],
+       "level": 1,
+       "listItem": "number",
+       "markDefs": [
+        {
+         "_key": "000000000004",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/discovering-the-best-hotels-in-cairo/"
+         },
+         "_type": "externalLink",
+         "href": "/blog/discovering-the-best-hotels-in-cairo",
+         "newTab": false
+        },
+        {
+         "_key": "000000000009",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/cairo-travel-guide/wikala-of-al-ghouri/"
+         },
+         "_type": "externalLink",
+         "href": "/guide/cairo",
+         "newTab": false
+        },
+        {
+         "_key": "00000000000e",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/budget-hotels-near-the-pyramids/"
+         },
+         "_type": "externalLink",
+         "href": "https://affordegypt.com",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000012",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Llegada a Wikala El Ghoury:"
+        },
+        {
+         "_key": "000000000013",
+         "_type": "span",
+         "marks": [],
+         "text": " Llega a Wikala El Ghoury, un caravasar bellamente restaurado que personifica el rico tejido cultural de "
+        },
+        {
+         "_key": "000000000015",
+         "_type": "span",
+         "marks": [
+          "000000000014"
+         ],
+         "text": "El Cairo islámico"
+        },
+        {
+         "_key": "000000000016",
+         "_type": "span",
+         "marks": [],
+         "text": "."
+        },
+        {
+         "_key": "000000000017",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000018",
+         "_type": "span",
+         "marks": [],
+         "text": "Al entrar en este lugar histórico, te transportarás atrás en "
+        },
+        {
+         "_key": "00000000001a",
+         "_type": "span",
+         "marks": [
+          "000000000019"
+         ],
+         "text": "el tiempo"
+        },
+        {
+         "_key": "00000000001b",
+         "_type": "span",
+         "marks": [],
+         "text": ", preparando el escenario perfecto para una velada inolvidable."
+        }
+       ],
+       "level": 1,
+       "listItem": "number",
+       "markDefs": [
+        {
+         "_key": "000000000014",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/islamic-cairo-and-its-religious-significance/"
+         },
+         "_type": "externalLink",
+         "href": "/blog/islamic-cairo-and-its-religious-significance",
+         "newTab": false
+        },
+        {
+         "_key": "000000000019",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/esna-travel-guide/weather/"
+         },
+         "_type": "externalLink",
+         "href": "/guide/esna/esna-weather",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001d",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Espectáculo de Danza Tanoora:"
+        },
+        {
+         "_key": "00000000001e",
+         "_type": "span",
+         "marks": [],
+         "text": " Experimenta la hipnotizante Danza Tanoora durante hora y media, "
+        },
+        {
+         "_key": "000000000020",
+         "_type": "span",
+         "marks": [
+          "00000000001f"
+         ],
+         "text": "donde cobra vida la esencia espiritual"
+        },
+        {
+         "_key": "000000000021",
+         "_type": "span",
+         "marks": [],
+         "text": " de la tradición sufí."
+        },
+        {
+         "_key": "000000000022",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000023",
+         "_type": "span",
+         "marks": [],
+         "text": "Observa a los derviches ejecutar su "
+        },
+        {
+         "_key": "000000000025",
+         "_type": "span",
+         "marks": [
+          "000000000024"
+         ],
+         "text": "danza meditativa con"
+        },
+        {
+         "_key": "000000000026",
+         "_type": "span",
+         "marks": [],
+         "text": " trajes vibrantes, cada giro simboliza un paso hacia el amor divino y la iluminación."
+        },
+        {
+         "_key": "000000000027",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000028",
+         "_type": "span",
+         "marks": [],
+         "text": "No se trata de una mera representación, sino de la encarnación del viaje "
+        },
+        {
+         "_key": "00000000002a",
+         "_type": "span",
+         "marks": [
+          "000000000029"
+         ],
+         "text": "del alma hacia los reinos"
+        },
+        {
+         "_key": "00000000002b",
+         "_type": "span",
+         "marks": [],
+         "text": " celestiales."
+        }
+       ],
+       "level": 1,
+       "listItem": "number",
+       "markDefs": [
+        {
+         "_key": "00000000001f",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/wadi-al-natron-travel-guide/spiritual-retreats/"
+         },
+         "_type": "externalLink",
+         "href": "/guide/wadi-el-natrun/wadi-el-natrun-accommodation-guide",
+         "newTab": false
+        },
+        {
+         "_key": "000000000024",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/cairo-dinner-cruise-with-belly-dancing-show/"
+         },
+         "_type": "externalLink",
+         "href": "/cairo-dinner-cruise-with-belly-dancing-show",
+         "newTab": false
+        },
+        {
+         "_key": "000000000029",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/old-kingdom-pharaohs/"
+         },
+         "_type": "externalLink",
+         "href": "/blog/old-kingdom-pharaohs",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000034",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000002d",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "Regreso a tu hotel:"
+        },
+        {
+         "_key": "00000000002e",
+         "_type": "span",
+         "marks": [],
+         "text": " Tras el espectáculo, serás transportado de vuelta a tu hotel, enriquecido con las "
+        },
+        {
+         "_key": "000000000030",
+         "_type": "span",
+         "marks": [
+          "00000000002f"
+         ],
+         "text": "experiencias"
+        },
+        {
+         "_key": "000000000031",
+         "_type": "span",
+         "marks": [],
+         "text": " espirituales y culturales de la noche."
+        },
+        {
+         "_key": "000000000032",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000033",
+         "_type": "span",
+         "marks": [],
+         "text": "Reflexiona sobre el encanto místico y la expresión artística que has presenciado mientras te relajas en la comodidad de tu transporte."
+        }
+       ],
+       "level": 1,
+       "listItem": "number",
+       "markDefs": [
+        {
+         "_key": "00000000002f",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/es/guia-de-viaje-de-dahab/experiencias/"
+         },
+         "_type": "externalLink",
+         "href": "/es/guide/dahab",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "ja",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000003",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [],
+         "text": "エジプトの"
+        },
+        {
+         "_key": "000000000001",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "隠れた宝"
+        },
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [],
+         "text": "を発見する、効率的かつ充実した1日ツアー。思い出に残る冒険をお届けします。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000005",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "朝"
+        }
+       ],
+       "markDefs": [],
+       "style": "h3"
+      },
+      {
+       "_key": "000000000007",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000006",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "早朝カイロ出発"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000008",
+         "_type": "span",
+         "marks": [],
+         "text": "ホテルから"
+        },
+        {
+         "_key": "000000000009",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "快適な専用車"
+        },
+        {
+         "_key": "00000000000a",
+         "_type": "span",
+         "marks": [],
+         "text": "でエル・ファイユーム・オアシスへ移動。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000c",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "エル・ファイユーム・オアシス探訪"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000e",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "カールーン湖とワディ・エル・ラヤーン"
+        },
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [],
+         "text": "を訪問。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000011",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "地元の村や修道院"
+        },
+        {
+         "_key": "000000000012",
+         "_type": "span",
+         "marks": [],
+         "text": "を短時間散策し、エジプトの自然と文化に触れます。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000015",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000014",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "午前後半"
+        }
+       ],
+       "markDefs": [],
+       "style": "h3"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000016",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "メイドゥーム・ピラミッドへ移動"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000018",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "古代のメイドゥーム・ピラミッド"
+        },
+        {
+         "_key": "000000000019",
+         "_type": "span",
+         "marks": [],
+         "text": "まで短時間のドライブ。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001b",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "ガイド付きのショートツアー"
+        },
+        {
+         "_key": "00000000001c",
+         "_type": "span",
+         "marks": [],
+         "text": "で、この初期ピラミッド建築の特徴を学びます。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000001e",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "午後"
+        }
+       ],
+       "markDefs": [],
+       "style": "h3"
+      },
+      {
+       "_key": "000000000021",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000020",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "ランチ休憩"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000024",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000022",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "地元レストランでの伝統的なエジプト料理"
+        },
+        {
+         "_key": "000000000023",
+         "_type": "span",
+         "marks": [],
+         "text": "を堪能。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000026",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000025",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "ハワラのピラミッド訪問"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000029",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000027",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "ハワラ・ピラミッドの遺跡"
+        },
+        {
+         "_key": "000000000028",
+         "_type": "span",
+         "marks": [],
+         "text": "を探索し、中王国時代の建築技術に触れます。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000002a",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "伝説のラビリンス"
+        },
+        {
+         "_key": "00000000002b",
+         "_type": "span",
+         "marks": [],
+         "text": "（迷宮）についての興味深い解説をお楽しみください。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000002e",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000002d",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "夕方"
+        }
+       ],
+       "markDefs": [],
+       "style": "h3"
+      },
+      {
+       "_key": "000000000030",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000002f",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "カイロへ帰還"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000034",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000031",
+         "_type": "span",
+         "marks": [],
+         "text": "ハワラ・ピラミッドを出発し、"
+        },
+        {
+         "_key": "000000000032",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "夕方にはホテルへ到着"
+        },
+        {
+         "_key": "000000000033",
+         "_type": "span",
+         "marks": [],
+         "text": "。"
+        }
+       ],
+       "level": 1,
+       "listItem": "bullet",
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000038",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000035",
+         "_type": "span",
+         "marks": [],
+         "text": "このツアーでは、"
+        },
+        {
+         "_key": "000000000036",
+         "_type": "span",
+         "marks": [
+          "strong"
+         ],
+         "text": "エジプトの自然美と歴史の奥深さを1日で満喫"
+        },
+        {
+         "_key": "000000000037",
+         "_type": "span",
+         "marks": [],
+         "text": "できます！"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "_key": "en",
+     "value": "Fayoum Oasis including Pyramids of Meydum & Hawara"
+    },
+    {
+     "_key": "es",
+     "value": "Día 1 Oasis de Fayoum, incluidas las pirámides de Meydum y Hawara"
+    },
+    {
+     "_key": "ja",
+     "value": "ファイユーム・オアシスとメイドゥーム & ハワラのピラミッド"
+    }
+   ]
+  }
+ ],
+ "durationDays": 1,
+ "durationHours": 10,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Full day · ~10 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Día completo · ~10 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "終日・約10時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "mhout1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Drinks"
+  },
+  {
+   "_key": "mhout2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Pickup from New Cairo, the New Administrative Capital, Sheikh Zayed or 6th of October: available at an extra charge"
+  },
+  {
+   "_key": "mhout3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Tipping for your guide: not obligatory, but recommended"
+  },
+  {
+   "_key": "mhout1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Bebidas"
+  },
+  {
+   "_key": "mhout2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Recogida en Nuevo Cairo, la Nueva Capital Administrativa, Sheikh Zayed o 6 de Octubre: disponible con suplemento"
+  },
+  {
+   "_key": "mhout3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Propina del guía: no es obligatoria, pero se recomienda"
+  },
+  {
+   "_key": "mhout1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "飲み物"
+  },
+  {
+   "_key": "mhout2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ニューカイロ、新行政首都、シェイク・ザイード、10月6日市からのお迎え：追加料金で対応"
+  },
+  {
+   "_key": "mhout3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ガイドへのチップ：義務ではありませんが、おすすめします"
+  }
+ ],
+ "groupPrices": [
+  {
+   "_key": "en",
+   "_type": "groupPriceLang",
+   "bands": [
+    {
+     "_key": "p1",
+     "_type": "groupPriceBand",
+     "maxPax": 1,
+     "minPax": 1,
+     "perPerson": 205
+    },
+    {
+     "_key": "p2",
+     "_type": "groupPriceBand",
+     "maxPax": 2,
+     "minPax": 2,
+     "perPerson": 109
+    },
+    {
+     "_key": "p3",
+     "_type": "groupPriceBand",
+     "maxPax": 3,
+     "minPax": 3,
+     "perPerson": 79
+    },
+    {
+     "_key": "p4",
+     "_type": "groupPriceBand",
+     "maxPax": 4,
+     "minPax": 4,
+     "perPerson": 62
+    },
+    {
+     "_key": "p5",
+     "_type": "groupPriceBand",
+     "maxPax": 5,
+     "minPax": 5,
+     "perPerson": 53
+    },
+    {
+     "_key": "p6",
+     "_type": "groupPriceBand",
+     "maxPax": 6,
+     "minPax": 6,
+     "perPerson": 46
+    },
+    {
+     "_key": "p7",
+     "_type": "groupPriceBand",
+     "maxPax": 7,
+     "minPax": 7,
+     "perPerson": 42
+    },
+    {
+     "_key": "p8",
+     "_type": "groupPriceBand",
+     "maxPax": 8,
+     "minPax": 8,
+     "perPerson": 38
+    }
+   ],
+   "lang": "en"
+  },
+  {
+   "_key": "es",
+   "_type": "groupPriceLang",
+   "bands": [
+    {
+     "_key": "p1",
+     "_type": "groupPriceBand",
+     "maxPax": 1,
+     "minPax": 1,
+     "perPerson": 227
+    },
+    {
+     "_key": "p2",
+     "_type": "groupPriceBand",
+     "maxPax": 2,
+     "minPax": 2,
+     "perPerson": 120
+    },
+    {
+     "_key": "p3",
+     "_type": "groupPriceBand",
+     "maxPax": 3,
+     "minPax": 3,
+     "perPerson": 86
+    },
+    {
+     "_key": "p4",
+     "_type": "groupPriceBand",
+     "maxPax": 4,
+     "minPax": 4,
+     "perPerson": 68
+    },
+    {
+     "_key": "p5",
+     "_type": "groupPriceBand",
+     "maxPax": 5,
+     "minPax": 5,
+     "perPerson": 57
+    },
+    {
+     "_key": "p6",
+     "_type": "groupPriceBand",
+     "maxPax": 6,
+     "minPax": 6,
+     "perPerson": 50
+    },
+    {
+     "_key": "p7",
+     "_type": "groupPriceBand",
+     "maxPax": 7,
+     "minPax": 7,
+     "perPerson": 45
+    },
+    {
+     "_key": "p8",
+     "_type": "groupPriceBand",
+     "maxPax": 8,
+     "minPax": 8,
+     "perPerson": 41
+    }
+   ],
+   "lang": "es"
+  },
+  {
+   "_key": "ja",
+   "_type": "groupPriceLang",
+   "bands": [
+    {
+     "_key": "p1",
+     "_type": "groupPriceBand",
+     "maxPax": 1,
+     "minPax": 1,
+     "perPerson": 260
+    },
+    {
+     "_key": "p2",
+     "_type": "groupPriceBand",
+     "maxPax": 2,
+     "minPax": 2,
+     "perPerson": 137
+    },
+    {
+     "_key": "p3",
+     "_type": "groupPriceBand",
+     "maxPax": 3,
+     "minPax": 3,
+     "perPerson": 97
+    },
+    {
+     "_key": "p4",
+     "_type": "groupPriceBand",
+     "maxPax": 4,
+     "minPax": 4,
+     "perPerson": 76
+    },
+    {
+     "_key": "p5",
+     "_type": "groupPriceBand",
+     "maxPax": 5,
+     "minPax": 5,
+     "perPerson": 64
+    },
+    {
+     "_key": "p6",
+     "_type": "groupPriceBand",
+     "maxPax": 6,
+     "minPax": 6,
+     "perPerson": 55
+    },
+    {
+     "_key": "p7",
+     "_type": "groupPriceBand",
+     "maxPax": 7,
+     "minPax": 7,
+     "perPerson": 49
+    },
+    {
+     "_key": "p8",
+     "_type": "groupPriceBand",
+     "maxPax": 8,
+     "minPax": 8,
+     "perPerson": 45
+    }
+   ],
+   "lang": "ja"
+  }
+ ],
+ "groupPricesSource": "T2E-DT-CAI-13 · synced 2026-11-30",
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 41,
+  "ja": 45
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Sandstone bluffs overlook the still blue waters of Lake Qarun in Egypt's Fayoum depression."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Acantilados de arenisca dominan las aguas azules del lago Qarun en la depresión de Fayoum."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "エジプト・ファイユーム低地のカルーン湖の静かな青い水を見下ろす砂岩の崖。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-cfe2b087d7a14487156df17977e622578d4480dc-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Desert dunes give way to the shimmering lake at the heart of Fayoum."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Las dunas del desierto dan paso al lago resplandeciente en el corazón de Fayoum."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "砂漠の砂丘の先に、ファイユームの中心できらめく湖が広がる。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "mhin1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Private tour for your party, from one traveller upward"
+  },
+  {
+   "_key": "mhin2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese)"
+  },
+  {
+   "_key": "mhin3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Transport in a private air-conditioned car, with pickup and return to your hotel"
+  },
+  {
+   "_key": "mhin4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Entrance to Meidum and Hawara, including the Meidum corridor"
+  },
+  {
+   "_key": "mhin5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Lunch at a local restaurant"
+  },
+  {
+   "_key": "mhin6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "mhin7-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Tipping for your driver"
+  },
+  {
+   "_key": "mhin1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Excursión privada para tu grupo, desde un viajero"
+  },
+  {
+   "_key": "mhin2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Un guía egiptólogo con licencia en tu idioma (inglés, español o japonés)"
+  },
+  {
+   "_key": "mhin3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Transporte en coche privado con aire acondicionado, con recogida y regreso a tu hotel"
+  },
+  {
+   "_key": "mhin4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Entradas a Meidum y Hawara, incluido el corredor de Meidum"
+  },
+  {
+   "_key": "mhin5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Almuerzo en un restaurante local"
+  },
+  {
+   "_key": "mhin6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "mhin7-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.es.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Propina del conductor"
+  },
+  {
+   "_key": "mhin1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "お客様だけのプライベートツアー（1名様から）"
+  },
+  {
+   "_key": "mhin2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ご希望の言語（英語・スペイン語・日本語）を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "mhin3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "冷房付き専用車での移動、ホテルでのお迎えとお送り"
+  },
+  {
+   "_key": "mhin4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "メイドゥームとハワラの入場料（メイドゥームの内部通路を含む）"
+  },
+  {
+   "_key": "mhin5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "地元のレストランでの昼食"
+  },
+  {
+   "_key": "mhin6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "お一人様につき水一本"
+  },
+  {
+   "_key": "mhin7-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/meidum-hawara-pyramids-from-cairo-day-tour.ja.md (19 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ドライバーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/fayoum-oasis-including-pyramids-of-meydum-hawara/"
+ },
+ "priceFrom": 38,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_alexandria_catacombs_pompeys_pillar_group_day_tour_from_cairo",
+   "_ref": "tour.alexandria-catacombs-pompeys-pillar-group-day-tour-from-cairo",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_transfer_from_cairo_airport_to_hotel",
+   "_ref": "tour.transfer-from-cairo-airport-to-hotel",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_cairo_dinner_cruise_with_belly_dancing_show",
+   "_ref": "tour.cairo-dinner-cruise-with-belly-dancing-show",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_nmec_royal_mummies_old_cairo",
+   "_ref": "tour.nmec-royal-mummies-old-cairo",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Fully private · own licensed Egyptologist · air-conditioned vehicle · adults only (minimum age 18, given the desert sites and the narrow interior descent at Meidum) · tiered pricing with optional entrance-fee and lunch bundles"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Tour privado de oasis y arqueologia · Activo, con carretera y paisaje abierto"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "お客様のご一行だけのプライベートツアー · 公認エジプト学ガイド · エアコン付き専用車両 · 18歳以上 · 三段階のプライシング（ベース／＋入場料／＋入場料・昼食）"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Full day, roughly ten to twelve hours including the drives in and out"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Dia completo"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日（早朝出発、夕方の早い時間帰着。車中で数時間）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Cairo → Lake Qarun → Wadi El Rayan → Meidum → Hawara → Cairo"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "El Cairo, Fayoum, Meidum, Hawara y Wadi el-Rayan"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "カイロ → カルーン湖 → ワディ・エル・ラヤン → ファイユームの村々と修道院 → メイドゥムのピラミッド（ラホテプとノフレトのマスタバを含む） → ハワーラのピラミッド → カイロ"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "meidum-and-hawara-pyramids-from-cairo"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "piramides-de-meidum-y-hawara-desde-el-cairo"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "kairo-hatsu-meidumu-to-hawara-no-piramiddo"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "A private day from Cairo given entirely to two pyramids south of the city, Meidum and Hawara, with a quiet stop at a small village monastery in between."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Un día privado desde El Cairo dedicado por completo a dos pirámides al sur de la ciudad, Meidum y Hawara, con una parada tranquila en un pequeño monasterio de pueblo entre las dos."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "カイロの南にある二つのピラミッド、メイドゥームとハワラだけに捧げるプライベートな1日。そのあいだに小さな村の修道院に静かに立ち寄ります。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Meidum & Hawara Pyramids: Private Day Tour from Cairo"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Pirámides de Meidum y Hawara: excursión privada de un día desde El Cairo"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "カイロ発 メイドゥームとハワラのピラミッド：プライベート日帰りツアー"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}
