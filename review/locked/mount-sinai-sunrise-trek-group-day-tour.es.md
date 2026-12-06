@@ -30,7 +30,7 @@ La ruta de peregrinación se recorre, con interrupciones, desde hace 16 siglos. 
 ### De noche · Hacia la montaña
 
 **Recogida en tu hotel por la noche**
-Tu guía te recoge a ti y al grupo en un vehículo con aire acondicionado para el trayecto por el interior del Sinaí: unas dos horas y media desde Sharm el-Sheij, menos desde Dahab.
+Tu guía te recoge a ti y al grupo en un vehículo con aire acondicionado para el trayecto por el interior del Sinaí: unas tres horas desde Sharm el-Sheij, unas dos desde Dahab.
 
 **Al pie de la montaña**
 Un breve descanso, la charla de seguridad y sobre el sendero, y la historia del lugar contada por tu guía. Un guía beduino se une al grupo para la subida.

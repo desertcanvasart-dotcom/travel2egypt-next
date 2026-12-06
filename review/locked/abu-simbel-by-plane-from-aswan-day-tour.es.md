@@ -23,7 +23,7 @@ Llegar a Abu Simbel por el aire tiene algo especial: el valle se estrecha y desa
 
 ## Por qué el día va en este orden
 
-Por carretera son unos 280 kilómetros de desierto abierto, tres horas o más en cada sentido. El vuelo dura cuarenta minutos, así que la ventaja de volar es evidente. El madrugón lo marca el horario de los vuelos, no nosotros, y también el almuerzo: con un vuelo temprano, vuelves a Asuán a tiempo para almorzar allí; con uno más tardío, el almuerzo es en Abu Simbel antes del vuelo de vuelta. Unas dos horas en los templos, el vuelo de regreso y la tarde libre.
+Por carretera son unos 280 kilómetros de desierto abierto, unas tres horas y media en cada sentido. El vuelo dura cuarenta minutos, así que la ventaja de volar es evidente. El madrugón lo marca el horario de los vuelos, no nosotros, y también el almuerzo: con un vuelo temprano, vuelves a Asuán a tiempo para almorzar allí; con uno más tardío, el almuerzo es en Abu Simbel antes del vuelo de vuelta. Unas dos horas en los templos, el vuelo de regreso y la tarde libre.
 
 ---
 

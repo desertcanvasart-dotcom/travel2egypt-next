@@ -13,7 +13,7 @@
 
 ## Introducción
 
-Del mar Rojo al valle del Nilo en unas cuatro horas: la costa queda atrás, luego las montañas, el desierto abierto y, casi sin avisar, la franja verde del valle. Este traslado privado es la forma cómoda de hacer la travesía, con tu propio coche y conductor, tu propia hora de salida y tu equipaje bien atendido. Sin paradas ni explicaciones; solo el desierto pasando.
+Del mar Rojo al valle del Nilo en cuatro o cinco horas: la costa queda atrás, luego las montañas, el desierto abierto y, casi sin avisar, la franja verde del valle. Este traslado privado es la forma cómoda de hacer la travesía, con tu propio coche y conductor, tu propia hora de salida y tu equipaje bien atendido. Sin paradas ni explicaciones; solo el desierto pasando.
 
 ---
 
