@@ -1,0 +1,2968 @@
+{
+ "_createdAt": "2026-05-13T22:22:19Z",
+ "_id": "wp-page-90425",
+ "_rev": "Rk3TIqID0SsCJwRyHFs4U1",
+ "_system": {
+  "base": {
+   "id": "wp-page-90425",
+   "rev": "WARbvYUZNjQADgogAepONk"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-12-06T16:18:00Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Repeat visitors; travellers already familiar with the classical Nile corridor who want the rescued Nubian temples; anyone drawn to the rescue story as a story"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros que repiten Egipto; quienes ya conocen el corredor clásico del Nilo y buscan los templos nubios rescatados; lectores que se acercan por la historia misma del salvamento"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "エジプト再訪の方、古典的ナイル回廊をすでに知り救出ヌビア神殿を求める方、救出史そのものを物語として味わいたい方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Southbound on Lake Nasser: Five Days from Aswan to Abu Simbel"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "A privately guided cruise on the reservoir behind the High Dam — sailing south, day by day, toward the great cliff temples of Ramses II at the lake's far end."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Lake Nasser is not a natural lake, and the temples along its shores are not where they were built."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "When the Aswan High Dam closed in 1970, it drowned more than 500 kilometres of the Nile Valley — ancient Nubia, one of the most monument-dense corridors in the ancient world. What UNESCO saved, in the largest archaeological rescue operation ever mounted, were twenty-two temples, cut from their original sites and reassembled on higher ground before the waters rose. Lake Nasser is in that sense a kind of afterlife: a reservoir ringed with temples that exist only because an international effort decided they were worth the difficulty of saving. No road connects most of them. The water is the route, and the cruise ship becomes your base for five days."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "The itinerary runs the opposite way from a northbound cruise: south from Aswan to Abu Simbel, which is both the furthest point and the climax. The temples appear in roughly the order they were relocated — Kalabsha and its neighbours first, then Wadi es-Sebua, then Amada, then the great cliff temples that Ramses II carved near the Sudanese border in the thirteenth century BC. The route has a logic and it builds: by the time you reach Abu Simbel on the fourth morning, you understand what the rescue effort saved and why the last site justified all of it. This is a privately guided programme — your own Egyptologist, private transfers, a private cabin on a shared vessel — paced for a lake rather than a river."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan and embarkation"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan is where the Nile changes character — where the river narrows toward the first cataract and modern Egypt made its most consequential engineering decision. The High Dam that created Lake Nasser begins here, and the cruise begins here too."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "You board in Aswan and lunch is served on board. There are no sites the first day, deliberately. The afternoon is for settling in and watching the southern outskirts of Aswan give way to open water; dinner is served as the ship moves south into the lake."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Kalabsha, Beit Al Wali, the Kiosk of Kertassi"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "The second day introduces the character of the whole cruise: a cluster of rescued temples on the lakeshore."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Kalabsha Temple is the largest freestanding temple in Egyptian Nubia — built during the Roman period in honour of the Nubian solar god Mandulis, relocated in 1970 by a West German team who dismantled it into 13,000 blocks and reassembled it on its current promontory. Beit Al Wali is older and smaller — a rock-cut temple of Ramses II, its inner chambers still holding coloured relief scenes of the king's military campaigns in Nubia and the Levant, the pigment vivid in the dim interior. The Kiosk of Kertassi, nearby, is more ruin than temple, but its four Hathor columns survive and the setting above the water is among the best on the lake. The ship sails south through the afternoon toward Wadi es-Sebua, mooring there for the night."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Wadi es-Sebua, Dakka, Maharraqa and Amada"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The third day is the fullest of the cruise and the most varied."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Wadi es-Sebua — Arabic for \"Valley of the Lions\" — takes its name from the avenue of sphinx figures that once lined the processional approach. The temple itself was built by Ramses II and later converted into a Christian church; in one of the more striking images in Egyptian archaeology, a painted figure of St Peter now occupies the niche where the cult statue of Ramses once stood, and the outline of the original image is visible beneath. A camel ride connects Wadi es-Sebua to the temples of Dakka and Maharraqa. Dakka was begun under the Ptolemies and finished under Augustus; Maharraqa is a small, roofless Roman kiosk whose chief virtue is its solitude."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The day ends at Amada, the oldest temple in Nubia, built under Thutmose III and Amenhotep II in the fifteenth century BC, and notable for two historical inscriptions — one recording a military campaign in Asia, the other describing the punishment of rebels in Libya — that are among the most important texts of the New Kingdom. The colours inside are unusually well preserved."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Qasr Ibrim and Abu Simbel: the climax"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The fourth day is the one the cruise is built around."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "It begins on the sun deck, in the early morning, passing Qasr Ibrim — the only ancient site in Egyptian Nubia that was not moved, because it was already on high ground when the lake filled. What remains is a ruined fortress on a rock island, its walls and cathedral visible from the water but not accessible by visitors. Seen from the deck at dawn it is one of the stranger and more atmospheric sights of the journey."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Abu Simbel comes next. Ramses II ordered two temples cut directly into a sandstone cliff here around 1264 BC — the Great Temple for himself, fronted by four colossal seated figures of the king each approximately 20 metres tall, and the smaller temple for his queen Nefertari, fronted by six standing figures. The interior of the Great Temple penetrates 63 metres into the rock, lined with painted scenes of the Battle of Kadesh. The temples were aligned so that twice a year — in February and October — sunlight reaches the innermost sanctuary and illuminates the seated statues of the gods. In the 1960s, with Lake Nasser rising, this entire complex was cut into 807 pieces and lifted roughly 65 metres to its current position above the waterline. The operation took place between 1964 and 1968 and cost, at the time, around 80 million dollars. You spend the afternoon at Abu Simbel and moor for the night nearby — time to return to the temples after the day-trip groups have left."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Departure from Abu Simbel"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "A final breakfast on board as the morning light falls across the temples. Then disembarkation and transfer to Abu Simbel Airport for the domestic flight onward. For travellers with flexibility, additional time can be arranged so the last hours are not spent waiting at a small airport."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Most of what Lake Nasser holds was built to last forever and nearly didn't. Five days on the water is enough time to understand both parts of that sentence."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The shape of the journey"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Where · Aswan → Kalabsha → Wadi es-Sebua → Dakka → Maharraqa → Amada → Qasr Ibrim (from the deck) → Abu Simbel"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Duration · 5 days / 4 nights aboard a comfortable Lake Nasser cruise vessel"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Character · Fully private · your own Egyptologist · southbound on the reservoir, not the Nile · paced for a lake"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Rumbo sur por el lago Nasser: cinco días de Asuán a Abu Simbel"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Un crucero con guía privado por el embalse situado tras la presa Alta —navegando hacia el sur, jornada a jornada, hacia los grandes templos rupestres de Ramsés II en el extremo del lago."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "El lago Nasser no es un lago natural, y los templos de sus orillas no están donde fueron levantados."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Cuando se cerró la presa Alta de Asuán en 1970, quedaron sumergidos más de 500 kilómetros del valle del Nilo —la antigua Nubia, uno de los corredores con mayor densidad monumental del mundo antiguo. Lo que la UNESCO salvó, en la mayor operación de rescate arqueológico jamás emprendida, fueron veintidós templos cortados de sus emplazamientos originales y reensamblados en cotas más altas antes de que las aguas subieran. El lago Nasser es, en ese sentido, una especie de vida después: un embalse cercado de templos que existen solo porque un esfuerzo internacional decidió que merecía la pena salvarlos. A casi ninguno se llega por carretera. El agua es la ruta, y el barco se convierte en su base durante cinco días. La presa, además, desplazó a alrededor de 100 000 nubios de las tierras inundadas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta corre en sentido contrario a la del crucero hacia el norte: hacia el sur desde Asuán hasta Abu Simbel, que es a la vez el punto más lejano y el clímax. Los templos aparecen aproximadamente en el orden en que fueron reubicados —Kalabsha y sus vecinos primero, luego Wadi es-Sebua, después Amada, y finalmente los grandes templos rupestres que Ramsés II hizo excavar cerca de la frontera sudanesa en el siglo XIII a. C. La ruta tiene una lógica y va acumulando: cuando el viajero llega a Abu Simbel la cuarta mañana, entiende qué salvó el rescate y por qué ese último sitio justificó todo. Se trata de un programa con guía privado —su propio egiptólogo, traslados privados, camarote privado en un barco compartido— y con un ritmo de lago, no de río."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán y embarque"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán es donde el Nilo cambia de carácter —donde el río se estrecha hacia la primera catarata y donde el Egipto moderno tomó su decisión de ingeniería más consecuente. Aquí arranca la presa Alta que creó el lago Nasser, y aquí arranca también el crucero."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "Se embarca en Asuán y se almuerza a bordo. No hay visitas el primer día, deliberadamente. La tarde es para instalarse y para mirar cómo las afueras meridionales de la ciudad se abren a aguas amplias; la cena se sirve mientras la nave avanza hacia el sur, ya dentro del lago."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Kalabsha, Beit el-Wali y el quiosco de Kertassi"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "El segundo día introduce el carácter del crucero entero: un racimo de templos rescatados a orillas del lago."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "El templo de Kalabsha es el mayor templo exento de la Nubia egipcia —construido en época romana en honor del dios solar nubio Mandulis y trasladado en 1970 por un equipo de Alemania Occidental que lo desmontó en 13.000 bloques y lo reensambló en su actual promontorio. Beit el-Wali es más antiguo y pequeño —un templo rupestre de Ramsés II, cuyas cámaras interiores aún muestran relieves coloreados con escenas de las campañas del rey en Nubia y el Levante, los pigmentos intensos en la penumbra. El quiosco de Kertassi, en las inmediaciones, es más ruina que templo, pero conserva cuatro columnas con capiteles hatóricos y su emplazamiento sobre el agua se cuenta entre los mejores del lago. El barco zarpa hacia el sur durante la tarde rumbo a Wadi es-Sebua, donde fondea para pasar la noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Wadi es-Sebua, Dakka, Maharraqa y Amada"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "El tercer día es el más completo del crucero y el más variado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Wadi es-Sebua —«valle de los leones» en árabe— toma su nombre de la avenida de figuras esfingiformes que bordeaba la entrada procesional. El templo fue construido por Ramsés II y más tarde reconvertido en iglesia cristiana; en una de las imágenes más curiosas de la arqueología egipcia, una figura pintada de san Pedro ocupa ahora el nicho donde antes se alzaba la estatua de culto de Ramsés, y el perfil de la imagen original se entrevé por debajo. Un trayecto en camello enlaza Wadi es-Sebua con los templos de Dakka y Maharraqa. Dakka se empezó bajo los Ptolomeos y se concluyó bajo Augusto; Maharraqa es un pequeño quiosco romano sin techar cuyo principal mérito es su soledad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "El día termina en Amada, el templo más antiguo de Nubia, construido bajo Tutmosis III y Amenhotep II en el siglo XV a. C., y notable por dos inscripciones históricas —una que registra una campaña militar en Asia, otra que describe el castigo a rebeldes en Libia— que figuran entre los textos más importantes del Reino Nuevo. La policromía interior se ha conservado en estado notable."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Qasr Ibrim y Abu Simbel: el clímax"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El cuarto día es aquel sobre el que se articula el crucero entero."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Empieza en la cubierta solárium, a primera hora, pasando ante Qasr Ibrim —el único yacimiento de la Nubia egipcia que no fue trasladado, porque ya estaba en cota alta cuando se llenó el lago. Lo que queda es una fortaleza arruinada sobre una isla rocosa, con muros y catedral visibles desde el agua pero no accesibles. Vista desde cubierta al amanecer, es una de las imágenes más extrañas y atmosféricas del viaje."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Sigue Abu Simbel. Ramsés II ordenó tallar aquí dos templos directamente en el acantilado de arenisca hacia el 1264 a. C. —el Gran Templo para él mismo, con cuatro colosos sedentes del rey de unos 20 metros cada uno en su fachada, y el templo menor para su reina Nefertari, con seis figuras de pie. El interior del Gran Templo penetra 63 metros en la roca, revestido de escenas pintadas de la batalla de Qadesh. Los templos fueron orientados de modo que dos veces al año —hacia el 22 de febrero y el 22 de octubre— la luz del sol alcance el santuario más interior e ilumine las estatuas sedentes de los dioses. En los años sesenta, con el lago Nasser subiendo, todo el conjunto fue cortado en 807 piezas y elevado unos 65 metros hasta su posición actual sobre la cota de inundación. La operación se desarrolló entre 1964 y 1968 bajo dirección de la UNESCO y costó entonces alrededor de 80 millones de dólares. La tarde transcurre en Abu Simbel y se fondea cerca para la noche —tiempo para volver a los templos cuando los grupos del día ya se han ido."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Salida desde Abu Simbel"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Un último desayuno a bordo mientras la luz de la mañana cae sobre los templos. Luego desembarque y traslado al aeropuerto de Abu Simbel para el vuelo doméstico de continuación. Para viajeros con holgura de horarios, se puede reservar tiempo adicional para no pasar las últimas horas en una terminal pequeña."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Casi todo lo que el lago Nasser sostiene se construyó para durar siempre y estuvo a punto de no durar. Cinco días sobre el agua bastan para entender las dos partes de esa frase."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La forma del viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Dónde · Asuán → Kalabsha → Wadi es-Sebua → Dakka → Maharraqa → Amada → Qasr Ibrim (desde la cubierta) → Abu Simbel"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Duración · 5 días / 4 noches a bordo de un crucero confortable del lago Nasser"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Carácter · Salida privada · su propio egiptólogo · rumbo sur por el embalse, no por el Nilo · ritmo de lago"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "ナセル湖を南へ：アスワンからアブ・シンベルへの5日間"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ハイダムの背後の貯水池をプライベートクルーズで南へ。日を追うごとに湖の奥へ進み、最後に湖の南端、ラムセス2世の岩窟大神殿へとたどり着く。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "ナセル湖は天然の湖ではありません。湖畔に並ぶ神殿群は、もとあった場所には立っていません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "1970年にアスワン・ハイダムが閉じられたとき、500キロメートルを超えるナイル渓谷が水没しました——古代ヌビア、つまり古代世界でも有数の記念建造物の集積する回廊そのものです。UNESCOがかつてないほど大規模な考古救出事業のなかで救い出したのは22の神殿。水が満ちる前に原地から切り取られ、高台へ再構築されたのです。その意味で、ナセル湖はある種の「来世」の景観——救う価値があると国際社会が判断したものだけを輪のように囲む貯水池です。多くの神殿には道路がつながりません。水路が経路であり、5日間、クルーズ船が拠点となります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "行程は北向きの航路と逆をたどります——アスワンから南へ、最遠点でありクライマックスでもあるアブ・シンベルを目指します。神殿はおおむね移設された順に現れます——まずカラブシャと近隣、続いてワディ・エル=セブア、アマダ、そして紀元前13世紀にラムセス2世がスーダン国境付近の崖に刻んだ二つの大岩窟神殿。順序には筋があり、徐々に積み上がります——4日目の朝にアブ・シンベルに着くころには、救出事業が何を救ったのか、なぜ最後の遺跡がそのすべてを正当化するのか、自ずと理解できるはずです。これはプライベートガイド付きのプログラムです。専属のエジプト学ガイドが同行し、移動はプライベート、相乗りの船に専用の客室——川ではなく湖のためのペースに沿って組まれています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンと乗船"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンは、ナイルが性格を変える場所です——川が第一急湍に向かって狭まり、近代エジプトがもっとも重大な土木の決断を下した地点。ナセル湖を生んだハイダムはここから始まり、このクルーズもここから始まります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンで乗船し、昼食は船内で。初日は意図的に観光を入れていません。午後は船に馴染み、アスワン南郊が開けた水面へと変わっていく様を眺めます。夕食をとるあいだに、船は南へ、湖へと入ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "カラブシャ、ベイト・エル=ワリ、ケルタッシのキオスク"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "二日目は、このクルーズの性格そのものを紹介します——湖畔に並ぶ、救出神殿の小さな集まり。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "カラブシャ神殿は、エジプト領ヌビアでもっとも大きな独立神殿——ローマ期に、ヌビアの太陽神マンドゥリスのために建てられ、1970年に西ドイツの隊が13,000のブロックに分解し、現在の岬上に再構築しました。ベイト・エル=ワリはそれよりも古く、規模も小さい——ラムセス2世の岩窟神殿で、内陣には王のヌビアとレヴァントでの遠征を描いた彩色レリーフが、薄暗い空気のなかで色を残しています。隣のケルタッシのキオスクは、神殿というより廃墟に近いのですが、四本のハトホル柱が残り、水際の景観は湖でも屈指です。船は午後を通じて南下し、夜はワディ・エル=セブアに係留します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "ワディ・エル=セブア、ダッカ、マハッラカ、アマダ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "三日目はクルーズで最も内容が密で、変化に富む一日です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "ワディ・エル=セブア——アラビア語で「ライオンの谷」——の名は、かつての行列道に並んでいたスフィンクス像に由来します。神殿はラムセス2世が築き、のちにキリスト教の教会へ転用されました。エジプト考古学のなかでも忘れがたい光景のひとつとして、ラムセスのカルト像が立っていた壁龕には、いま彩色された聖ペテロの姿が置かれ、その下に元の図像の輪郭がうっすらと透けています。ラクダ乗りで、ワディ・エル=セブアからダッカとマハッラカの神殿群へとつなぎます。ダッカはプトレマイオス朝期に着工しアウグストゥスの代に完成。マハッラカは小さなローマ期の屋根の落ちたキオスクで、その第一の美点は孤独そのものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "一日は、紀元前15世紀にトトメス3世とアメンホテプ2世が建てたヌビア最古の神殿、アマダで締めくくります。アジア遠征を記録した碑文と、リビアの反乱への処置を記した碑文——新王国時代の最重要級史料に数えられる二つの銘文を擁し、内部の色彩は非常に良好に保たれています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "カスル・イブリムとアブ・シンベル：クライマックス"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "四日目は、このクルーズが核として組み立てられた一日です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "朝はサンデッキで早く始まります——カスル・イブリムを通過する朝。エジプト領ヌビアで唯一移設されなかった古代遺跡で、湖が満ちたとき、すでに十分な高さにあったため助かりました。残るのは岩塊の上の要塞跡——壁面と聖堂が水面の向こうに見えますが、訪問者は近づけません。夜明けの甲板から見るその姿は、この旅でも屈指の異様で気配の濃い眺めです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "そして、アブ・シンベル。ラムセス2世はおよそ紀元前1264年、二つの神殿を砂岩の崖面に直接刻ませました——大神殿は王自身のための神殿で、四体の座像はそれぞれおよそ20メートル。小神殿は妃ネフェルタリのために、立像六体が正面を固めます。大神殿の内部は岩盤の深部へ63メートルにわたって続き、カデシュの戦いの彩色画面が連なります。両神殿は、年に二度——2月22日と10月22日——朝日が至聖所の奥まで届き、奥に並ぶ神々の座像を照らすように向きが計算されています。1960年代、満ちつつあるナセル湖を前に、この複合は807片に切り分けられ、現在の水際上方の位置へとおよそ65メートル持ち上げられました。事業は1964〜1968年にかけて行われ、当時の費用はおよそ8千万米ドルでした。午後はアブ・シンベルで過ごし、近くで夜を明かします——日帰りの団体が引いたあとに、もう一度神殿に戻る時間が取れます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "アブ・シンベルからの出発"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "最後の朝食を船上で。朝の光が神殿に落ちるころ、下船してアブ・シンベル空港へ向かい、国内線で次の行程へ。日程に余裕がある方には、小さな空港で待つだけにならないよう、追加の時間を組むことができます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ナセル湖が抱えるものの多くは、永遠に残るよう築かれ、危うく消えるところでした。湖の上で5日間——その一文の両側を理解するには、ちょうど足ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "旅の輪郭"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "ルート · アスワン → カラブシャ → ワディ・エル=セブア → ダッカ → マハッラカ → アマダ → カスル・イブリム（船上から） → アブ・シンベル"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "日数 · 5日間／4泊、快適なナセル湖クルーズ船"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "性格 · 完全プライベート出発 · 専属のエジプト学ガイド · ナイルではなく貯水池を南下 · 湖のペース"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "wp-page-58758",
+   "_ref": "wp-page-58758",
+   "_type": "reference"
+  },
+  {
+   "_key": "ad0cf6d33da8",
+   "_ref": "wp-page-56813",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "A private journey is built around your party, not the other way around. Tell our team how you'd want to shape it — paired with a classical Nile cruise after Aswan, extended with a Cairo opening, or held as a standalone short cruise — and we'll build the five days to fit."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Un viaje privado se construye en torno a su grupo, no al revés. Cuéntele a nuestro equipo cómo quiere darle forma —emparejado con un crucero clásico por el Nilo a continuación de Asuán, ampliado con una apertura en El Cairo o mantenido como travesía corta independiente— y armaremos los cinco días a su medida."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "プライベートの旅は、お客様のご一行を軸に組み立てます。アスワン後の古典的ナイルクルーズと組み合わせる、カイロ導入を加えて延ばす、あるいは単独の短いクルーズとして仕立てる——どんな形にしたいかをお聞かせください。5日間を、それに合わせて組み上げます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "op10-opt-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Leave Abu Simbel by road to Aswan instead of by air"
+  },
+  {
+   "_key": "op10-opt-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Start with a day in Aswan for Philae and the Nubian Museum"
+  },
+  {
+   "_key": "op10-opt-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Add a Nile cruise between Luxor and Aswan before the lake"
+  },
+  {
+   "_key": "op10-opt-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Start with Cairo and the Grand Egyptian Museum"
+  },
+  {
+   "_key": "op10-opt-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Salir de Abu Simbel por carretera hacia Asuán en lugar de en avión"
+  },
+  {
+   "_key": "op10-opt-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Empezar con un día en Asuán para Filé y el Museo Nubio"
+  },
+  {
+   "_key": "op10-opt-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Añadir un crucero por el Nilo entre Luxor y Asuán antes del lago"
+  },
+  {
+   "_key": "op10-opt-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Empezar por El Cairo y el Gran Museo Egipcio"
+  },
+  {
+   "_key": "op10-opt-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "アブ・シンベルからアスワンへは飛行機ではなく陸路で"
+  },
+  {
+   "_key": "op10-opt-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "フィラエ神殿とヌビア博物館のために、アスワンでの1日から旅を始める"
+  },
+  {
+   "_key": "op10-opt-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "湖の前に、ルクソールとアスワンを結ぶナイル川クルーズを加える"
+  },
+  {
+   "_key": "op10-opt-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "カイロと大エジプト博物館から旅を始める"
+  }
+ ],
+ "durationDays": 5,
+ "exclusions": [
+  {
+   "_key": "op10-ex-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "International flights"
+  },
+  {
+   "_key": "op10-ex-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Domestic flights to Aswan and from Abu Simbel: quoted separately, as fares change with the season"
+  },
+  {
+   "_key": "op10-ex-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Egypt visa"
+  },
+  {
+   "_key": "op10-ex-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Travel insurance"
+  },
+  {
+   "_key": "op10-ex-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Drinks"
+  },
+  {
+   "_key": "op10-ex-en-5",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Tipping for the cruise crew: customary and expected, not included in the price"
+  },
+  {
+   "_key": "op10-ex-en-6",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Tipping for your guide: not obligatory, but recommended"
+  },
+  {
+   "_key": "op10-ex-en-7",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Camel ride at Wadi es-Sebua"
+  },
+  {
+   "_key": "op10-ex-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Vuelos internacionales"
+  },
+  {
+   "_key": "op10-ex-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Vuelos internos a Asuán y desde Abu Simbel: se cotizan aparte, porque las tarifas cambian según la temporada"
+  },
+  {
+   "_key": "op10-ex-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Visado de Egipto"
+  },
+  {
+   "_key": "op10-ex-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Seguro de viaje"
+  },
+  {
+   "_key": "op10-ex-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Bebidas"
+  },
+  {
+   "_key": "op10-ex-es-5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Propinas para la tripulación del crucero: habituales y esperadas, no incluidas en el precio"
+  },
+  {
+   "_key": "op10-ex-es-6",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Propina para tu guía: no obligatoria, pero recomendada"
+  },
+  {
+   "_key": "op10-ex-es-7",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Paseo en camello en Wadi es-Sebua"
+  },
+  {
+   "_key": "op10-ex-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "国際線航空券"
+  },
+  {
+   "_key": "op10-ex-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "アスワンまで、およびアブ・シンベルからの国内線：運賃は季節によって変わるため、別途お見積もりします"
+  },
+  {
+   "_key": "op10-ex-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "エジプトのビザ"
+  },
+  {
+   "_key": "op10-ex-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "旅行保険"
+  },
+  {
+   "_key": "op10-ex-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "飲み物"
+  },
+  {
+   "_key": "op10-ex-ja-5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "クルーズ船スタッフへのチップ：慣習として期待されるもので、料金には含まれません"
+  },
+  {
+   "_key": "op10-ex-ja-6",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "ガイドへのチップ：任意ですが、お渡しいただくことをおすすめします"
+  },
+  {
+   "_key": "op10-ex-ja-7",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "ワディ・エス・セブアでのラクダ乗り"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 220,
+  "ja": 240
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A white cruise ship on Lake Nasser with desert hills and a distant ruin on the far shore."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un crucero blanco en el lago Nasser con colinas desérticas y una ruina lejana en la otra orilla."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ナセル湖に浮かぶ白いクルーズ船。砂漠の丘と対岸の遺跡が遠くに見える。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-164da006cb790c953040f6288b4c68155ef22c19-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A cruiser crosses Lake Nasser, desert hills and a lone ruin marking the far bank."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un crucero surca el lago Nasser, con colinas desérticas y una ruina solitaria al fondo."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ナセル湖を渡るクルーズ船。砂漠の丘と対岸の遺跡が遠くに佇む。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "op10-in-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese)"
+  },
+  {
+   "_key": "op10-in-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Four nights on a Lake Nasser cruise ship, full board from lunch on Day 1 to breakfast on Day 5"
+  },
+  {
+   "_key": "op10-in-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Meet and assist in Aswan (airport, station or hotel) and at Abu Simbel airport"
+  },
+  {
+   "_key": "op10-in-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Private transfers"
+  },
+  {
+   "_key": "op10-in-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Entrance tickets to the sites in the daily programme"
+  },
+  {
+   "_key": "op10-in-en-5",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "A bottle of water per person on sightseeing days"
+  },
+  {
+   "_key": "op10-in-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Un egiptólogo con licencia en tu idioma (español)"
+  },
+  {
+   "_key": "op10-in-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Cuatro noches en un crucero por el lago Nasser, en pensión completa desde el almuerzo del día 1 hasta el desayuno del día 5"
+  },
+  {
+   "_key": "op10-in-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Asistencia en Asuán (aeropuerto, estación u hotel) y en el aeropuerto de Abu Simbel"
+  },
+  {
+   "_key": "op10-in-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Traslados privados"
+  },
+  {
+   "_key": "op10-in-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Entradas a los lugares del programa diario"
+  },
+  {
+   "_key": "op10-in-es-5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "Una botella de agua por persona los días de visitas"
+  },
+  {
+   "_key": "op10-in-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "日本語を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "op10-in-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "ナセル湖クルーズ船での4泊（1日目の昼食から5日目の朝食まで全食付き）"
+  },
+  {
+   "_key": "op10-in-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "アスワン（空港、駅またはホテル）とアブ・シンベル空港でのお出迎え・お見送り"
+  },
+  {
+   "_key": "op10-in-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "専用車での送迎"
+  },
+  {
+   "_key": "op10-in-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "日々の行程に含まれる見学地の入場料"
+  },
+  {
+   "_key": "op10-in-ja-5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "text": "見学日のミネラルウォーター（お一人様1本）"
+  }
+ ],
+ "itineraryDays": [
+  {
+   "_key": "op10-en-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "You’re met at Aswan airport or the railway station, or collected from your hotel, and taken to the ship, moored on the lake just south of the High Dam. Lunch on board. There are no visits today: the afternoon is for settling in, the deck, and the first evening on open water, with the dam behind you and the desert on both sides. Dinner on board."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Lake Nasser cruise ship, near the High Dam",
+   "overnightNeedsReview": false,
+   "pace": "An arrival day",
+   "place": "Aswan",
+   "sites": [],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Board the ship",
+   "travel": "Meet and assist at Aswan airport or station, or pickup from your Aswan hotel · private transfer to the ship"
+  },
+  {
+   "_key": "op10-en-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "In the morning, the temples rebuilt on New Kalabsha island, close to the dam. The Temple of Kalabsha, built in the Roman period for the Nubian god Mandulis, with its pylon, hall and sanctuary standing. Beit el-Wali, a rock-cut temple of Ramses II, its coloured reliefs showing the king’s campaigns. And the Kiosk of Kertassi, a small Roman structure with two Hathor-headed columns above the water. In the afternoon the ship sails south to moor at Wadi es-Sebua."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Lake Nasser cruise ship, at Wadi es-Sebua",
+   "overnightNeedsReview": false,
+   "pace": "A morning of visits, an afternoon on deck",
+   "place": "Kalabsha",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-kalabsha-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Kalabsha"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Beit el-Wali"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Kiosk of Kertassi"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Three rescued temples, then south",
+   "travel": "By cruise"
+  },
+  {
+   "_key": "op10-en-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Wadi es-Sebua, the Valley of the Lions, named for the avenue of sphinxes before the temple of Ramses II. It was later used as a church, and in the sanctuary a painted Saint Peter stands where the king’s cult image was. Rebuilt beside it, Dakka, a Ptolemaic temple to Thoth, and the small Roman kiosk of Maharraqa. Later, Amada, among the oldest temples in Nubia, begun in the 18th Dynasty, its colours still bright; Derr, a rock-cut temple of Ramses II; and the painted tomb of Pennut."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "Camel ride at Wadi es-Sebua: optional extra"
+    }
+   ],
+   "overnight": "Lake Nasser cruise ship",
+   "overnightNeedsReview": false,
+   "pace": "The fullest day of the cruise",
+   "place": "Wadi es-Sebua and Amada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Temple of Wadi es-Sebua"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Temple of Dakka"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Maharraqa"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-amada",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Amada"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-derr",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Derr"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "Tomb of Pennut"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "The Valley of the Lions, and the painted temples",
+   "travel": "By cruise"
+  },
+  {
+   "_key": "op10-en-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Early on deck to pass Qasr Ibrim, the one site on the lake that was never moved: its hill stood above the water and now looks like an island. Landing is not allowed. In the afternoon, Abu Simbel: the Great Temple, its four seated figures of Ramses II about twenty metres high, and the temple of Nefertari. Around 22 February and 22 October the sun reaches the sanctuary. Between 1964 and 1968 both were cut into blocks and raised 65 metres. The ship moors nearby for the night."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Lake Nasser cruise ship, at Abu Simbel",
+   "overnightNeedsReview": false,
+   "pace": "A morning on deck, the afternoon at Abu Simbel",
+   "place": "Qasr Ibrim → Abu Simbel",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.qasr-ibrim",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Qasr Ibrim (from the deck)"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Great Temple of Abu Simbel"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Temple of Nefertari"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "A fortress from the deck, and the temples of Ramses II",
+   "travel": "By cruise"
+  },
+  {
+   "_key": "op10-en-5",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Breakfast on board, with the morning light on the cliff, then you leave the ship and are taken to Abu Simbel airport for your flight onward."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 5,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "place": "Abu Simbel",
+   "sites": [],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Departure",
+   "travel": "Private transfer to Abu Simbel airport, with meet and assist"
+  },
+  {
+   "_key": "op10-es-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Te recibimos en el aeropuerto o en la estación de tren de Asuán, o te recogemos en tu hotel, y te llevamos al barco, amarrado en el lago justo al sur de la Gran Presa. Almuerzo a bordo. Hoy no hay visitas: la tarde es para instalarte, la cubierta y la primera noche en aguas abiertas, con la presa a tu espalda y el desierto a ambos lados. Cena a bordo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "crucero por el lago Nasser, cerca de la Gran Presa",
+   "overnightNeedsReview": false,
+   "pace": "un día de llegada",
+   "place": "Asuán",
+   "sites": [],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Embarque",
+   "travel": "asistencia a la llegada en el aeropuerto o la estación de Asuán, o recogida en tu hotel de Asuán · traslado privado al barco"
+  },
+  {
+   "_key": "op10-es-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Por la mañana, los templos reconstruidos en la isla de Nueva Kalabsha, cerca de la presa. El templo de Kalabsha, construido en época romana para el dios nubio Mandulis, con su pilono, su sala y su santuario en pie. Beit el-Wali, un templo rupestre de Ramsés II, con relieves de colores que muestran las campañas del rey. Y el quiosco de Kertassi, una pequeña construcción romana con dos columnas con cabeza de Hathor sobre el agua. Por la tarde, el barco navega hacia el sur para amarrar en Wadi es-Sebua."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "crucero por el lago Nasser, en Wadi es-Sebua",
+   "overnightNeedsReview": false,
+   "pace": "una mañana de visitas y una tarde en cubierta",
+   "place": "Kalabsha",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-kalabsha-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Kalabsha"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Beit el-Wali"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "quiosco de Kertassi"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Tres templos rescatados, y después al sur",
+   "travel": "en crucero"
+  },
+  {
+   "_key": "op10-es-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Wadi es-Sebua, el Valle de los Leones, llamado así por la avenida de esfinges ante el templo de Ramsés II. Más tarde se usó como iglesia, y en el santuario un san Pedro pintado ocupa el lugar donde estaba la imagen de culto del rey. Reconstruidos a su lado, Dakka, un templo ptolemaico dedicado a Thot, y el pequeño quiosco romano de Maharraqa. Más tarde, Amada, uno de los templos más antiguos de Nubia, iniciado en la XVIII dinastía, con colores todavía vivos; Derr, un templo rupestre de Ramsés II, y la tumba pintada de Pennut."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "Paseo en camello en Wadi es-Sebua: extra opcional"
+    }
+   ],
+   "overnight": "crucero por el lago Nasser",
+   "overnightNeedsReview": false,
+   "pace": "el día más completo del crucero",
+   "place": "Wadi es-Sebua y Amada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "templo de Wadi es-Sebua"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "templo de Dakka"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Maharraqa"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-amada",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Amada"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-derr",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Derr"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "tumba de Pennut"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "El Valle de los Leones, y los templos pintados",
+   "travel": "en crucero"
+  },
+  {
+   "_key": "op10-es-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Temprano en cubierta para pasar junto a Qasr Ibrim, el único lugar del lago que nunca se trasladó: su colina quedó por encima del agua y hoy parece una isla. No se permite desembarcar. Por la tarde, Abu Simbel: el Gran Templo, con sus cuatro figuras sedentes de Ramsés II de unos veinte metros de altura, y el templo de Nefertari. Hacia el 22 de febrero y el 22 de octubre, el sol llega al santuario. Entre 1964 y 1968, los dos se cortaron en bloques y se elevaron 65 metros. El barco amarra cerca para pasar la noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "crucero por el lago Nasser, en Abu Simbel",
+   "overnightNeedsReview": false,
+   "pace": "una mañana en cubierta y la tarde en Abu Simbel",
+   "place": "Qasr Ibrim → Abu Simbel",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.qasr-ibrim",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Qasr Ibrim (desde la cubierta)"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Gran Templo de Abu Simbel"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "templo de Nefertari"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Una fortaleza desde la cubierta, y los templos de Ramsés II",
+   "travel": "en crucero"
+  },
+  {
+   "_key": "op10-es-5",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Desayuno a bordo, con la luz de la mañana sobre el acantilado, y después dejas el barco y te llevamos al aeropuerto de Abu Simbel para tu vuelo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 5,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "place": "Abu Simbel",
+   "sites": [],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "Salida",
+   "travel": "traslado privado al aeropuerto de Abu Simbel, con asistencia"
+  },
+  {
+   "_key": "op10-ja-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワン空港または鉄道駅でお出迎えするか、ホテルまでお迎えに上がり、ハイ・ダムのすぐ南の湖に停泊している船へご案内します。船上で昼食。この日は見学はありません。午後は船に落ち着き、デッキで過ごし、背後にダム、両側に砂漠を望みながら、開けた湖での最初の夜を迎えます。夕食は船上で。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナセル湖クルーズ船（ハイ・ダムの近く）",
+   "overnightNeedsReview": false,
+   "pace": "到着日",
+   "place": "アスワン",
+   "sites": [],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "乗船",
+   "travel": "アスワン空港または駅でのお出迎え、またはアスワン市内のホテルへのお迎え・船まで専用車での送迎"
+  },
+  {
+   "_key": "op10-ja-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "午前は、ダムに近いニュー・カラブシャ島に組み直された神殿へ。ヌビアの神マンドゥリスのためにローマ時代に建てられたカラブシャ神殿は、塔門、広間、至聖所が今も立っています。ラムセス2世の岩窟神殿ベイト・エル・ワリでは、彩色のレリーフが王の遠征を描いています。そして、水面の上にハトホル女神の頭部をかたどった2本の柱が立つ、ローマ時代の小さな建物、ケルタシのキオスク。午後、船は南へ航行し、ワディ・エス・セブアに停泊します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナセル湖クルーズ船（ワディ・エス・セブアに停泊）",
+   "overnightNeedsReview": false,
+   "pace": "午前に見学し、午後はデッキで",
+   "place": "カラブシャ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-kalabsha-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "カラブシャ神殿"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "ベイト・エル・ワリ"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "ケルタシのキオスク"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "救われた3つの神殿、そして南へ",
+   "travel": "クルーズ船"
+  },
+  {
+   "_key": "op10-ja-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "ワディ・エス・セブアは「ライオンの谷」の意味で、ラムセス2世の神殿の前に並ぶスフィンクス参道にちなんだ名前です。のちに教会として使われ、至聖所には、王の礼拝像があった場所に聖ペテロの姿が描かれています。その隣に組み直されたのが、トト神に捧げられたプトレマイオス朝時代のダッカ神殿と、ローマ時代の小さなキオスク、マハラッカです。続いてアマダへ。ヌビアで最も古い神殿のひとつで、第18王朝に建設が始まり、今も色鮮やかです。さらに、ラムセス2世の岩窟神殿であるデル神殿と、ペンヌトの彩色墓を訪ねます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "ワディ・エス・セブアでのラクダ乗り：オプション（別料金）"
+    }
+   ],
+   "overnight": "ナセル湖クルーズ船",
+   "overnightNeedsReview": false,
+   "pace": "クルーズでいちばん見学の多い日",
+   "place": "ワディ・エス・セブアとアマダ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "ワディ・エス・セブア神殿"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "ダッカ神殿"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "マハラッカ"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-amada",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "アマダ神殿"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-derr",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "デル神殿"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "ペンヌトの墓"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "ライオンの谷と、彩色の残る神殿",
+   "travel": "クルーズ船"
+  },
+  {
+   "_key": "op10-ja-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "朝早くデッキに出て、カスル・イブリムのそばを通ります。湖で唯一、移築されなかった遺跡で、丘が水面より上に残り、今では島のように見えます。上陸は許可されていません。午後はアブ・シンベルへ。高さ約20メートルのラムセス2世の座像4体が並ぶ大神殿と、ネフェルタリ神殿です。2月22日と10月22日ごろには、太陽の光が至聖所まで届きます。1964年から1968年にかけて、2つの神殿はブロックに切り分けられ、65メートル高い場所に移されました。夜は船が近くに停泊します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナセル湖クルーズ船（アブ・シンベルに停泊）",
+   "overnightNeedsReview": false,
+   "pace": "午前はデッキで、午後はアブ・シンベルで",
+   "place": "カスル・イブリム → アブ・シンベル",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.qasr-ibrim",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "カスル・イブリム（デッキから）"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "アブ・シンベル大神殿"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "ネフェルタリ神殿"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "デッキから眺める要塞と、ラムセス2世の神殿",
+   "travel": "クルーズ船"
+  },
+  {
+   "_key": "op10-ja-5",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "朝の光が崖を照らすなか、船上で朝食をとったあと下船し、次の目的地へのフライトのため、アブ・シンベル空港へお送りします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 5,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "place": "アブ・シンベル",
+   "sites": [],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "title": "出発",
+   "travel": "アブ・シンベル空港まで専用車での送迎、出発サポート付き"
+  }
+ ],
+ "itineraryIntro": [
+  {
+   "_key": "intro-en",
+   "_type": "itineraryIntro",
+   "closingLine": "Most of what Lake Nasser holds was built to last for ever, and nearly didn’t. Five days on the water is time enough to see both halves of that.",
+   "fitFor": [
+    "have seen the classic Nile and want the rescued temples of Nubia",
+    "want Abu Simbel as the end of the story, with a night beside it",
+    "like quiet days on deck between visits"
+   ],
+   "lang": "en",
+   "makeItYoursIntro": "This is a private journey, built around your party. Common changes:",
+   "needsReview": false,
+   "opening": "Lake Nasser is not a natural lake, and the temples along its shore are not where they were built. When the Aswan High Dam was completed in 1970, the water covered Lower Nubia, and its temples were cut into blocks and rebuilt on higher ground. Four nights on the lake take you south from Aswan, temple by temple, to Abu Simbel at the far end.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "Flights",
+     "text": "domestic flights not included; we advise on timing"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "Your guide speaks",
+     "text": "English"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "On Lake Nasser",
+     "text": "four nights aboard a cruise ship from Aswan to Abu Simbel, in the comfort tier you choose when you book, full board from lunch on Day 1 to breakfast on Day 5. Your cabin is private; the ship is shared with other guests."
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "Arriving and leaving",
+     "text": "meet and assist on arrival in Aswan, by air or rail, or pickup from your Aswan hotel; a private transfer to Abu Simbel airport at the end."
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "Every day",
+     "text": "your own licensed Egyptologist in your language at every site, and a bottle of water per person on sightseeing days."
+    }
+   ],
+   "whyRoute": "Sailing south builds towards the end: the smaller rescued temples first, then Wadi es-Sebua and Amada, and Ramses II’s cliff temples last. Four nights leave room for what the lake is good at: long hours on deck, the evening light, and an afternoon at Abu Simbel with the night moored nearby, rather than a few hours on a day trip.",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "There are no towns on the lake, no shops and no evening market. The ship is where you spend your free time.",
+    "Day 1 has no visits, by design.",
+    "Qasr Ibrim is seen from the deck only.",
+    "Flights from Abu Simbel are few. Plan the onward journey before you book the cruise.",
+    "Tipping the cruise crew is customary and expected. Budget for it separately."
+   ]
+  },
+  {
+   "_key": "intro-es",
+   "_type": "itineraryIntro",
+   "closingLine": "Casi todo lo que guarda el lago Nasser se construyó para durar para siempre, y estuvo a punto de no hacerlo. Cinco días en el agua dan tiempo para ver ambas caras de esa historia.",
+   "fitFor": [
+    "ya has visto el Nilo clásico y quieres los templos rescatados de Nubia",
+    "quieres que Abu Simbel sea el final de la historia, con una noche a su lado",
+    "te gustan los días tranquilos en cubierta entre visita y visita"
+   ],
+   "lang": "es",
+   "makeItYoursIntro": "Este es un viaje privado, hecho a la medida de tu grupo. Cambios habituales:",
+   "needsReview": false,
+   "opening": "El lago Nasser no es un lago natural, y los templos de sus orillas no están donde se construyeron. Cuando se terminó la Gran Presa de Asuán, en 1970, el agua cubrió la Baja Nubia, y sus templos se cortaron en bloques y se reconstruyeron en terreno más alto. Cuatro noches en el lago te llevan hacia el sur desde Asuán, templo a templo, hasta Abu Simbel, en el otro extremo.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "Vuelos",
+     "text": "vuelos internos no incluidos; te asesoramos sobre los horarios"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "Tu guía habla",
+     "text": "español"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "En el lago Nasser",
+     "text": "cuatro noches a bordo de un crucero de Asuán a Abu Simbel, en la categoría de confort que elijas al reservar, en pensión completa desde el almuerzo del día 1 hasta el desayuno del día 5. Tu camarote es privado; el barco se comparte con otros viajeros."
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "Llegada y salida",
+     "text": "asistencia a tu llegada a Asuán, en avión o en tren, o recogida en tu hotel de Asuán; traslado privado al aeropuerto de Abu Simbel al final."
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "Cada día",
+     "text": "tu propio egiptólogo con licencia, en tu idioma, en cada lugar, y una botella de agua por persona los días de visitas."
+    }
+   ],
+   "whyRoute": "Navegar hacia el sur va construyendo el final: primero los templos rescatados más pequeños, después Wadi es-Sebua y Amada, y los templos rupestres de Ramsés II al final. Cuatro noches dejan sitio para lo que el lago hace mejor: largas horas en cubierta, la luz de la tarde y una tarde en Abu Simbel con la noche amarrados cerca, en lugar de unas pocas horas en una excursión de un día.",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "En el lago no hay pueblos, ni tiendas, ni mercado por la noche. El tiempo libre se pasa en el barco.",
+    "El día 1 no tiene visitas, a propósito.",
+    "Qasr Ibrim solo se ve desde la cubierta.",
+    "Hay pocos vuelos desde Abu Simbel. Planifica la continuación del viaje antes de reservar el crucero.",
+    "La propina a la tripulación es habitual y se espera. Calcúlala aparte."
+   ]
+  },
+  {
+   "_key": "intro-ja",
+   "_type": "itineraryIntro",
+   "closingLine": "ナセル湖に残るもののほとんどは、永遠に残るように造られ、あやうく失われるところでした。湖の上の5日間は、その両方を見届けるのに十分な時間です。",
+   "fitFor": [
+    "定番のナイル川はすでに見て、救われたヌビアの神殿を訪ねたい方",
+    "アブ・シンベルを物語の締めくくりとして、そのそばで一夜を過ごしたい方",
+    "見学の合間に、デッキで静かに過ごす時間が好きな方"
+   ],
+   "lang": "ja",
+   "makeItYoursIntro": "これはお客様に合わせて組み立てるプライベートの旅です。よくあるご変更：",
+   "needsReview": false,
+   "opening": "ナセル湖は自然の湖ではなく、その岸辺に立つ神殿も、建てられた場所にあるわけではありません。1970年にアスワン・ハイ・ダムが完成すると、水は下ヌビアを覆い、その神殿はブロックに切り分けられて高台に組み直されました。湖で4泊しながら、アスワンから南へ、神殿をひとつずつたどり、湖の果てのアブ・シンベルへ向かいます。",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "フライト",
+     "text": "国内線は含まれません。便の時間についてはアドバイスいたします"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "ガイドの言語",
+     "text": "日本語"
+    }
+   ],
+   "source": "Owner-reviewed copy \"5-day-lake-nasser-cruise-from-aswan\" (EN/ES/JA), 28 Nov 2026 (old-format package batch).",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "ナセル湖では",
+     "text": "アスワンからアブ・シンベルまで、クルーズ船で4泊。客室のグレードはご予約時にお選びいただけます。1日目の昼食から5日目の朝食まで全食付きです。キャビンはお客様専用で、船はほかのお客様と共用です。"
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "到着と出発",
+     "text": "アスワンへ飛行機または列車でご到着の際にお出迎えするか、アスワン市内のホテルまでお迎えに上がります。最終日はアブ・シンベル空港まで専用車でお送りします。"
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "毎日",
+     "text": "ご希望の言語を話す公認エジプト学ガイドが全見学地でご案内し、見学日にはお一人様1本のミネラルウォーターをご用意します。"
+    }
+   ],
+   "whyRoute": "南へ進むにつれて、旅は終わりに向かって高まっていきます。まずは救われた小さな神殿、続いてワディ・エス・セブアとアマダ、そして最後にラムセス2世の岩窟神殿。4泊あれば、湖ならではの時間を味わう余裕があります。デッキで過ごす長い時間、夕方の光、そして日帰りの数時間ではなく、アブ・シンベルで過ごす午後と、その近くに停泊して過ごす夜です。",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "湖には町も店も夜の市場もありません。自由時間は船の上で過ごします。",
+    "1日目は、あえて見学を入れていません。",
+    "カスル・イブリムはデッキから眺めるのみです。",
+    "アブ・シンベル発の便は多くありません。クルーズを予約する前に、その後の移動を決めておいてください。",
+    "クルーズ船スタッフへのチップは慣習として期待されています。別途ご予算に入れておいてください。"
+   ]
+  }
+ ],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/5-day-lake-nasser-cruise-from-aswan/"
+ },
+ "priceFrom": 1390,
+ "relatedTours": [
+  {
+   "_key": "rel_wp_page_90443",
+   "_ref": "wp-page-90443",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_102370",
+   "_ref": "wp-page-102370",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_129996",
+   "_ref": "tour.lake-nasser-by-small-boat-4-nights",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_90402",
+   "_ref": "wp-page-90402",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel-fariabusimbeltoaswan",
+   "_ref": "tour.lake-nasser-boat-safari-abu-simbel-to-aswan",
+   "_type": "reference"
+  }
+ ],
+ "routeLegs": [],
+ "shapeOfDay": {
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Aswan · Kalabsha · Wadi es-Sebua · Amada · Qasr Ibrim · Abu Simbel"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Asuán · Kalabsha · Wadi es-Sebua · Amada · Qasr Ibrim · Abu Simbel"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayTextValue",
+    "value": "アスワン・カラブシャ・ワディ・エス・セブア・アマダ・カスル・イブリム・アブ・シンベル"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "5-day-lake-nasser-cruise-from-aswan"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "crucero-de-5-dias-por-el-lago-nasser-desde-asuan-templos-de-las-tierras-sumergidas"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "asuwan-hatsu-5-nichikan-naseru-ko-kuruzu-suitei-ni-shizun-da"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Lake Nasser is not a natural lake, and the temples along its shore are not where they were built. When the Aswan High Dam was completed in 1970, the water covered Lower Nubia, and its temples were cut into blocks and rebuilt on higher ground. Four nights on the lake take you south from Aswan, temple by temple, to Abu Simbel at the far end."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "El lago Nasser no es un lago natural, y los templos de sus orillas no están donde se construyeron. Cuando se terminó la Gran Presa de Asuán, en 1970, el agua cubrió la Baja Nubia, y sus templos se cortaron en bloques y se reconstruyeron en terreno más alto. Cuatro noches en el lago te llevan hacia el sur desde Asuán, templo a templo, hasta Abu Simbel, en el otro extremo."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "ナセル湖は自然の湖ではなく、その岸辺に立つ神殿も、建てられた場所にあるわけではありません。1970年にアスワン・ハイ・ダムが完成すると、水は下ヌビアを覆い、その神殿はブロックに切り分けられて高台に組み直されました。湖で4泊しながら、アスワンから南へ、神殿をひとつずつたどり、湖の果てのアブ・シンベルへ向かいます。"
+  }
+ ],
+ "theme": {
+  "_ref": "theme-lake-nasser",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "5-Day Lake Nasser Cruise from Aswan: Temples of the Drowned Lands"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Crucero de 5 días por el lago Nasser desde Asuán: los templos de las tierras anegadas"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "ナセル湖クルーズ5日間、アスワン発：水に沈んだ土地の神殿"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}
