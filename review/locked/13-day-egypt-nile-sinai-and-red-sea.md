@@ -224,10 +224,11 @@ Breakfast and the transfer to Cairo airport.
 - Domestic flights Cairo → Luxor, Aswan → Cairo and Sharm El Sheikh → Cairo
 - The Abu Simbel excursion, a felucca, a galabiya party and a camel ride at Giza
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
+- Meet and greet at Cairo airport
+- Egypt entry visa (single-entry tourist visa), for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
 - Diving
 - Tipping
 - Drinks

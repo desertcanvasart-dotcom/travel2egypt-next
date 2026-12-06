@@ -127,10 +127,10 @@ Your flight leaves early, so the day is kept clear: the private transfer from yo
 - Entrance to the Grand Egyptian Museum, including the Tutankhamun galleries
 - Entrance to the Giza plateau, including the panorama viewpoint, the Great Sphinx and the Valley Temple, and inside one pyramid (Khafre or Menkaure)
 - Entrance tickets to the other sites in the daily programme
+- Egypt entry visa (single-entry tourist visa), for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
 - Dinners
 - Drinks
 - Tipping

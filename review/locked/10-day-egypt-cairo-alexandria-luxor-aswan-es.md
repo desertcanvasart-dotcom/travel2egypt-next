@@ -174,10 +174,11 @@ El traslado al aeropuerto de El Cairo; las salidas más tardías se organizan si
 - Vuelos internos
 - Almuerzos en Alejandría y el día 3, cena en Asuán, una falúa y una cena en un crucero por el Nilo
 - Entradas a los lugares del programa diario, incluidos los dos museos
+- Recibimiento en el aeropuerto de El Cairo
+- Visado de entrada a Egipto (de turista, una sola entrada), para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluido**
 - Vuelos internacionales
-- Visado de Egipto
 - Propinas
 - Bebidas
 - El interior de las pirámides, las tumbas especiales y el NMEC: ver los días 1, 5 y 9

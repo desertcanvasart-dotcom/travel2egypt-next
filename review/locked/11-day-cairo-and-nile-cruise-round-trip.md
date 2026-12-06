@@ -197,10 +197,11 @@ Breakfast, and the transfer to Cairo airport.
 - A horse-drawn carriage in Luxor and at Edfu, a felucca at Aswan, a boat to Philae, and a Nile dinner cruise in Cairo
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
 - Bottled water
+- Meet and greet at Cairo airport
+- Egypt entry visa (single-entry tourist visa), for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
 - Tipping
 - Drinks on the ship
 - Inside the pyramids and the special tombs: see Days 1 and 3

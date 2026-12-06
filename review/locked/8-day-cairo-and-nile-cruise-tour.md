@@ -168,10 +168,10 @@ A last breakfast and the transfer to Cairo airport.
 - A felucca sail in Aswan and the motor boat to Philae
 - Meet and greet at Cairo airport
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
+- Egypt entry visa (single-entry tourist visa), for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
 - Tipping
 - Drinks
 - Dinners in Cairo

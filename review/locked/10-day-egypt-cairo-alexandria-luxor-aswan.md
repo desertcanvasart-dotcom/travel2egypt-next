@@ -192,10 +192,11 @@ The transfer to Cairo airport; later departures are easily arranged.
 - Domestic flights
 - Lunches in Alexandria and on Day 3, dinner in Aswan, a felucca and a Nile dinner cruise
 - Entrance tickets to the sights in the daily programme, including both museums
+- Meet and greet at Cairo airport
+- Egypt entry visa (single-entry tourist visa), for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
 - Tipping
 - Drinks
 - Inside the pyramids, the special tombs and the NMEC: see Days 1, 5 and 9

@@ -197,10 +197,11 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - Una calesa en Luxor y en Edfu, una falúa en Asuán, un barco a Filé y una cena crucero por el Nilo en El Cairo
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
 - Agua embotellada
+- Recibimiento en el aeropuerto de El Cairo
+- Visado de entrada a Egipto (de turista, una sola entrada), para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluido**
 - Vuelos internacionales
-- Visado de Egipto
 - Propinas
 - Bebidas en el barco
 - El interior de las pirámides y las tumbas especiales: ver día 1 y día 3
