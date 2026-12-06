@@ -3,6 +3,7 @@ import { Price } from '@/components/Price';
 import { JourneyImage } from '@/components/tour-system/JourneyImage';
 import type { ArticleTour } from '@/lib/articleTours';
 import { whatsappUrl } from '@/lib/concierge/constants';
+import { usableBands } from '@/lib/pricing/travellers';
 
 import { TourRequestButton, TourViewLink } from './RelatedTourActions';
 import '@/styles/related-tours.css';
@@ -21,7 +22,7 @@ const COPY = {
   en: {
     private: 'Private day tour', group: 'Small-group day tour', multi: 'Multi-day tour',
     hours: (n: number) => `${n} hours`, days: (n: number) => `${n} days`,
-    from: 'from', perPerson: 'per person', basis: 'per person, 2 sharing, 4★/5★ hotels',
+    from: 'from', perPerson: 'per person', basis: 'per person, 2 sharing, 4★/5★ hotels', basisGroupOf8: 'per person, group of 8, two to a room',
     check: 'Get my exact price', customise: 'Get my exact price', view: 'View tour',
     concierge: 'Not sure yet? Get advice from our Egypt travel specialists →',
     guide: '',
@@ -29,7 +30,7 @@ const COPY = {
   es: {
     private: 'Tour privado de un día', group: 'Tour de un día en grupo reducido', multi: 'Viaje de varios días',
     hours: (n: number) => `${n} horas`, days: (n: number) => `${n} días`,
-    from: 'desde', perPerson: 'por persona', basis: 'por persona, en habitación doble, hoteles de 4★/5★',
+    from: 'desde', perPerson: 'por persona', basis: 'por persona, en habitación doble, hoteles de 4★/5★', basisGroupOf8: 'por persona, grupo de 8, en habitación doble',
     check: 'Quiero mi precio exacto', customise: 'Quiero mi precio exacto', view: 'Ver viaje',
     concierge: '¿Aún no lo tienes claro? Pide consejo a nuestros especialistas en Egipto →',
     guide: 'con guía de habla hispana',
@@ -37,7 +38,7 @@ const COPY = {
   ja: {
     private: 'プライベート日帰りツアー', group: '少人数グループ日帰りツアー', multi: '周遊ツアー',
     hours: (n: number) => `${n}時間`, days: (n: number) => `${n}日間`,
-    from: '', perPerson: '1名様あたり', basis: '2名1室利用時の1名様料金・4つ星／5つ星ホテル',
+    from: '', perPerson: '1名様あたり', basis: '2名1室利用時の1名様料金・4つ星／5つ星ホテル', basisGroupOf8: '8名様ご参加・2名1室利用時の1名様料金',
     check: '正確な料金を問い合わせる', customise: '正確な料金を問い合わせる', view: '詳細を見る',
     // Japanese pages carry no concierge links (house rule): WhatsApp instead.
     concierge: 'まだ迷っていますか？WhatsAppで相談する →',
@@ -101,7 +102,7 @@ export function RelatedToursBlock({
                     {locale === 'ja' ? '〜' : ''}
                   </span>
                   <span className="rt-basis">
-                    {isDay ? t.perPerson : t.basis}
+                    {isDay ? t.perPerson : usableBands(p.groupBands) ? t.basisGroupOf8 : t.basis}
                     {p.guidePriced && t.guide ? `${locale === 'ja' ? '・' : ', '}${t.guide}` : ''}
                   </span>
                 </p>

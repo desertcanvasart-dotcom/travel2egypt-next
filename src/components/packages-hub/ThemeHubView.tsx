@@ -88,6 +88,7 @@ interface ThemeTour {
   durationLabel?: string | null;
   priceFrom?: number | null;
   guidePriced?: boolean | null;
+  groupBands?: SalesProduct['groupBands'];
   enTitle?: string | null;
   enSummary?: string | null;
   cities?: Array<{ name?: string | null } | null> | null;
@@ -171,6 +172,7 @@ export async function ThemeHubView({
         type: p.type,
         priceFrom: p.priceFrom,
         guidePriced: p.guidePriced,
+        groupBands: p.groupBands,
         durationDays: p.durationDays,
         durationHours: p.durationHours,
         // No product image: the theme hero stands in (never an empty box).

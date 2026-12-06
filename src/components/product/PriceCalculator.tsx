@@ -159,8 +159,9 @@ export function PriceCalculator({
       <div className="pdp-calc__out" aria-live="polite">
         {q.overMax || adultC === null ? (
           <p className="pdp-calc__ask">
-            <strong>{t('priceCalcAskUs')}</strong>
-            <span>{t('priceCalcAskUsBody')}</span>
+            {/* 1, 3, 5 or 7 on a package: someone has a room alone, priced on request. */}
+            <strong>{t(adults > MAX_ADULTS ? 'priceCalcAskUs' : 'priceCalcOddTitle')}</strong>
+            <span>{t(adults > MAX_ADULTS ? 'priceCalcAskUsBody' : 'priceCalcOddBody')}</span>
           </p>
         ) : (
           <dl className="pdp-calc__lines">
@@ -189,6 +190,7 @@ export function PriceCalculator({
           // No date yet: never imply a date is off-peak.
           <p className="pdp-calc__note">{t('priceCalcPeakMaybe')}</p>
         ) : null}
+        {!isDay && <p className="pdp-calc__note">{t('priceCalcWinter')}</p>}
         {children > 0 && <p className="pdp-calc__note">{t(isDay ? 'priceCalcChildRuleDay' : 'priceCalcChildRule')}</p>}
         {infants > 0 && <p className="pdp-calc__note">{kind === 'multi' ? t('priceCalcInfantFlight') : t('priceCalcInfantFreeDay')}</p>}
         {adults <= MAX_ADULTS && !q.overMax && (

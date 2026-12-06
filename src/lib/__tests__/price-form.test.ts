@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { bandFor, fromPrice, quote, seasonFor, usableBands, type Band, type Season } from '../pricing/travellers';
+import { bandFor, fromPrice, quote, seasonFor, sharedRoomsOnly, usableBands, type Band, type Season } from '../pricing/travellers';
 
 const bands: Band[] = [
   { minPax: 1, maxPax: 1, perPerson: 120 },
@@ -60,5 +60,15 @@ assert.equal(usableBands([]), null);
 assert.equal(usableBands(null), null);
 assert.equal(usableBands(perPax.map((b) => (b.minPax === 3 ? { ...b, perPerson: 0 } : b))), null, 'a zero price → no table');
 assert.equal(fromPrice(perPax), 120);
+
+// Packages priced two to a room (6 Dec 2026): 2, 4, 6 and 8 only; odd numbers are "ask us".
+const even = perPax.filter((b) => b.minPax % 2 === 0);
+assert.equal(usableBands(even)?.length, 4);
+assert.equal(sharedRoomsOnly(even), true);
+assert.equal(sharedRoomsOnly(perPax), false);
+assert.equal(usableBands(even.filter((b) => b.minPax !== 6)), null, 'a missing even number → no table');
+assert.equal(fromPrice(even), 120);
+assert.equal(quote({ bands: even, adults: 3 }).total, null);
+assert.equal(quote({ bands: even, adults: 4 }).total, 4 * 160);
 
 console.log('price-form: ok');
