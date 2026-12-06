@@ -77,6 +77,8 @@ export const MAP = {
   // Marsa Alam to the Nile by road (owner, 6 Dec): day city = sightseeing city (Luxor/Aswan guide), Marsa Alam day-trip car
   'T2E-DT-RMF-01': 'aswan-city-tour-from-marsa-alam',
   'T2E-DT-RMF-08': 'luxor-full-day-excursion-from-marsa-alam',
+  // Cairo by plane from Marsa Alam (owner, 6 Dec): engine Cairo side + North Hotels return car added by hand (see JSON handAdded); flights excluded
+  'T2E-DT-RMF-03': 'marsa-alam-to-cairo-full-day-tour-by-plane',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',

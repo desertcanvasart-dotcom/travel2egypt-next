@@ -1,0 +1,351 @@
+[
+ {
+  "code": "T2E-DT-RMF-03",
+  "templateId": "5f478e86-a094-4ce8-8552-691ab73fe94c",
+  "name": "Cairo in a Day by Plane from Marsa Alam: Pyramids, the Grand Egyptian Museum & Khan El Khalili",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 334.04,
+    "2": 199.62,
+    "3": 170.43,
+    "4": 144.13,
+    "5": 128.35,
+    "6": 117.82,
+    "7": 110.31,
+    "8": 104.67
+   },
+   "es": {
+    "1": 356.35,
+    "2": 210.78,
+    "3": 177.87,
+    "4": 149.71,
+    "5": 132.81,
+    "6": 121.54,
+    "7": 113.5,
+    "8": 107.46
+   },
+   "ja": {
+    "1": 389.81,
+    "2": 227.51,
+    "3": 189.03,
+    "4": 158.08,
+    "5": 139.5,
+    "6": 127.12,
+    "7": 118.28,
+    "8": 111.64
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  },
+  "handAdded": {
+   "line": "Marsa Alam Airport - North Hotels - Airport (return), sedan EGP 2,000 (1-2) / hiace EGP 3,000 (3-8), x1.3 at 58.28 EGP/EUR",
+   "reason": "engine cannot pick a zoned Marsa Alam airport card on a transport line (owner 6 Dec: use North Hotels return)"
+  }
+ }
+]
