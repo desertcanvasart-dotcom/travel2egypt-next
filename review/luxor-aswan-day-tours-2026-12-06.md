@@ -6,7 +6,7 @@ Two things changed in Autoura on 6 Dec: the Luxor and Aswan car rates, and the A
 
 ## Judgement calls
 
-- **Esna, El Kab and Gebel Silsila from Luxor:** priced on the Luxor–Edfu car (EGP 4,636.50 / 5,395.50). Gebel Silsila is south of Edfu. The Edfu + Kom Ombo car (5,390 / 6,330.50) would add about €8 per person for two and €3 for eight.
+- **Esna, El Kab and Gebel Silsila from Luxor:** on its own car route, "Hotel → Esna + El-Kab + Gebel Silsila → Hotel", at the Edfu + Kom Ombo rate (EGP 5,390 / 6,330.50). Owner, 6 Dec; it was first priced on the Edfu car.
 - **Karnak, Luxor Temple and Luxor Museum:** no car rate names the museum, so it uses the Karnak + Luxor Temples car.
 - **Karnak and Luxor Temple:** the old price used a Karnak-only car; the new one uses the car for both temples.
 - **Nubian Museum and market:** the museum car plus the evening dinner car. Autoura picked a Cairo deluxe dinner (EGP 2,363); replaced by Duka in Aswan (EGP 600).
@@ -220,11 +220,11 @@ Two things changed in Autoura on 6 Dec: the Luxor and Aswan car rates, and the A
 | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|
 | English, now | 154 | 92 | 78 | 66 | 59 | 54 | 51 | 48 |
-| English, new | 190 | 109 | 87 | 72 | 63 | 57 | 53 | 50 |
+| English, new | 207 | 117 | 94 | 77 | 67 | 61 | 56 | 52 |
 | Spanish, now | 177 | 103 | 85 | 72 | 63 | 58 | 54 | 51 |
-| Spanish, new | 212 | 120 | 95 | 78 | 68 | 61 | 56 | 53 |
+| Spanish, new | 229 | 128 | 102 | 83 | 72 | 64 | 59 | 55 |
 | Japanese, now | 210 | 120 | 97 | 80 | 70 | 63 | 58 | 55 |
-| Japanese, new | 246 | 137 | 106 | 86 | 74 | 67 | 61 | 57 |
+| Japanese, new | 262 | 145 | 113 | 91 | 79 | 70 | 64 | 59 |
 
 ### Luxor Hot-Air Balloon over the West Bank: Sunrise or After-Sunrise Flight (LXR-18)
 
