@@ -172,7 +172,7 @@ Breakfast, and your transfer to Cairo airport.
 
 **On the river:** three nights aboard a five-star Nile cruise from Aswan to Luxor, full board. The ship is chosen at booking.
 
-**Back north:** a domestic flight from Luxor to Cairo.
+**Back north:** a domestic flight from Luxor to Cairo, quoted separately.
 
 ---
 
@@ -182,13 +182,13 @@ Breakfast, and your transfer to Cairo airport.
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese)
 - Private air-conditioned transfers throughout
 - Five hotel nights, one sleeper-train night and three cruise nights
-- The domestic flight from Luxor to Cairo
 - Lunch on the sightseeing days, dinner and breakfast on the train, full board on the cruise
 - A felucca at Aswan and a Nile dinner cruise in Cairo
 - Entrance tickets to the sights in the daily programme
 
 **Not included**
 - International flights
+- The domestic flight from Luxor to Cairo: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks

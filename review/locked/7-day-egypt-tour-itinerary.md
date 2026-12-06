@@ -161,7 +161,7 @@ A final breakfast and the transfer to Cairo International Airport.
 
 **Sleeper train:** the overnight train from Cairo to Aswan, with dinner and breakfast on board.
 
-**Flight:** a domestic flight from Luxor back to Cairo.
+**Flight:** a domestic flight from Luxor back to Cairo, quoted separately.
 
 **Every day:** a licensed English-speaking Egyptologist, and private air-conditioned transfers. The trip is private, operated for your party alone and never shared with a group.
 
@@ -176,13 +176,13 @@ A final breakfast and the transfer to Cairo International Airport.
 - Two nights in a five-star Cairo hotel (Standard: Hilton or Sheraton class)
 - Three nights on a five-star Nile cruise between Aswan and Luxor, full board
 - Overnight sleeper train from Cairo to Aswan, with dinner and breakfast
-- Domestic flight from Luxor to Cairo
 - Breakfast from day two; lunch on every sightseeing day; welcome dinner on day one; farewell dinner on day six
 - Meet and greet at Cairo airport
 - Entrance tickets to the sights in the daily programme
 
 **Not included**
 - International flights
+- Domestic flight from Luxor to Cairo: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks

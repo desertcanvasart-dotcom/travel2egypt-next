@@ -159,7 +159,7 @@ Breakfast, disembarkation, and the flight to Cairo, with assistance through to y
 
 **On the Nile:** four nights on a five-star cruise ship from Luxor to Aswan, such as the M/S Sara, chosen for its family cabins, full board. The ship is shared with other guests.
 
-**Flights:** Cairo to Luxor, and Aswan to Cairo, with airport assistance.
+**Flights:** Cairo to Luxor, and Aswan to Cairo, quoted separately. Airport assistance is included.
 
 **Every day:** your own licensed Egyptologist in your language, briefed for your children’s ages, and private transfers.
 
@@ -172,12 +172,12 @@ Breakfast, disembarkation, and the flight to Cairo, with assistance through to y
 - Private transfers and airport assistance
 - Three nights in a Cairo hotel, with breakfast, and four nights on a five-star Nile cruise ship, full board
 - Lunch on the sightseeing days in Cairo
-- Domestic flights
 - A Nile dinner cruise in Cairo, the hieroglyphics workshop, a felucca, a Nubian village visit and Nubian music and dance on board
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
 
 **Not included**
 - International flights
+- Domestic flights Cairo → Luxor and Aswan → Cairo: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks

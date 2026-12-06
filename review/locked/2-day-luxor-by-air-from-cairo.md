@@ -69,7 +69,7 @@ Breakfast at your hotel, then across to the West Bank. The Valley of the Kings, 
 
 **Hotel:** one night at the Jolie Ville Kings Island Resort, on Kings Island in the Nile at Luxor, with breakfast.
 
-**Flights:** return domestic flights between Cairo and Luxor.
+**Flights:** return domestic flights between Cairo and Luxor, quoted separately.
 
 **Every day:** a licensed Egyptologist in your language and a private air-conditioned car.
 
@@ -80,7 +80,6 @@ Breakfast at your hotel, then across to the West Bank. The Valley of the Kings, 
 **Included**
 - Private tour for your party
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese)
-- Return domestic flights Cairo ↔ Luxor
 - Pickup from your Cairo hotel, and the transfer back to it on Day 2
 - Private air-conditioned car in Luxor
 - One night at the Jolie Ville Kings Island Resort, with breakfast
@@ -88,6 +87,7 @@ Breakfast at your hotel, then across to the West Bank. The Valley of the Kings, 
 - Entrance tickets to the sites in the daily programme, including three standard tombs in the Valley of the Kings
 
 **Not included**
+- Return domestic flights Cairo ↔ Luxor: quoted separately, as fares change with the season
 - Drinks
 - Tipping for your guide: not obligatory, but recommended
 - The tomb of Tutankhamun: extra ticket, see Day 2

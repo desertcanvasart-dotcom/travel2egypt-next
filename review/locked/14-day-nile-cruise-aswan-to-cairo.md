@@ -242,12 +242,12 @@ Breakfast, disembarkation and the transfer to Cairo airport.
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese) on every excursion
 - Private air-conditioned transfers
 - One night in a Cairo hotel, with breakfast, and twelve nights on a five-star Nile cruise ship, full board
-- Domestic flight Cairo → Aswan
 - Entrance tickets to the sights in the daily programme
 - The ship’s evening entertainment
 
 **Not included**
 - International flights
+- Domestic flight Cairo → Aswan: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks

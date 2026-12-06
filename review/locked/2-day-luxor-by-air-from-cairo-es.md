@@ -69,7 +69,7 @@ Desayuno en tu hotel y paso a la orilla occidental. El Valle de los Reyes, con l
 
 **Hotel:** una noche en el Jolie Ville Kings Island Resort, en Kings Island, una isla del Nilo en Luxor, con desayuno.
 
-**Vuelos:** vuelos nacionales de ida y vuelta entre El Cairo y Luxor.
+**Vuelos:** vuelos nacionales de ida y vuelta entre El Cairo y Luxor; se cotizan aparte.
 
 **Cada día:** un egiptólogo con licencia que habla tu idioma y un coche privado con aire acondicionado.
 
@@ -80,7 +80,6 @@ Desayuno en tu hotel y paso a la orilla occidental. El Valle de los Reyes, con l
 **Incluye**
 - Viaje privado para tu grupo
 - Un guía egiptólogo con licencia, en tu idioma (inglés, español o japonés)
-- Vuelos nacionales de ida y vuelta El Cairo ↔ Luxor
 - Recogida en tu hotel de El Cairo y traslado de vuelta a él el día 2
 - Coche privado con aire acondicionado en Luxor
 - Una noche en el Jolie Ville Kings Island Resort, con desayuno
@@ -88,6 +87,7 @@ Desayuno en tu hotel y paso a la orilla occidental. El Valle de los Reyes, con l
 - Entradas a los lugares del programa diario, incluidas tres tumbas estándar en el Valle de los Reyes
 
 **No incluye**
+- Vuelos nacionales de ida y vuelta El Cairo ↔ Luxor: se cotizan aparte, porque las tarifas cambian según la temporada
 - Bebidas
 - Propina para tu guía: no obligatoria, pero recomendada
 - La tumba de Tutankamón: entrada aparte, ver día 2

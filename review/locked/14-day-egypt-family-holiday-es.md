@@ -223,7 +223,6 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - Cinco noches en hoteles de El Cairo y una noche en Luxor, con desayuno
 - Tres noches en un crucero de cinco estrellas por el Nilo, en pensión completa
 - Cuatro noches todo incluido en Hurghada
-- Vuelos internos El Cairo → Asuán y Hurghada → El Cairo
 - Almuerzo en los días de visitas
 - Una cena crucero de despedida por el Nilo en El Cairo
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
@@ -231,6 +230,7 @@ Desayuno y traslado al aeropuerto de El Cairo.
 
 **No incluido**
 - Vuelos internacionales
+- Vuelos internos El Cairo → Asuán y Hurghada → El Cairo: se cotizan aparte, porque las tarifas cambian según la temporada
 - Visado de Egipto
 - Propinas
 - Bebidas fuera del plan todo incluido y en el barco
