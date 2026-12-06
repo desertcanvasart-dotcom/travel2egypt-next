@@ -171,6 +171,7 @@ Tras el desayuno, hacia el este por la costa hasta El Alamein, donde en 1942 los
 **Conviene saber:**
 - Trayectos largos los días 1, 4, 7 y 8, y una noche de acampada.
 - La carretera a Siwa es la más larga: 402 kilómetros, de seis a siete horas.
+- La carretera de Bahariya a Siwa requiere un permiso, que gestionamos nosotros. El Gobierno del Reino Unido desaconseja todos los viajes no esenciales por ella, así que comprueba que tu seguro de viaje cubra esta ruta.
 
 ---
 

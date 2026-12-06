@@ -171,6 +171,7 @@ After breakfast, east along the coast to El Alamein, where in 1942 the Allied an
 **Worth knowing:**
 - Long drives on Days 1, 4, 7 and 8, and one night in camp.
 - The road to Siwa is the longest: 402 kilometres, six to seven hours.
+- The road from Bahariya to Siwa needs a permit, which we arrange. The UK government advises against all but essential travel on it, so check that your travel insurance covers this route.
 
 ---
 
