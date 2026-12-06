@@ -277,7 +277,6 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - Cinco noches en hoteles de El Cairo, una en Asuán, una en Luxor y una en Santa Catalina, con desayuno
 - Tres noches en un crucero de cinco estrellas por el Nilo, en pensión completa
 - Tres noches todo incluido en Hurghada y tres noches en Sharm el-Sheij, con desayuno
-- Vuelos internos El Cairo → Abu Simbel, Abu Simbel → Asuán y Hurghada → Sharm el-Sheij
 - Almuerzo en los días de visitas
 - Una falúa en Asuán, un barco a Filé, una calesa en Luxor y en Edfu, y el espectáculo de Luz y Sonido en Guiza
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
@@ -285,6 +284,7 @@ Desayuno y traslado al aeropuerto de El Cairo.
 
 **No incluido**
 - Vuelos internacionales
+- Vuelos internos El Cairo → Abu Simbel, Abu Simbel → Asuán y Hurghada → Sharm el-Sheij: se cotizan aparte, porque las tarifas cambian según la temporada
 - Visado de Egipto
 - Propinas
 - Bebidas en el barco y fuera del plan todo incluido

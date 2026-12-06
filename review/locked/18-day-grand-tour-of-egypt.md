@@ -277,7 +277,6 @@ Breakfast, and the transfer to Cairo airport.
 - Five nights in Cairo hotels, one in Aswan, one in Luxor and one in Saint Catherine, with breakfast
 - Three nights on a five-star Nile cruise ship, full board
 - Three nights all-inclusive in Hurghada and three nights in Sharm El Sheikh, with breakfast
-- Domestic flights Cairo → Abu Simbel, Abu Simbel → Aswan and Hurghada → Sharm El Sheikh
 - Lunch on sightseeing days
 - A felucca at Aswan, a boat to Philae, a horse-drawn carriage in Luxor and at Edfu, and the Sound and Light show at Giza
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
@@ -285,6 +284,7 @@ Breakfast, and the transfer to Cairo airport.
 
 **Not included**
 - International flights
+- Domestic flights Cairo → Abu Simbel, Abu Simbel → Aswan and Hurghada → Sharm El Sheikh: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks on the ship and outside the all-inclusive plan

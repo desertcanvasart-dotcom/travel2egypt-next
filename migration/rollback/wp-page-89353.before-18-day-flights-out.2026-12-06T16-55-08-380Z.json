@@ -1,0 +1,5563 @@
+{
+ "_createdAt": "2026-05-11T16:41:42Z",
+ "_id": "wp-page-89353",
+ "_rev": "jcVPwU9pobfj7WCTVZTkaL",
+ "_type": "tour",
+ "_updatedAt": "2026-11-24T19:06:12Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers who want the whole country in one trip, with real decompression days built into it; first-timers with the time for it; anyone drawn to the combination of monuments, river, sea, and Sinai mountains in a single arc."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros que quieren todo el país en un solo viaje, con días reales de descompresión integrados; primerizos con tiempo para ello; cualquiera atraído por la combinación de monumentos, río, mar y montañas del Sinaí en un solo arco"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "真の減圧日を組み込みつつ、ひとつの旅で国全体をご覧になりたい方。それだけの日数を持つ初訪の方。記念建造物、川、海、シナイの山々を、一つの弧のなかで結びたい方。"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "The Whole Country in Eighteen Days: From the Pharaohs to the Sinai"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "A private journey whose argument is comprehensiveness — Cairo's older layers, the Nile cruise, the Red Sea reefs, and the granite mountains of southern Sinai, with enough days at each that none feels merely visited."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Eighteen days is unusual for an Egypt trip, and the unusualness is the point. Most itineraries pick a register and stay in it. This one refuses the choice and moves through four Egypts that rarely share a programme — the pharaonic Egypt of Cairo, Saqqara, Luxor, and Abu Simbel; the Egypt of the river between Aswan and Luxor; the Egypt of the Red Sea, where Hurghada and Sharm El Sheikh hold two versions of the coast; and the Egypt of the granite mountains around Saint Catherine."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The route begins in Cairo, reaches south to Abu Simbel and Aswan, turns the Nile cruise north through Kom Ombo and Edfu to Luxor, crosses to Hurghada, takes the ferry to Sharm El Sheikh, climbs inland to Saint Catherine, and returns to Cairo for a final chapter at Giza and the Grand Egyptian Museum. By the time you stand at Giza on day seventeen, you have seen what came before the pyramids and what came after. This is one private departure with your own Egyptologist throughout — fourteen nights in five-star hotels and resorts, three nights aboard a five-star Nile cruise ship."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Cairo: the older layers first"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour begins quietly: you are met at Cairo International and taken to your hotel, no programme for the first evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The second day works a less-visited stratum than the pharaonic. The morning goes into Old Cairo — the ancient quarter of Fustat — beginning with the Ben Ezra Synagogue, where tradition holds the infant Moses was drawn from the Nile, and the Hanging Church, a fifth-century Coptic basilica suspended above a Roman fortress gatehouse. The adjacent Coptic Museum holds the largest collection of Coptic Christian art in the world. Abu Serga Church, one of the oldest in Egypt, is built over a crypt said to have sheltered the Holy Family on their flight from Herod. The afternoon climbs to the Saladin Citadel, from which Egypt was governed for seven centuries, and the alabaster-clad Mosque of Muhammad Ali within it. The day ends in Khan el-Khalili, trading continuously since the fourteenth century."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "Day three traces the oldest pyramid-building sequence that exists. Memphis, first capital of a unified Egypt (founded around 3100 BC), holds the colossal fallen limestone statue of Ramses II and the great alabaster sphinx. Saqqara holds the Step Pyramid of Djoser — built around 2650 BC, the oldest large stone structure in the world; Imhotep stacked six mastabas of decreasing size and invented the pyramid form. The day continues to Dahshur, where architects a century later refined it: the Bent Pyramid, with its abrupt change of angle halfway up, and the Red Pyramid, smooth from the start — the template Giza would perfect."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "The deep south: Abu Simbel and Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Day four is the longest in the itinerary. An early flight south carries you to Abu Simbel near the Sudanese border, where Ramses II cut two temples directly into a sandstone cliff in the thirteenth century BC. The four colossal seated figures at the Great Temple entrance — each over twenty metres high — are among the most recognisable monuments in the ancient world. Between 1964 and 1968 the complex was sawn into blocks and raised 65 metres to save it from Lake Nasser behind the newly completed Aswan High Dam — one of the most technically demanding archaeological rescues ever attempted."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "The day continues to Aswan, Egypt's southernmost major city, set where the Nile narrows toward the first cataract. The afternoon is on the water: a traditional felucca past Kitchener's Island, now a botanical garden, and a Nubian village on the west bank, with the Aga Khan Mausoleum on the hill above."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Day five moves between modern engineering and ancient stone. The Aswan High Dam, completed in 1970, controlled the Nile flood and created Lake Nasser, the largest artificial reservoir in the world. The Unfinished Obelisk, abandoned in its granite quarry with a crack running through it, is the largest ever attempted. The afternoon moves to Philae, where the Temple of Isis — another monument rescued from Lake Nasser's rising waters and reassembled on higher ground — sits on an island in the Nile, dedicated to the most widely worshipped deity in the ancient Egyptian pantheon. The day closes with boarding the Nile cruise."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The river days: cruise north to Luxor"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "The cruise carries you north on day six, pausing at two river temples. Kom Ombo is divided in perfect symmetry between Sobek the crocodile deity and Horus the Elder, with mummified crocodiles and surgical instruments carved into the walls. Edfu's Temple of Horus, Ptolemaic, is Egypt's most completely preserved temple — its colossal granite falcon the defining image."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The cruise reaches Luxor, ancient Thebes, and the first Luxor day crosses to the land the Egyptians set aside for their dead. The Valley of the Kings holds more than sixty royal tombs cut into the limestone, used from around 1550 to 1070 BC, walls still bright with painted afterlife scenes. The scale is clearest not in Tutankhamun's modest tomb — famous for what was found inside it in 1922 — but in the grander corridors of Ramses VI or Seti I. The Mortuary Temple of Hatshepsut at Deir el-Bahari follows: three colonnaded terraces against the cliff face, built for a woman who held power for over two decades in the fifteenth century BC and sent trading expeditions as far as Punt. The Colossi of Memnon — two seated figures of Amenhotep III — close the West Bank day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The second Luxor day stays on the living side. Karnak is a temple city expanded under nearly every pharaoh for over 1,500 years. Its Great Hypostyle Hall — 134 columns, the tallest 21 metres — is one of the most overwhelming interior spaces surviving from the ancient world. The adjacent Luxor Temple, connected to Karnak by the re-excavated Avenue of Sphinxes (reopened ceremoniously in November 2021), is smaller and more coherent. A carriage ride through the markets closes the afternoon."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The coast: Hurghada and Sharm El Sheikh"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Day nine changes register: you leave the Nile Valley and drive east across the Eastern Desert to Hurghada. You check into your resort and five days of early starts are earned."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The Red Sea holds one of the finest coral reef systems on earth, and day ten is the one to encounter it. Snorkelling, diving, windsurfing, a glass-bottom boat — none of it compulsory. The third Hurghada day turns inland: a Bedouin village afternoon takes you into the Eastern Desert on its own terms."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "A ferry on day twelve carries you south to Sharm El Sheikh, at the tip of the Sinai Peninsula — more developed and international than Hurghada, its diving reputation reaching beyond Egypt. The reef at Ras Mohammed, just south of the town, is among the most celebrated dive sites in the world. Sharm then gets two full days without a fixed programme: reef, beaches, dive schools, markets, or excursions into the Sinai interior. The openness is the point."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine: the granite mountains"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Day fifteen moves into the Sinai interior, the quietest day of the tour. The drive takes you through the granite mountains of the southern Sinai, a landscape severe enough to explain why Christians and Jews came here seeking God in the desert. Saint Catherine's Monastery, founded in the sixth century AD by the Emperor Justinian around the site traditionally identified as the Burning Bush, is the oldest continuously inhabited Christian monastery in the world. Its library holds the second-largest collection of early manuscripts after the Vatican. Access to the interior has been subject to change in recent years; your Egyptologist will confirm what is open at the time of travel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "You overnight in Saint Catherine. The pre-dawn climb of Mount Sinai, to be at the summit for sunrise as pilgrims have done for fifteen centuries, is available for those who want it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Cairo again: the Giza close"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Day sixteen returns you to Cairo, the drive timed for the Sound and Light Show at Giza — the plateau flood-lit, the Sphinx narrating its own history. After two weeks in Egypt, watching the complex at night carries a different weight than on day one."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Day seventeen is the one many travellers have been building toward since Saqqara. The Pyramids of Giza — Khufu, Khafre, and Menkaure, built across roughly half a century around 2500 BC — are not the oldest monuments you will have seen, but they are the ones that organise everything else. Standing on the plateau with the sequence behind you gives the complex a context that a first-day visit cannot have. The Great Sphinx completes the picture. The afternoon is spent at the Grand Egyptian Museum, which opened fully on 1 November 2025 beside the plateau — the largest archaeological museum in the world. The Tutankhamun galleries, holding all five thousand objects from the tomb, are the centrepiece; the scale of what surrounds them — statues, jewellery, papyri, tools, furniture from every period — is the more lasting impression. The royal mummies are at the National Museum of Egyptian Civilisation in Old Cairo. The airport transfer follows the next morning."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Eighteen days cannot show you all of Egypt — no itinerary can claim that. What this route does instead is show you enough of its parts, and give each enough time, that by the end they begin to form a whole."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The shape of the journey"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Where · Cairo → Memphis/Saqqara/Dahshur → Abu Simbel → Aswan → Nile cruise (Kom Ombo, Edfu) → Luxor → Hurghada → Sharm El Sheikh → Saint Catherine → Cairo / Giza"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "Duration · 18 days / 17 nights — adjustable"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Character · Fully private · your own Egyptologist · 14 hotel nights + 3 nights aboard a five-star Nile cruise · domestic flights Cairo–Abu Simbel and Abu Simbel–Aswan · ferry Hurghada–Sharm El Sheikh · felucca at Aswan · Sound and Light Show at Giza · desert safari from Hurghada · Bedouin village afternoon"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Todo el país en dieciocho días: de los faraones al Sinaí"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Un viaje privado cuyo argumento es la amplitud: las capas más antiguas de El Cairo, el crucero por el Nilo, los arrecifes del mar Rojo y las montañas de granito del Sinaí meridional, con tiempo suficiente en cada parte para que ninguna se sienta apenas visitada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Dieciocho días son inusuales para un viaje a Egipto, y la rareza es el punto. La mayoría de los itinerarios eligen un registro y se quedan en él. Este rechaza esa elección y atraviesa cuatro Egiptos que rara vez comparten programa: el Egipto faraónico de El Cairo, Saqqara, Luxor y Abu Simbel; el Egipto del río entre Asuán y Luxor; el Egipto del mar Rojo, donde Hurghada y Sharm el-Sheij conservan dos versiones de la costa; y el Egipto de las montañas de granito alrededor de Santa Catalina."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta empieza en El Cairo, alcanza el sur hasta Abu Simbel y Asuán, gira el crucero al norte por Kom Ombo y Edfu hacia Luxor, cruza a Hurghada, toma el ferry hasta Sharm el-Sheij, sube al interior hasta Santa Catalina y regresa a El Cairo para un capítulo final en Guiza y el Gran Museo Egipcio. Al llegar a Guiza el día diecisiete, ya se ha visto lo que precedió a las pirámides y lo que vino después. Esta es una salida privada con su propio egiptólogo durante todo el viaje: catorce noches en hoteles de cinco estrellas y resorts, y tres noches a bordo de un crucero por el Nilo de cinco estrellas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "El Cairo: las capas antiguas primero"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "El viaje empieza en silencio: recogida en el aeropuerto internacional de El Cairo y traslado al hotel, sin programa para la primera tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "El segundo día trabaja un estrato menos visitado que el faraónico. La mañana se sumerge en El Cairo Antiguo —el barrio histórico de Fustat— empezando por la sinagoga Ben Ezra, donde la tradición dice que se rescató al niño Moisés del Nilo, y la Iglesia Colgante, basílica copta del siglo V suspendida sobre la portería de una fortaleza romana. El Museo Copto contiguo guarda la mayor colección de arte cristiano copto del mundo. La iglesia de Abu Serga, una de las más antiguas de Egipto, se levanta sobre una cripta en la que, según la tradición, se refugió la Sagrada Familia huyendo de Herodes. La tarde sube a la Ciudadela de Saladino, desde la que se gobernó Egipto durante siete siglos, y a la mezquita de Mohamed Alí, revestida de alabastro, en su interior. El día termina en Jan el-Jalili, comerciando sin interrupción desde el siglo XIV."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "El tercer día recorre la secuencia de construcción piramidal más antigua que existe. Menfis, primera capital del Egipto unificado, fundada hacia 3100 a. C., conserva el coloso de caliza caído de Ramsés II y la gran esfinge de alabastro. Saqqara alberga la pirámide escalonada de Zoser, construida hacia 2650 a. C.: la estructura grande de piedra más antigua del mundo; Imhotep apiló seis mastabas de tamaño decreciente e inventó la forma piramidal. El día sigue hasta Dahshur, donde los arquitectos, un siglo después, la refinaron: la pirámide Acodada, con su cambio abrupto de ángulo a media altura, y la pirámide Roja, lisa desde el principio, plantilla que Guiza perfeccionaría."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "El sur profundo: Abu Simbel y Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "El cuarto día es el más largo del itinerario. Un vuelo temprano al sur lleva hasta Abu Simbel, cerca de la frontera con Sudán, donde Ramsés II tallo dos templos directamente en un acantilado de arenisca en el siglo XIII a. C. Los cuatro colosos sedentes a la entrada del Gran Templo —cada uno de más de veinte metros— están entre los monumentos más reconocibles del mundo antiguo. Entre 1964 y 1968 el complejo se serró en bloques y se elevó 65 metros para salvarlo del lago Nasser, detrás de la recién terminada presa Alta de Asuán: uno de los rescates arqueológicos técnicamente más exigentes jamás intentados. El santuario interior está alineado para que la luz solar alcance las estatuas del fondo dos días al año, hacia el 22 de febrero y el 22 de octubre."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "El día continúa hasta Asuán, la ciudad significativa más meridional de Egipto, situada donde el Nilo se estrecha hacia la primera catarata. La tarde transcurre sobre el agua: una faluca tradicional junto a la isla de Kitchener, hoy jardín botánico, y un poblado nubio en la orilla occidental, con el mausoleo del Aga Khan en la colina de arriba."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "El quinto día se mueve entre ingeniería moderna y piedra antigua. La presa Alta de Asuán, completada en 1970, controló la crecida del Nilo y creó el lago Nasser, el mayor embalse artificial del mundo; su construcción desplazó a alrededor de cien mil nubios. El obelisco inacabado, abandonado en su cantera de granito con una grieta atravesándolo, es el mayor jamás intentado. La tarde se traslada a File, donde el templo de Isis —otro monumento rescatado de las aguas crecientes del lago Nasser y reensamblado en cota más alta, en la isla de Agilkia, entre 1972 y 1980— se levanta sobre una isla del Nilo, dedicado a la deidad más ampliamente adorada del panteón egipcio. El día se cierra con el embarque en el crucero por el Nilo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Los días del río: crucero al norte hacia Luxor"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "El crucero sube al norte el día seis, deteniéndose en dos templos fluviales. Kom Ombo está dividido en perfecta simetría entre Sobek, el cocodrilo, y Horus el Viejo, con cocodrilos momificados e instrumentos quirúrgicos tallados en los muros. El templo ptolemaico de Horus en Edfu es el más completamente preservado de Egipto: su colosal halcón de granito es la imagen que lo define."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "El crucero llega a Luxor, la antigua Tebas, y el primer día tebano cruza al terreno que los egipcios reservaron a sus muertos. El Valle de los Reyes contiene más de sesenta tumbas reales excavadas en la caliza, utilizadas aproximadamente entre 1550 y 1070 a. C., con muros todavía vivos en escenas pintadas del Más Allá. La escala se entiende mejor no en la modesta tumba de Tutankamón —famosa por lo que se encontró dentro en 1922— sino en los corredores más amplios de Ramsés VI o Seti I. El templo funerario de Hatshepsut en Deir el-Bahari sigue: tres terrazas porticadas contra el acantilado, construidas para una mujer que mantuvo el poder más de dos décadas en el siglo XV a. C. y envió expediciones comerciales hasta Punt; su obelisco superviviente en Karnak alcanza 29,5 metros. Los Colosos de Memnón —dos figuras sedentes de Amenhotep III— cierran la orilla occidental."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "El segundo día en Luxor se queda en el lado de los vivos. Karnak es una ciudad de templos ampliada bajo casi todos los faraones durante más de 1500 años. Su gran sala hipóstila —134 columnas, las más altas de 21 metros— es uno de los espacios interiores más abrumadores conservados del mundo antiguo. El cercano templo de Luxor, conectado a Karnak por la avenida de las esfinges reexcavada (reabierta ceremonialmente en noviembre de 2021), es más pequeño y más coherente. Un paseo en carruaje por los mercados cierra la tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "La costa: Hurghada y Sharm el-Sheij"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "El día nueve cambia de registro: se deja el valle del Nilo y se conduce al este por el Desierto Oriental hasta Hurghada. Se llega al resort y se ganan cinco días de salidas tempranas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "El mar Rojo conserva uno de los sistemas de arrecifes coralinos más finos del planeta, y el día diez es el adecuado para encontrarse con él. Snorkel, buceo, windsurf, una embarcación con fondo de cristal: nada es obligatorio. El tercer día en Hurghada gira al interior: una tarde en un poblado beduino lleva al Desierto Oriental en sus propios términos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Un ferry el día doce lleva al sur hasta Sharm el-Sheij, en el extremo de la península del Sinaí, más desarrollada e internacional que Hurghada, con una reputación de buceo que trasciende a Egipto. El arrecife de Ras Mohammed, justo al sur de la localidad, está entre los puntos de buceo más célebres del mundo. Sharm recibe entonces dos días completos sin programa fijo: arrecife, playas, escuelas de buceo, mercados o excursiones al interior del Sinaí. La apertura es la idea."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Santa Catalina: las montañas de granito"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "El día quince entra en el interior del Sinaí, la jornada más silenciosa del viaje. La carretera atraviesa las montañas de granito del sur del Sinaí, un paisaje lo bastante severo para explicar por qué cristianos y judíos vinieron aquí buscando a Dios en el desierto. El monasterio de Santa Catalina, fundado en el siglo VI d. C. por el emperador Justiniano alrededor del lugar tradicionalmente identificado con la zarza ardiente, es el monasterio cristiano habitado de forma continua más antiguo del mundo. Su biblioteca conserva la segunda colección más grande de manuscritos tempranos después del Vaticano. El acceso al interior ha estado sujeto a cambios en años recientes; su egiptólogo confirmará lo que esté abierto en el momento del viaje."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Se pasa la noche en Santa Catalina. El ascenso al monte Sinaí antes del alba, para estar en la cumbre al amanecer como los peregrinos llevan haciendo quince siglos, queda disponible para quien lo quiera."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "El Cairo de nuevo: el cierre en Guiza"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "El día dieciséis devuelve el viaje a El Cairo, con la conducción cronometrada para el espectáculo de luz y sonido en Guiza: la meseta iluminada, la Esfinge narrando su propia historia. Tras dos semanas en Egipto, mirar el complejo de noche tiene un peso distinto del que tenía el día uno."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "El diecisiete es el día hacia el que muchos viajeros vienen construyendo desde Saqqara. Las pirámides de Guiza —Keops, Kefrén y Micerinos, levantadas en aproximadamente medio siglo en torno a 2500 a. C.— no son los monumentos más antiguos que se habrán visto, pero son los que ordenan todo lo demás. Estar sobre la meseta con la secuencia detrás le da al conjunto un contexto que una visita del primer día no puede tener. La Gran Esfinge completa la imagen. La tarde se pasa en el Gran Museo Egipcio, plenamente abierto desde el 1 de noviembre de 2025 junto a la meseta: el mayor museo arqueológico del mundo. Las galerías de Tutankamón, con los cinco mil objetos de la tumba, son la pieza central; la escala de lo que las rodea —estatuas, joyería, papiros, herramientas, mobiliario de cada período— es la impresión más duradera. Las momias reales se exponen en el Museo Nacional de la Civilización Egipcia, en El Cairo Antiguo. El traslado al aeropuerto sigue a la mañana siguiente."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Dieciocho días no pueden mostrar todo Egipto: ningún itinerario puede pretender eso. Lo que esta ruta hace en su lugar es mostrar lo bastante de sus partes, y darle a cada una el tiempo suficiente, para que al final empiecen a formar un todo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La forma del viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Dónde · El Cairo → Menfis, Saqqara y Dahshur → Abu Simbel → Asuán → crucero por el Nilo (Kom Ombo, Edfu) → Luxor → Hurghada → Sharm el-Sheij → Santa Catalina → El Cairo y Guiza"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "Duración · 18 días / 17 noches, ajustable como viaje privado"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Carácter · Salida privada · su propio egiptólogo · 14 noches de hotel + 3 noches a bordo de un crucero por el Nilo de cinco estrellas · vuelos internos El Cairo–Abu Simbel y Abu Simbel–Asuán · ferry Hurghada–Sharm el-Sheij · faluca en Asuán · espectáculo de luz y sonido en Guiza · safari por el desierto desde Hurghada · tarde en poblado beduino"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "18日間で国全体を——ファラオからシナイへ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "包括性を主張するプライベートな旅。カイロのより古い層、ナイルクルーズ、紅海のリーフ、シナイ南部の花崗岩の山々——いずれの章にも、「ただ訪れた」と感じさせないだけの日数を与えて。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "エジプトの旅で18日というのは異例で、その異例さがまさに眼目です。たいていの行程は一つの調子を選び、そこに留まります。この旅はその選択を拒み、めったに同じプログラムを共有しない四つのエジプトを横断します。カイロ、サッカラ、ルクソール、アブ・シンベルの記念建造物に凝縮されたファラオのエジプト。アスワンとルクソールのあいだの川のエジプト、クルーズ船のデッキから眺めるもの。フルガダとシャルム・エル・シェイクの二つのまったく異なる海岸を抱える紅海のエジプト。そして聖カタリナ周りの花崗岩の山々で、最も厳しい姿を見せる、砂漠と信仰のエジプトです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "ルートはカイロに始まり、南のアブ・シンベルとアスワンへ達し、ナイルクルーズをコム・オンボとエドフを抜けて北のルクソールへと向け、ルクソールから東方砂漠を横切ってフルガダへ、フェリーで南のシナイ半島の先端のシャルム・エル・シェイクへ、内陸へ登って聖カタリナへ、そしてギザと大エジプト博物館での最後の章のためにカイロへ戻ります。17日目にギザに立つころには、ピラミッドの前に来たものと、そのあとに来たものを、あなたはすでに見終えているのです。これは、専属のエジプト学ガイドを全行程に同行させる一回のプライベートな出発で、五つ星ホテル・リゾートでの14泊と、五つ星ナイルクルーズ船での3泊が組まれています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "カイロ：まずより古い層から"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "旅はおだやかに始まります。カイロ国際空港でお出迎えし、ホテルへ。最初の夜にプログラムはありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "二日目はファラオよりも訪れる人の少ない地層に挑みます。午前はオールド・カイロへ——フスタートの古い地区から、まずベン・エズラ・シナゴーグ。伝承では、モーセがナイルから引き上げられた場所とされています。そしてハンギング・チャーチ——ローマの要塞の門楼の上に吊られた5世紀のコプトのバシリカです。隣のコプト博物館は、世界最大のコプト・キリスト教美術のコレクションを収めます。エジプトで最も古い教会の一つアブ・セルガ教会は、ヘロデからの逃避の途上で聖家族をかくまったとされる地下聖堂の上に築かれています。午後はサラディンのシタデルへ。エジプトが七世紀にわたって統治された中世の要塞で、そのなかにあるアラバスターをまとったオスマン期のムハンマド・アリ・モスクへ。一日は、14世紀以来とぎれることなく営まれてきたハン・エル・ハリーリで終わります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "三日目は、現存する最も古いピラミッド建設の連なりをたどります。メンフィスは紀元前3100年ごろに建設された統一エジプト最初の首都で、その野外博物館にはラムセス2世の倒れた巨大な石灰岩の像と、大きなアラバスターのスフィンクスがあります。サッカラには、紀元前2650年ごろのジェセル王の階段ピラミッド——世界最古の大規模な石造建造物——があります。イムホテプは六つの大きさの減じるマスタバを積み重ね、ピラミッドの形を生み出しました。一日はダハシュールへと続きます。そこではイムホテプの一世紀のちの建築家たちが、彼が始めたものを洗練させました。屈折ピラミッドは、半ばで角度が急に変わっており、建設の途中で遭遇し修正された構造上の問題の物理的な記録です。近くの赤ピラミッドは、初めからなめらかに築かれ、ギザの建設者たちが完成させることになる雛形です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "深い南：アブ・シンベルとアスワン"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "四日目は行程のなかで最も長い移動です。早朝の便があなたを南のアブ・シンベルへ運びます。スーダンとの国境近くで、ラムセス2世が紀元前13世紀に二つの神殿を砂岩の崖に直接彫り込んだ地です。大神殿入口の四体の巨大な王の座像——それぞれ高さ20メートル超——は、古代世界で最も見覚えのある記念建造物の一つです。1964年から1968年にかけて、新たに完成したアスワン・ハイダムの背後に上昇するナセル湖の水から救うため、複合体全体がブロックに切り分けられ、より高い土地へ65メートル引き上げられました。これまでに試みられたなかで最も技術的に困難な考古学的救出の一つです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "一日はアスワンへと続きます——エジプト最南の主要都市で、ナイルが第一急湍へ向かって狭まる場所にあります。午後は水の上で過ごします。伝統的なフェルッカが、いまは植物園となっているキッチナー島と、西岸のヌビアの村を、その上の丘のアガ・ハーン廟とともに過ぎて、あなたを連れていきます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "五日目は近代の工学と古代の石のあいだを動きます。1970年に完成したアスワン・ハイダムは、ナイルの氾濫を御し、世界最大の人造貯水池ナセル湖をつくりました。未完のオベリスクは、亀裂が走った状態で花崗岩の石切場に放棄されており、これまでに試みられたなかで最大のものになるはずでした。午後はフィラエへ。そこではイシス神殿がナイルの島を占めています——ナセル湖の上昇する水から救い出され、より高い土地に組み直された、もう一つの記念建造物です。古代エジプトの神々のなかで最も広く崇拝された神格に捧げられたこの神殿は、その浮彫と色彩を多く残しています。一日は、ナイルクルーズ船への乗船で締めくくられます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "川の日々：ルクソールへ北上するクルーズ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "六日目、ナイルクルーズがあなたを北へ運び、二つの川沿いの神殿で立ち寄ります。コム・オンボは、ワニの神セベクと年長のホルスのあいだで左右対称に分けられ、壁にはミイラ化されたワニと、最古とされる医療器具が彫り込まれています。プトレマイオス朝期のエドフのホルス神殿は、エジプトで最もよく保存された神殿です——入口の巨大な花崗岩の隼が、その象徴的な姿です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "クルーズが古代テーベ、ルクソールに達します。最初のルクソールの日は、川を渡って死者の地へ。王家の谷は、テーベの丘陵のなかの砂漠の谷で、新王国のファラオたちがおおよそ紀元前1550年から1070年まで葬られた場所で、その壁と、60を超える王室の墓の壁は、いまも来世の旅の彩色され彫られた場面で明るく輝いています。野心の規模が最も明らかなのは、ツタンカーメンの控えめな墓——1922年にその内部から見つかったもので名高い墓——ではなく、ラムセス6世やセティ1世のより壮大な回廊においてです。デイル・エル・バハリのハトシェプスト葬祭殿が続きます——崖の壁を背に三段のテラスを重ねて立ち上がる列柱の建造物で、紀元前15世紀に二十年以上にわたって権力を握り、プントの地ほど遠くまで交易の遠征を送り出した女性のために築かれました。メムノンの巨像が、西岸の一日を締めくくります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "二日目のルクソールは、川の生きている側に留まります。カルナックは、ほぼすべてのファラオの庇護のもと1,500年以上にわたって拡張された神殿の都市です。大列柱室は134本の柱の森で、最も高いものは21メートルに達し、古代世界から現存する最も圧倒的な内部空間の一つです。隣接するルクソール神殿は、2021年11月に式典開通したスフィンクスの参道でカルナックに結ばれています。午後は市場を抜ける馬車の乗車に道を譲ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "紅海：フルガダとシャルム・エル・シェイク"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "九日目は、旅の調子をまるごと変えます。ナイル渓谷をあとにし、東方砂漠を東へ横切って紅海沿岸のフルガダへ走ります。リゾートにチェックインすると、五日間の早起きと密度の濃いプログラムを勝ち取った、と納得できます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "紅海は地上で最も見事なサンゴ礁の系の一つを擁し、十日目はそれと出会うための日です。シュノーケリング、ダイビング、ウィンドサーフィン、グラスボトムボート——どれも必須ではありません。三日目のフルガダは内陸へ向きを変えます。午後のベドウィンの村の体験が、東方砂漠をそれ自身の条件で見る機会を差し出します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "十二日目、フェリーが、あなたをフルガダから南へ、アカバ湾とスエズ湾が出会うシナイ半島の先端のシャルム・エル・シェイクへ運びます。フルガダより開発が進み、国際的で、そのダイビングの名声はエジプトの外にまで及んでいます。町のすぐ南のラス・モハメッドの礁は、世界で最も名高いダイビングスポットの一つです。シャルム・エル・シェイクには、定まったプログラムなしに丸二日が与えられます——礁、ビーチ、ダイビングスクール、市場、シナイ内陸への任意の遠足。開かれていることこそが眼目です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "聖カタリナ：山の修道院"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "十五日目はシナイ内陸へ移り、旅で最も静かな一日です。聖カタリナへのドライブは、シナイ南部の花崗岩の山々を抜けてあなたを連れていきます。キリスト教徒もユダヤ教徒も、なぜこの地へ神を求めて砂漠へやってきたかを説明するに足るほど、厳しい風景です。聖カタリナ修道院は、6世紀に皇帝ユスティニアヌスによって、伝統的に燃える柴の地とされる場所のまわりに創建されたもので、世界で最も古い、絶えることなく人が住み続けるキリスト教の修道院です。その図書館は、ヴァチカンに次いで二番目に大きい初期写本のコレクションを収めています。修道院の内部への立ち入りは近年変更が続いているため、ご旅行の時点で何が開いているかは、ガイドが確認します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "聖カタリナで一泊します。夜明け前にシナイ山に登る選択肢——15世紀にわたって巡礼者がそうしてきたように、日の出のために頂上にいるための——は、望む方々のためにあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "もう一度カイロ：ギザでの終幕"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "十六日目はあなたをカイロへ戻し、一つの儀式とともにその輪を閉じます。聖カタリナからの帰りのドライブは、ギザのピラミッドでの音と光のショーに間に合う時刻にカイロへ着きます。エジプトでの二週間ののち、夜のギザ複合体を眺めることは、初日のそれとは異なる重みを帯びています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "十七日目は、多くの旅人にとって、3日目のサッカラ以来ずっと向かって築き上げてきた日です。ギザのピラミッド——クフ王、カフラー王、メンカウラー王、紀元前2500年ごろのおよそ半世紀にわたって築かれたもの——は、この旅で見てきたなかで最も古い記念建造物ではありませんが、ほかのすべてを組み立てるものです。旅の連なりを背に高原に立ち、階段ピラミッドが何だったかを知り、ラムセス2世が建設者たちの長い行列のどこに立っていたかを知ることは、ギザ複合体に、初日の訪問では持ちえない文脈を与えます。高原の下の大スフィンクスが、その絵を完成させます。午後は大エジプト博物館で過ごします。2025年11月1日にギザ高原の傍らで全面開館したもので、世界最大の考古学博物館です。墓所からの五千点すべての品々を収めるツタンカーメンの展示室がその中心ですが、それを取り囲むものの規模——エジプトの歴史のあらゆる時代の彫像、宝飾品、パピルス、道具、家具——のほうが、より長く残る印象です。王室のミイラは、オールド・カイロの国立エジプト文明博物館にあります。空港への送迎が翌朝続きます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "18日間で、エジプトのすべてをお見せすることはできません——どの行程にもそれは謳えません。この行程が代わりにするのは、その部分を十分にお見せし、それぞれに十分な時間を与えるので、終わるころにはそれらが一つの全体を成しはじめる、ということです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "旅の輪郭"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "ルート · カイロ → メンフィス／サッカラ／ダハシュール → アブ・シンベル → アスワン → ナイルクルーズ（コム・オンボ、エドフ）→ ルクソール → フルガダ → シャルム・エル・シェイク → 聖カタリナ → カイロ／ギザ"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "日数 · 18日間／17泊 — 調整可能"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "性格 · 完全プライベート出発 · 専属のエジプト学ガイド · ホテル14泊＋五つ星ナイルクルーズ船3泊 · 国内線（カイロ／アブ・シンベル、アブ・シンベル／アスワン）· フェリー（フルガダ／シャルム・エル・シェイク）· アスワンのフェルッカ · ギザの音と光のショー · フルガダの砂漠サファリ · ベドウィンの村の午後"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "wp-page-83284",
+   "_ref": "wp-page-83284",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "A private journey is built around your party, not the other way around. Tell our team how you'd want to shape it — more nights on the cruise, a longer stay at Saint Catherine, the Red Sea swapped for additional time in the Western Desert, a dawn climb of Mount Sinai added — and we'll build the eighteen days to fit."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Un viaje privado se construye alrededor de su grupo, no al revés. Cuéntenos cómo quieren modelarlo —más noches en el crucero, una estancia más larga en Santa Catalina, el mar Rojo cambiado por tiempo extra en el Desierto Occidental, un ascenso al monte Sinaí al amanecer— y armaremos los dieciocho días a su medida."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "プライベートな旅は、お客様のご一行を中心に組み立てます。クルーズの泊数を増やす、聖カタリナの滞在を延ばす、紅海の代わりに西方砂漠の日々を入れる、夜明けのシナイ山登頂を加える——どのように形にしたいか、私どもまでお聞かせください。18日間をその形に合わせて組み立てます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "dah-opt-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Fewer days at the sea, or more"
+  },
+  {
+   "_key": "dah-opt-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "More diving at Sharm El Sheikh"
+  },
+  {
+   "_key": "dah-opt-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "A shorter version, without Sinai, or without the Red Sea"
+  },
+  {
+   "_key": "dah-opt-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "More time at the Grand Egyptian Museum"
+  },
+  {
+   "_key": "dah-opt-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Menos días junto al mar, o más"
+  },
+  {
+   "_key": "dah-opt-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Más buceo en Sharm el-Sheij"
+  },
+  {
+   "_key": "dah-opt-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Una versión más corta, sin el Sinaí o sin el mar Rojo"
+  },
+  {
+   "_key": "dah-opt-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Más tiempo en el Gran Museo Egipcio"
+  },
+  {
+   "_key": "dah-opt-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "海辺の日数を減らす、または増やす"
+  },
+  {
+   "_key": "dah-opt-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "シャルム・エル・シェイクでのダイビングを増やす"
+  },
+  {
+   "_key": "dah-opt-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "シナイなし、または紅海なしの短縮版"
+  },
+  {
+   "_key": "dah-opt-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "大エジプト博物館での時間を長く"
+  }
+ ],
+ "durationDays": 18,
+ "exclusions": [
+  {
+   "_key": "dah-ex-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "International flights"
+  },
+  {
+   "_key": "dah-ex-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Egypt visa"
+  },
+  {
+   "_key": "dah-ex-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Tipping"
+  },
+  {
+   "_key": "dah-ex-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Drinks on the ship and outside the all-inclusive plan"
+  },
+  {
+   "_key": "dah-ex-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Diving and Red Sea excursions"
+  },
+  {
+   "_key": "dah-ex-en-5",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Inside the pyramids and the special tombs: see Days 7 and 17"
+  },
+  {
+   "_key": "dah-ex-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Vuelos internacionales"
+  },
+  {
+   "_key": "dah-ex-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Visado de Egipto"
+  },
+  {
+   "_key": "dah-ex-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Propinas"
+  },
+  {
+   "_key": "dah-ex-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Bebidas en el barco y fuera del plan todo incluido"
+  },
+  {
+   "_key": "dah-ex-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Buceo y excursiones por el mar Rojo"
+  },
+  {
+   "_key": "dah-ex-es-5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "El interior de las pirámides y las tumbas especiales: ver día 7 y día 17"
+  },
+  {
+   "_key": "dah-ex-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "国際線航空券"
+  },
+  {
+   "_key": "dah-ex-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "エジプトのビザ"
+  },
+  {
+   "_key": "dah-ex-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "チップ"
+  },
+  {
+   "_key": "dah-ex-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "船内とオールインクルーシブ以外の飲み物"
+  },
+  {
+   "_key": "dah-ex-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "ダイビングと紅海での小旅行"
+  },
+  {
+   "_key": "dah-ex-ja-5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "ピラミッドの内部と特別な墓：7日目と17日目をご参照ください"
+  }
+ ],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 4354,
+  "ja": 4462
+ },
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Saint Catherine's Monastery and its fortified walls below the rugged Sinai mountains."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Monasterio de Santa Catalina y sus muros fortificados bajo las escarpadas montañas del Sinaí."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "険しいシナイ山地の麓に立つ、城壁に囲まれた聖カタリナ修道院。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-fc1fe153502fbd8e98fa8bfa8890e1372687b5cb-3000x1787-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Saint Catherine's Monastery shelters beneath the granite peaks of Sinai."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Monasterio de Santa Catalina se cobija bajo los picos graníticos del Sinaí."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "シナイの花崗岩の峰の下に佇む聖カタリナ修道院。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "dah-in-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese) on every sightseeing day"
+  },
+  {
+   "_key": "dah-in-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Private air-conditioned transfers throughout"
+  },
+  {
+   "_key": "dah-in-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Five nights in Cairo hotels, one in Aswan, one in Luxor and one in Saint Catherine, with breakfast"
+  },
+  {
+   "_key": "dah-in-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Three nights on a five-star Nile cruise ship, full board"
+  },
+  {
+   "_key": "dah-in-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Three nights all-inclusive in Hurghada and three nights in Sharm El Sheikh, with breakfast"
+  },
+  {
+   "_key": "dah-in-en-5",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Domestic flights Cairo → Abu Simbel, Abu Simbel → Aswan and Hurghada → Sharm El Sheikh"
+  },
+  {
+   "_key": "dah-in-en-6",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Lunch on sightseeing days"
+  },
+  {
+   "_key": "dah-in-en-7",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "A felucca at Aswan, a boat to Philae, a horse-drawn carriage in Luxor and at Edfu, and the Sound and Light show at Giza"
+  },
+  {
+   "_key": "dah-in-en-8",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum"
+  },
+  {
+   "_key": "dah-in-en-9",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Bottled water"
+  },
+  {
+   "_key": "dah-in-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Un egiptólogo con licencia en tu idioma (español) en cada día de visitas"
+  },
+  {
+   "_key": "dah-in-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Traslados privados con aire acondicionado en todo el viaje"
+  },
+  {
+   "_key": "dah-in-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Cinco noches en hoteles de El Cairo, una en Asuán, una en Luxor y una en Santa Catalina, con desayuno"
+  },
+  {
+   "_key": "dah-in-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Tres noches en un crucero de cinco estrellas por el Nilo, en pensión completa"
+  },
+  {
+   "_key": "dah-in-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Tres noches todo incluido en Hurghada y tres noches en Sharm el-Sheij, con desayuno"
+  },
+  {
+   "_key": "dah-in-es-5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Vuelos internos El Cairo → Abu Simbel, Abu Simbel → Asuán y Hurghada → Sharm el-Sheij"
+  },
+  {
+   "_key": "dah-in-es-6",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Almuerzo en los días de visitas"
+  },
+  {
+   "_key": "dah-in-es-7",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Una falúa en Asuán, un barco a Filé, una calesa en Luxor y en Edfu, y el espectáculo de Luz y Sonido en Guiza"
+  },
+  {
+   "_key": "dah-in-es-8",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio"
+  },
+  {
+   "_key": "dah-in-es-9",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "Agua embotellada"
+  },
+  {
+   "_key": "dah-in-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "見学の日はすべて、日本語を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "dah-in-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "全行程の冷房付き専用車での送迎"
+  },
+  {
+   "_key": "dah-in-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "カイロのホテル5泊、アスワン1泊、ルクソール1泊、聖カトリーナ1泊（朝食付き）"
+  },
+  {
+   "_key": "dah-in-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "5つ星のナイル川クルーズ船3泊（全食事付き）"
+  },
+  {
+   "_key": "dah-in-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "ハルガダでオールインクルーシブ3泊、シャルム・エル・シェイクで3泊（朝食付き）"
+  },
+  {
+   "_key": "dah-in-ja-5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "国内線フライト カイロ→アブ・シンベル、アブ・シンベル→アスワン、ハルガダ→シャルム・エル・シェイク"
+  },
+  {
+   "_key": "dah-in-ja-6",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "観光日の昼食"
+  },
+  {
+   "_key": "dah-in-ja-7",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "アスワンでのファルーカ、フィラエ神殿へのボート、ルクソールとエドフでの馬車、ギザの音と光のショー"
+  },
+  {
+   "_key": "dah-in-ja-8",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "日程に含まれる見学地の入場料（大エジプト博物館を含む）"
+  },
+  {
+   "_key": "dah-in-ja-9",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "text": "ボトル入りの水"
+  }
+ ],
+ "itineraryDays": [
+  {
+   "_key": "dah-en-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "You’re met at Cairo airport and taken to your hotel. There is no programme on the first evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "en",
+   "meals": [],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Cairo hotel",
+   "overnightNeedsReview": false,
+   "pace": "Easy",
+   "place": "Cairo",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Arrival",
+   "travel": "Meet and greet at the airport · private transfer"
+  },
+  {
+   "_key": "dah-en-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The older layers first. Old Cairo, the ancient quarter of Fustat: the Ben Ezra Synagogue, where tradition holds the infant Moses was drawn from the Nile, the Hanging Church, built in the 4th or 5th century AD above a Roman fortress gatehouse, the Coptic Museum next door, and Abu Serga Church, built over a crypt said to have sheltered the Holy Family. In the afternoon, the Citadel of Saladin, from which Egypt was governed for seven centuries, and the alabaster mosque of Muhammad Ali inside it. The day ends in Khan el-Khalili, trading since the 14th century."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Cairo hotel",
+   "overnightNeedsReview": false,
+   "place": "Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Old Cairo"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Ben Ezra Synagogue"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-hanging-church",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Hanging Church"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-coptic-museum",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Coptic Museum"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "Abu Serga Church"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-citadel-of-saladin",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Citadel of Saladin"
+    },
+    {
+     "_key": "site6",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.mosque-of-muhammad-ali",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Mosque of Muhammad Ali"
+    },
+    {
+     "_key": "site7",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.khan-el-khalili",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Khan el-Khalili"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Old Cairo, the Citadel and Khan el-Khalili",
+   "travel": "Private transfers"
+  },
+  {
+   "_key": "dah-en-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The pyramid-building sequence from its start. Memphis, the first capital of a united Egypt, founded around 3100 BC, with the fallen limestone colossus of Ramesses II and a great alabaster sphinx. Saqqara, where the Step Pyramid of Djoser, built around 2650 BC, is the oldest large stone building in the world. Dahshur, where the builders refined the form a century later: the Bent Pyramid, with its abrupt change of angle halfway up, and the Red Pyramid, smooth from the start."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Cairo hotel",
+   "overnightNeedsReview": false,
+   "place": "Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.memphis-mit-rahina",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Memphis"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-saqqara-necropolis",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Saqqara"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Step Pyramid"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Dahshur"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "Bent Pyramid"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "Red Pyramid"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Memphis, Saqqara and Dahshur",
+   "travel": "Private transfers"
+  },
+  {
+   "_key": "dah-en-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The longest day of the trip. An early flight south to Abu Simbel, near the Sudanese border, where Ramesses II had two temples cut into a sandstone cliff in the 13th century BC, the larger one guarded by four seated figures of the king, each about twenty metres high. Between 1964 and 1968 both temples were cut into blocks and raised 65 metres, to save them from Lake Nasser. The flight continues to Aswan, where the Nile narrows toward the first cataract. In the afternoon, a felucca past Kitchener’s Island, now a botanical garden, with a Nubian village and the Aga Khan Mausoleum on the west bank."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Aswan hotel",
+   "overnightNeedsReview": false,
+   "pace": "The longest day",
+   "place": "Cairo → Abu Simbel → Aswan",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Abu Simbel"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "felucca at Aswan"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "The temples of Ramesses II, and a felucca",
+   "travel": "Domestic flights Cairo → Abu Simbel and Abu Simbel → Aswan · private transfers · felucca"
+  },
+  {
+   "_key": "dah-en-5",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The High Dam, completed in 1970, which created Lake Nasser. The Unfinished Obelisk, 42 metres long, abandoned in its granite quarry with a crack running through it. In the afternoon, Philae, the temple of Isis, taken apart and rebuilt on Agilkia Island between 1972 and 1980, reached by motorboat. You board your Nile cruise ship at the end of the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 5,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Nile cruise ship, Aswan",
+   "overnightNeedsReview": false,
+   "place": "Aswan",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Aswan High Dam"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Unfinished Obelisk"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-philae-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Philae"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "The High Dam, the Unfinished Obelisk, Philae and boarding the ship",
+   "travel": "Private transfers · motorboat to Philae"
+  },
+  {
+   "_key": "dah-en-6",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The ship sails north. Kom Ombo, a double temple divided between Sobek, the crocodile god, and Horus the Elder, with a small museum of mummified crocodiles. Then Edfu, and the Temple of Horus, built between 237 and 57 BC and the most complete temple in Egypt, with a colossal granite falcon at its entrance."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 6,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Nile cruise ship",
+   "overnightNeedsReview": false,
+   "place": "Aswan → Kom Ombo → Edfu",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.kom-ombo.the-temple-of-kom-ombo",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Kom Ombo"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Crocodile Museum"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.edfu.edfu-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Horus at Edfu"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Two river temples",
+   "travel": "By cruise · horse-drawn carriage at Edfu"
+  },
+  {
+   "_key": "dah-en-7",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The ship reaches Luxor. The Valley of the Kings, with more than sixty royal tombs cut into the limestone, their walls still bright with scenes of the afterlife, and Tutankhamun’s tomb. The three colonnaded terraces of the temple of Hatshepsut at Deir el-Bahari, built for a woman who ruled as pharaoh for about twenty years. The Colossi of Memnon, two seated figures of Amenhotep III, close the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 7,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "cost": "extraTicket",
+     "text": "The tombs of Tutankhamun, Seti I and Ramesses VI: extra tickets"
+    }
+   ],
+   "overnight": "Nile cruise ship, Luxor",
+   "overnightNeedsReview": false,
+   "place": "Luxor",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.valley-of-the-kings",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Valley of the Kings"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-mortuary-temple-of-queen-hatshepsut",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Hatshepsut"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-colossi-of-memnon",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Colossi of Memnon"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "The West Bank",
+   "travel": "Private transfers · by cruise"
+  },
+  {
+   "_key": "dah-en-8",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The living side of Thebes. Karnak, expanded by nearly every pharaoh over some 1,500 years, with a Great Hypostyle Hall of 134 columns up to 21 metres tall. Luxor Temple, joined to Karnak by the Avenue of Sphinxes, which reopened in November 2021. A horse-drawn carriage through the markets closes the afternoon. You leave the ship and spend the night in a Luxor hotel."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 8,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Luxor hotel",
+   "overnightNeedsReview": false,
+   "place": "Luxor",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-karnak-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Karnak"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Great Hypostyle Hall"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-luxor-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Luxor Temple"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Avenue of Sphinxes"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Karnak and Luxor Temple",
+   "travel": "Private transfers · horse-drawn carriage"
+  },
+  {
+   "_key": "dah-en-9",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The drive from Luxor to Hurghada takes three to four hours across the Eastern Desert, limestone plateau and then the granite Red Sea Hills. You check in to your all-inclusive resort. After eight days of early starts, the rest of the day is yours."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 9,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Red Sea resort, Hurghada, all-inclusive",
+   "overnightNeedsReview": false,
+   "pace": "Easy",
+   "place": "Luxor → Hurghada",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "East across the desert to the sea",
+   "travel": "Private car, Luxor → Hurghada"
+  },
+  {
+   "_key": "dah-en-10",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Snorkelling over coral gardens at the Giftun Islands, a protected marine archipelago an hour offshore. A glass-bottom boat for anyone who would rather stay dry, windsurfing, and diving for certified divers. Nothing is compulsory."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 10,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Red Sea resort, Hurghada, all-inclusive",
+   "overnightNeedsReview": false,
+   "pace": "As much or as little as you like",
+   "place": "Hurghada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "your choice"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "The reef"
+  },
+  {
+   "_key": "dah-en-11",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "A free morning, then an afternoon in the Eastern Desert on its own terms: a visit to a Bedouin village in the hills behind Hurghada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 11,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Red Sea resort, Hurghada, all-inclusive",
+   "overnightNeedsReview": false,
+   "pace": "Easy",
+   "place": "Hurghada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Bedouin village"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "A Bedouin village in the Eastern Desert",
+   "travel": "Private transfers"
+  },
+  {
+   "_key": "dah-en-12",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "A flight to Sharm El Sheikh, at the tip of the Sinai Peninsula. It is more developed and more international than Hurghada, and Ras Mohammed, a protected marine park just to the south, is known to divers around the world. The rest of the day is free."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 12,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Red Sea resort, Sharm El Sheikh",
+   "overnightNeedsReview": false,
+   "pace": "Easy",
+   "place": "Hurghada → Sharm El Sheikh",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Across the Red Sea by air",
+   "travel": "Domestic flight Hurghada → Sharm El Sheikh · private transfers"
+  },
+  {
+   "_key": "dah-en-13",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "No fixed programme: the reef, the beach, a dive school, the markets, or an excursion into the Sinai interior."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 13,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Red Sea resort, Sharm El Sheikh",
+   "overnightNeedsReview": false,
+   "pace": "As much or as little as you like",
+   "place": "Sharm El Sheikh",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Your day by the sea"
+  },
+  {
+   "_key": "dah-en-14",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Another open day, to use as the first one or differently."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 14,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Red Sea resort, Sharm El Sheikh",
+   "overnightNeedsReview": false,
+   "pace": "As much or as little as you like",
+   "place": "Sharm El Sheikh",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Your day by the sea"
+  },
+  {
+   "_key": "dah-en-15",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The quietest day of the trip. The drive takes you through the granite mountains of southern Sinai, a landscape severe enough to explain why Christians and Jews came here seeking God in the desert. Saint Catherine’s Monastery, founded in the 6th century AD by the Emperor Justinian around the site traditionally identified as the Burning Bush, is the oldest continuously inhabited Christian monastery in the world, with a library of early manuscripts. Access inside changes, and your guide confirms what is open on the day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 15,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "The pre-dawn climb of Mount Sinai, to be at the summit for sunrise on the morning of Day 16, as pilgrims have done for fifteen centuries: arranged on request"
+    }
+   ],
+   "overnight": "Saint Catherine hotel",
+   "overnightNeedsReview": false,
+   "place": "Sharm El Sheikh → Saint Catherine",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Saint Catherine’s Monastery"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Into the granite mountains",
+   "travel": "Private car, Sharm El Sheikh → Saint Catherine"
+  },
+  {
+   "_key": "dah-en-16",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The drive back to Cairo is timed for the Sound and Light show at Giza: the plateau flood-lit, the Sphinx telling its own history. After two weeks in Egypt, the pyramids at night carry a different weight than they would have on the first day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 16,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "Cairo hotel",
+   "overnightNeedsReview": false,
+   "pace": "Easy",
+   "place": "Saint Catherine → Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Sound and Light show at Giza"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Back to the city, and Sound and Light at Giza",
+   "travel": "Private car, Saint Catherine → Cairo"
+  },
+  {
+   "_key": "dah-en-17",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "The day many travellers have been building toward since Saqqara. The pyramids of Khufu, Khafre and Menkaure, built across roughly half a century around 2500 BC, and the Great Sphinx. They are not the oldest monuments you have seen, but they organise everything else, and the sequence behind you gives the plateau a context a first-day visit cannot have. In the afternoon, the Grand Egyptian Museum beside the plateau, fully open since 1 November 2025, with the complete Tutankhamun collection."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 17,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "cost": "extraTicket",
+     "text": "Inside one of the pyramids: extra ticket"
+    }
+   ],
+   "overnight": "Cairo hotel",
+   "overnightNeedsReview": false,
+   "place": "Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-giza-plateau",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Giza pyramids"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-great-sphinx",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Great Sphinx"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Grand Egyptian Museum"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "The pyramids of Giza and the Grand Egyptian Museum",
+   "travel": "Private transfers"
+  },
+  {
+   "_key": "dah-en-18",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Breakfast, and the transfer to Cairo airport."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 18,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "place": "Cairo",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Departure",
+   "travel": "Private transfer to the airport"
+  },
+  {
+   "_key": "dah-es-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Te recibimos en el aeropuerto de El Cairo y te llevamos al hotel. La primera tarde no tiene programa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "es",
+   "meals": [],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "hotel en El Cairo",
+   "overnightNeedsReview": false,
+   "pace": "tranquilo",
+   "place": "El Cairo",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Llegada",
+   "travel": "recibimiento en el aeropuerto · traslado privado"
+  },
+  {
+   "_key": "dah-es-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Primero las capas más antiguas. El Cairo antiguo, el viejo barrio de Fustat: la sinagoga Ben Ezra, donde la tradición dice que el niño Moisés fue sacado del Nilo, la iglesia Colgante, construida en el siglo IV o V d. C. sobre la puerta de una fortaleza romana, el Museo Copto, al lado, y la iglesia de Abu Serga, levantada sobre una cripta que se dice que dio refugio a la Sagrada Familia. Por la tarde, la Ciudadela de Saladino, desde la que se gobernó Egipto durante siete siglos, y la mezquita de alabastro de Muhammad Ali en su interior. El día termina en Jan el-Jalili, que comercia desde el siglo XIV."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "hotel en El Cairo",
+   "overnightNeedsReview": false,
+   "place": "El Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "El Cairo antiguo"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "sinagoga Ben Ezra"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-hanging-church",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "iglesia Colgante"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-coptic-museum",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Museo Copto"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "iglesia de Abu Serga"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-citadel-of-saladin",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Ciudadela de Saladino"
+    },
+    {
+     "_key": "site6",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.mosque-of-muhammad-ali",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "mezquita de Muhammad Ali"
+    },
+    {
+     "_key": "site7",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.khan-el-khalili",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Jan el-Jalili"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "El Cairo antiguo, la Ciudadela y Jan el-Jalili",
+   "travel": "traslados privados"
+  },
+  {
+   "_key": "dah-es-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "La secuencia de construcción de pirámides desde su principio. Menfis, la primera capital de un Egipto unido, fundada hacia 3100 a. C., con el coloso caído de caliza de Ramsés II y una gran esfinge de alabastro. Saqqara, donde la pirámide escalonada de Dyoser, construida hacia 2650 a. C., es el edificio de piedra grande más antiguo del mundo. Dahshur, donde los constructores perfeccionaron la forma un siglo después: la Pirámide Acodada, con su brusco cambio de ángulo a media altura, y la Pirámide Roja, lisa desde la base."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "hotel en El Cairo",
+   "overnightNeedsReview": false,
+   "place": "El Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.memphis-mit-rahina",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Menfis"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-saqqara-necropolis",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Saqqara"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "pirámide escalonada"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Dahshur"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "Pirámide Acodada"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "Pirámide Roja"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Menfis, Saqqara y Dahshur",
+   "travel": "traslados privados"
+  },
+  {
+   "_key": "dah-es-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El día más largo del viaje. Un vuelo temprano al sur, a Abu Simbel, cerca de la frontera con Sudán, donde Ramsés II hizo excavar dos templos en un acantilado de arenisca en el siglo XIII a. C., el mayor de ellos guardado por cuatro figuras sentadas del rey, de unos veinte metros de altura cada una. Entre 1964 y 1968 los dos templos se cortaron en bloques y se elevaron 65 metros para salvarlos del lago Nasser. El vuelo continúa a Asuán, donde el Nilo se estrecha hacia la primera catarata. Por la tarde, una falúa junto a la isla Kitchener, hoy jardín botánico, con una aldea nubia y el mausoleo del Aga Jan en la orilla oeste."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "hotel en Asuán",
+   "overnightNeedsReview": false,
+   "pace": "el día más largo",
+   "place": "El Cairo → Abu Simbel → Asuán",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Abu Simbel"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "falúa en Asuán"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Los templos de Ramsés II, y una falúa",
+   "travel": "vuelos internos El Cairo → Abu Simbel y Abu Simbel → Asuán · traslados privados · falúa"
+  },
+  {
+   "_key": "dah-es-5",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "La Gran Presa, terminada en 1970, que creó el lago Nasser. El Obelisco Inacabado, de 42 metros, abandonado en su cantera de granito con una grieta que lo cruza. Por la tarde, Filé, el templo de Isis, desmontado y reconstruido en la isla de Agilkia entre 1972 y 1980, al que se llega en lancha motora. Al final del día subes a tu crucero por el Nilo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 5,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "crucero por el Nilo, Asuán",
+   "overnightNeedsReview": false,
+   "place": "Asuán",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "Gran Presa de Asuán"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Obelisco Inacabado"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-philae-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Filé"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "La Gran Presa, el Obelisco Inacabado, Filé y el embarque",
+   "travel": "traslados privados · lancha motora a Filé"
+  },
+  {
+   "_key": "dah-es-6",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El barco navega al norte. Kom Ombo, un templo doble dividido entre Sobek, el dios cocodrilo, y Horus el Viejo, con un pequeño museo de cocodrilos momificados. Después Edfu, y el templo de Horus, construido entre 237 y 57 a. C. y el más completo de Egipto, con un halcón colosal de granito a la entrada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 6,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "crucero por el Nilo",
+   "overnightNeedsReview": false,
+   "place": "Asuán → Kom Ombo → Edfu",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.kom-ombo.the-temple-of-kom-ombo",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Kom Ombo"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Museo del Cocodrilo"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.edfu.edfu-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Horus en Edfu"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Dos templos del río",
+   "travel": "en crucero · calesa en Edfu"
+  },
+  {
+   "_key": "dah-es-7",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El barco llega a Luxor. El Valle de los Reyes, con más de sesenta tumbas reales excavadas en la caliza, con las paredes aún vivas de escenas del más allá, y la tumba de Tutankamón. Las tres terrazas con columnatas del templo de Hatshepsut en Deir el-Bahari, construido para una mujer que reinó como faraón durante unos veinte años. Los Colosos de Memnón, dos figuras sentadas de Amenhotep III, cierran el día."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 7,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "cost": "extraTicket",
+     "text": "Las tumbas de Tutankamón, Seti I y Ramsés VI: entradas extra"
+    }
+   ],
+   "overnight": "crucero por el Nilo, Luxor",
+   "overnightNeedsReview": false,
+   "place": "Luxor",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.valley-of-the-kings",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Valle de los Reyes"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-mortuary-temple-of-queen-hatshepsut",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Hatshepsut"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-colossi-of-memnon",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Colosos de Memnón"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "La orilla oeste",
+   "travel": "traslados privados · en crucero"
+  },
+  {
+   "_key": "dah-es-8",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El lado vivo de Tebas. Karnak, ampliado por casi todos los faraones a lo largo de unos 1500 años, con una Gran Sala Hipóstila de 134 columnas de hasta 21 metros. El templo de Luxor, unido a Karnak por la Avenida de las Esfinges, reabierta en noviembre de 2021. Un paseo en calesa por los mercados cierra la tarde. Dejas el barco y duermes en un hotel de Luxor."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 8,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "hotel en Luxor",
+   "overnightNeedsReview": false,
+   "place": "Luxor",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-karnak-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Karnak"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Gran Sala Hipóstila"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-luxor-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Luxor"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Avenida de las Esfinges"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Karnak y el templo de Luxor",
+   "travel": "traslados privados · calesa"
+  },
+  {
+   "_key": "dah-es-9",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El viaje de Luxor a Hurghada dura de tres a cuatro horas por el desierto oriental, meseta de caliza y luego las colinas de granito del mar Rojo. Te instalas en tu resort todo incluido. Tras ocho días de madrugones, el resto del día es tuyo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 9,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "resort en Hurghada, todo incluido",
+   "overnightNeedsReview": false,
+   "pace": "tranquilo",
+   "place": "Luxor → Hurghada",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Hacia el este, a través del desierto, hasta el mar",
+   "travel": "coche privado, Luxor → Hurghada"
+  },
+  {
+   "_key": "dah-es-10",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Esnórquel sobre jardines de coral en las islas Giftun, un archipiélago marino protegido a una hora de la costa. Un barco con fondo de cristal para quien prefiera no mojarse, windsurf y buceo para quienes tienen titulación. Nada es obligatorio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 10,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "resort en Hurghada, todo incluido",
+   "overnightNeedsReview": false,
+   "pace": "tanto o tan poco como quieras",
+   "place": "Hurghada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "a tu elección"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "El arrecife"
+  },
+  {
+   "_key": "dah-es-11",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Una mañana libre y, por la tarde, el desierto oriental a su manera: una visita a una aldea beduina en las colinas detrás de Hurghada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 11,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "resort en Hurghada, todo incluido",
+   "overnightNeedsReview": false,
+   "pace": "tranquilo",
+   "place": "Hurghada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "aldea beduina"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Una aldea beduina en el desierto oriental",
+   "travel": "traslados privados"
+  },
+  {
+   "_key": "dah-es-12",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Un vuelo a Sharm el-Sheij, en la punta de la península del Sinaí. Es más desarrollada e internacional que Hurghada, y Ras Mohamed, un parque marino protegido justo al sur, es conocido por los buceadores de todo el mundo. El resto del día es libre."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 12,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "resort en Sharm el-Sheij",
+   "overnightNeedsReview": false,
+   "pace": "tranquilo",
+   "place": "Hurghada → Sharm el-Sheij",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Cruzando el mar Rojo por aire",
+   "travel": "vuelo interno Hurghada → Sharm el-Sheij · traslados privados"
+  },
+  {
+   "_key": "dah-es-13",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Sin programa fijo: el arrecife, la playa, una escuela de buceo, los mercados o una excursión al interior del Sinaí."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 13,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "resort en Sharm el-Sheij",
+   "overnightNeedsReview": false,
+   "pace": "tanto o tan poco como quieras",
+   "place": "Sharm el-Sheij",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Tu día junto al mar"
+  },
+  {
+   "_key": "dah-es-14",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Otro día abierto, para usarlo como el primero o de otra manera."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 14,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "resort en Sharm el-Sheij",
+   "overnightNeedsReview": false,
+   "pace": "tanto o tan poco como quieras",
+   "place": "Sharm el-Sheij",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Tu día junto al mar"
+  },
+  {
+   "_key": "dah-es-15",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El día más sereno del viaje. El camino atraviesa las montañas de granito del sur del Sinaí, un paisaje lo bastante severo para explicar por qué cristianos y judíos vinieron aquí a buscar a Dios en el desierto. El monasterio de Santa Catalina, fundado en el siglo VI d. C. por el emperador Justiniano en torno al lugar que la tradición identifica con la zarza ardiente, es el monasterio cristiano habitado de forma continua más antiguo del mundo, con una biblioteca de manuscritos antiguos. El acceso al interior cambia, y tu guía confirma lo que está abierto ese día."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 15,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "La subida al monte Sinaí antes del amanecer, para estar en la cumbre a la salida del sol en la mañana del día 16, como hacen los peregrinos desde hace quince siglos: se organiza a petición"
+    }
+   ],
+   "overnight": "hotel en Santa Catalina",
+   "overnightNeedsReview": false,
+   "place": "Sharm el-Sheij → Santa Catalina",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "monasterio de Santa Catalina"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "A las montañas de granito",
+   "travel": "coche privado, Sharm el-Sheij → Santa Catalina"
+  },
+  {
+   "_key": "dah-es-16",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El regreso a El Cairo está calculado para llegar al espectáculo de Luz y Sonido de Guiza: la meseta iluminada, la Esfinge contando su propia historia. Después de dos semanas en Egipto, las pirámides de noche pesan de otra manera que el primer día."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 16,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "hotel en El Cairo",
+   "overnightNeedsReview": false,
+   "pace": "tranquilo",
+   "place": "Santa Catalina → El Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "espectáculo de Luz y Sonido en Guiza"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "De vuelta a la ciudad, y Luz y Sonido en Guiza",
+   "travel": "coche privado, Santa Catalina → El Cairo"
+  },
+  {
+   "_key": "dah-es-17",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "El día para el que muchos viajeros se han ido preparando desde Saqqara. Las pirámides de Keops, Kefrén y Micerino, construidas a lo largo de medio siglo hacia 2500 a. C., y la Gran Esfinge. No son los monumentos más antiguos que has visto, pero organizan todos los demás, y la secuencia que llevas detrás da a la meseta un contexto que una visita el primer día no puede tener. Por la tarde, el Gran Museo Egipcio, junto a la meseta y abierto del todo desde el 1 de noviembre de 2025, con la colección completa de Tutankamón."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 17,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "cost": "extraTicket",
+     "text": "Entrar en una de las pirámides: entrada extra"
+    }
+   ],
+   "overnight": "hotel en El Cairo",
+   "overnightNeedsReview": false,
+   "place": "El Cairo",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-giza-plateau",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "pirámides de Guiza"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-great-sphinx",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Gran Esfinge"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Gran Museo Egipcio"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Las pirámides de Guiza y el Gran Museo Egipcio",
+   "travel": "traslados privados"
+  },
+  {
+   "_key": "dah-es-18",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "Desayuno y traslado al aeropuerto de El Cairo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 18,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "place": "El Cairo",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "Despedida",
+   "travel": "traslado privado al aeropuerto"
+  },
+  {
+   "_key": "dah-ja-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "カイロ空港でお出迎えし、ホテルへご案内します。初日の夜は予定がありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "ja",
+   "meals": [],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "カイロのホテル",
+   "overnightNeedsReview": false,
+   "pace": "ゆったり",
+   "place": "カイロ",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "到着",
+   "travel": "空港でのお出迎え・専用車での送迎"
+  },
+  {
+   "_key": "dah-ja-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "まず、古い層から。古代の街フスタートにあたるオールド・カイロ。幼いモーセがナイルから引き上げられたと伝えられるベン・エズラ・シナゴーグ、ローマの要塞の門の上に4世紀か5世紀に建てられたハンギング・チャーチ、隣のコプト博物館、聖家族をかくまったと伝えられる地下聖堂の上に建つアブ・セルガ教会。午後は、7世紀にわたってエジプトが治められたサラディンのシタデルと、その内部のアラバスターのムハンマド・アリ・モスク。一日の終わりは、14世紀から商いを続けるハーン・ハリーリです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "カイロのホテル",
+   "overnightNeedsReview": false,
+   "place": "カイロ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "オールド・カイロ"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "ベン・エズラ・シナゴーグ"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-hanging-church",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "ハンギング・チャーチ"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-coptic-museum",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "コプト博物館"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "アブ・セルガ教会"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.the-citadel-of-saladin",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "サラディンのシタデル"
+    },
+    {
+     "_key": "site6",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.mosque-of-muhammad-ali",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "ムハンマド・アリ・モスク"
+    },
+    {
+     "_key": "site7",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.cairo.khan-el-khalili",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "ハーン・ハリーリ"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "オールド・カイロ、シタデル、ハーン・ハリーリ",
+   "travel": "専用車での送迎"
+  },
+  {
+   "_key": "dah-ja-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "ピラミッド建設の流れを、その始まりから。紀元前3100年ごろに創られた統一エジプト最初の首都メンフィスで、倒れた石灰岩のラムセス2世の巨像と、大きなアラバスターのスフィンクスを。紀元前2650年ごろに築かれたジョセル王の階段ピラミッドが、世界で最も古い大きな石造建築であるサッカラ。そして1世紀後に建設者たちが形を磨いたダハシュールで、途中で角度が急に変わる屈折ピラミッドと、最初から滑らかな赤のピラミッドへ。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "カイロのホテル",
+   "overnightNeedsReview": false,
+   "place": "カイロ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.memphis-mit-rahina",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "メンフィス"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-saqqara-necropolis",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "サッカラ"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "階段ピラミッド"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "ダハシュール"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "屈折ピラミッド"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "赤のピラミッド"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "メンフィス、サッカラ、ダハシュール",
+   "travel": "専用車での送迎"
+  },
+  {
+   "_key": "dah-ja-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "旅でいちばん長い日。早朝のフライトで南のスーダン国境近くのアブ・シンベルへ。紀元前13世紀にラムセス2世が砂岩の崖を掘らせた2つの神殿で、大きいほうの入口には、高さ約20メートルの王の座像が4体並びます。1964年から1968年にかけて、ナセル湖から守るため、2つの神殿はブロックに切り分けられ、65メートル高い場所へ移されました。フライトはアスワンへ続き、ナイルが第一急流に向かって狭まる町です。午後は、現在は植物園になっているキッチナー島のそばをめぐるファルーカで、西岸にはヌビア人の村とアガ・カーン廟が見えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "アスワンのホテル",
+   "overnightNeedsReview": false,
+   "pace": "いちばん長い日",
+   "place": "カイロ→アブ・シンベル→アスワン",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "アブ・シンベル"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "アスワンのファルーカ"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "ラムセス2世の神殿、そしてファルーカ",
+   "travel": "国内線カイロ→アブ・シンベル、アブ・シンベル→アスワン・専用車での送迎・ファルーカ"
+  },
+  {
+   "_key": "dah-ja-5",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "1970年に完成し、ナセル湖をつくったハイ・ダム。長さ42メートルで、花崗岩の石切場に置き去りにされ、ひびが入った切りかけのオベリスク。午後は、1972年から1980年にかけてアギルキア島に移築されたイシス神殿、フィラエ神殿へ、モーターボートで向かいます。一日の終わりに、ナイル川クルーズ船に乗船します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 5,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナイル川クルーズ船、アスワン",
+   "overnightNeedsReview": false,
+   "place": "アスワン",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "アスワン・ハイ・ダム"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "切りかけのオベリスク"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-philae-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "フィラエ神殿"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "ハイ・ダム、切りかけのオベリスク、フィラエ神殿、乗船",
+   "travel": "専用車での送迎・フィラエ神殿へはモーターボート"
+  },
+  {
+   "_key": "dah-ja-6",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "船は北へ進みます。ワニの神セベクと大ホルスに二分された二重の神殿コム・オンボと、ワニのミイラを集めた小さな博物館。そしてエドフへ。紀元前237年から紀元前57年に建てられ、エジプトで最も完全なホルス神殿で、入口には花崗岩の巨大なハヤブサの像が立ちます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 6,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナイル川クルーズ船",
+   "overnightNeedsReview": false,
+   "place": "アスワン→コム・オンボ→エドフ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.kom-ombo.the-temple-of-kom-ombo",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "コム・オンボ神殿"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "ワニ博物館"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.edfu.edfu-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "エドフのホルス神殿"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "川辺の2つの神殿",
+   "travel": "クルーズ船・エドフでは馬車"
+  },
+  {
+   "_key": "dah-ja-7",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "船はルクソールに着きます。石灰岩に掘られた六十を超える王墓があり、壁に来世の場面が今も鮮やかに残る王家の谷と、ツタンカーメンの墓。約20年にわたってファラオとして君臨した女性のために築かれた、デイル・エル・バハリの列柱のある三段のテラス、ハトシェプスト女王葬祭殿。そして、アメンヘテプ3世の座像2体、メムノンの巨像でこの日を締めくくります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 7,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "cost": "extraTicket",
+     "text": "ツタンカーメン、セティ1世、ラムセス6世の墓：別途チケット"
+    }
+   ],
+   "overnight": "ナイル川クルーズ船、ルクソール",
+   "overnightNeedsReview": false,
+   "place": "ルクソール",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.valley-of-the-kings",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "王家の谷"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-mortuary-temple-of-queen-hatshepsut",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "ハトシェプスト女王葬祭殿"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-colossi-of-memnon",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "メムノンの巨像"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "西岸",
+   "travel": "専用車での送迎・クルーズ船"
+  },
+  {
+   "_key": "dah-ja-8",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "テーベの生きた側。ほぼすべてのファラオが約1500年にわたって増築したカルナック神殿には、134本の柱が最大21メートルの高さで並ぶ大列柱室があります。2021年11月に再開したスフィンクス参道でカルナックと結ばれたルクソール神殿。午後は、市場を抜ける馬車で締めくくります。船を降り、ルクソールのホテルで1泊します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 8,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ルクソールのホテル",
+   "overnightNeedsReview": false,
+   "place": "ルクソール",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-karnak-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "カルナック神殿"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "大列柱室"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.luxor.the-luxor-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "ルクソール神殿"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "スフィンクス参道"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "カルナック神殿とルクソール神殿",
+   "travel": "専用車での送迎・馬車"
+  },
+  {
+   "_key": "dah-ja-9",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソールからハルガダまで、東部砂漠を越えて3〜4時間。石灰岩の台地から、紅海の花崗岩の丘へと続きます。オールインクルーシブのリゾートにチェックインします。8日間の早起きのあとなので、この日の残りはご自由に。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 9,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ハルガダの紅海リゾート（オールインクルーシブ）",
+   "overnightNeedsReview": false,
+   "pace": "ゆったり",
+   "place": "ルクソール→ハルガダ",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "東へ、砂漠を越えて海へ",
+   "travel": "専用車、ルクソール→ハルガダ"
+  },
+  {
+   "_key": "dah-ja-10",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "沖合1時間の海洋保護区ギフトゥーン島で、サンゴの庭の上をシュノーケリング。濡れたくない方にはグラスボトムボート、ウィンドサーフィン、認定ダイバーにはダイビングも。どれも義務ではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 10,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ハルガダの紅海リゾート（オールインクルーシブ）",
+   "overnightNeedsReview": false,
+   "pace": "お好みで",
+   "place": "ハルガダ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "お好みで"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "サンゴ礁"
+  },
+  {
+   "_key": "dah-ja-11",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "午前はご自由に。午後は、東部砂漠をありのままに。ハルガダの背後の丘にあるベドウィンの村を訪ねます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 11,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ハルガダの紅海リゾート（オールインクルーシブ）",
+   "overnightNeedsReview": false,
+   "pace": "ゆったり",
+   "place": "ハルガダ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "ベドウィンの村"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "東部砂漠のベドウィンの村",
+   "travel": "専用車での送迎"
+  },
+  {
+   "_key": "dah-ja-12",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "シナイ半島の先端にあるシャルム・エル・シェイクへフライト。ハルガダより開発が進み、国際的で、すぐ南の海洋保護区ラス・ムハンマドは世界中のダイバーに知られています。この日の残りはご自由に。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 12,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "シャルム・エル・シェイクの紅海リゾート",
+   "overnightNeedsReview": false,
+   "pace": "ゆったり",
+   "place": "ハルガダ→シャルム・エル・シェイク",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "紅海を空で越えて",
+   "travel": "国内線ハルガダ→シャルム・エル・シェイク・専用車での送迎"
+  },
+  {
+   "_key": "dah-ja-13",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "決まった予定はありません。サンゴ礁、ビーチ、ダイビングスクール、市場、あるいはシナイ内陸への小旅行。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 13,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "シャルム・エル・シェイクの紅海リゾート",
+   "overnightNeedsReview": false,
+   "pace": "お好みで",
+   "place": "シャルム・エル・シェイク",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "海のそばでの1日"
+  },
+  {
+   "_key": "dah-ja-14",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "もう1日、空けた日です。初日と同じように、または違う過ごし方で。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 14,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "シャルム・エル・シェイクの紅海リゾート",
+   "overnightNeedsReview": false,
+   "pace": "お好みで",
+   "place": "シャルム・エル・シェイク",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "海のそばでの1日"
+  },
+  {
+   "_key": "dah-ja-15",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "旅でいちばん静かな日。道はシナイ半島南部の花崗岩の山々を抜けます。キリスト教徒もユダヤ教徒も、砂漠に神を求めてここへ来た理由がわかるほど厳しい景色です。6世紀にユスティニアヌス帝が、燃える柴の場所と伝えられる地の周りに築いた聖カトリーナ修道院は、今も人が暮らし続ける世界最古のキリスト教修道院で、古い写本の図書館があります。内部の見学可否は変わることがあり、ガイドが当日の状況をお知らせします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 15,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "16日目の朝、巡礼者が15世紀にわたって続けてきたように、日の出に合わせてシナイ山の山頂に立つ夜明け前の登山：ご希望に応じて手配"
+    }
+   ],
+   "overnight": "聖カトリーナのホテル",
+   "overnightNeedsReview": false,
+   "place": "シャルム・エル・シェイク→聖カトリーナ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "聖カトリーナ修道院"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "花崗岩の山々へ",
+   "travel": "専用車、シャルム・エル・シェイク→聖カトリーナ"
+  },
+  {
+   "_key": "dah-ja-16",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "カイロへの帰路は、ギザの音と光のショーに間に合うように組んでいます。照らされた台地と、自らの歴史を語るスフィンクス。エジプトで2週間を過ごしたあとの夜のピラミッドは、初日とは違う重みで迫ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 16,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "カイロのホテル",
+   "overnightNeedsReview": false,
+   "pace": "ゆったり",
+   "place": "聖カトリーナ→カイロ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "ギザの音と光のショー"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "街へ戻る、そしてギザの音と光のショー",
+   "travel": "専用車、聖カトリーナ→カイロ"
+  },
+  {
+   "_key": "dah-ja-17",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "多くの旅人がサッカラのころから目指してきた日です。紀元前2500年ごろ、約半世紀をかけて築かれたクフ王、カフラー王、メンカウラー王のピラミッドと、大スフィンクス。ここまでに見てきたなかで最古ではありませんが、ほかのすべてを束ねる存在で、背後に流れがあることで、初日の見学では得られない文脈が台地に生まれます。午後は、台地のそばにあり、2025年11月1日に全面開館した大エジプト博物館。ツタンカーメンの全収蔵品が並びます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 17,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "cost": "extraTicket",
+     "text": "ピラミッドの内部見学（1か所）：別途チケット"
+    }
+   ],
+   "overnight": "カイロのホテル",
+   "overnightNeedsReview": false,
+   "place": "カイロ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-giza-plateau",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "ギザのピラミッド"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.giza.the-great-sphinx",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "大スフィンクス"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "大エジプト博物館"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "ギザのピラミッドと大エジプト博物館",
+   "travel": "専用車での送迎"
+  },
+  {
+   "_key": "dah-ja-18",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0",
+       "_type": "span",
+       "marks": [],
+       "text": "朝食のあと、カイロ空港までの送迎。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 18,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "place": "カイロ",
+   "sites": [],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "title": "出発",
+   "travel": "空港までの専用車での送迎"
+  }
+ ],
+ "itineraryIntro": [
+  {
+   "_key": "intro-en",
+   "_type": "itineraryIntro",
+   "closingLine": "Eighteen days cannot show you all of Egypt. What this route does is show you enough of its parts, and give each enough time, that by the end they begin to form a whole.",
+   "fitFor": [
+    "want the pyramids, the Nile, the Red Sea and Sinai in one journey",
+    "have two and a half weeks and would rather give each place proper time",
+    "like long sightseeing stretches broken by real rest days"
+   ],
+   "lang": "en",
+   "makeItYoursIntro": "This is a private trip, built around your party. Common changes:",
+   "needsReview": false,
+   "opening": "Four Egypts in one journey, with enough days in each that none feels merely visited: Cairo’s older layers and the pyramids, the Nile from Abu Simbel and Aswan to Luxor, the Red Sea reefs at Hurghada and Sharm El Sheikh, and the granite mountains of southern Sinai.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "Children",
+     "text": "50% off under 12 · free under 2"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "Your guide speaks",
+     "text": "English"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "In Cairo",
+     "text": "five nights in five-star hotels, with breakfast."
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "In the south",
+     "text": "one night in an Aswan hotel and one in a Luxor hotel, with breakfast; three nights in your party’s own cabin on a five-star Nile cruise ship (the ship is shared with other guests), full board."
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "On the coast",
+     "text": "three nights all-inclusive at a Hurghada resort, then three nights at a resort in Sharm El Sheikh, with breakfast."
+    },
+    {
+     "_key": "sr3",
+     "_type": "labelledRow",
+     "label": "In Sinai",
+     "text": "one night in a hotel at Saint Catherine."
+    },
+    {
+     "_key": "sr4",
+     "_type": "labelledRow",
+     "label": "Every day",
+     "text": "your own licensed Egyptologist in your language on every excursion, and private air-conditioned transfers."
+    }
+   ],
+   "whyRoute": "Many trips pick one Egypt and stay in it. This one moves through four that rarely share a programme, and puts them in an order that builds: Cairo’s older layers first, the south and the river next, then the sea, then the mountains, and Giza last, when the whole sequence stands behind you. By the time you reach the pyramids on Day 17 you have seen what came before them and what came after.",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "Day 4 is the longest day of the trip, with an early start.",
+    "The desert drive and the Sinai drive on Days 9, 15 and 16 are long, and Saint Catherine is remote.",
+    "Access to the inside of Saint Catherine’s Monastery changes, and diving and the Mount Sinai climb have their own age and fitness rules."
+   ]
+  },
+  {
+   "_key": "intro-es",
+   "_type": "itineraryIntro",
+   "closingLine": "18 días no pueden mostrarte todo Egipto. Lo que hace esta ruta es mostrarte lo bastante de sus partes, y dar a cada una el tiempo suficiente, para que al final empiecen a formar un todo.",
+   "fitFor": [
+    "quieres las pirámides, el Nilo, el mar Rojo y el Sinaí en un solo viaje",
+    "tienes dos semanas y media y prefieres dar a cada lugar el tiempo que merece",
+    "te gustan los tramos largos de visitas interrumpidos por días de descanso de verdad"
+   ],
+   "lang": "es",
+   "makeItYoursIntro": "Este es un viaje privado, hecho a la medida de tu grupo. Cambios habituales:",
+   "needsReview": false,
+   "opening": "Cuatro Egiptos en un solo viaje, con los días suficientes en cada uno para que ninguno parezca apenas visitado: las capas más antiguas de El Cairo y las pirámides, el Nilo desde Abu Simbel y Asuán hasta Luxor, los arrecifes del mar Rojo en Hurghada y Sharm el-Sheij, y las montañas de granito del sur del Sinaí.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "Niños",
+     "text": "50 % de descuento a los menores de 12 años · gratis a los menores de 2"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "Tu guía habla",
+     "text": "español"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "En El Cairo",
+     "text": "cinco noches en hoteles de cinco estrellas, con desayuno."
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "En el sur",
+     "text": "una noche en un hotel de Asuán y otra en uno de Luxor, con desayuno; tres noches en el camarote de tu grupo en un crucero de cinco estrellas por el Nilo (el barco se comparte), en pensión completa."
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "En la costa",
+     "text": "tres noches todo incluido en un resort de Hurghada y después tres noches en un resort de Sharm el-Sheij, con desayuno."
+    },
+    {
+     "_key": "sr3",
+     "_type": "labelledRow",
+     "label": "En el Sinaí",
+     "text": "una noche en un hotel de Santa Catalina."
+    },
+    {
+     "_key": "sr4",
+     "_type": "labelledRow",
+     "label": "Cada día",
+     "text": "tu propio egiptólogo con licencia en tu idioma en cada excursión, y traslados privados con aire acondicionado."
+    }
+   ],
+   "whyRoute": "Muchos viajes eligen un Egipto y se quedan en él. Este recorre cuatro que rara vez comparten programa y los ordena para que se construyan unos sobre otros: primero las capas más antiguas de El Cairo, luego el sur y el río, después el mar, después las montañas, y Guiza al final, cuando toda la secuencia queda a tu espalda. Cuando llegas a las pirámides el día 17, has visto lo que vino antes y lo que vino después.",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "El día 4 es el más largo del viaje, con una salida temprana.",
+    "Los trayectos por carretera de los días 9, 15 y 16 son largos, y Santa Catalina es un lugar remoto.",
+    "El acceso al interior del monasterio de Santa Catalina cambia, y el buceo y la subida al monte Sinaí tienen sus propias normas de edad y de forma física."
+   ]
+  },
+  {
+   "_key": "intro-ja",
+   "_type": "itineraryIntro",
+   "closingLine": "18日間でも、エジプトのすべては見られません。このルートがするのは、いくつもの部分を十分に見せ、それぞれに十分な時間をかけて、最後にそれらがひとつの全体になりはじめるようにすることです。",
+   "fitFor": [
+    "ピラミッド、ナイル、紅海、シナイを1回の旅で味わいたい方",
+    "2週間半を使って、それぞれの場所にきちんと時間をかけたい方",
+    "長い見学のあいだに、本当の休息日がほしい方"
+   ],
+   "lang": "ja",
+   "makeItYoursIntro": "これはお客様に合わせて組み立てるプライベートの旅です。よくあるご変更：",
+   "needsReview": false,
+   "opening": "ひとつの旅に、4つのエジプトを。どこも通り過ぎるだけにならないよう、それぞれに十分な日数を取りました。カイロの古い層とピラミッド、アブ・シンベルとアスワンからルクソールまでのナイル、ハルガダとシャルム・エル・シェイクの紅海のサンゴ礁、そしてシナイ半島南部の花崗岩の山々。",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "お子様",
+     "text": "12歳未満は50%割引・2歳未満は無料"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "ガイドの言語",
+     "text": "日本語"
+    }
+   ],
+   "source": "Owner locked copy \"18-day-grand-tour-of-egypt\" (EN/ES/JA), 24 Nov 2026.",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "カイロでは",
+     "text": "5つ星ホテル5泊、朝食付き。"
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "南部では",
+     "text": "アスワンのホテル1泊とルクソールのホテル1泊、朝食付き。5つ星のナイル川クルーズ船で、お客様専用のキャビン3泊（船は共用）、全食事付き。"
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "海岸では",
+     "text": "ハルガダのリゾートでオールインクルーシブ3泊、続いてシャルム・エル・シェイクのリゾートで3泊、朝食付き。"
+    },
+    {
+     "_key": "sr3",
+     "_type": "labelledRow",
+     "label": "シナイでは",
+     "text": "聖カトリーナのホテル1泊。"
+    },
+    {
+     "_key": "sr4",
+     "_type": "labelledRow",
+     "label": "毎日",
+     "text": "すべての見学で、ご希望の言語を話す公認エジプト学ガイドが同行し、移動は冷房付きの専用車です。"
+    }
+   ],
+   "whyRoute": "ひとつのエジプトを選んで、そこにとどまる旅は多くあります。この旅は、ふつうは同じ行程に入らない4つのエジプトを巡り、積み重なるように並べました。まずカイロの古い層、次に南と川、そして海、山と進み、最後にギザへ。ここまでの流れがすべて背後にあるときです。17日目にピラミッドに立つころには、その前に来たものと、その後に来たものを、すでに見ています。",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "4日目は旅でいちばん長い日で、早朝に出発します。",
+    "9日目、15日目、16日目の陸路は長く、聖カトリーナは人里離れた場所です。",
+    "聖カトリーナ修道院の内部の見学可否は変わることがあり、ダイビングとシナイ山の登山には、それぞれ年齢と体力の条件があります。"
+   ]
+  }
+ ],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/tour-of-egypt/"
+ },
+ "priceFrom": 4175,
+ "relatedTours": [
+  {
+   "_key": "rel_wp_page_90347",
+   "_ref": "wp-page-90347",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_89452",
+   "_ref": "wp-page-89452",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_87255",
+   "_ref": "wp-page-87255",
+   "_type": "reference"
+  }
+ ],
+ "routeLegs": [],
+ "shapeOfDay": {
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Cairo · Abu Simbel · Aswan · Kom Ombo · Edfu · Luxor · Hurghada · Sharm El Sheikh · Saint Catherine · Cairo"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayTextValue",
+    "value": "El Cairo · Abu Simbel · Asuán · Kom Ombo · Edfu · Luxor · Hurghada · Sharm el-Sheij · Santa Catalina · El Cairo"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayTextValue",
+    "value": "カイロ・アブ・シンベル・アスワン・コム・オンボ・エドフ・ルクソール・ハルガダ・シャルム・エル・シェイク・聖カトリーナ・カイロ"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "tour-of-egypt"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "gran-tour-privado-de-egipto-en-18-dias"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "18-nichikan-de-kuni-zentai-o-fa-rao-kara-shinai-e"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "A private eighteen-day journey through four Egypts: Cairo's older layers and the pyramids, the Nile from Abu Simbel and Aswan to Luxor, the Red Sea at Hurghada and Sharm El Sheikh, and the granite mountains of Saint Catherine."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Un viaje privado de dieciocho días por cuatro Egiptos: las capas más antiguas de El Cairo y las pirámides, el Nilo desde Abu Simbel y Asuán hasta Luxor, el mar Rojo en Hurghada y Sharm el-Sheij, y las montañas de granito de Santa Catalina."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "4つのエジプトを巡る、プライベートな18日間。カイロの古い層とピラミッド、アブ・シンベルとアスワンからルクソールまでのナイル、ハルガダとシャルム・エル・シェイクの紅海、そして聖カトリーナの花崗岩の山々。"
+  }
+ ],
+ "theme": {
+  "_ref": "theme-egypt-in-depth",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Eighteen Days Across Egypt: Cairo, the Nile, the Red Sea and Sinai"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Dieciocho días por Egipto: El Cairo, el Nilo, el mar Rojo y el Sinaí"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "エジプト縦断18日間：カイロ、ナイル、紅海、シナイ"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}
