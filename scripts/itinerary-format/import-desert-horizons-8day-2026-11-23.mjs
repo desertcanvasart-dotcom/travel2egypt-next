@@ -267,7 +267,7 @@ const doc = {
   tourMode: 'private',
   theme: { _type: 'reference', _ref: THEME },
   cities: CITIES.map((c, i) => ({ _key: `city-${i + 1}`, _type: 'reference', _ref: c })),
-  durationDays: 9,
+  durationDays: 8,
   heroImage: heroSrc.heroImage,
   title: intl('internationalizedArrayStringValue', Object.fromEntries(LANGS.map((l) => [l, P[l].title]))),
   summary: intl('internationalizedArrayTextValue', SUMMARY),
