@@ -72,6 +72,8 @@ export const MAP = {
   'T2E-DT-LXR-20': 'private-tour-local-market-with-horse-carriage',
   'T2E-DT-ASW-13': 'aswan-felucca-adventure',
   'T2E-DT-ASW-14': 'private-tour-aswan-bird-watching-tour',
+  // Tanoura (owner, 6 Dec): ticket EGP 100 pp, OUTSIDE-DINNER car, S&L assistant/tip/water, no guide
+  'T2E-DT-CAI-24': 'sufi-dance-tanoura-show-in-the-wikala-of-el-ghoury',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
