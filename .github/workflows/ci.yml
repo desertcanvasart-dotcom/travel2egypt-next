@@ -46,5 +46,7 @@ jobs:
         run: npm run test:analytics
       - name: Price calculator rules (tier pricing)
         run: npm run test:price-form
+      - name: Trip planner rules
+        run: npm run test:planner
       - name: Monastery hours data
         run: npm run test:monastery-hours

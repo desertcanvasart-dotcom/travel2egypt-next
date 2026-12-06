@@ -1,0 +1,64 @@
+import type { Metadata } from 'next';
+import { groq } from 'next-sanity';
+import { notFound } from 'next/navigation';
+import { setRequestLocale } from 'next-intl/server';
+
+import { TripPlanner, type PlannerTour } from '@/components/planner/TripPlanner';
+import { PLACE_IDS, PLACES } from '@/lib/planner/places';
+import { PACKAGE_PLACES, type PricedPackage } from '@/lib/planner/similar';
+import { client } from '@/sanity/lib/client';
+import '@/styles/planner.css';
+
+/**
+ * "Design your own Egypt": hidden preview. English only, noindex, not in the sitemap and not linked from anywhere.
+ * It sends nothing yet: the enquiry form follows after the 14 December reading.
+ */
+export const revalidate = 3600;
+
+interface Props {
+  params: Promise<{ locale: string }>;
+}
+
+export const metadata: Metadata = {
+  title: 'Design your own Egypt',
+  description: 'Tap the places you want to see and build your own route through Egypt.',
+  robots: { index: false, follow: false },
+};
+
+const toursQuery = groq`*[_type == "tour" && hidden != true && slug[_key == "en"][0].value.current in $slugs]{
+  "slug": slug[_key == "en"][0].value.current,
+  "title": title[_key == "en"][0].value,
+  durationDays,
+  tourMode,
+  priceFrom
+}`;
+
+export default async function DesignYourTripPage({ params }: Props) {
+  const { locale } = await params;
+  if (locale !== 'en') notFound();
+  setRequestLocale(locale);
+
+  const slugs = [...new Set([...PLACE_IDS.flatMap((id) => PLACES[id].tours), ...Object.keys(PACKAGE_PLACES)])];
+  const rows = await client.fetch<Array<{ slug: string; title: string | null; durationDays: number | null; tourMode: string | null; priceFrom: number | null }>>(
+    toursQuery, { slugs }, { next: { revalidate: 3600 } },
+  );
+  const tours: Record<string, PlannerTour> = {};
+  const packages: PricedPackage[] = [];
+  for (const r of rows) {
+    if (!r.title) continue;
+    tours[r.slug] = { slug: r.slug, title: r.title };
+    if (PACKAGE_PLACES[r.slug] && r.priceFrom && r.durationDays && r.tourMode === 'private') {
+      packages.push({ slug: r.slug, title: r.title, days: r.durationDays, priceFrom: r.priceFrom });
+    }
+  }
+
+  return (
+    <div className="tp">
+      <header className="tp-head">
+        <h1>Design your own Egypt</h1>
+        <p>Tap the places you want to see. We’ll show you how they join up, how many days it takes, and where the long roads are.</p>
+      </header>
+      <TripPlanner tours={tours} packages={packages} />
+    </div>
+  );
+}
