@@ -71,7 +71,12 @@
 .tp-price strong { font-size: 1.25rem; }
 .tp-price small { font-size: 0.875rem; color: var(--color-ink-muted); }
 
+.tp-send { display: grid; gap: 22px; border-top: 2px solid var(--color-night); padding-top: 18px; line-height: 1.5; }
+.tp-send > div:first-child { max-width: 60ch; display: grid; gap: 10px; align-content: start; }
+.tp-send__route { font-weight: 600; }
+
 @media (min-width: 960px) {
+  .tp-send { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 48px; padding-top: 28px; }
   .tp { padding: 48px 32px 96px; }
   .tp-grid { grid-template-columns: minmax(0, 1.45fr) minmax(360px, 1fr); gap: 48px; align-items: start; }
   .tp-name { font-size: 14px; }

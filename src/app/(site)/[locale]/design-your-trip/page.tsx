@@ -11,7 +11,7 @@ import '@/styles/planner.css';
 
 /**
  * "Design your own Egypt": hidden preview. English only, noindex, not in the sitemap and not linked from anywhere.
- * It sends nothing yet: the enquiry form follows after the 14 December reading.
+ * The enquiry form sends the route to /api/lead (source `planner`, enquiry type `custom_route`).
  */
 export const revalidate = 3600;
 
@@ -54,6 +54,8 @@ export default async function DesignYourTripPage({ params }: Props) {
 
   return (
     <div className="tp">
+      {/* The page has its own form: hides the footer's. */}
+      <span data-end-form hidden />
       <header className="tp-head">
         <h1>Design your own Egypt</h1>
         <p>Tap the places you want to see. We’ll show you how they join up, how many days it takes, and where the long roads are.</p>

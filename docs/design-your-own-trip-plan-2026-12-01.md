@@ -1,6 +1,6 @@
 # Design your own trip — build plan (draft, 1 Dec 2026)
 
-**Status:** owner decisions made 6 Dec 2026 (§3). The hidden EN page (1b) is built. No form, no links, until after the 14 Dec reading.
+**Status:** owner decisions made 6 Dec 2026 (§3). The hidden EN page (1b) is built. No form, no links, until after the 14 Dec reading. The form (1c) is built on `feat/trip-planner-form`: don't merge it before the reading and the owner's OK.
 **Idea taken from:** the Khayal Studio demo (travel2egypt-demo.khayal-studio.workers.dev), reviewed 1 Dec 2026.
 **Goal:** give people who don't want a ready-made package a way to draw their own Egypt trip, see what it involves, and send it to us as an enquiry we can price.
 

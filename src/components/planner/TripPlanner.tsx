@@ -2,12 +2,16 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 
+import { LeadForm } from '@/components/leads/LeadForm';
+import { TrackedWhatsApp } from '@/components/nav/TrackedWhatsApp';
 import { Price } from '@/components/Price';
 import { Link } from '@/i18n/navigation';
+import { whatsappUrl } from '@/lib/concierge/constants';
 import { arc, CRUISE_PATH, LAND_PATH, MAP_H, MAP_W, NILE_PATH, project } from '@/lib/planner/map';
 import { PLACE_IDS, PLACES, type PlaceId } from '@/lib/planner/places';
 import { addPlace, buildTrip, clampNights, fromQuery, moveStop, removePlace, toQuery, type RouteState, type Stop, type TripLeg } from '@/lib/planner/route';
 import { similarPackage, type PricedPackage } from '@/lib/planner/similar';
+import { routeSummary } from '@/lib/planner/summary';
 
 export interface PlannerTour { slug: string; title: string }
 
@@ -56,6 +60,8 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
   }, [route, ready]);
 
   const trip = useMemo(() => buildTrip(route), [route]);
+  const query = toQuery(route);
+  const summary = useMemo(() => routeSummary(query), [query]);
   const similar = useMemo(() => similarPackage(trip, packages), [trip, packages]);
   const legs = [...trip.start, ...trip.stops.flatMap((s) => s.arrive), ...trip.end];
   const order = new Map(trip.stops.map((s, i) => [s.id, i + 1]));
@@ -242,6 +248,26 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
           </>
         )}
       </section>
+
+      {summary ? (
+        <section className="tp-send" aria-labelledby="h-planner-send">
+          <div>
+            <h2 id="h-planner-send">Send us this route</h2>
+            <p>We’ll check it, suggest anything we’d change, and send back a day-by-day plan with a firm price. It’s free, with no obligation.</p>
+            <p className="tp-send__route">{summary.text}</p>
+            <p>
+              Rather talk it through?{' '}
+              <TrackedWhatsApp
+                href={whatsappUrl(`Hello, I’ve planned this route through Egypt: ${summary.text}\nhttps://travel2egypt.org${summary.path}`)}
+                location="planner"
+              >
+                Send this route on WhatsApp
+              </TrackedWhatsApp>
+            </p>
+          </div>
+          <LeadForm source="planner" locale="en" tone="light" headingId="h-planner-send" prefill={{ kind: 'trip', route: query, durationDays: summary.days }} />
+        </section>
+      ) : null}
     </div>
   );
 }

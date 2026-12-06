@@ -37,7 +37,7 @@ export interface AutouraLeadResult {
 export function toAutouraLead(
   reference: string,
   lead: LeadInput,
-  extra: { brand: RoutedBrand; site: string; budgetLabel: string | null; journeyLabel: string | null },
+  extra: { brand: RoutedBrand; site: string; budgetLabel: string | null; journeyLabel: string | null; route?: { text: string; url: string } | null },
 ) {
   const estimate =
     lead.estimatedTotal != null ? `${lead.estimatedTotal} ${lead.estimatedCurrency ?? 'USD'}` : null;
@@ -58,7 +58,10 @@ export function toAutouraLead(
     budget: extra.budgetLabel,
     tour_title: lead.tourTitle ?? lead.tourSlug,
     tour_url: lead.tourSlug ? `${extra.site}/${lead.tourSlug}` : null,
-    notes: lead.notes,
+    // Autoura has no route field: it goes first in the notes, which the CRM shows as the message.
+    notes: extra.route
+      ? [`Route: ${extra.route.text}\n${extra.route.url}`, lead.notes].filter(Boolean).join('\n\n')
+      : lead.notes,
     page_url: lead.pagePath ? `${extra.site}${lead.pagePath}` : null,
     utm: lead.utm,
     enquiry_type: lead.enquiryType,

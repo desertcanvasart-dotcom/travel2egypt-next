@@ -47,11 +47,13 @@ export const LEAD_SOURCES = [
   'theme_hub',
   'theme_hero',
   'theme_end',
+  // "Design your own Egypt" planner (2026-12-06)
+  'planner',
 ] as const;
 export type LeadSource = (typeof LEAD_SOURCES)[number];
 
 /** What the enquiry is about, beyond kind (2026-11-10): leads.enquiry_type. */
-export const ENQUIRY_TYPES = ['small_group'] as const;
+export const ENQUIRY_TYPES = ['small_group', 'custom_route'] as const;
 export type EnquiryType = (typeof ENQUIRY_TYPES)[number];
 
 export const DAY_BANDS = ['3-5', '6-9', '10-14', '15+'] as const;
@@ -112,10 +114,13 @@ export interface LeadInput {
   referrerDomain: string | null;
   /** Raw answer: a string (radio, text, days band, ages) or the multi-select array. */
   styleAnswer: string | string[] | null;
-  /** 'small_group' for the small-group hub's forms; null otherwise. */
+  /** 'small_group' for the small-group hub's forms, 'custom_route' for the planner; null otherwise. */
   enquiryType: EnquiryType | null;
   /** Small group: the "Which departure?" answer as shown ("Not sure" allowed). */
   departure: string | null;
+  /** Planner link query ("?route=cairo,luxor-2"). Shape only: the server reads it with routeSummary(), which keeps
+   *  known places. Not resolved here, so the planner's tables stay out of every page that has the form. */
+  route: string | null;
 }
 
 export type LeadValidation =
@@ -127,6 +132,7 @@ export type LeadValidation =
 const EMAIL_RE = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i;
 const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
 const DATE_RE = /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/;
+const ROUTE_RE = /^\?route=[a-z0-9,-]{1,400}(&nile=road)?$/;
 const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'] as const;
 
 function str(v: unknown, max: number): string | null {
@@ -250,6 +256,10 @@ export function normalizeLead(body: unknown): LeadValidation {
       styleAnswer: kind === 'trip' ? styleAnswerOf(b.styleAnswer) : null,
       enquiryType: kind === 'trip' ? oneOf(b.enquiryType, ENQUIRY_TYPES) : null,
       departure: kind === 'trip' && b.enquiryType === 'small_group' ? str(b.departure, 200) : null,
+      route:
+        kind === 'trip' && b.enquiryType === 'custom_route' && typeof b.route === 'string' && ROUTE_RE.test(b.route)
+          ? b.route
+          : null,
     },
   };
 }

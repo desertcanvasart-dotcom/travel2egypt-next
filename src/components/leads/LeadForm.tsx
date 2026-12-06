@@ -51,6 +51,8 @@ export interface LeadPrefill {
   interest?: string;
   /** Journey the form opened from (journey pages Phase A): adds its style question. */
   journey?: JourneyKey;
+  /** Planner route as its link query: sent with the enquiry. The route sets the days, so "How many days?" is hidden. */
+  route?: string;
   /** Small-group enquiry (2026-11-10): adds "Which departure?", hides "How many days?". */
   enquiryType?: EnquiryType;
   /** The departures the "Which departure?" select lists (EN slug → label). */
@@ -153,6 +155,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const sq = journey ? STYLE_QUESTIONS[journey][L] : null;
   const isSmallGroup = !isDay && prefill?.enquiryType === 'small_group';
   const departures = isSmallGroup ? prefill?.departureOptions ?? [] : [];
+  const route = !isDay && !isSmallGroup ? prefill?.route : undefined;
   const [state, setState] = useState<State>({ phase: 'idle' });
   const [fieldError, setFieldError] = useState<string | null>(null);
 
@@ -179,7 +182,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
     const dep = isSmallGroup ? departures.find((d) => d.value === get('departure')) : undefined;
     const tourSlug = isSmallGroup ? dep?.value : prefill?.tourSlug;
     const tourTitle = isSmallGroup ? dep?.title : prefill?.tourTitle;
-    const typeParam = isSmallGroup ? { type: 'small_group' } : {};
+    const typeParam = isSmallGroup ? { type: 'small_group' } : route ? { type: 'custom_route' } : {};
     setState({ phase: 'sending' });
     setFieldError(null);
     try {
@@ -195,7 +198,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           travelMonth: !isDay && !exact ? get('travelMonth') : undefined,
           startDate: isDay || exact ? get('startDate') : undefined,
           endDate: !isDay && exact ? get('endDate') : undefined,
-          days: isDay || isSmallGroup ? undefined : get('days'),
+          days: isDay || isSmallGroup ? undefined : route ? dayBandFor(prefill?.durationDays) : get('days'),
           adults: get('adults'),
           children: get('children'),
           childAges: get('childAges'),
@@ -205,7 +208,8 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           notes: get('notes'),
           tourSlug,
           tourTitle,
-          enquiryType: isSmallGroup ? 'small_group' : undefined,
+          enquiryType: isSmallGroup ? 'small_group' : route ? 'custom_route' : undefined,
+          route,
           departure: isSmallGroup ? dep?.label ?? 'Not sure' : undefined,
           journey,
           interest: prefill?.interest ?? prefill?.hub,
@@ -386,7 +390,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           </fieldset>
 
           <div className="lead-row">
-            {!isSmallGroup && (
+            {!isSmallGroup && !route && (
               <div className="lead-field">
                 <label htmlFor={id('days')}>{sq?.kind === 'days' ? sq.label : c.howManyDays}</label>
                 <select id={id('days')} name="days" defaultValue={prefill?.days ?? dayBandFor(prefill?.durationDays)}>
