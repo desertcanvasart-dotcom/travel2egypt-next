@@ -61,6 +61,9 @@ export function toAutouraLead(
     notes: lead.notes,
     page_url: lead.pagePath ? `${extra.site}${lead.pagePath}` : null,
     utm: lead.utm,
+    // The visit's first page and the site it came from (page_url is the page the form was sent from).
+    landing_page: lead.landingPage,
+    referrer_domain: lead.referrerDomain,
     enquiry_type: lead.enquiryType,
     journey: extra.journeyLabel,
     style_answer: lead.styleAnswer,
