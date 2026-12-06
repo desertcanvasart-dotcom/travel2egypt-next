@@ -1,0 +1,107 @@
+[
+ {
+  "code": "T2E-DT-LXR-18",
+  "templateId": "00a6e423-c6d4-439b-bd17-84a753df8d08",
+  "name": "Luxor Hot-Air Balloon over the West Bank: Sunrise or After-Sunrise Flight",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 78.09,
+    "2": 72.51,
+    "3": 73.25,
+    "4": 71.67,
+    "5": 70.72,
+    "6": 70.09,
+    "7": 69.64,
+    "8": 69.3
+   },
+   "es": {
+    "1": 78.09,
+    "2": 72.51,
+    "3": 73.25,
+    "4": 71.67,
+    "5": 70.72,
+    "6": 70.09,
+    "7": 69.64,
+    "8": 69.3
+   },
+   "ja": {
+    "1": 78.09,
+    "2": 72.51,
+    "3": 73.25,
+    "4": 71.67,
+    "5": 70.72,
+    "6": 70.09,
+    "7": 69.64,
+    "8": 69.3
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Local Transfer ",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "After Sunrise Balloon ",
+     "qty": 1,
+     "costEur": 51.486,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Local Transfer ",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "After Sunrise Balloon ",
+     "qty": 1,
+     "costEur": 51.486,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Local Transfer ",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "After Sunrise Balloon ",
+     "qty": 1,
+     "costEur": 51.486,
+     "perPerson": true
+    }
+   ]
+  }
+ }
+]

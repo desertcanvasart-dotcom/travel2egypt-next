@@ -62,6 +62,23 @@ export const MAP = {
   'T2E-DT-LXR-12': 'esna-el-kab-and-gebel-silsila-from-luxor',
   // Mapped 1 Dec 2026 (owner: "map the 4 Autoura tours to pages"): same sites, same day plan.
   'T2E-DT-CAI-09': 'giza-pyramids-sultan-hassan-and-khan-el-khalili',
+  // Group A day tours (owner, 6 Dec 2026: "go with group A"): drafts made on 5 Dec, fixed to the page's own inclusions.
+  'T2E-DT-ASW-12': 'abu-simbel-by-car-from-aswan',
+  'T2E-DT-CAI-26': 'minya-day-tour',
+  'T2E-DT-CAI-29': 'private-tour-day-tour-to-alexandria-from-cairo',
+  // Priced on the After Sunrise flight (owner, 6 Dec): the page's From; the sunrise flight costs a little more.
+  'T2E-DT-LXR-18': 'skyward-solitude-private-luxor-sunrise-hot-air-balloon-experience',
+  // Experiences (owner, 6 Dec): no guide; Sound & Light assistant / driver tip / water rows where the page includes them.
+  'T2E-DT-LXR-20': 'private-tour-local-market-with-horse-carriage',
+  'T2E-DT-ASW-13': 'aswan-felucca-adventure',
+  'T2E-DT-ASW-14': 'private-tour-aswan-bird-watching-tour',
+  // Tanoura (owner, 6 Dec): ticket EGP 100 pp, OUTSIDE-DINNER car, S&L assistant/tip/water, no guide
+  'T2E-DT-CAI-24': 'sufi-dance-tanoura-show-in-the-wikala-of-el-ghoury',
+  // Marsa Alam to the Nile by road (owner, 6 Dec): day city = sightseeing city (Luxor/Aswan guide), Marsa Alam day-trip car
+  'T2E-DT-RMF-01': 'aswan-city-tour-from-marsa-alam',
+  'T2E-DT-RMF-08': 'luxor-full-day-excursion-from-marsa-alam',
+  // Cairo by plane from Marsa Alam (owner, 6 Dec): engine Cairo side + North Hotels return car added by hand (see JSON handAdded); flights excluded
+  'T2E-DT-RMF-03': 'marsa-alam-to-cairo-full-day-tour-by-plane',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',

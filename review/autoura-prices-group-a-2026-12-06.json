@@ -1,0 +1,749 @@
+[
+ {
+  "code": "T2E-DT-ASW-12",
+  "templateId": "0cf7ea22-fc4b-4074-9f22-480d0c53bcae",
+  "name": "Abu Simbel by Car from Aswan: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 267.17,
+    "2": 145.58,
+    "3": 123.04,
+    "4": 98.28,
+    "5": 83.42,
+    "6": 73.52,
+    "7": 66.44,
+    "8": 61.13
+   },
+   "es": {
+    "1": 289.48,
+    "2": 156.73,
+    "3": 130.48,
+    "4": 103.86,
+    "5": 87.88,
+    "6": 77.23,
+    "7": 69.63,
+    "8": 63.92
+   },
+   "ja": {
+    "1": 322.95,
+    "2": 173.47,
+    "3": 141.64,
+    "4": 112.22,
+    "5": 94.58,
+    "6": 82.81,
+    "7": 74.41,
+    "8": 68.1
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ABU-SIMBEL",
+     "qty": 1,
+     "costEur": 141.5865,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abu Simbel Temple",
+     "qty": 1,
+     "costEur": 14.1072,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ABU-SIMBEL",
+     "qty": 1,
+     "costEur": 141.5865,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abu Simbel Temple",
+     "qty": 1,
+     "costEur": 14.1072,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ABU-SIMBEL",
+     "qty": 1,
+     "costEur": 141.5865,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abu Simbel Temple",
+     "qty": 1,
+     "costEur": 14.1072,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-26",
+  "templateId": "57872e1d-4564-4b1e-82a8-cb54a58f93a0",
+  "name": "Minya Day Tour from Cairo: Beni Hassan, Amarna, Hermopolis & Tuna el-Gebel",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 197.52,
+    "2": 112.18,
+    "3": 91.17,
+    "4": 75.09,
+    "5": 65.44,
+    "6": 59.01,
+    "7": 54.41,
+    "8": 50.96
+   },
+   "es": {
+    "1": 219.83,
+    "2": 123.33,
+    "3": 98.61,
+    "4": 80.67,
+    "5": 69.9,
+    "6": 62.72,
+    "7": 57.6,
+    "8": 53.75
+   },
+   "ja": {
+    "1": 253.29,
+    "2": 140.07,
+    "3": 109.76,
+    "4": 89.03,
+    "5": 76.59,
+    "6": 68.3,
+    "7": 62.38,
+    "8": 57.94
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-MINYA",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Beni Hassan Tomb",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Amarna",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hermopolis Magna",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Tuna el-Gebel",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-MINYA",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Beni Hassan Tomb",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Amarna",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hermopolis Magna",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Tuna el-Gebel",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-MINYA",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Beni Hassan Tomb",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Amarna",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hermopolis Magna",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Tuna el-Gebel",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-29",
+  "templateId": "7dadec8c-0bfe-4bde-9587-db5cd71263ff",
+  "name": "Alexandria Day Trip from Cairo: Catacombs, Pompey’s Pillar, the National Museum & the Roman Amphitheatre",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 209.12,
+    "2": 118.2,
+    "3": 89.76,
+    "4": 74.14,
+    "5": 64.77,
+    "6": 58.52,
+    "7": 54.06,
+    "8": 50.71
+   },
+   "es": {
+    "1": 231.43,
+    "2": 129.36,
+    "3": 97.19,
+    "4": 79.72,
+    "5": 69.23,
+    "6": 62.24,
+    "7": 57.25,
+    "8": 53.5
+   },
+   "ja": {
+    "1": 264.9,
+    "2": 146.09,
+    "3": 108.35,
+    "4": 88.08,
+    "5": 75.92,
+    "6": 67.82,
+    "7": 62.03,
+    "8": 57.69
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL -TO-ALEXANDRIA",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Alexandria National Museum",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL -TO-ALEXANDRIA",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Alexandria National Museum",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL -TO-ALEXANDRIA",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Alexandria National Museum",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  }
+ }
+]

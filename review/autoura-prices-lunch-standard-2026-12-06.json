@@ -1,0 +1,9877 @@
+[
+ {
+  "code": "T2E-DT-ALX-01",
+  "templateId": "1b171bf6-d347-43d7-a3bf-5ce69acb6453",
+  "name": "Full Day Private Tour in Alexandria: What the City Actually Holds",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 142.62,
+    "2": 93.65,
+    "3": 81.79,
+    "4": 72.51,
+    "5": 66.95,
+    "6": 63.24,
+    "7": 60.59,
+    "8": 58.6
+   },
+   "es": {
+    "1": 164.94,
+    "2": 104.81,
+    "3": 89.23,
+    "4": 78.09,
+    "5": 71.41,
+    "6": 66.95,
+    "7": 63.77,
+    "8": 61.39
+   },
+   "ja": {
+    "1": 198.4,
+    "2": 121.54,
+    "3": 100.38,
+    "4": 86.46,
+    "5": 78.1,
+    "6": 72.53,
+    "7": 68.55,
+    "8": 65.57
+   }
+  },
+  "missing": [],
+  "lunch": "alexandria: Fish Market Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": false,
+   "es": false,
+   "ja": false
+  },
+  "notes": [
+   "Does not affect 1–8 travellers, but Autoura's Publish panel needs it: No exact transport rate for bus (day_tour/full_day) in Alexandria. Add it in Rates → Transportation. (13–45 travellers)"
+  ],
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-DAY-TOUR",
+     "qty": 1,
+     "costEur": 29.8619,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Graeco-Roman Museum",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Serapeum of Alexandria",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-DAY-TOUR",
+     "qty": 1,
+     "costEur": 29.8619,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Graeco-Roman Museum",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Serapeum of Alexandria",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-DAY-TOUR",
+     "qty": 1,
+     "costEur": 29.8619,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Graeco-Roman Museum",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Serapeum of Alexandria",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ALX-02",
+  "templateId": "46f0d17b-ed55-4cec-98fb-f7f475791a7f",
+  "name": "Cairo Day Trip from Alexandria: Giza Pyramids, the Egyptian Museum & Khan El Khalili",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 198.18,
+    "2": 124,
+    "3": 117.86,
+    "4": 100.85,
+    "5": 90.64,
+    "6": 83.84,
+    "7": 78.98,
+    "8": 75.33
+   },
+   "es": {
+    "1": 220.49,
+    "2": 135.15,
+    "3": 125.3,
+    "4": 106.43,
+    "5": 95.1,
+    "6": 87.55,
+    "7": 82.16,
+    "8": 78.12
+   },
+   "ja": {
+    "1": 253.95,
+    "2": 151.88,
+    "3": 136.45,
+    "4": 114.79,
+    "5": 101.8,
+    "6": 93.13,
+    "7": 86.94,
+    "8": 82.3
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-CAIRO",
+     "qty": 1,
+     "costEur": 68.648,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-CAIRO",
+     "qty": 1,
+     "costEur": 68.648,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-CAIRO",
+     "qty": 1,
+     "costEur": 68.648,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ALX-03",
+  "templateId": "69841f5a-ece7-459d-81e8-c17372638720",
+  "name": "Memphis, Saqqara & Dahshur: Private Day Trip from Alexandria",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 184.57,
+    "2": 110.39,
+    "3": 104.25,
+    "4": 87.24,
+    "5": 77.03,
+    "6": 70.23,
+    "7": 65.37,
+    "8": 61.72
+   },
+   "es": {
+    "1": 206.88,
+    "2": 121.54,
+    "3": 111.69,
+    "4": 92.82,
+    "5": 81.49,
+    "6": 73.95,
+    "7": 68.55,
+    "8": 64.51
+   },
+   "ja": {
+    "1": 240.35,
+    "2": 138.27,
+    "3": 122.84,
+    "4": 101.18,
+    "5": 88.19,
+    "6": 79.52,
+    "7": 73.33,
+    "8": 68.69
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-CAIRO",
+     "qty": 1,
+     "costEur": 68.648,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dahshur",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-CAIRO",
+     "qty": 1,
+     "costEur": 68.648,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dahshur",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-CAIRO",
+     "qty": 1,
+     "costEur": 68.648,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dahshur",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-01",
+  "templateId": "9b70f3c7-8a02-41f9-a761-f266e5cba55e",
+  "name": "Aswan Full-Day City Tour: High Dam, Philae & the Unfinished Obelisk",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 152.7,
+    "2": 95.19,
+    "3": 82.98,
+    "4": 71.66,
+    "5": 64.86,
+    "6": 60.33,
+    "7": 57.1,
+    "8": 54.67
+   },
+   "es": {
+    "1": 175.01,
+    "2": 106.35,
+    "3": 90.42,
+    "4": 77.23,
+    "5": 69.32,
+    "6": 64.05,
+    "7": 60.29,
+    "8": 57.46
+   },
+   "ja": {
+    "1": 208.48,
+    "2": 123.08,
+    "3": 101.57,
+    "4": 85.6,
+    "5": 76.02,
+    "6": 69.63,
+    "7": 65.07,
+    "8": 61.64
+   }
+  },
+  "missing": [],
+  "lunch": "aswan: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → Obelisk / High Dam / Philae → Hotel",
+     "qty": 1,
+     "costEur": 29.2612,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → Obelisk / High Dam / Philae → Hotel",
+     "qty": 1,
+     "costEur": 29.2612,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → Obelisk / High Dam / Philae → Hotel",
+     "qty": 1,
+     "costEur": 29.2612,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-04",
+  "templateId": "3b4ae510-e036-4363-b433-faa2883b02c4",
+  "name": "Edfu, El Kab & Gebel Silsila: Private Day Tour from Aswan",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 242.39,
+    "2": 139.81,
+    "3": 119.53,
+    "4": 98.96,
+    "5": 86.61,
+    "6": 78.39,
+    "7": 72.51,
+    "8": 68.1
+   },
+   "es": {
+    "1": 264.7,
+    "2": 150.97,
+    "3": 126.97,
+    "4": 104.54,
+    "5": 91.08,
+    "6": 82.1,
+    "7": 75.7,
+    "8": 70.89
+   },
+   "ja": {
+    "1": 298.16,
+    "2": 167.7,
+    "3": 138.12,
+    "4": 112.9,
+    "5": 97.77,
+    "6": 87.68,
+    "7": 80.48,
+    "8": 75.07
+   }
+  },
+  "missing": [],
+  "lunch": "elkab: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ELKAB",
+     "qty": 1,
+     "costEur": 112.3253,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "El-Kab Tombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gebel al-Silsila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ELKAB",
+     "qty": 1,
+     "costEur": 112.3253,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "El-Kab Tombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gebel al-Silsila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ELKAB",
+     "qty": 1,
+     "costEur": 112.3253,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "El-Kab Tombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gebel al-Silsila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-05",
+  "templateId": "ed22df27-924c-495e-8bd2-11559cf3bbe9",
+  "name": "Aswan to Luxor by Road: Private Day Tour with Kom Ombo & Edfu",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 237.22,
+    "2": 136.49,
+    "3": 111.91,
+    "4": 92.87,
+    "5": 81.45,
+    "6": 73.83,
+    "7": 68.39,
+    "8": 64.31
+   },
+   "es": {
+    "1": 259.53,
+    "2": 147.64,
+    "3": 119.35,
+    "4": 98.45,
+    "5": 85.91,
+    "6": 77.55,
+    "7": 71.58,
+    "8": 67.1
+   },
+   "ja": {
+    "1": 293,
+    "2": 164.38,
+    "3": 130.5,
+    "4": 106.82,
+    "5": 92.6,
+    "6": 83.13,
+    "7": 76.36,
+    "8": 71.29
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "kom ombo - Edfu - Luxor",
+     "qty": 1,
+     "costEur": 109.4936,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Kom Ombo Temple",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "kom ombo - Edfu - Luxor",
+     "qty": 1,
+     "costEur": 109.4936,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Kom Ombo Temple",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "kom ombo - Edfu - Luxor",
+     "qty": 1,
+     "costEur": 109.4936,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Kom Ombo Temple",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-12",
+  "templateId": "0cf7ea22-fc4b-4074-9f22-480d0c53bcae",
+  "name": "Abu Simbel by Car from Aswan: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 277.57,
+    "2": 155.98,
+    "3": 133.44,
+    "4": 108.68,
+    "5": 93.82,
+    "6": 83.92,
+    "7": 76.84,
+    "8": 71.53
+   },
+   "es": {
+    "1": 299.88,
+    "2": 167.13,
+    "3": 140.88,
+    "4": 114.26,
+    "5": 98.28,
+    "6": 87.63,
+    "7": 80.03,
+    "8": 74.32
+   },
+   "ja": {
+    "1": 333.35,
+    "2": 183.87,
+    "3": 152.04,
+    "4": 122.62,
+    "5": 104.98,
+    "6": 93.21,
+    "7": 84.81,
+    "8": 78.5
+   }
+  },
+  "missing": [],
+  "lunch": "abu simbel: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ABU-SIMBEL",
+     "qty": 1,
+     "costEur": 141.5865,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abu Simbel Temple",
+     "qty": 1,
+     "costEur": 14.1072,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ABU-SIMBEL",
+     "qty": 1,
+     "costEur": 141.5865,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abu Simbel Temple",
+     "qty": 1,
+     "costEur": 14.1072,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ASWAN-TO-ABU-SIMBEL",
+     "qty": 1,
+     "costEur": 141.5865,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abu Simbel Temple",
+     "qty": 1,
+     "costEur": 14.1072,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-13",
+  "templateId": "1fe78c91-9318-447b-a7aa-3fd5542cb73a",
+  "name": "Aswan Felucca Sail with Lunch on a Nile Beach: Private Boat",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 50.62,
+    "2": 33.33,
+    "3": 27.57,
+    "4": 24.69,
+    "5": 22.96,
+    "6": 21.81,
+    "7": 20.99,
+    "8": 22.32
+   },
+   "es": {
+    "1": 50.62,
+    "2": 33.33,
+    "3": 27.57,
+    "4": 24.69,
+    "5": 22.96,
+    "6": 21.81,
+    "7": 20.99,
+    "8": 22.32
+   },
+   "ja": {
+    "1": 50.62,
+    "2": 33.33,
+    "3": 27.57,
+    "4": 24.69,
+    "5": 22.96,
+    "6": 21.81,
+    "7": 20.99,
+    "8": 22.32
+   }
+  },
+  "missing": [],
+  "lunch": "aswan: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-01",
+  "templateId": "f185ff8d-9390-4e5a-98df-dc8f74092427",
+  "name": "Giza Pyramids & Grand Egyptian Museum: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 177.21,
+    "2": 121.99,
+    "3": 106.93,
+    "4": 96.89,
+    "5": 90.86,
+    "6": 86.85,
+    "7": 83.98,
+    "8": 81.83
+   },
+   "es": {
+    "1": 199.52,
+    "2": 133.14,
+    "3": 114.36,
+    "4": 102.47,
+    "5": 95.33,
+    "6": 90.57,
+    "7": 87.17,
+    "8": 84.62
+   },
+   "ja": {
+    "1": 232.98,
+    "2": 149.88,
+    "3": 125.52,
+    "4": 110.83,
+    "5": 102.02,
+    "6": 96.14,
+    "7": 91.95,
+    "8": 88.8
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-02",
+  "templateId": "123df665-cc92-4617-a58f-dd621d79472f",
+  "name": "Cairo in a Day: Egyptian Museum, Coptic Cairo & Khan El Khalili",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 142.18,
+    "2": 86.96,
+    "3": 71.9,
+    "4": 61.86,
+    "5": 55.84,
+    "6": 51.82,
+    "7": 48.95,
+    "8": 46.8
+   },
+   "es": {
+    "1": 164.49,
+    "2": 98.11,
+    "3": 79.34,
+    "4": 67.44,
+    "5": 60.3,
+    "6": 55.54,
+    "7": 52.14,
+    "8": 49.59
+   },
+   "ja": {
+    "1": 197.95,
+    "2": 114.85,
+    "3": 90.49,
+    "4": 75.8,
+    "5": 66.99,
+    "6": 61.12,
+    "7": 56.92,
+    "8": 53.77
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-03",
+  "templateId": "1be8d916-f83f-4114-8783-a53943aa2598",
+  "name": "Private Day Tour: Memphis, Saqqara & Dahshur from Cairo",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 146.64,
+    "2": 91.42,
+    "3": 76.36,
+    "4": 66.32,
+    "5": 60.3,
+    "6": 56.28,
+    "7": 53.41,
+    "8": 51.26
+   },
+   "es": {
+    "1": 168.95,
+    "2": 102.58,
+    "3": 83.8,
+    "4": 71.9,
+    "5": 64.76,
+    "6": 60,
+    "7": 56.6,
+    "8": 54.05
+   },
+   "ja": {
+    "1": 202.42,
+    "2": 119.31,
+    "3": 94.95,
+    "4": 80.27,
+    "5": 71.45,
+    "6": 65.58,
+    "7": 61.38,
+    "8": 58.23
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dahshur",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dahshur",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dahshur",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-04",
+  "templateId": "7d2d3101-9c59-471f-b557-e4264225c86e",
+  "name": "Private Day Tour: Memphis & Saqqara, Then Islamic Cairo",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 153.78,
+    "2": 98.56,
+    "3": 83.5,
+    "4": 73.46,
+    "5": 67.44,
+    "6": 63.42,
+    "7": 60.55,
+    "8": 58.4
+   },
+   "es": {
+    "1": 176.09,
+    "2": 109.72,
+    "3": 90.94,
+    "4": 79.04,
+    "5": 71.9,
+    "6": 67.14,
+    "7": 63.74,
+    "8": 61.19
+   },
+   "ja": {
+    "1": 209.56,
+    "2": 126.45,
+    "3": 102.09,
+    "4": 87.41,
+    "5": 78.59,
+    "6": 72.72,
+    "7": 68.52,
+    "8": 65.37
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Serapeum of Saqqara",
+     "qty": 1,
+     "costEur": 5.1486,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Serapeum of Saqqara",
+     "qty": 1,
+     "costEur": 5.1486,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Serapeum of Saqqara",
+     "qty": 1,
+     "costEur": 5.1486,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-05",
+  "templateId": "e27312ed-a7ae-4389-9308-e83f68129683",
+  "name": "Private Day Tour: Memphis, Saqqara, the Citadel of Saladin & Khan El-Khalili from Cairo",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 155.56,
+    "2": 100.35,
+    "3": 85.29,
+    "4": 75.25,
+    "5": 69.22,
+    "6": 65.21,
+    "7": 62.34,
+    "8": 60.19
+   },
+   "es": {
+    "1": 177.88,
+    "2": 111.5,
+    "3": 92.72,
+    "4": 80.82,
+    "5": 73.68,
+    "6": 68.93,
+    "7": 65.53,
+    "8": 62.98
+   },
+   "ja": {
+    "1": 211.34,
+    "2": 128.23,
+    "3": 103.88,
+    "4": 89.19,
+    "5": 80.38,
+    "6": 74.5,
+    "7": 70.31,
+    "8": 67.16
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-06",
+  "templateId": "572be71a-7f6e-4f6b-96b0-877b5c5dca1a",
+  "name": "Pyramids of Giza, the Sphinx & Old Cairo — Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 145.52,
+    "2": 90.31,
+    "3": 75.25,
+    "4": 65.21,
+    "5": 59.18,
+    "6": 55.17,
+    "7": 52.3,
+    "8": 50.15
+   },
+   "es": {
+    "1": 167.84,
+    "2": 101.46,
+    "3": 82.68,
+    "4": 70.78,
+    "5": 63.65,
+    "6": 58.89,
+    "7": 55.49,
+    "8": 52.94
+   },
+   "ja": {
+    "1": 201.3,
+    "2": 118.19,
+    "3": 93.84,
+    "4": 79.15,
+    "5": 70.34,
+    "6": 64.46,
+    "7": 60.27,
+    "8": 57.12
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-08",
+  "templateId": "8a29dd91-bf53-4638-9111-8a5f2ddfe622",
+  "name": "Private Tour: The Grand Old Cairo Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 131.13,
+    "2": 75.92,
+    "3": 60.86,
+    "4": 50.82,
+    "5": 44.79,
+    "6": 40.78,
+    "7": 37.91,
+    "8": 35.76
+   },
+   "es": {
+    "1": 153.45,
+    "2": 87.07,
+    "3": 68.29,
+    "4": 56.39,
+    "5": 49.25,
+    "6": 44.5,
+    "7": 41.1,
+    "8": 38.55
+   },
+   "ja": {
+    "1": 186.91,
+    "2": 103.8,
+    "3": 79.45,
+    "4": 64.76,
+    "5": 55.95,
+    "6": 50.07,
+    "7": 45.88,
+    "8": 42.73
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Bab Zuwaila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ibn Tolun Mosque",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al-Azhar Park",
+     "qty": 1,
+     "costEur": 1.2872,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Bab Zuwaila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ibn Tolun Mosque",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al-Azhar Park",
+     "qty": 1,
+     "costEur": 1.2872,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Bab Zuwaila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ibn Tolun Mosque",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al-Azhar Park",
+     "qty": 1,
+     "costEur": 1.2872,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-09",
+  "templateId": "4a0d3481-d62a-4e2f-840a-cccd6fe6f120",
+  "name": "Giza Pyramids, the Citadel Mosques & Khan el-Khalili — One Day in Cairo",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 151.77,
+    "2": 96.55,
+    "3": 81.49,
+    "4": 71.45,
+    "5": 65.43,
+    "6": 61.41,
+    "7": 58.55,
+    "8": 56.39
+   },
+   "es": {
+    "1": 174.08,
+    "2": 107.71,
+    "3": 88.93,
+    "4": 77.03,
+    "5": 69.89,
+    "6": 65.13,
+    "7": 61.73,
+    "8": 59.18
+   },
+   "ja": {
+    "1": 207.55,
+    "2": 124.44,
+    "3": 100.09,
+    "4": 85.4,
+    "5": 76.59,
+    "6": 70.71,
+    "7": 66.51,
+    "8": 63.37
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mosque- Madrassa Sultan Hassan",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mosque- Madrassa Sultan Hassan",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mosque- Madrassa Sultan Hassan",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-10",
+  "templateId": "abdb7665-dedd-42c5-9bf4-52682612342c",
+  "name": "The Grand Islamic Cairo Day Tour: Six Centuries in One Day",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 158.69,
+    "2": 103.47,
+    "3": 88.41,
+    "4": 78.37,
+    "5": 72.35,
+    "6": 68.33,
+    "7": 65.46,
+    "8": 63.31
+   },
+   "es": {
+    "1": 181,
+    "2": 114.62,
+    "3": 95.85,
+    "4": 83.95,
+    "5": 76.81,
+    "6": 72.05,
+    "7": 68.65,
+    "8": 66.1
+   },
+   "ja": {
+    "1": 214.46,
+    "2": 131.36,
+    "3": 107,
+    "4": 92.31,
+    "5": 83.5,
+    "6": 77.63,
+    "7": 73.43,
+    "8": 70.28
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ibn Tolun Mosque",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gayer Anderson Museum",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mosque- Madrassa Sultan Hassan",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Bayt al-Suhaymi",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ibn Tolun Mosque",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gayer Anderson Museum",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mosque- Madrassa Sultan Hassan",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Bayt al-Suhaymi",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ibn Tolun Mosque",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gayer Anderson Museum",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mosque- Madrassa Sultan Hassan",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Bayt al-Suhaymi",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-11",
+  "templateId": "9cc4dd9c-c31b-4a95-82f9-42e218c1cf54",
+  "name": "Egyptian Museum, the Citadel, Al-Muizz Street & Khan El Khalili: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 155.56,
+    "2": 100.35,
+    "3": 85.29,
+    "4": 75.25,
+    "5": 69.22,
+    "6": 65.21,
+    "7": 62.34,
+    "8": 60.19
+   },
+   "es": {
+    "1": 177.88,
+    "2": 111.5,
+    "3": 92.72,
+    "4": 80.82,
+    "5": 73.68,
+    "6": 68.93,
+    "7": 65.53,
+    "8": 62.98
+   },
+   "ja": {
+    "1": 211.34,
+    "2": 128.23,
+    "3": 103.88,
+    "4": 89.19,
+    "5": 80.38,
+    "6": 74.5,
+    "7": 70.31,
+    "8": 67.16
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Salah Eldin Citadel",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Al Muizz Street",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-12",
+  "templateId": "6bf7c6b5-3b19-496d-8bfd-bb58688fdcdb",
+  "name": "Giza Pyramids, the Sphinx, the Egyptian Museum & Khan El Khalili: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 160.25,
+    "2": 105.03,
+    "3": 89.97,
+    "4": 79.93,
+    "5": 73.91,
+    "6": 69.89,
+    "7": 67.02,
+    "8": 64.87
+   },
+   "es": {
+    "1": 182.56,
+    "2": 116.19,
+    "3": 97.41,
+    "4": 85.51,
+    "5": 78.37,
+    "6": 73.61,
+    "7": 70.21,
+    "8": 67.66
+   },
+   "ja": {
+    "1": 216.03,
+    "2": 132.92,
+    "3": 108.56,
+    "4": 93.88,
+    "5": 85.06,
+    "6": 79.19,
+    "7": 74.99,
+    "8": 71.84
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Egyptian Museum",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-13",
+  "templateId": "8a26d3ec-4285-4c56-b9ae-816918c1c334",
+  "name": "Meidum & Hawara Pyramids: Private Day Tour from Cairo",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 217.59,
+    "2": 119.42,
+    "3": 87.81,
+    "4": 71.17,
+    "5": 61.19,
+    "6": 54.53,
+    "7": 49.78,
+    "8": 46.21
+   },
+   "es": {
+    "1": 239.9,
+    "2": 130.58,
+    "3": 95.25,
+    "4": 76.75,
+    "5": 65.65,
+    "6": 58.25,
+    "7": 52.97,
+    "8": 49
+   },
+   "ja": {
+    "1": 273.36,
+    "2": 147.31,
+    "3": 106.41,
+    "4": 85.12,
+    "5": 72.35,
+    "6": 63.83,
+    "7": 57.75,
+    "8": 53.19
+   }
+  },
+  "missing": [],
+  "lunch": "fayoum: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-FAYOUM",
+     "qty": 1,
+     "costEur": 105.5463,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Pyramids of Meidum",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hawara Pyramid",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-FAYOUM",
+     "qty": 1,
+     "costEur": 105.5463,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Pyramids of Meidum",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hawara Pyramid",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-FAYOUM",
+     "qty": 1,
+     "costEur": 105.5463,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Pyramids of Meidum",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hawara Pyramid",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-15",
+  "templateId": "30004531-6f82-4fc3-8649-9d63a590ff6f",
+  "name": "Royal Mummies, Old Cairo & Khan El Khalili: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 149.54,
+    "2": 94.32,
+    "3": 79.26,
+    "4": 69.22,
+    "5": 63.2,
+    "6": 59.18,
+    "7": 56.31,
+    "8": 54.16
+   },
+   "es": {
+    "1": 171.85,
+    "2": 105.48,
+    "3": 86.7,
+    "4": 74.8,
+    "5": 67.66,
+    "6": 62.9,
+    "7": 59.5,
+    "8": 56.95
+   },
+   "ja": {
+    "1": 205.32,
+    "2": 122.21,
+    "3": 97.85,
+    "4": 83.17,
+    "5": 74.35,
+    "6": 68.48,
+    "7": 64.28,
+    "8": 61.14
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "National Museum of Egyptian Civilization",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mummies Room",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "National Museum of Egyptian Civilization",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mummies Room",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "National Museum of Egyptian Civilization",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Mummies Room",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hanging Church",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-16",
+  "templateId": "86c116b2-73e4-474c-b769-ef67ba96ba82",
+  "name": "Cairo in a Day by Plane from Luxor: Pyramids, the Grand Egyptian Museum & Khan El Khalili",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 337.39,
+    "2": 205.2,
+    "3": 175.27,
+    "4": 149.71,
+    "5": 134.37,
+    "6": 124.14,
+    "7": 116.84,
+    "8": 111.36
+   },
+   "es": {
+    "1": 359.7,
+    "2": 216.36,
+    "3": 182.71,
+    "4": 155.28,
+    "5": 138.83,
+    "6": 127.86,
+    "7": 120.03,
+    "8": 114.15
+   },
+   "ja": {
+    "1": 393.16,
+    "2": 233.09,
+    "3": 193.86,
+    "4": 163.65,
+    "5": 145.52,
+    "6": 133.44,
+    "7": 124.81,
+    "8": 118.33
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Airport ↔ Hotel",
+     "qty": 1,
+     "costEur": 15.4458,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Airport ↔ Hotel",
+     "qty": 1,
+     "costEur": 15.4458,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Airport ↔ Hotel",
+     "qty": 1,
+     "costEur": 15.4458,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Airport ↔ Hotel",
+     "qty": 1,
+     "costEur": 15.4458,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Airport ↔ Hotel",
+     "qty": 1,
+     "costEur": 15.4458,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Airport ↔ Hotel",
+     "qty": 1,
+     "costEur": 15.4458,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-17",
+  "templateId": "c15fada1-7f1d-41a8-9173-c1436ee6f69e",
+  "name": "Giza, Memphis & Saqqara: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 165.16,
+    "2": 109.94,
+    "3": 94.88,
+    "4": 84.84,
+    "5": 78.82,
+    "6": 74.8,
+    "7": 71.93,
+    "8": 69.78
+   },
+   "es": {
+    "1": 187.47,
+    "2": 121.09,
+    "3": 102.32,
+    "4": 90.42,
+    "5": 83.28,
+    "6": 78.52,
+    "7": 75.12,
+    "8": 72.57
+   },
+   "ja": {
+    "1": 220.93,
+    "2": 137.83,
+    "3": 113.47,
+    "4": 98.78,
+    "5": 89.97,
+    "6": 84.1,
+    "7": 79.9,
+    "8": 76.75
+   }
+  },
+  "missing": [],
+  "lunch": "cairo: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL- DAY TOUR",
+     "qty": 1,
+     "costEur": 39.4726,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Memphis",
+     "qty": 1,
+     "costEur": 3.7756,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Saqqara",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-26",
+  "templateId": "57872e1d-4564-4b1e-82a8-cb54a58f93a0",
+  "name": "Minya Day Tour from Cairo: Beni Hassan, Amarna, Hermopolis & Tuna el-Gebel",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 205.32,
+    "2": 119.98,
+    "3": 98.97,
+    "4": 82.89,
+    "5": 73.24,
+    "6": 66.81,
+    "7": 62.21,
+    "8": 58.76
+   },
+   "es": {
+    "1": 227.63,
+    "2": 131.13,
+    "3": 106.41,
+    "4": 88.47,
+    "5": 77.7,
+    "6": 70.52,
+    "7": 65.4,
+    "8": 61.55
+   },
+   "ja": {
+    "1": 261.09,
+    "2": 147.87,
+    "3": 117.56,
+    "4": 96.83,
+    "5": 84.39,
+    "6": 76.1,
+    "7": 70.18,
+    "8": 65.74
+   }
+  },
+  "missing": [],
+  "lunch": "minya: El Dar Darak 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-MINYA",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Beni Hassan Tomb",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Amarna",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hermopolis Magna",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Tuna el-Gebel",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-MINYA",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Beni Hassan Tomb",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Amarna",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hermopolis Magna",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Tuna el-Gebel",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL-TO-MINYA",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Beni Hassan Tomb",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Amarna",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hermopolis Magna",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Tuna el-Gebel",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-CAI-29",
+  "templateId": "7dadec8c-0bfe-4bde-9587-db5cd71263ff",
+  "name": "Alexandria Day Trip from Cairo: Catacombs, Pompey’s Pillar, the National Museum & the Roman Amphitheatre",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 216.92,
+    "2": 126,
+    "3": 97.56,
+    "4": 81.94,
+    "5": 72.57,
+    "6": 66.32,
+    "7": 61.86,
+    "8": 58.51
+   },
+   "es": {
+    "1": 239.23,
+    "2": 137.16,
+    "3": 104.99,
+    "4": 87.52,
+    "5": 77.03,
+    "6": 70.04,
+    "7": 65.05,
+    "8": 61.3
+   },
+   "ja": {
+    "1": 272.7,
+    "2": 153.89,
+    "3": 116.15,
+    "4": 95.88,
+    "5": 83.72,
+    "6": 75.62,
+    "7": 69.83,
+    "8": 65.49
+   }
+  },
+  "missing": [],
+  "lunch": "alexandria: Fish Market Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL -TO-ALEXANDRIA",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Alexandria National Museum",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL -TO-ALEXANDRIA",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Alexandria National Museum",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "HOTEL -TO-ALEXANDRIA",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Catacombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Pompey's Pillar",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Alexandria National Museum",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Ancient Roman Theatre",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-02",
+  "templateId": "6ccdb192-4a56-4700-841a-2e6849f64fe0",
+  "name": "Karnak & Luxor Temple: Private Half-Day Tour in Ancient Thebes",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 113.84,
+    "2": 75.92,
+    "3": 65.95,
+    "4": 58.96,
+    "5": 54.77,
+    "6": 51.97,
+    "7": 49.97,
+    "8": 48.47
+   },
+   "es": {
+    "1": 136.15,
+    "2": 87.07,
+    "3": 73.39,
+    "4": 64.54,
+    "5": 59.23,
+    "6": 55.69,
+    "7": 53.16,
+    "8": 51.26
+   },
+   "ja": {
+    "1": 169.62,
+    "2": 103.8,
+    "3": 84.54,
+    "4": 72.9,
+    "5": 65.92,
+    "6": 61.27,
+    "7": 57.94,
+    "8": 55.45
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Karnak Temple ",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Karnak Temple ",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Karnak Temple ",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-05",
+  "templateId": "e30ab97a-6597-4b46-94e0-a87f342c0f80",
+  "name": "Abydos & Dendera Temples from Luxor: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 192.15,
+    "2": 109.05,
+    "3": 95.18,
+    "4": 77.87,
+    "5": 67.48,
+    "6": 60.56,
+    "7": 55.61,
+    "8": 51.9
+   },
+   "es": {
+    "1": 214.46,
+    "2": 120.2,
+    "3": 102.61,
+    "4": 83.45,
+    "5": 71.94,
+    "6": 64.28,
+    "7": 58.8,
+    "8": 54.69
+   },
+   "ja": {
+    "1": 247.93,
+    "2": 136.94,
+    "3": 113.77,
+    "4": 91.81,
+    "5": 78.64,
+    "6": 69.85,
+    "7": 63.58,
+    "8": 58.88
+   }
+  },
+  "missing": [],
+  "lunch": "abydos: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → Dendra + Abydos ",
+     "qty": 1,
+     "costEur": 82.3776,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abydos Temple",
+     "qty": 1,
+     "costEur": 4.4621,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dandarah Temple",
+     "qty": 1,
+     "costEur": 5.1486,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → Dendra + Abydos ",
+     "qty": 1,
+     "costEur": 82.3776,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abydos Temple",
+     "qty": 1,
+     "costEur": 4.4621,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dandarah Temple",
+     "qty": 1,
+     "costEur": 5.1486,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → Dendra + Abydos ",
+     "qty": 1,
+     "costEur": 82.3776,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Abydos Temple",
+     "qty": 1,
+     "costEur": 4.4621,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Dandarah Temple",
+     "qty": 1,
+     "costEur": 5.1486,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-06",
+  "templateId": "9f172e9c-13bf-40a9-ba0d-b45b762006c1",
+  "name": "Esna, Edfu & Kom Ombo: Private Day Tour from Luxor to Aswan",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 222.42,
+    "2": 132.62,
+    "3": 112.06,
+    "4": 94.75,
+    "5": 84.36,
+    "6": 77.44,
+    "7": 72.49,
+    "8": 68.78
+   },
+   "es": {
+    "1": 244.73,
+    "2": 143.77,
+    "3": 119.49,
+    "4": 100.32,
+    "5": 88.82,
+    "6": 81.16,
+    "7": 75.68,
+    "8": 71.57
+   },
+   "ja": {
+    "1": 278.2,
+    "2": 160.51,
+    "3": 130.65,
+    "4": 108.69,
+    "5": 95.52,
+    "6": 86.73,
+    "7": 80.46,
+    "8": 75.75
+   }
+  },
+  "missing": [],
+  "lunch": "aswan: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ESNA- EL KAB -GEBEL-SILSILA-FROM-LUXOR",
+     "qty": 1,
+     "costEur": 92.6748,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Esna Temple",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Kom Ombo Temple",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ESNA- EL KAB -GEBEL-SILSILA-FROM-LUXOR",
+     "qty": 1,
+     "costEur": 92.6748,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Esna Temple",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Kom Ombo Temple",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "ESNA- EL KAB -GEBEL-SILSILA-FROM-LUXOR",
+     "qty": 1,
+     "costEur": 92.6748,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Esna Temple",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Temple Of Horus",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Kom Ombo Temple",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-07",
+  "templateId": "732231dd-72b0-4153-a750-5c675e2c4609",
+  "name": "Karnak, Luxor Temple & the Luxor Museum: Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 131.69,
+    "2": 89.86,
+    "3": 78.52,
+    "4": 70.9,
+    "5": 66.32,
+    "6": 63.27,
+    "7": 61.1,
+    "8": 59.46
+   },
+   "es": {
+    "1": 154,
+    "2": 101.02,
+    "3": 85.96,
+    "4": 76.47,
+    "5": 70.78,
+    "6": 66.99,
+    "7": 64.28,
+    "8": 62.25
+   },
+   "ja": {
+    "1": 187.47,
+    "2": 117.75,
+    "3": 97.11,
+    "4": 84.84,
+    "5": 77.48,
+    "6": 72.57,
+    "7": 69.06,
+    "8": 66.43
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - East Bank",
+     "qty": 1,
+     "costEur": 18.8782,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Museum",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - East Bank",
+     "qty": 1,
+     "costEur": 18.8782,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Museum",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - East Bank",
+     "qty": 1,
+     "costEur": 18.8782,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Museum",
+     "qty": 1,
+     "costEur": 7.7229,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-09",
+  "templateId": "91a18b9b-02d0-48f7-9efe-ec6bd4276f27",
+  "name": "Luxor in a Day by Plane from Cairo: Karnak, Luxor Temple & the West Bank",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 296.56,
+    "2": 181.11,
+    "3": 163.44,
+    "4": 139,
+    "5": 124.33,
+    "6": 114.55,
+    "7": 107.56,
+    "8": 102.32
+   },
+   "es": {
+    "1": 318.87,
+    "2": 192.26,
+    "3": 170.88,
+    "4": 144.57,
+    "5": 128.79,
+    "6": 118.27,
+    "7": 110.75,
+    "8": 105.11
+   },
+   "ja": {
+    "1": 352.34,
+    "2": 208.99,
+    "3": 182.04,
+    "4": 152.94,
+    "5": 135.48,
+    "6": 123.85,
+    "7": 115.53,
+    "8": 109.3
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (LXR)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (LXR)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT - HOTEL  ",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED-DAY-TOUR",
+     "qty": 1,
+     "costEur": 54.9184,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT - HOTEL  ",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (LXR)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (LXR)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT - HOTEL  ",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED-DAY-TOUR",
+     "qty": 1,
+     "costEur": 54.9184,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT - HOTEL  ",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (LXR)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (LXR)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT - HOTEL  ",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED-DAY-TOUR",
+     "qty": 1,
+     "costEur": 54.9184,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT - HOTEL  ",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-10",
+  "templateId": "6fbb16eb-faa4-464d-9964-51535cdd5e04",
+  "name": "The Grand West Bank: Valley of the Kings, Valley of the Queens & Deir el-Medina, Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 168.5,
+    "2": 113.84,
+    "3": 110.87,
+    "4": 97.95,
+    "5": 90.19,
+    "6": 85.03,
+    "7": 81.33,
+    "8": 78.57
+   },
+   "es": {
+    "1": 190.82,
+    "2": 125,
+    "3": 118.31,
+    "4": 103.53,
+    "5": 94.66,
+    "6": 88.74,
+    "7": 84.52,
+    "8": 81.35
+   },
+   "ja": {
+    "1": 224.28,
+    "2": 141.73,
+    "3": 129.46,
+    "4": 111.89,
+    "5": 101.35,
+    "6": 94.32,
+    "7": 89.3,
+    "8": 85.54
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED DAY TOUR - WEST BANK",
+     "qty": 1,
+     "costEur": 38.6145,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of The Queens",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Medinet Habu",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Deir El Madina",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED DAY TOUR - WEST BANK",
+     "qty": 1,
+     "costEur": 38.6145,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of The Queens",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Medinet Habu",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Deir El Madina",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED DAY TOUR - WEST BANK",
+     "qty": 1,
+     "costEur": 38.6145,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of The Queens",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Medinet Habu",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Deir El Madina",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-11",
+  "templateId": "6fce6630-b17d-475f-974b-6939714da1bc",
+  "name": "The Ultimate Luxor Day Tour: Both Banks in One Day",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 196.17,
+    "2": 130.91,
+    "3": 125.52,
+    "4": 110.55,
+    "5": 101.57,
+    "6": 95.59,
+    "7": 91.31,
+    "8": 88.1
+   },
+   "es": {
+    "1": 218.48,
+    "2": 142.07,
+    "3": 132.96,
+    "4": 116.13,
+    "5": 106.04,
+    "6": 99.3,
+    "7": 94.5,
+    "8": 90.89
+   },
+   "ja": {
+    "1": 251.95,
+    "2": 158.8,
+    "3": 144.11,
+    "4": 124.5,
+    "5": 112.73,
+    "6": 104.88,
+    "7": 99.28,
+    "8": 95.08
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED-DAY-TOUR",
+     "qty": 1,
+     "costEur": 54.9184,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED-DAY-TOUR",
+     "qty": 1,
+     "costEur": 54.9184,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "EXTENDED-DAY-TOUR",
+     "qty": 1,
+     "costEur": 54.9184,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-12",
+  "templateId": "30ac91db-6c61-4c23-8e91-e72daabaeb47",
+  "name": "Esna, El Kab & Gebel Silsila: Private Day Tour from Luxor",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 153.7,
+    "2": 91.57,
+    "3": 77.47,
+    "4": 65.46,
+    "5": 58.26,
+    "6": 53.45,
+    "7": 50.02,
+    "8": 47.45
+   },
+   "es": {
+    "1": 176.01,
+    "2": 102.72,
+    "3": 84.91,
+    "4": 71.04,
+    "5": 62.72,
+    "6": 57.17,
+    "7": 53.21,
+    "8": 50.24
+   },
+   "ja": {
+    "1": 209.48,
+    "2": 119.46,
+    "3": 96.07,
+    "4": 79.41,
+    "5": 69.41,
+    "6": 62.75,
+    "7": 57.99,
+    "8": 54.42
+   }
+  },
+  "missing": [],
+  "lunch": "edfu: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Edfu ",
+     "qty": 1,
+     "costEur": 50.113,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Esna Temple",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "El-Kab Tombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gebel al-Silsila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Edfu ",
+     "qty": 1,
+     "costEur": 50.113,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Esna Temple",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "El-Kab Tombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gebel al-Silsila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Edfu ",
+     "qty": 1,
+     "costEur": 50.113,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Esna Temple",
+     "qty": 1,
+     "costEur": 3.4324,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "El-Kab Tombs",
+     "qty": 1,
+     "costEur": 4.2905,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Gebel al-Silsila",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-RMF-01",
+  "templateId": "610d6763-e0a1-4f32-931f-c1c399c765aa",
+  "name": "Aswan in a Day from Marsa Alam: the Unfinished Obelisk, the High Dam & Philae, Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 431.47,
+    "2": 234.58,
+    "3": 243.32,
+    "4": 191.91,
+    "5": 161.07,
+    "6": 140.5,
+    "7": 125.81,
+    "8": 114.8
+   },
+   "es": {
+    "1": 453.78,
+    "2": 245.73,
+    "3": 250.75,
+    "4": 197.49,
+    "5": 165.53,
+    "6": 144.22,
+    "7": 129,
+    "8": 117.59
+   },
+   "ja": {
+    "1": 487.25,
+    "2": 262.47,
+    "3": 261.91,
+    "4": 205.85,
+    "5": 172.22,
+    "6": 149.8,
+    "7": 133.78,
+    "8": 121.77
+   }
+  },
+  "missing": [],
+  "lunch": "aswan: Duka 709 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": false,
+   "es": false,
+   "ja": false
+  },
+  "notes": [
+   "Does not affect 1–8 travellers, but Autoura's Publish panel needs it: No intercity day trip marsa alam → aswan rate for coaster in Aswan. Add it in Rates → Transportation. (9–12 travellers)",
+   "Does not affect 1–8 travellers, but Autoura's Publish panel needs it: No intercity day trip marsa alam → aswan rate for bus in Aswan. Add it in Rates → Transportation. (13–45 travellers)"
+  ],
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Aswan",
+     "qty": 1,
+     "costEur": 243.7004,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Aswan",
+     "qty": 1,
+     "costEur": 243.7004,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Aswan",
+     "qty": 1,
+     "costEur": 243.7004,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 12,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-RMF-08",
+  "templateId": "b4b2c01c-5f13-4f63-8518-47af563c7cfe",
+  "name": "Luxor in a Day from Marsa Alam: Both Banks by Road, Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 258.64,
+    "2": 162.15,
+    "3": 150.06,
+    "4": 128.96,
+    "5": 116.3,
+    "6": 107.86,
+    "7": 101.83,
+    "8": 97.31
+   },
+   "es": {
+    "1": 280.95,
+    "2": 173.3,
+    "3": 157.5,
+    "4": 134.54,
+    "5": 120.76,
+    "6": 111.58,
+    "7": 105.02,
+    "8": 100.1
+   },
+   "ja": {
+    "1": 314.42,
+    "2": 190.03,
+    "3": 168.65,
+    "4": 142.9,
+    "5": 127.45,
+    "6": 117.15,
+    "7": 109.8,
+    "8": 104.28
+   }
+  },
+  "missing": [],
+  "lunch": "luxor: Sofra Restaurant 591 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Luxor",
+     "qty": 1,
+     "costEur": 102.972,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Luxor",
+     "qty": 1,
+     "costEur": 102.972,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Luxor",
+     "qty": 1,
+     "costEur": 102.972,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-RMF-03",
+  "templateId": "5f478e86-a094-4ce8-8552-691ab73fe94c",
+  "name": "Cairo in a Day by Plane from Marsa Alam: Pyramids, the Grand Egyptian Museum & Khan El Khalili",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 341.84,
+    "2": 207.42,
+    "3": 178.23,
+    "4": 151.93,
+    "5": 136.15,
+    "6": 125.62,
+    "7": 118.11,
+    "8": 112.47
+   },
+   "es": {
+    "1": 364.15,
+    "2": 218.58,
+    "3": 185.67,
+    "4": 157.51,
+    "5": 140.61,
+    "6": 129.34,
+    "7": 121.3,
+    "8": 115.26
+   },
+   "ja": {
+    "1": 397.61,
+    "2": 235.31,
+    "3": 196.83,
+    "4": 165.88,
+    "5": 147.3,
+    "6": 134.92,
+    "7": 126.08,
+    "8": 119.44
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Departure Assist (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "airport_service",
+     "name": "Airport Meet & Greet (CAI)",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "AIRPORT-FULL-DAY-AIRPORT",
+     "qty": 1,
+     "costEur": 94.391,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Driver tip — Airport",
+     "qty": 2,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Giza Plateau",
+     "qty": 1,
+     "costEur": 12.8715,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khafre",
+     "qty": 1,
+     "costEur": 4.8054,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "The Grand Egyptian Museum (GEM)",
+     "qty": 1,
+     "costEur": 28.1457,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Khan El Khalili",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  },
+  "handAdded": {
+   "line": "Marsa Alam Airport - North Hotels - Airport (return), sedan EGP 2,000 (1-2) / hiace EGP 3,000 (3-8), x1.3 at 58.28 EGP/EUR",
+   "reason": "engine cannot pick a zoned Marsa Alam airport card on a transport line (owner 6 Dec: use North Hotels return)"
+  },
+  "lunch": "cairo: El Dar Darak 591 EGP (+7.80 pp vs street-food 237, x1.3)"
+ }
+]

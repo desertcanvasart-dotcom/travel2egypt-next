@@ -1,0 +1,179 @@
+[
+ {
+  "code": "T2E-DT-CAI-24",
+  "templateId": "7eab84ac-58f1-4fba-b86e-63324429b093",
+  "name": "Tanoura Show at Wikala El Ghoury: Private Evening Transfer & Tickets",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 52.87,
+    "2": 27.77,
+    "3": 21.64,
+    "4": 16.9,
+    "5": 14.05,
+    "6": 12.16,
+    "7": 10.8,
+    "8": 9.79
+   },
+   "es": {
+    "1": 52.87,
+    "2": 27.77,
+    "3": 21.64,
+    "4": 16.9,
+    "5": 14.05,
+    "6": 12.16,
+    "7": 10.8,
+    "8": 9.79
+   },
+   "ja": {
+    "1": 52.87,
+    "2": 27.77,
+    "3": 21.64,
+    "4": 16.9,
+    "5": 14.05,
+    "6": 12.16,
+    "7": 10.8,
+    "8": 9.79
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "OUTSIDE-DINNER",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Tanoura show ticket, Wikala El Ghoury",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "OUTSIDE-DINNER",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Tanoura show ticket, Wikala El Ghoury",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "OUTSIDE-DINNER",
+     "qty": 1,
+     "costEur": 22.3106,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Tanoura show ticket, Wikala El Ghoury",
+     "qty": 1,
+     "costEur": 1.7162,
+     "perPerson": true
+    }
+   ]
+  }
+ }
+]

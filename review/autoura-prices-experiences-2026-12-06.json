@@ -1,0 +1,614 @@
+[
+ {
+  "code": "T2E-DT-ASW-13",
+  "templateId": "1fe78c91-9318-447b-a7aa-3fd5542cb73a",
+  "name": "Aswan Felucca Sail with Lunch on a Nile Beach: Private Boat",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 40.22,
+    "2": 22.93,
+    "3": 17.17,
+    "4": 14.29,
+    "5": 12.56,
+    "6": 11.41,
+    "7": 10.59,
+    "8": 11.92
+   },
+   "es": {
+    "1": 40.22,
+    "2": 22.93,
+    "3": 17.17,
+    "4": 14.29,
+    "5": 12.56,
+    "6": 11.41,
+    "7": 10.59,
+    "8": 11.92
+   },
+   "ja": {
+    "1": 40.22,
+    "2": 22.93,
+    "3": 17.17,
+    "4": 14.29,
+    "5": 12.56,
+    "6": 11.41,
+    "7": 10.59,
+    "8": 11.92
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-14",
+  "templateId": "e4b8dfc1-eed2-448b-ab0c-42d6e7c08ebf",
+  "name": "Aswan Bird-Watching by Private Boat: Dawn on the Nile or on the Lake at Philae",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 118.24,
+    "2": 59.34,
+    "3": 42.57,
+    "4": 32.04,
+    "5": 25.72,
+    "6": 21.51,
+    "7": 18.5,
+    "8": 16.24
+   },
+   "es": {
+    "1": 118.24,
+    "2": 59.34,
+    "3": 42.57,
+    "4": 32.04,
+    "5": 25.72,
+    "6": 21.51,
+    "7": 18.5,
+    "8": 16.24
+   },
+   "ja": {
+    "1": 118.24,
+    "2": 59.34,
+    "3": 42.57,
+    "4": 32.04,
+    "5": 25.72,
+    "6": 21.51,
+    "7": 18.5,
+    "8": 16.24
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → City Transfer",
+     "qty": 1,
+     "costEur": 24.5417,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Bird-Watching",
+     "qty": 1,
+     "costEur": 61.78,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → City Transfer",
+     "qty": 1,
+     "costEur": 24.5417,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Bird-Watching",
+     "qty": 1,
+     "costEur": 61.78,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel → City Transfer",
+     "qty": 1,
+     "costEur": 24.5417,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Bird-Watching",
+     "qty": 1,
+     "costEur": 61.78,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-18",
+  "templateId": "00a6e423-c6d4-439b-bd17-84a753df8d08",
+  "name": "Luxor Hot-Air Balloon over the West Bank: Sunrise or After-Sunrise Flight",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 83.66,
+    "2": 75.3,
+    "3": 75.11,
+    "4": 73.07,
+    "5": 71.84,
+    "6": 71.02,
+    "7": 70.44,
+    "8": 70
+   },
+   "es": {
+    "1": 83.66,
+    "2": 75.3,
+    "3": 75.11,
+    "4": 73.07,
+    "5": 71.84,
+    "6": 71.02,
+    "7": 70.44,
+    "8": 70
+   },
+   "ja": {
+    "1": 83.66,
+    "2": 75.3,
+    "3": 75.11,
+    "4": 73.07,
+    "5": 71.84,
+    "6": 71.02,
+    "7": 70.44,
+    "8": 70
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Local Transfer ",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "After Sunrise Balloon ",
+     "qty": 1,
+     "costEur": 51.486,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Local Transfer ",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "After Sunrise Balloon ",
+     "qty": 1,
+     "costEur": 51.486,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel - Local Transfer ",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "After Sunrise Balloon ",
+     "qty": 1,
+     "costEur": 51.486,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-LXR-20",
+  "templateId": "4d25b3a5-4f9d-4faa-b60d-5b754ab02641",
+  "name": "Luxor by Horse Carriage: The City at Night, the Nile & the Local Market",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 35.03,
+    "2": 17.74,
+    "3": 16.43,
+    "4": 12.44,
+    "5": 12.72,
+    "6": 10.67,
+    "7": 11.12,
+    "8": 9.79
+   },
+   "es": {
+    "1": 35.03,
+    "2": 17.74,
+    "3": 16.43,
+    "4": 12.44,
+    "5": 12.72,
+    "6": 10.67,
+    "7": 11.12,
+    "8": 9.79
+   },
+   "ja": {
+    "1": 35.03,
+    "2": 17.74,
+    "3": 16.43,
+    "4": 12.44,
+    "5": 12.72,
+    "6": 10.67,
+    "7": 11.12,
+    "8": 9.79
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Horse Carriage",
+     "qty": 1,
+     "costEur": 10.3,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Horse Carriage",
+     "qty": 1,
+     "costEur": 10.3,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Horse Carriage",
+     "qty": 1,
+     "costEur": 10.3,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: driver tip",
+     "qty": 1,
+     "costEur": 4.29,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    }
+   ]
+  }
+ }
+]
