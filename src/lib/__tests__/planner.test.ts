@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { LEGS } from '../planner/legs';
 import { PLACE_IDS, PLACES, type PlaceId } from '../planner/places';
 import { allAnswers, BANDS, findMyEgypt, QUIZ_ROUTES } from '../planner/quiz';
-import { addPlace, buildTrip, findWay, fromQuery, moveStop, removePlace, toQuery, type Stop } from '../planner/route';
+import { addPlace, buildTrip, findWay, fromQuery, moveStop, removePlace, toggleTour, toQuery, type Stop } from '../planner/route';
 import { PACKAGE_PLACES, similarPackage } from '../planner/similar';
 
 const stops = (...ids: PlaceId[]): Stop[] => ids.map((id) => ({ id, nights: null }));
@@ -74,6 +74,29 @@ const state = { stops: [{ id: 'cairo', nights: null }, { id: 'abu-simbel', night
 assert.deepEqual(fromQuery(toQuery(state)), state);
 assert.deepEqual(fromQuery('?route=cairo,<script>,paris,cairo-2,luxor-99').stops, [{ id: 'cairo', nights: null }, { id: 'luxor', nights: 14 }]);
 assert.equal(toQuery({ stops: [], cruise: true }), '');
+
+// Picked tours: one trip, with the days they need.
+const [gem, saqqara, oldCairo] = PLACES.cairo.tours;
+const [city, nubian, felucca] = PLACES.aswan.tours;
+const [byCar, byPlane] = PLACES['abu-simbel'].tours;
+const hours = { [gem]: 9, [saqqara]: 8, [oldCairo]: 8, [city]: 8, [nubian]: 2, [felucca]: 3, [byCar]: 10, [byPlane]: 5 };
+let wish = toggleTour([], 'cairo', gem); // picking a tour adds its place
+for (const [id, t] of [['cairo', saqqara], ['aswan', city], ['aswan', nubian], ['aswan', felucca], ['abu-simbel', byCar]] as const) wish = toggleTour(wish, id, t);
+assert.deepEqual(wish.map((s) => [s.id, s.tours?.length]), [['cairo', 2], ['aswan', 3], ['abu-simbel', 1]]);
+assert.deepEqual(buildTrip({ stops: wish, cruise: true }, hours).stops.map((s) => [s.nights, s.from, s.to]), [[3, 1, 4], [2, 4, 6], [0, 6, 6]]); // two short tours share a day
+assert.deepEqual(toggleTour(wish, 'abu-simbel', byPlane)[2].tours, [byPlane]); // by car or by plane, not both
+assert.equal(byPlane, 'abu-simbel-by-plane-from-aswan');
+const toAbu = (w: Stop[]) => buildTrip({ stops: w, cruise: true }, hours).stops[2].arrive.map((l) => l.mode);
+assert.deepEqual([toAbu(wish), toAbu(toggleTour(wish, 'abu-simbel', byPlane))], [['drive'], ['flight']]);
+assert.deepEqual(toggleTour(stops('cairo'), 'cairo', gem).map((s) => s.tours), [[gem]]);
+assert.deepEqual(toggleTour(toggleTour(stops('cairo'), 'cairo', gem), 'cairo', gem), stops('cairo'));
+assert.deepEqual(fromQuery(toQuery({ stops: wish, cruise: true })), { stops: wish, cruise: true });
+assert.deepEqual(fromQuery(`?route=cairo&tours=${city},nope,${gem},${gem}`).stops, [{ id: 'cairo', nights: null, tours: [gem] }]);
+const beside = buildTrip({ stops: [{ id: 'luxor', nights: null }, { id: 'aswan', nights: null, tours: [city, nubian, felucca] }], cruise: true }, hours);
+assert.deepEqual([beside.stops[1].nights, beside.stops[1].from, beside.days], [2, 6, 8]); // the ship's one hotel night grows to fit
+const tight = buildTrip({ stops: [{ id: 'cairo', nights: 2, tours: [gem, saqqara, oldCairo] }], cruise: true }, hours);
+assert.ok(tight.warnings.includes('Your tours in Cairo & Giza fill 3 days. Add a night there, or leave one out.'));
+for (const r of QUIZ_ROUTES) { const t = buildTrip(fromQuery(r.route)); assert.equal(t.stops.at(-1)!.to, t.days); }
 
 // Similar trips: real overlap and length, never an unpriced package.
 const pkg = (slug: string, days: number, priceFrom: number) => ({ slug, title: slug, days, priceFrom });
