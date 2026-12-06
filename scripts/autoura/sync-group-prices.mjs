@@ -66,6 +66,8 @@ export const MAP = {
   'T2E-DT-ASW-12': 'abu-simbel-by-car-from-aswan',
   'T2E-DT-CAI-26': 'minya-day-tour',
   'T2E-DT-CAI-29': 'private-tour-day-tour-to-alexandria-from-cairo',
+  // Priced on the After Sunrise flight (owner, 6 Dec): the page's From; the sunrise flight costs a little more.
+  'T2E-DT-LXR-18': 'skyward-solitude-private-luxor-sunrise-hot-air-balloon-experience',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
