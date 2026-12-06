@@ -150,7 +150,7 @@ A last breakfast and the transfer to Cairo airport.
 
 **On the Nile:** four nights in a private cabin on a five-star Nile cruise ship, such as the M/S Sara (the ship is shared), full board.
 
-**Flights:** domestic flights from Cairo to Luxor and from Aswan to Cairo.
+**Flights:** domestic flights from Cairo to Luxor and from Aswan to Cairo, quoted separately.
 
 **Every day:** your own licensed Egyptologist, in your language, and private transfers.
 
@@ -164,14 +164,14 @@ A last breakfast and the transfer to Cairo airport.
 - Three nights in Cairo hotels, with breakfast
 - Four nights on a five-star Nile cruise ship, full board
 - Lunch on the sightseeing days in Cairo
-- Domestic flights Cairo → Luxor and Aswan → Cairo
 - A felucca sail in Aswan and the motor boat to Philae
 - Meet and greet at Cairo airport
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
+- Egypt entry visa (single-entry tourist visa), handed to you by our representative before passport control, for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
+- Domestic flights Cairo → Luxor and Aswan → Cairo: quoted separately, as fares change with the season
 - Tipping
 - Drinks
 - Dinners in Cairo

@@ -203,13 +203,14 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - Un egiptólogo con licencia en tu idioma (español)
 - Traslados privados en todo el viaje
 - Ocho noches de hotel y cuatro noches en un crucero de cinco estrellas por el Nilo
-- Vuelos internos El Cairo → Luxor, Asuán → El Cairo y Sharm el-Sheij → El Cairo
 - La excursión a Abu Simbel, una falúa, una fiesta de galabiya y un paseo en camello en Guiza
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
+- Recibimiento en el aeropuerto de El Cairo
+- Visado de entrada a Egipto (de turista, una sola entrada), que nuestro representante te entrega antes del control de pasaportes, para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluido**
 - Vuelos internacionales
-- Visado de Egipto
+- Vuelos internos El Cairo → Luxor, Asuán → El Cairo y Sharm el-Sheij → El Cairo: se cotizan aparte, porque las tarifas cambian según la temporada
 - Buceo
 - Propinas
 - Bebidas

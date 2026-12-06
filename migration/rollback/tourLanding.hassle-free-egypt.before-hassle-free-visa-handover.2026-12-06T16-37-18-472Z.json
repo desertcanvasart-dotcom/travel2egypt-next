@@ -1,0 +1,547 @@
+{
+ "_createdAt": "2026-05-28T11:34:36Z",
+ "_id": "tourLanding.hassle-free-egypt",
+ "_rev": "0c6Z1S094DvV30THAIfyXR",
+ "_system": {
+  "base": {
+   "id": "tourLanding.hassle-free-egypt",
+   "rev": "SrWEF6KlCh2Hm5VWf8XQS4"
+  }
+ },
+ "_type": "tourLanding",
+ "_updatedAt": "2026-12-06T16:33:31Z",
+ "category": {
+  "_ref": "tourCategory.private-package",
+  "_type": "reference"
+ },
+ "editorByline": {
+  "heading": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Egypt with the friction removed — every transfer, ticket and guide arranged before you land."
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Egipto sin fricciones — cada traslado, entrada y guía dispuestos antes de que aterrices."
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "煩わしさを取り除いたエジプト——送迎、チケット、ガイドのすべてが、到着前に手配済みです。"
+   }
+  ],
+  "intro": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Use this page to find the fully-handled journeys where nothing is left to sort on the ground — then pick the one that fits your trip."
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Usa esta página para encontrar los viajes resueltos de principio a fin, donde no queda nada por organizar sobre el terreno — y luego escoge el que encaje con tu viaje."
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "このページで、現地で手配する必要が何も残らない、すべてお任せの旅を見つけ——あなたの旅に合うものをお決めください。"
+   }
+  ]
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Two men in red shirts row a small wooden boat along a green-banked stretch of the Nile"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Dos hombres con camisas rojas reman en una pequeña barca de madera por un tramo del Nilo de orillas verdes"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "赤いシャツの二人の男性が、緑の岸辺のナイル川を小さな木のボートで漕ぐ。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-cd27f1fe3e4c173771718e4286853bf67153a303-3000x1500-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A small rowing boat crosses the Nile by a green bank."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Una pequeña barca de remos cruza el Nilo junto a una orilla verde."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "緑の岸辺のナイルを渡る小さな手漕ぎボート。"
+   }
+  ]
+ },
+ "intro": [
+  {
+   "_key": "en",
+   "value": [
+    {
+     "_key": "bwd",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swc",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "— The country, without the friction —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwf",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swe",
+       "_type": "span",
+       "marks": [],
+       "text": "Egypt rewards the visitor enormously, and it asks a few things in return: a tolerance for heat, for crowds at the famous sites, and for the logistics of a country where the language, the currency and the customs are unfamiliar. Hassle-Free Egypt is the version where those costs are handled in advance — where the trip is spent marvelling at the wonders, not wrestling with the arrangements."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwh",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swg",
+       "_type": "span",
+       "marks": [],
+       "text": "What \"handled\" actually means"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bwj",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swi",
+       "_type": "span",
+       "marks": [],
+       "text": "From arrival to departure — a welcome at Cairo airport, swift transfers, the entry visa included in the price (for nationalities that can get it on arrival), no standing in the wrong queue with the wrong paperwork. The accommodation is chosen to be a sanctuary at the end of a long day, not another problem to solve. The great sites are approached at the hours that give you the uninterrupted view — the Giza plateau, Khan el-Khalili, the Valley of the Kings, seen properly rather than over shoulders. And the practical layer — local customs, the language, tipping, what to eat and where — turns the small daily decisions from puzzles into background."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwl",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swk",
+       "_type": "span",
+       "marks": [],
+       "text": "For every kind of traveller"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bwn",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swm",
+       "_type": "span",
+       "marks": [],
+       "text": "First visit or fifth, solo or family, the principle is the same: remove the friction, keep the wonder. With the arrangements taken care of, you move through Egypt with the ease of someone who has done it many times — even if this is the first."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwp",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swo",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The Giza plateau at sunrise, Khan el-Khalili before the crowds, the Valley of the Kings without the queue — Egypt is worth the effort. Hassle-Free Egypt is the version where someone else makes the effort, and you keep the wonder."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "value": [
+    {
+     "_key": "bwr",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swq",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "— El país, sin la fricción —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwt",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sws",
+       "_type": "span",
+       "marks": [],
+       "text": "Egipto recompensa enormemente a quien lo visita, y a cambio pide unas pocas cosas: tolerancia al calor, a las multitudes en los sitios famosos, y a la logística de un país donde el idioma, la moneda y las costumbres no son las conocidas. Egipto sin complicaciones es la versión en la que esos costes se asumen por adelantado — donde el tiempo del viaje se pasa maravillándose ante las maravillas, no peleándose con los arreglos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwv",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swu",
+       "_type": "span",
+       "marks": [],
+       "text": "Lo que «gestionado» realmente significa"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bwx",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sww",
+       "_type": "span",
+       "marks": [],
+       "text": "De la llegada a la partida — recibimiento en el aeropuerto de El Cairo, traslados rápidos, el visado de entrada incluido en el precio (para las nacionalidades que pueden obtenerlo a la llegada), sin tener que hacer cola equivocada con la documentación equivocada. El alojamiento se elige para que sea un refugio al final de un día largo, no otro problema que resolver. Los grandes sitios se abordan a las horas que dan la vista sin interrupción — la meseta de Guiza, Khan el-Khalili, el Valle de los Reyes, vistos como corresponde, no por encima del hombro ajeno. Y la capa práctica — las costumbres locales, el idioma, las propinas, qué comer y dónde — convierte las pequeñas decisiones diarias de enigmas en fondo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bwz",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "swy",
+       "_type": "span",
+       "marks": [],
+       "text": "Para todo tipo de viajero"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bx1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sx0",
+       "_type": "span",
+       "marks": [],
+       "text": "Primera visita o quinta, en solitario o en familia — el principio es el mismo: quitar la fricción, conservar el asombro. Con los arreglos atendidos, uno se mueve por Egipto con la soltura de alguien que lo ha hecho muchas veces — aunque sea la primera."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bx3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sx2",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "La meseta de Guiza al amanecer, Khan el-Khalili antes de las multitudes, el Valle de los Reyes sin la cola — Egipto vale el esfuerzo. Egipto sin complicaciones es la versión en la que otro hace el esfuerzo, y a uno le queda el asombro."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "value": [
+    {
+     "_key": "bx5",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sx4",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "— 摩擦のないエジプト —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bx7",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sx6",
+       "_type": "span",
+       "marks": [],
+       "text": "エジプトは、訪れる者に莫大な見返りを与えてくれます——その代わりに、少しばかり求めるものもあります。暑さに対する耐性、有名な遺跡での混雑に対する耐性、そして言語も通貨も習慣も不慣れな国でのロジスティクスに対する耐性。「手間なく巡るエジプト」は、こうした「コスト」が事前に処理されたバージョンの旅です——旅の時間が、驚異に見惚れることに使われ、手配と格闘することには使われない旅。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bx9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sx8",
+       "_type": "span",
+       "marks": [],
+       "text": "「手配済み」が実際に意味するもの"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bxb",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxa",
+       "_type": "span",
+       "marks": [],
+       "text": "到着から出発まで——カイロ空港でのお出迎え、迅速な送迎、料金に含まれる入国ビザ（到着時に取得できる国籍の方が対象）、間違った書類を持って間違った列に並ぶことのない一日。宿は、長い一日の終わりにたどり着く「避難所」として選ばれます——もう一つ解くべき問題としてではなく。主要な遺跡には、視界を遮られない時間帯に近づきます——ギザ台地、ハーン・ハリーリー、王家の谷を、他の人の肩越しにではなく、ちゃんと見るために。そして実務的な層——現地の習慣、言語、チップ、何をどこで食べるか——は、毎日の小さな判断を「謎」から「背景」に変えていきます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bxd",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxc",
+       "_type": "span",
+       "marks": [],
+       "text": "どんな旅人にも"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bxf",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxe",
+       "_type": "span",
+       "marks": [],
+       "text": "初めての訪問でも、五度目でも、一人旅でも家族旅行でも——原則は同じです。摩擦を取り除き、驚きは残す。手配が済んでいれば、何度も訪れたことのある人のような落ち着きで、エジプトを進むことができます——たとえ初めての訪問だとしても。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bxh",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxg",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "夜明けのギザ台地、混雑前のハーン・ハリーリー、行列のない王家の谷——エジプトは、努力に値する国です。「手間なく巡るエジプト」は、その努力を別の誰かが引き受け、あなたには驚きだけが残るバージョンの旅です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/hassle-free-egypt/"
+ },
+ "relatedTours": [
+  {
+   "_key": "pin-wp-page-89895",
+   "_ref": "wp-page-89895",
+   "_type": "reference"
+  },
+  {
+   "_key": "pin-wp-page-153242",
+   "_ref": "wp-page-153242",
+   "_type": "reference"
+  },
+  {
+   "_key": "pin-wp-page-87255",
+   "_ref": "wp-page-87255",
+   "_type": "reference"
+  },
+  {
+   "_key": "pin-wp-page-90450",
+   "_ref": "wp-page-90450",
+   "_type": "reference"
+  },
+  {
+   "_key": "pin-wp-page-89524",
+   "_ref": "wp-page-89524",
+   "_type": "reference"
+  }
+ ],
+ "seo": {
+  "metaDescription": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Egypt with the logistics taken off your hands — airport transfers, the right hotels, crowd-smart timing at the great sites, and the local knowledge that turns a daunting first trip into a smooth one. Built for first-timers and seasoned travellers alike."
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Egipto con la logística completamente resuelta — traslados aeroportuarios, los hoteles adecuados, los horarios inteligentes en los grandes sitios, y el conocimiento local que convierte un primer viaje intimidante en uno fluido. Diseñado tanto para quien viaja por primera vez como para el viajero experimentado."
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayTextValue",
+    "value": "エジプトのロジスティクスを丸ごとお任せ——空港送迎、最適なホテル、主要遺跡での混雑を読んだタイミング、そして手強いはずの初訪問を滑らかに変える現地の知見。初めての旅行者にも、経験豊富な旅人にも。"
+   }
+  ],
+  "metaTitle": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Hassle-Free Egypt"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Egipto sin complicaciones"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "エジプトを手間なく巡る旅"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "hassle-free-egypt"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "egipto-sin-complicaciones"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "tema-irazu-no-ejiputo"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Private Egypt packages from 4 to 13 days, arranged before you land: airport welcome, transfers, guide and entry visa included (the visa for nationalities that can get it on arrival)."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Paquetes privados por Egipto de 4 a 13 días, organizados antes de que aterrices: recibimiento en el aeropuerto, traslados, guía y visado de entrada incluidos (el visado, para las nacionalidades que pueden obtenerlo a la llegada)."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4日間から13日間までの、エジプトのプライベートパッケージ。空港でのお出迎え、送迎、ガイド、入国ビザまで、ご到着前に手配し、料金に含まれています（ビザは、到着時に取得できる国籍の方が対象）。"
+  }
+ ],
+ "themeRef": {
+  "_ref": "theme-hassle-free",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Hassle-Free Egypt"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Egipto sin complicaciones"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "手間いらずのエジプト"
+  }
+ ]
+}

@@ -177,7 +177,7 @@ The transfer to Cairo airport; later departures are easily arranged.
 
 **Hotels:** five nights in Cairo, two in Luxor and two in Aswan.
 
-**Flights:** Cairo to Luxor, Aswan to Abu Simbel and back, and Aswan to Cairo.
+**Flights:** Cairo to Luxor, Aswan to Abu Simbel and back, and Aswan to Cairo, quoted separately.
 
 **Every day:** your own licensed Egyptologist in your language and private transfers.
 
@@ -189,13 +189,14 @@ The transfer to Cairo airport; later departures are easily arranged.
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese)
 - Private transfers throughout, including Alexandria and Luxor to Aswan
 - Nine hotel nights
-- Domestic flights
 - Lunches in Alexandria and on Day 3, dinner in Aswan, a felucca and a Nile dinner cruise
 - Entrance tickets to the sights in the daily programme, including both museums
+- Meet and greet at Cairo airport
+- Egypt entry visa (single-entry tourist visa), handed to you by our representative before passport control, for nationalities that can get it on arrival
 
 **Not included**
 - International flights
-- Egypt visa
+- Domestic flights Cairo → Luxor, Aswan ⇄ Abu Simbel and Aswan → Cairo: quoted separately, as fares change with the season
 - Tipping
 - Drinks
 - Inside the pyramids, the special tombs and the NMEC: see Days 1, 5 and 9

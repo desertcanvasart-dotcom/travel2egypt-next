@@ -192,15 +192,16 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - Traslados privados con aire acondicionado en todo el viaje
 - Tres noches en hoteles de El Cairo, con desayuno
 - Siete noches en un crucero de cinco estrellas por el Nilo, en pensión completa
-- Vuelos internos El Cairo → Luxor y Luxor → El Cairo
 - Almuerzo en los días de visitas en El Cairo
 - Una calesa en Luxor y en Edfu, una falúa en Asuán, un barco a Filé y una cena crucero por el Nilo en El Cairo
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
 - Agua embotellada
+- Recibimiento en el aeropuerto de El Cairo
+- Visado de entrada a Egipto (de turista, una sola entrada), que nuestro representante te entrega antes del control de pasaportes, para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluido**
 - Vuelos internacionales
-- Visado de Egipto
+- Vuelos internos El Cairo → Luxor y Luxor → El Cairo: se cotizan aparte, porque las tarifas cambian según la temporada
 - Propinas
 - Bebidas en el barco
 - El interior de las pirámides y las tumbas especiales: ver día 1 y día 3
