@@ -1,0 +1,844 @@
+{
+ "_createdAt": "2026-05-28T11:34:36Z",
+ "_id": "tourLanding.nile-cruise-holidays",
+ "_rev": "OaB0QVNuvZ77iKDYjjReF0",
+ "_system": {
+  "base": {
+   "id": "tourLanding.nile-cruise-holidays",
+   "rev": "QIbTiukOLK0KckCunqSDml"
+  }
+ },
+ "_type": "tourLanding",
+ "_updatedAt": "2026-11-14T17:09:17Z",
+ "category": {
+  "_ref": "tourCategory.private-package",
+  "_type": "reference"
+ },
+ "editorByline": {
+  "heading": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The Nile cruise is the oldest way to see Egypt, and still the best — if you choose the boat well."
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "El crucero por el Nilo es la forma más antigua de ver Egipto, y aún la mejor — si eliges bien el barco."
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "ナイル・クルーズはエジプトを見るもっとも古い方法であり、いまなお最良の方法です——船さえ、よく選べば。"
+   }
+  ],
+  "intro": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Use this page to choose your route, your ship, and your nights between Luxor and Aswan — then pick the cruise that fits your dates."
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Usa esta página para elegir tu ruta, tu barco y tus noches entre Luxor y Asuán — y luego escoge el crucero que encaje con tus fechas."
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "このページで、ルクソールとアスワンのあいだのルート、船、そして泊数を選び——ご都合の日程に合うクルーズをお決めください。"
+   }
+  ]
+ },
+ "faq": [
+  {
+   "_key": "faq-nile-cruise--1",
+   "_type": "landingFaqItem",
+   "answer": [
+    {
+     "_key": "en",
+     "value": [
+      {
+       "_key": "nile-cruise--1-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--1-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "You can cruise the Nile all year. November to February is the easiest stretch: comfortable days at Luxor and Aswan, cool evenings on deck. December and January are also the busiest, so November and February balance weather and crowds best. March and April are very good too. From May to September, days in Luxor and Aswan often pass 40°C, so sightseeing moves to early morning."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "value": [
+      {
+       "_key": "nile-cruise--1-es-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--1-es-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "Puedes hacer un crucero por el Nilo todo el año. De noviembre a febrero es la época más fácil: días agradables en Luxor y Asuán y noches frescas en cubierta. Diciembre y enero son también los meses con más gente, así que noviembre y febrero equilibran mejor clima y afluencia. Marzo y abril también son muy buenos. De mayo a septiembre, en Luxor y Asuán se superan a menudo los 40 °C, y las visitas se concentran a primera hora."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "question": [
+    {
+     "_key": "en",
+     "_type": "internationalizedArrayStringValue",
+     "value": "When is the best time for a Nile cruise?"
+    },
+    {
+     "_key": "es",
+     "_type": "internationalizedArrayStringValue",
+     "value": "¿Cuál es el mejor mes para hacer un crucero por el Nilo?"
+    }
+   ]
+  },
+  {
+   "_key": "faq-nile-cruise--2",
+   "_type": "landingFaqItem",
+   "answer": [
+    {
+     "_key": "en",
+     "value": [
+      {
+       "_key": "nile-cruise--2-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--2-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "The standard cruise between Luxor and Aswan runs three, four or seven nights. Our trips pair a three- or four-night cruise with Cairo, and a night or two in Luxor or Aswan lets the big sites breathe. For the whole river, there are longer passages: 13 days from Cairo to Luxor, 11 from Luxor to Cairo and 14 from Aswan to Cairo."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "value": [
+      {
+       "_key": "nile-cruise--2-es-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--2-es-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "El crucero clásico entre Luxor y Asuán dura tres, cuatro o siete noches. Nuestros viajes combinan un crucero de tres o cuatro noches con El Cairo, y una o dos noches más en Luxor o Asuán dan tiempo a los grandes templos. Para recorrer todo el río hay travesías más largas: 13 días de El Cairo a Luxor, 11 de Luxor a El Cairo y 14 de Asuán a El Cairo."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "question": [
+    {
+     "_key": "en",
+     "_type": "internationalizedArrayStringValue",
+     "value": "How long is a Nile cruise?"
+    },
+    {
+     "_key": "es",
+     "_type": "internationalizedArrayStringValue",
+     "value": "¿Cuántos días dura un crucero por el Nilo?"
+    }
+   ]
+  },
+  {
+   "_key": "faq-nile-cruise--3",
+   "_type": "landingFaqItem",
+   "answer": [
+    {
+     "_key": "en",
+     "value": [
+      {
+       "_key": "nile-cruise--3-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--3-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "A Nile cruise usually includes your cabin, three meals a day, guided visits to the sites on the itinerary, and transfers. Drinks are often extra, and alcohol almost always is. Entrance fees vary between operators, so each of our trips lists what is included and what isn't, in writing, before you book."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "value": [
+      {
+       "_key": "nile-cruise--3-es-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--3-es-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "Un crucero por el Nilo suele incluir el camarote, tres comidas al día, las visitas guiadas a los lugares del itinerario y los traslados. Las bebidas suelen pagarse aparte, y el alcohol casi siempre. Las entradas a los yacimientos varían según la empresa, así que cada uno de nuestros viajes detalla por escrito, antes de reservar, qué incluye y qué no."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "question": [
+    {
+     "_key": "en",
+     "_type": "internationalizedArrayStringValue",
+     "value": "What is included in a Nile cruise?"
+    },
+    {
+     "_key": "es",
+     "_type": "internationalizedArrayStringValue",
+     "value": "¿Qué incluye un crucero por el Nilo?"
+    }
+   ]
+  },
+  {
+   "_key": "faq-nile-cruise--4",
+   "_type": "landingFaqItem",
+   "answer": [
+    {
+     "_key": "en",
+     "value": [
+      {
+       "_key": "nile-cruise--4-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--4-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "Either way, you see the same core sites: Karnak and the Valley of the Kings at Luxor, Edfu and Kom Ombo on the way, and Philae at Aswan. What changes is the order and the flow of the days. Choose the direction that fits your flights and the rest of your trip."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "value": [
+      {
+       "_key": "nile-cruise--4-es-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--4-es-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "En los dos sentidos ves los mismos lugares principales: Karnak y el Valle de los Reyes en Luxor, Edfu y Kom Ombo por el camino, y Philae en Asuán. Lo que cambia es el orden y el ritmo de los días. Elige el sentido que mejor encaje con tus vuelos y con el resto del viaje."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "question": [
+    {
+     "_key": "en",
+     "_type": "internationalizedArrayStringValue",
+     "value": "Should I cruise from Luxor to Aswan, or Aswan to Luxor?"
+    },
+    {
+     "_key": "es",
+     "_type": "internationalizedArrayStringValue",
+     "value": "¿Es mejor el crucero de Luxor a Asuán o de Asuán a Luxor?"
+    }
+   ]
+  },
+  {
+   "_key": "faq-nile-cruise--5",
+   "_type": "landingFaqItem",
+   "answer": [
+    {
+     "_key": "en",
+     "value": [
+      {
+       "_key": "nile-cruise--5-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--5-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "A cruise ship covers Luxor to Aswan in three or four nights, with more cabins, a restaurant and a sun deck. A dahabiya is a small traditional sailing boat with a handful of cabins. It takes five to seven nights over the same stretch and stops at quieter sites such as Esna, Elkab and Gebel el-Silsila."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "value": [
+      {
+       "_key": "nile-cruise--5-es-b0",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "nile-cruise--5-es-s0",
+         "_type": "span",
+         "marks": [],
+         "text": "Un barco de crucero recorre el tramo de Luxor a Asuán en tres o cuatro noches, con más camarotes, restaurante y cubierta solar. Una dahabiya es un velero tradicional pequeño, con pocos camarotes. Dedica de cinco a siete noches al mismo tramo y para en lugares más tranquilos, como Esna, Elkab y Gebel el-Silsila."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "question": [
+    {
+     "_key": "en",
+     "_type": "internationalizedArrayStringValue",
+     "value": "What is the difference between a Nile cruise ship and a dahabiya?"
+    },
+    {
+     "_key": "es",
+     "_type": "internationalizedArrayStringValue",
+     "value": "¿Qué diferencia hay entre un crucero por el Nilo y una dahabiya?"
+    }
+   ]
+  }
+ ],
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A large white multi-deck Nile cruise ship moored by a palm-lined bank on the river"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un gran crucero fluvial blanco de varias cubiertas amarrado junto a una orilla del Nilo bordeada de palmeras"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ヤシの並ぶ川岸に停泊する、白い多層デッキの大きなナイル川クルーズ船。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-0b5679ae09befa4ae685ac7b1cf7e617d6c8ab27-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A Nile cruise ship moors by a palm-lined bank."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un crucero por el Nilo amarra junto a una orilla con palmeras."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ヤシの並ぶ岸に停泊するナイル・クルーズ船。"
+   }
+  ]
+ },
+ "intro": [
+  {
+   "_key": "en",
+   "value": [
+    {
+     "_key": "bxj",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxi",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "— Egypt's monuments, seen the way they were meant to be reached: from the water —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bxl",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxk",
+       "_type": "span",
+       "marks": [],
+       "text": "The Nile is not a scenic backdrop to Egypt; it is the reason Egypt exists, and the road every pharaoh, trader and pilgrim travelled before there were roads. A cruise puts you back on that road. The temples were built facing the river because the river was the front door — and arriving at Karnak or Edfu or Kom Ombo by boat, as they were designed to be arrived at, reorders the whole experience. Between the sites, the country slides past: palm-lined banks, feluccas under sail, villages where the rhythm hasn't changed in centuries, and a sunset over the water every single evening."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bxn",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxm",
+       "_type": "span",
+       "marks": [],
+       "text": "The types of Nile cruise"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bxr",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxo",
+       "_type": "span",
+       "marks": [],
+       "text": "Egypt's river cruises come in more forms than the brochures suggest, and the right one depends on time, budget and the kind of trip you want. The Luxor to Aswan run, three to seven nights, is the classic — Karnak and Luxor Temple, the Valley of the Kings, Edfu, Kom Ombo and Philae, on the most convenient stretch of the river. The longer Cairo to Luxor or Aswan passage, twelve to fifteen days, follows the lesser-visited towns and temples of Egypt's heartland — for travellers who want the river in full. The Lake Nasser circuit, three to seven nights between Aswan and Abu Simbel, sails the quieter south, with the relocated Nubian temples most visitors never see. And the "
+      },
+      {
+       "_key": "sxp",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "dahabiya"
+      },
+      {
+       "_key": "sxq",
+       "_type": "span",
+       "marks": [],
+       "text": " and felucca option — wind-powered, few cabins, slow and intimate — is the choice for silence, authenticity, and the moorings the big boats can't reach. Each varies in length, luxury and price: a floating five-star resort at one end, a soulful sailing boat at the other."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bxt",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxs",
+       "_type": "span",
+       "marks": [],
+       "text": "Why a cruise"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "bxv",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxu",
+       "_type": "span",
+       "marks": [],
+       "text": "A Nile cruise is a cultural immersion, a floating retreat and a moving classroom in one. You unpack once. The sites come to you. The history enthusiast, the romantic, the family all find a version that fits — because the river accommodates all of them, as it always has."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "bxx",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxw",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Every bend of the river reveals another temple, another village, another sunset — the same journey the pharaohs took, on the road that built their world."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "value": [
+    {
+     "_key": "bxz",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sxy",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "— Los monumentos de Egipto, alcanzados como sus constructores pretendían: desde el agua —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "by1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sy0",
+       "_type": "span",
+       "marks": [],
+       "text": "El Nilo no es un telón de fondo escénico de Egipto; es la razón misma por la que Egipto existe, y el camino que recorrieron todos los faraones, comerciantes y peregrinos antes de que existieran las carreteras. Un crucero lo devuelve a uno a ese camino. Los templos fueron construidos de cara al río porque el río era la puerta principal — y llegar a Karnak, a Edfú o a Kom Ombo en barco, tal como fueron diseñados para que se llegara a ellos, reordena la experiencia entera. Entre los sitios, el país se desliza ante uno: orillas bordeadas de palmeras, falucas a vela, aldeas donde el ritmo no ha cambiado en siglos, y una puesta de sol sobre el agua cada noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "by3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sy2",
+       "_type": "span",
+       "marks": [],
+       "text": "Los tipos de crucero por el Nilo"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "by7",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sy4",
+       "_type": "span",
+       "marks": [],
+       "text": "Los cruceros por el río en Egipto se presentan en más formas de lo que sugieren los folletos, y el correcto depende del tiempo, el presupuesto y el tipo de viaje que se busca. El recorrido de Luxor a Asuán, de tres a siete noches, es el clásico — Karnak y el templo de Luxor, el Valle de los Reyes, Edfú, Kom Ombo y File, en el tramo más conveniente del río. El más largo trayecto de El Cairo a Luxor o Asuán, de doce a quince días, sigue las localidades y templos menos visitados del corazón de Egipto — para los viajeros que quieren el río al completo. El circuito por el lago Nasser, de tres a siete noches entre Asuán y Abu Simbel, navega el sur más tranquilo, con los templos nubios reubicados que la mayoría de los visitantes nunca llega a ver. Y la opción de "
+      },
+      {
+       "_key": "sy5",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "dahabiya"
+      },
+      {
+       "_key": "sy6",
+       "_type": "span",
+       "marks": [],
+       "text": " y faluca — a vela, pocos camarotes, lentos e íntimos — es la elección para quien busca el silencio, la autenticidad y los fondeos a los que los grandes barcos no pueden llegar. Cada uno varía en duración, lujo y precio: un resort flotante de cinco estrellas en un extremo, un velero con alma en el otro."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "by9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sy8",
+       "_type": "span",
+       "marks": [],
+       "text": "Por qué un crucero"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "byb",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sya",
+       "_type": "span",
+       "marks": [],
+       "text": "Un crucero por el Nilo es una inmersión cultural, un retiro flotante y un aula en movimiento — todo en uno. Se deshace el equipaje una sola vez. Los sitios vienen a uno. El aficionado a la historia, el romántico, la familia — cada cual encuentra una versión que le encaja, porque el río los acoge a todos, como siempre lo ha hecho."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "byd",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "syc",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Cada recodo del río revela otro templo, otra aldea, otra puesta de sol — el mismo viaje que hicieron los faraones, sobre el camino que construyó su mundo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "value": [
+    {
+     "_key": "byf",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sye",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "— 本来の姿で、エジプトの遺跡を巡る——川の上から —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "byh",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "syg",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイル川は、エジプトの「背景」ではありません——エジプトが存在する理由そのものであり、道路が存在する前のすべてのファラオ、商人、巡礼者が通った「道」なのです。クルーズは、人を再びその「道」のうえに置いてくれます。神殿が川に向かって建てられたのは、川こそが「正面玄関」だったから——そしてカルナック、エドフ、コム・オンボに、設計者が意図したとおりに船で到着すること、それは旅の体験全体を組み替えてくれます。遺跡と遺跡のあいだには、エジプトの国そのものが滑り過ぎていきます——ヤシの並ぶ岸辺、帆を張ったフェルーカ、何世紀ものあいだリズムが変わらない村々、そして毎晩、水のうえに沈む夕日。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "byj",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "syi",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイル川クルーズの種類"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "byn",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "syk",
+       "_type": "span",
+       "marks": [],
+       "text": "エジプトのナイル川クルーズには、パンフレットが示唆するよりも多くの種類があり、何を選ぶかは、時間、予算、そして求める旅の形によって変わります。ルクソールからアスワンまでの3〜7泊の航路は、定番中の定番——カルナック神殿とルクソール神殿、王家の谷、エドフ、コム・オンボ、フィラエを、川の最も巡りやすい区間でめぐります。より長いカイロからルクソールまたはアスワンまでの12〜15日の航路は、訪れる人の少ないエジプト中心部の町と神殿をたどります——「川を、まるごと」求める旅人のための選択です。アスワン〜アブ・シンベル間の3〜7泊のナセル湖周遊は、より静かな南部を行き、ほとんどの旅行者が目にすることのない、移築されたヌビアの神殿群と出会えます。そして"
+      },
+      {
+       "_key": "syl",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ダハビーヤ"
+      },
+      {
+       "_key": "sym",
+       "_type": "span",
+       "marks": [],
+       "text": "やフェルーカの選択——帆走、限られたキャビン、ゆったりとした、親密な時間——は、静けさ、本物の風情、そして大型船がたどり着けない停泊地を求める人のためのものです。それぞれが、長さ、贅沢さ、価格において異なります——一方の極には浮かぶ五つ星リゾート、もう一方の極には魂のこもった帆船。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "byp",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "syo",
+       "_type": "span",
+       "marks": [],
+       "text": "なぜ、クルーズなのか"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "byr",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "syq",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイル川クルーズは、文化への没入、浮かぶリトリート、そして動く教室——その三つを兼ね備えています。荷ほどきは一度だけ。遺跡のほうが、あなたのもとに来てくれる。歴史好き、ロマンチスト、家族——それぞれが、自分に合うバージョンを見つけられます。なぜなら川は、いまもむかしもそうしてきたように、そのすべてを迎え入れてくれるからです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "byt",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "sys",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "川の屈曲のひとつひとつが、別の神殿、別の村、別の夕日を見せてくれます——ファラオたちが歩んだ、その同じ旅路。彼らの世界を築いた、その「道」のうえで。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/nile-cruise-holidays/"
+ },
+ "seo": {
+  "metaDescription": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayTextValue",
+    "value": "The classic way to see Egypt — by river. Types, routes and durations from the popular Luxor–Aswan run to the long Cairo passage, Lake Nasser, and the intimate dahabiyas and feluccas."
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Viajes privados por Egipto con un tramo de crucero por el Nilo entre Asuán y Luxor, combinado con El Cairo y otros destinos. Tú eliges el barco."
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayTextValue",
+    "value": "エジプトを見るための古典的な方法——川によって。ルクソール〜アスワンの定番航路から、カイロからの長い航路、ナセル湖、そして親密なダハビーヤとフェルーカまで、種類、ルート、日数を網羅。"
+   }
+  ],
+  "metaTitle": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Nile Cruise Holidays: Luxor–Aswan, Lake Nasser and Cairo Routes"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Viaje a Egipto con crucero por el Nilo"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "ナイル川クルーズの旅"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "nile-cruise-holidays"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "vacaciones-en-crucero-por-el-nilo"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "nairu-kuruzu-no-kyuka"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Egypt itineraries built around a Nile cruise leg — Aswan to Luxor (or longer) on a traditional river boat, paired with Cairo and other destinations."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Itinerarios de Egipto construidos en torno a un tramo de crucero por el Nilo — de Asuán a Luxor (o más largo) en un barco fluvial tradicional, combinado con El Cairo y otros destinos."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "ナイル・クルーズの区間を軸に組んだエジプトの行程——伝統的な川船でアスワンからルクソールへ（あるいはさらに長く）、カイロやほかの目的地と組み合わせて。"
+  }
+ ],
+ "themeRef": {
+  "_ref": "theme-nile-cruise",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Nile Cruise Holidays"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Vacaciones de crucero por el Nilo"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "ナイル・クルーズの休暇"
+  }
+ ]
+}
