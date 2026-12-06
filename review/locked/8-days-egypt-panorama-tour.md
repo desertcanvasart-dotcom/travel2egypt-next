@@ -23,7 +23,7 @@ A first look at Egypt for families, in eight days: Cairo's museum and old city, 
 
 ## Why this route works
 
-The demanding days sit either side of the Red Sea. Cairo and Luxor come first, while everyone is fresh; the sleeper train turns the journey south into a night rather than a day. Hurghada is three hours from Luxor by road, so the temples hand straight over to the sea. The flight back to Cairo leaves Giza for last, so the pyramids are the last thing you see before you fly home.
+The demanding days sit either side of the Red Sea. Cairo and Luxor come first, while everyone is fresh; the sleeper train turns the journey south into a night rather than a day. Hurghada is four to five hours from Luxor by road, so the temples hand straight over to the sea. The flight back to Cairo leaves Giza for last, so the pyramids are the last thing you see before you fly home.
 
 ---
 
@@ -79,7 +79,7 @@ The train reaches Luxor early in the morning. The West Bank first: the Colossi o
 ### Day 4 · Luxor → Hurghada
 **Karnak, then east to the Red Sea**
 
-Karnak, a temple city built and extended over about 1,500 years, with the Great Hypostyle Hall of 134 columns up to 21 metres high. Walk it without hurrying. Then you leave the Nile Valley and cross the Eastern Desert to Hurghada, about three hours, the green fields giving way to open desert and then the coast. Check in to your resort by the evening.
+Karnak, a temple city built and extended over about 1,500 years, with the Great Hypostyle Hall of 134 columns up to 21 metres high. Walk it without hurrying. Then you leave the Nile Valley and cross the Eastern Desert to Hurghada, four to five hours, the green fields giving way to open desert and then the coast. Check in to your resort by the evening.
 
 **The day:** Karnak · Great Hypostyle Hall
 **Overnight:** Red Sea resort, Hurghada, all-inclusive

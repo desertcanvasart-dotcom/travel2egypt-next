@@ -90,7 +90,7 @@ A full free day by the sea. Use the beach and the resort, or take an optional sn
 ### Day 6 · Hurghada → Luxor
 **Across the desert, and aboard**
 
-After breakfast, the drive across the Eastern Desert to Luxor, about three and a half to four hours, from the coast back into the Nile Valley. You board your Nile cruise ship, your home for the next four nights. Depending on the arrival time and the ship’s schedule, the first Luxor visits may begin this afternoon.
+After breakfast, the drive across the Eastern Desert to Luxor, four to five hours, from the coast back into the Nile Valley. You board your Nile cruise ship, your home for the next four nights. Depending on the arrival time and the ship’s schedule, the first Luxor visits may begin this afternoon.
 
 **Overnight:** Nile cruise ship, Luxor
 **Meals:** Breakfast · lunch · dinner

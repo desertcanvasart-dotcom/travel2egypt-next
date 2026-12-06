@@ -90,7 +90,7 @@ Un día libre completo junto al mar. Usa la playa y el resort, o elige una excur
 ### Día 6 · Hurghada → Luxor
 **Cruzando el desierto, y a bordo**
 
-Tras el desayuno, el viaje en coche por el desierto oriental hasta Luxor, unas tres horas y media o cuatro, de la costa de vuelta al valle del Nilo. Subes a tu crucero por el Nilo, tu casa durante las cuatro noches siguientes. Según la hora de llegada y el calendario del barco, las primeras visitas en Luxor pueden empezar esta tarde.
+Tras el desayuno, el viaje en coche por el desierto oriental hasta Luxor, de cuatro a cinco horas, de la costa de vuelta al valle del Nilo. Subes a tu crucero por el Nilo, tu casa durante las cuatro noches siguientes. Según la hora de llegada y el calendario del barco, las primeras visitas en Luxor pueden empezar esta tarde.
 
 **Noche:** crucero por el Nilo, Luxor
 **Comidas:** desayuno · almuerzo · cena

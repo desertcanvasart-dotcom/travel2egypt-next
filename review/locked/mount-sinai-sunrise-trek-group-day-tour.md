@@ -31,7 +31,7 @@ The pilgrim route has been walked, on and off, for sixteen centuries. A night st
 ### Night · To the mountain
 
 **Evening pickup from your hotel**
-Your guide collects you and the group in an air-conditioned vehicle for the drive through the Sinai interior: about two and a half hours from Sharm El Sheikh, less from Dahab.
+Your guide collects you and the group in an air-conditioned vehicle for the drive through the Sinai interior: about three hours from Sharm El Sheikh, about two from Dahab.
 
 **At the foot of the mountain**
 A short rest, the safety and trail briefing, and the story of the place from your guide. A Bedouin guide joins the group for the climb.

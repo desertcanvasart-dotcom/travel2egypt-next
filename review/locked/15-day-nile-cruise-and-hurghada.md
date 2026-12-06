@@ -129,7 +129,7 @@ The ship sails on to Luxor, and the rest of the day is free.
 ### Day 8 · Luxor → Hurghada
 **East across the desert**
 
-You leave the ship and drive across the Eastern Desert, dry, mineral and largely empty, to Hurghada and your all-inclusive resort, about three hours. No programme for the rest of the day.
+You leave the ship and drive across the Eastern Desert, dry, mineral and largely empty, to Hurghada and your all-inclusive resort, four to five hours. No programme for the rest of the day.
 
 **Overnight:** Hurghada resort
 **Meals:** Breakfast (on the cruise)

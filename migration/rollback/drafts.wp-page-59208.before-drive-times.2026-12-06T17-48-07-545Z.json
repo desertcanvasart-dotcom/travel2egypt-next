@@ -1,0 +1,1950 @@
+{
+ "_createdAt": "2026-05-04T20:44:03Z",
+ "_id": "drafts.wp-page-59208",
+ "_rev": "6je0itagKXDsMyXfn8NMZh",
+ "_system": {
+  "base": {
+   "id": "wp-page-59208",
+   "rev": "uxlc5oTaSjv8zJlwYDUgm7"
+  }
+ },
+ "_type": "guideArticle",
+ "_updatedAt": "2026-10-31T12:37:12Z",
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "hs8puxdns89a",
+       "_type": "span",
+       "marks": [],
+       "text": "Philae requires a taxi and a boat. "
+      },
+      {
+       "_key": "gkm1t7l6sn31",
+       "_type": "span",
+       "marks": [
+        "d4tq56eblic7"
+       ],
+       "text": "Abu Simbel"
+      },
+      {
+       "_key": "78k7xc5puyqi",
+       "_type": "span",
+       "marks": [],
+       "text": " requires an early start, a flight, or a long road transfer. Kalabsha needs boat logistics. Nubian village visits are best when handled respectfully. A good guide can also connect "
+      },
+      {
+       "_key": "0ut5kms3fyub",
+       "_type": "span",
+       "marks": [
+        "cdtmc22sb530"
+       ],
+       "text": "Aswan"
+      },
+      {
+       "_key": "62c6vdwbwfc5",
+       "_type": "span",
+       "marks": [],
+       "text": "'s sites into one story: frontier, Nubia, granite, Isis, dams, displacement, and river life."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "d4tq56eblic7",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-56813",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "cdtmc22sb530",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58758",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "The Standard City Circuit"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "712mczmalrlb",
+       "_type": "span",
+       "marks": [],
+       "text": "A standard Aswan tour usually combines Philae, the High Dam, and "
+      },
+      {
+       "_key": "grwlrkb35vco",
+       "_type": "span",
+       "marks": [
+        "ya3khemcnoi6"
+       ],
+       "text": "the Unfinished Obelisk"
+      },
+      {
+       "_key": "vqu90myv95xn",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "ya3khemcnoi6",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "rhwz48d4wtkl",
+       "_type": "span",
+       "marks": [],
+       "text": "This is the logical first circuit. It shows ancient religion, ancient engineering, and modern engineering in one half-day. The order matters less than the timing: start early in hot months and leave Philae enough time to breathe. A private guide and air-conditioned car covering this circuit, with "
+      },
+      {
+       "_key": "lzvwwwgdqmz5",
+       "_type": "span",
+       "marks": [
+        "w32bdpnyp6bb"
+       ],
+       "text": "the Nubian Museum"
+      },
+      {
+       "_key": "k2spo02yo5d8",
+       "_type": "span",
+       "marks": [],
+       "text": " often added, is the most flexible format for visitors who want to set their own pace."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "w32bdpnyp6bb",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-nubian-museum",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Abu Simbel"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Abu Simbel is the major excursion from Aswan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "Travellers usually go by short flight or by pre-dawn road transfer. The flight is around forty-five minutes each way, with two to three hours on site; flights can sell out around the February solar alignment, when the rising sun reaches the inner sanctuary, and should be booked well ahead at that time. The road trip leaves Aswan around three or four in the morning, 280 kilometres south through the Nubian desert alongside Lake Nasser, arriving by 8 a.m. before the heat and crowds. The old military convoy system was abolished around 2016; the drive is now done freely."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "The temples are best in morning light, and the interior stays cool even in summer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "West Bank Tours"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "g7bjd4o9a4iw",
+       "_type": "span",
+       "marks": [],
+       "text": "West bank tours usually include Qubbet el-Hawa, river views, and sometimes "
+      },
+      {
+       "_key": "62bpk53ejktv",
+       "_type": "span",
+       "marks": [
+        "g7xt0axicfhw"
+       ],
+       "text": "the Aga Khan Mausoleum"
+      },
+      {
+       "_key": "62dqm235huy4",
+       "_type": "span",
+       "marks": [],
+       "text": " area and "
+      },
+      {
+       "_key": "fs2wssmp1trb",
+       "_type": "span",
+       "marks": [
+        "knmlurnyfat0"
+       ],
+       "text": "Saint Simeon Monastery"
+      },
+      {
+       "_key": "tbt5b4qr7i8l",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "g7xt0axicfhw",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-aga-khan-mausoleum",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "knmlurnyfat0",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.saint-simeon-monastery",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a quieter alternative to the standard east-bank monument circuit and suits visitors interested in Old and Middle Kingdom frontier history."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Nubian Village Visits"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Nubian village visits should be chosen carefully."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The best versions centre hospitality, food, language, music, architecture, and respectful exchange. A typical visit involves a motorboat to a village on Elephantine or the west bank, time to walk through painted houses, tea with a local family, and a short demonstration of Nubian crafts or music. The weaker versions turn living communities into photo stops. Staying overnight in a Nubian guesthouse can be more meaningful than a rushed visit."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "513dvum51z10",
+       "_type": "span",
+       "marks": [
+        "erefaoo623t9"
+       ],
+       "text": "Kom Ombo"
+      },
+      {
+       "_key": "g0cqbldj3pv8",
+       "_type": "span",
+       "marks": [],
+       "text": " and "
+      },
+      {
+       "_key": "t13u7g2o1zhq",
+       "_type": "span",
+       "marks": [
+        "7w9frar58bit"
+       ],
+       "text": "Edfu"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "erefaoo623t9",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58875",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "7w9frar58bit",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58841",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "A natural day trip north of Aswan takes in two of Upper Egypt's best-preserved Ptolemaic temples."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo, roughly sixty-five kilometres north, is a double temple dedicated to the crocodile god Sobek and the falcon god Haroeris, dramatically positioned on a bend in the Nile; its onsite Crocodile Museum displays mummified crocodiles excavated from the site. Edfu, about one hundred and fifteen kilometres north, houses the Temple of Horus — the most completely preserved temple in Egypt and one of the largest, built between 237 and 57 BC."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The day is usually done by private car or minibus; some operators offer it as a Nile cruise leg."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Felucca and Dahabiya Trips"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan is the best place in Egypt for a felucca sail."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Short sunset trips circle the islands. Longer felucca journeys can head north toward Kom Ombo and Edfu over four to five days. Dahabiyas offer a more comfortable, slower, small-boat version of the Nile cruise experience."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Practical Notes"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Ask exactly what is included: entrance fees, boat transfers, guide, vehicle, meals, and pickup."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "For Philae and Kalabsha, confirm boat costs separately. For Abu Simbel, confirm departure time, return time, and whether the visit allows enough time at the temples. For overland Abu Simbel trips, confirm whether lunch on the way back is included."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "xmcy5kztazq7",
+       "_type": "span",
+       "marks": [],
+       "text": "A road transfer from Aswan to "
+      },
+      {
+       "_key": "gfr7x87ei8ez",
+       "_type": "span",
+       "marks": [
+        "4xmzjjtdcagi"
+       ],
+       "text": "Luxor"
+      },
+      {
+       "_key": "nbkk68z8heyg",
+       "_type": "span",
+       "marks": [],
+       "text": ", around three to four hours along the east bank passing Kom Ombo and Edfu, is a useful alternative to the train and can be done as a guided version that converts the transfer into a half-day sightseeing day."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "4xmzjjtdcagi",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58877",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "Final Word"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan tours work best when they slow the city down rather than race through it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "The point is not simply to collect sites. It is to understand why this quiet river city mattered so much."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "u66n8feh82do",
+       "_type": "span",
+       "marks": [],
+       "text": "File requiere taxi y barca. "
+      },
+      {
+       "_key": "a8bbzvd3rjgd",
+       "_type": "span",
+       "marks": [
+        "ynuqd3djkg5t"
+       ],
+       "text": "Abu Simbel"
+      },
+      {
+       "_key": "x6nfjcgq5du6",
+       "_type": "span",
+       "marks": [],
+       "text": " requiere madrugón, vuelo o un largo traslado por carretera. Kalabsha exige logística en barco. Las visitas a pueblos nubios funcionan mejor cuando se manejan con respeto. Un buen guía puede también enlazar los yacimientos de "
+      },
+      {
+       "_key": "emki2inul8g8",
+       "_type": "span",
+       "marks": [
+        "ezo9loww8upz"
+       ],
+       "text": "Asuán"
+      },
+      {
+       "_key": "p7q1lqsecw5h",
+       "_type": "span",
+       "marks": [],
+       "text": " en una sola historia: frontera, Nubia, granito, Isis, presas, desplazamiento y vida fluvial."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "ynuqd3djkg5t",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-56813",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "ezo9loww8upz",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58758",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "El circuito estándar de la ciudad"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "eezmwk47g3gw",
+       "_type": "span",
+       "marks": [],
+       "text": "Un tour estándar de Asuán suele combinar File, la presa Alta y "
+      },
+      {
+       "_key": "9cwjaqo7yr8j",
+       "_type": "span",
+       "marks": [
+        "2vgt443tu52t"
+       ],
+       "text": "el Obelisco Inacabado"
+      },
+      {
+       "_key": "rkn0znh0nqms",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "2vgt443tu52t",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "y5qck546u52q",
+       "_type": "span",
+       "marks": [],
+       "text": "Este es el primer circuito lógico. Muestra religión antigua, ingeniería antigua e ingeniería moderna en medio día. El orden importa menos que el horario: empezar temprano en los meses cálidos y dejar a File el tiempo necesario para respirar. Un guía privado y coche con aire acondicionado para este circuito, con "
+      },
+      {
+       "_key": "rqjjzwwukwcj",
+       "_type": "span",
+       "marks": [
+        "kulekxv6hbk1"
+       ],
+       "text": "el Museo Nubio"
+      },
+      {
+       "_key": "e4a5mmpfb19y",
+       "_type": "span",
+       "marks": [],
+       "text": " añadido a menudo, es el formato más flexible para los visitantes que quieren marcar su propio ritmo."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "kulekxv6hbk1",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-nubian-museum",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Abu Simbel"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Abu Simbel es la gran excursión desde Asuán."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Los viajeros suelen ir en vuelo corto o en traslado por carretera de madrugada. El vuelo dura unos 45 minutos en cada sentido, con dos o tres horas en el yacimiento; los vuelos pueden agotarse en torno a la alineación solar de febrero, cuando el sol naciente alcanza el santuario interior, y conviene reservarlos con mucha antelación en esas fechas. El viaje por carretera sale de Asuán hacia las tres o cuatro de la mañana, 280 kilómetros al sur a través del desierto nubio junto al lago Nasser, llegando hacia las 8:00 antes del calor y las multitudes. El antiguo sistema de convoyes militares se abolió hacia 2016; el trayecto se hace ahora libremente."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Los templos lucen mejor con la luz de la mañana, y el interior se mantiene fresco incluso en verano."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Tours por la orilla occidental"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "shhnr5skr242",
+       "_type": "span",
+       "marks": [],
+       "text": "Los tours por la orilla occidental suelen incluir Qubbet el-Hawa, vistas al río y, a veces, la zona del Mausoleo del Aga Khan y "
+      },
+      {
+       "_key": "d0s1zcwy8xgn",
+       "_type": "span",
+       "marks": [
+        "wo1cet2sgfnu"
+       ],
+       "text": "el monasterio de San Simeón"
+      },
+      {
+       "_key": "8g2jwov0zc3q",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "wo1cet2sgfnu",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.saint-simeon-monastery",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Es una alternativa más tranquila al circuito estándar de monumentos de la orilla oriental y conviene a los visitantes interesados en la historia fronteriza del Imperio Antiguo y del Imperio Medio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Visitas a pueblos nubios"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Las visitas a pueblos nubios deben elegirse con cuidado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Las mejores versiones centran la hospitalidad, la comida, la lengua, la música, la arquitectura y el intercambio respetuoso. Una visita típica implica una lancha motora a un pueblo en Elefantina o la orilla occidental, tiempo para caminar por casas pintadas, té con una familia local y una breve demostración de artesanía o música nubia. Las versiones más débiles convierten comunidades vivas en paradas para fotos. Pasar la noche en una casa de huéspedes nubia puede ser más significativo que una visita apresurada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "m3f0y17utyhh",
+       "_type": "span",
+       "marks": [
+        "strong",
+        "lh9v7iycye6y"
+       ],
+       "text": "Kom Ombo"
+      },
+      {
+       "_key": "b3yc870kl0f7",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": " y Edfú"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "lh9v7iycye6y",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58875",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Una excursión natural de día al norte de Asuán abarca dos de los templos ptolemaicos mejor conservados del Alto Egipto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo, a unos sesenta y cinco kilómetros al norte, es un templo doble dedicado al dios cocodrilo Sobek y al dios halcón Haroeris, dramáticamente situado en un meandro del Nilo; su Museo del Cocodrilo, en el propio yacimiento, expone cocodrilos momificados excavados allí. Edfú, a unos ciento quince kilómetros al norte, alberga el templo de Horus — el templo más completamente conservado de Egipto y uno de los más grandes, construido entre el 237 y el 57 a. C."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "La jornada suele hacerse en coche privado o microbús; algunos operadores la ofrecen como tramo de un crucero por el Nilo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Felucas y dahabiyas"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán es el mejor lugar de Egipto para un paseo en feluca."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "Los breves paseos al atardecer rodean las islas. Los viajes en feluca más largos pueden dirigirse al norte hacia Kom Ombo y Edfú a lo largo de cuatro o cinco días. Las dahabiyas ofrecen una versión más cómoda, más lenta y en embarcación pequeña de la experiencia del crucero por el Nilo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Notas prácticas"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Conviene preguntar exactamente qué está incluido: entradas, traslados en barco, guía, vehículo, comidas y recogida."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Para File y Kalabsha, conviene confirmar por separado los costes de la embarcación. Para Abu Simbel, hay que confirmar la hora de salida, la hora de regreso y si la visita permite tiempo suficiente en los templos. Para los viajes por carretera a Abu Simbel, conviene confirmar si el almuerzo de regreso está incluido."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "3gumjud0l5tu",
+       "_type": "span",
+       "marks": [],
+       "text": "Un traslado por carretera desde Asuán a "
+      },
+      {
+       "_key": "vg3j8h6k6z6k",
+       "_type": "span",
+       "marks": [
+        "ou1tloc8k8pj"
+       ],
+       "text": "Luxor"
+      },
+      {
+       "_key": "wp9r2o1p6o87",
+       "_type": "span",
+       "marks": [],
+       "text": ", entre tres y cuatro horas por la orilla oriental pasando por Kom Ombo y Edfú, es una alternativa útil al tren y puede hacerse como versión guiada que convierte el traslado en una jornada turística de medio día."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "ou1tloc8k8pj",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58877",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Ralentizar la ciudad"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000047",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000046",
+       "_type": "span",
+       "marks": [],
+       "text": "Los tours en Asuán funcionan mejor cuando ralentizan la ciudad en lugar de atravesarla a la carrera."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000049",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [],
+       "text": "La cuestión no es simplemente coleccionar yacimientos. Es comprender por qué esta tranquila ciudad fluvial importó tanto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": "Última actualización: mayo de 2026"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "52kmyik8zpf2",
+       "_type": "span",
+       "marks": [],
+       "text": "— シティサーキット、"
+      },
+      {
+       "_key": "9se65a1wlstr",
+       "_type": "span",
+       "marks": [
+        "bp2xziqqi5rx"
+       ],
+       "text": "アブ・シンベル"
+      },
+      {
+       "_key": "8crfrh65r0ru",
+       "_type": "span",
+       "marks": [],
+       "text": "の一日、西岸の遠足、"
+      },
+      {
+       "_key": "p4ix1prha6qu",
+       "_type": "span",
+       "marks": [
+        "zv2dhf1216q9"
+       ],
+       "text": "コム・オンボ"
+      },
+      {
+       "_key": "m2069aymbdk8",
+       "_type": "span",
+       "marks": [],
+       "text": "と"
+      },
+      {
+       "_key": "sj1rejsxnbod",
+       "_type": "span",
+       "marks": [
+        "bknf2uox7mka"
+       ],
+       "text": "エドフ"
+      },
+      {
+       "_key": "rb3v4bbcu573",
+       "_type": "span",
+       "marks": [],
+       "text": "、そして丁寧に手配したときに最もうまくいくフェルッカの旅 —"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "bp2xziqqi5rx",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-56813",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "zv2dhf1216q9",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58875",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "bknf2uox7mka",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58841",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "自力で歩ける町で、手配が役立つ場面"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "qq2mem3m4byt",
+       "_type": "span",
+       "marks": [
+        "l8nvfsy72wog"
+       ],
+       "text": "アスワン"
+      },
+      {
+       "_key": "buiz12fvt1nx",
+       "_type": "span",
+       "marks": [],
+       "text": "は個人で探索しやすい町ですが、いくつかの体験は手配の恩恵を受けます。"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "l8nvfsy72wog",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58758",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "フィラエにはタクシーと船が必要です。アブ・シンベルには早朝の出発、飛行機、または長い道路の移動が必要です。カラブシャにはボートの段取りが要ります。ヌビアの村の訪問は、敬意をもって扱うときに最良になります。よいガイドはまた、アスワンの場所を一つの物語につなげてくれます。国境、ヌビア、花崗岩、イシス、ダム、移住、そして川の暮らしです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "標準のシティサーキット"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "iurf0ej3yd0a",
+       "_type": "span",
+       "marks": [],
+       "text": "標準的なアスワンのツアーは、たいていフィラエ、ハイダム、"
+      },
+      {
+       "_key": "3xvu084yr5oo",
+       "_type": "span",
+       "marks": [
+        "73khmozcy381"
+       ],
+       "text": "未完成のオベリスク"
+      },
+      {
+       "_key": "ri22mr87adrn",
+       "_type": "span",
+       "marks": [],
+       "text": "を組み合わせます。"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "73khmozcy381",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-unfinished-obelisk",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "epahj9jqrr47",
+       "_type": "span",
+       "marks": [],
+       "text": "これは理にかなった最初の周回です。古代の宗教、古代の工学、近代の工学を、一回の半日のなかに見せてくれます。順序よりも時刻が大切です。暑い月には早く始め、フィラエに息をつく十分な時間を残しましょう。この周回をめぐる専用ガイドと空調つきの車に、しばしば"
+      },
+      {
+       "_key": "kicg1jgwce95",
+       "_type": "span",
+       "marks": [
+        "a267yea34e08"
+       ],
+       "text": "ヌビア博物館"
+      },
+      {
+       "_key": "sff0ss8o6lo4",
+       "_type": "span",
+       "marks": [],
+       "text": "を加えたものが、自分のペースを決めたい訪問者にとって最も柔軟な形です。"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "a267yea34e08",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-nubian-museum",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "アブ・シンベル"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "アブ・シンベルは、アスワンからの主要な遠足です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "旅人はたいてい、短いフライトか、夜明け前の道路の移動で行きます。フライトは片道約45分で、現地で2〜3時間です。フライトは2月の太陽の整列(昇る太陽が奥の聖所に届く)の頃に売り切れることがあり、その時期はずっと前に予約すべきです。道路の旅は午前3時か4時頃にアスワンを発ち、ナセル湖沿いにヌビア砂漠を280キロ南へ進み、暑さと混雑の前、午前8時までに到着します。古い軍のコンボイ制度は2016年頃に廃止され、いまは自由に運転できます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "神殿は朝の光で最もよく、内部は夏でも涼しく保たれています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "西岸ツアー"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "wsno46qgk3f9",
+       "_type": "span",
+       "marks": [],
+       "text": "西岸ツアーはたいてい、クベット・エル・ハワ、川の眺め、ときに"
+      },
+      {
+       "_key": "3px893fwtwfc",
+       "_type": "span",
+       "marks": [
+        "gjcyf8v1h1p9"
+       ],
+       "text": "アーガー・ハーン廟"
+      },
+      {
+       "_key": "xrpup9rzlmp6",
+       "_type": "span",
+       "marks": [],
+       "text": "の区域と"
+      },
+      {
+       "_key": "gw5c0p56vvd5",
+       "_type": "span",
+       "marks": [
+        "e1fm4apam0x7"
+       ],
+       "text": "聖シメオン修道院"
+      },
+      {
+       "_key": "0fxelbg39sgo",
+       "_type": "span",
+       "marks": [],
+       "text": "を含みます。"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "gjcyf8v1h1p9",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.the-aga-khan-mausoleum",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "e1fm4apam0x7",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "guideArticle.aswan.saint-simeon-monastery",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "これは標準的な東岸の記念物の周回に対する、より静かな代替であり、古王国と中王国の国境の歴史に関心のある訪問者に向いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ヌビアの村の訪問"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "ヌビアの村の訪問は、注意深く選ぶべきです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "最良のものは、もてなし、食、言葉、音楽、建築、そして敬意ある交流を中心に据えています。典型的な訪問では、エレファンティネか西岸の村へモーターボートで行き、彩られた家々を歩き、地元の家族とお茶を飲み、ヌビアの工芸や音楽の短い実演を見ます。弱いものは、生きた共同体を写真の立ち寄り地に変えてしまいます。ヌビアのゲストハウスに一晩泊まることは、慌ただしい訪問よりも意味あるものになりえます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "コム・オンボとエドフ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンの北への自然な日帰りは、上エジプトで最も保存のよいプトレマイオス朝の神殿のうち二つを訪れます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "北へおよそ65キロのコム・オンボは、ワニの神セベクと隼の神ハロエリスに捧げられた二重神殿で、ナイルの曲がりに劇的に配されています。その敷地内のワニ博物館は、現地で発掘されたミイラ化したワニを展示しています。北へ約115キロのエドフは、ホルス神殿を収めています。エジプトで最も完全に保存された神殿のひとつにして最大級で、紀元前237年から57年のあいだに建てられました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "この日帰りはたいてい専用車かミニバスで行いますが、ナイルクルーズの一区間として提供する業者もあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "フェルッカとダハビーヤの旅"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンは、フェルッカの帆走にエジプトで最良の場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "短い夕暮れの旅は島々をめぐります。より長いフェルッカの旅は、4〜5日かけてコム・オンボとエドフへ向かって北へ進めます。ダハビーヤは、より快適で、よりゆっくりした、小型船でのナイルクルーズの体験を提供します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "実用メモ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "何が含まれるかを正確に尋ねましょう。入場料、ボートの移動、ガイド、車両、食事、そして送迎です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "フィラエとカラブシャでは、ボート代を別に確認してください。アブ・シンベルでは、出発時刻、帰着時刻、そして訪問が神殿で十分な時間を許すかを確認しましょう。陸路のアブ・シンベルの旅では、帰りの途中の昼食が含まれるかを確認してください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000047",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "2bqjv8gat8l5",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンから"
+      },
+      {
+       "_key": "hj07wqcc7zn7",
+       "_type": "span",
+       "marks": [
+        "aktdohtw00h0"
+       ],
+       "text": "ルクソール"
+      },
+      {
+       "_key": "9jjowp0db4ga",
+       "_type": "span",
+       "marks": [],
+       "text": "への道路の移動は、東岸沿いにコム・オンボとエドフを通っておよそ3〜4時間で、列車に対する有用な代替であり、その移動を半日の観光日に変えるガイド付きの形でも行えます。"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "aktdohtw00h0",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-58877",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "最後に"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000004d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンのツアーは、町を駆け抜けるのではなく、ゆっくりさせるときに最もうまくいきます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": "目的は、単に場所を集めることではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000051",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000050",
+       "_type": "span",
+       "marks": [],
+       "text": "この静かな川の町が、なぜそれほど重要だったのかを理解することです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000053",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000052",
+       "_type": "span",
+       "marks": [],
+       "text": "最終更新：2026年5月"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "heroImage": {
+  "_type": "localizedImage",
+  "asset": {
+   "_ref": "image-b20da783dffd97ac2f7ab54368f58616a130db1b-3000x2000-jpg",
+   "_type": "reference"
+  }
+ },
+ "kind": "tours",
+ "parentCity": {
+  "_ref": "wp-page-58758",
+  "_type": "reference"
+ },
+ "section": "others",
+ "seo": {
+  "description": [
+   {
+    "_key": "en",
+    "value": "When a guide actually helps in Aswan — the standard city circuit, the Abu Simbel day, west bank excursions, Kom Ombo and Edfu, and the felucca trips that work best when arranged with care."
+   }
+  ],
+  "title": [
+   {
+    "_key": "en",
+    "value": "Tours and Excursions in Aswan: City Circuit, Abu Simbel, West Bank, Nubian Villages, Felucca"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "value": {
+    "_type": "slug",
+    "current": "aswan-guided-tours"
+   }
+  },
+  {
+   "_key": "es",
+   "value": {
+    "_type": "slug",
+    "current": "tours-y-excursiones-en-asuan"
+   }
+  },
+  {
+   "_key": "ja",
+   "value": {
+    "_type": "slug",
+    "current": "asuwan-no-tsua-to-ensoku"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "value": "Aswan is easy to explore independently, but some experiences benefit from organisation."
+  },
+  {
+   "_key": "es",
+   "value": "Asuán es fácil de explorar por libre, pero algunas experiencias se benefician de organización."
+  },
+  {
+   "_key": "ja",
+   "value": "アスワンは個人で探索しやすい町ですが、手配があると生きる体験もあります。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "value": "Tours and Excursions in Aswan"
+  },
+  {
+   "_key": "es",
+   "value": "Tours y excursiones en Asuán"
+  },
+  {
+   "_key": "ja",
+   "value": "アスワンのツアーと遠足"
+  }
+ ]
+}

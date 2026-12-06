@@ -22,7 +22,7 @@ Abu Simbel queda muy al sur de Luxor, y como excursión de un día supone pasar 
 
 ## Por qué funciona esta ruta
 
-La noche en Asuán es la clave. Reduce el trayecto a Abu Simbel a unas tres horas, da a Asuán y a la presa su propio día sin prisas, y termina el viaje en Asuán, desde donde la mayoría de los viajeros sigue hacia el sur en avión o hacia el norte en tren o en crucero.
+La noche en Asuán es la clave. Reduce el trayecto a Abu Simbel a unas tres horas y media, da a Asuán y a la presa su propio día sin prisas, y termina el viaje en Asuán, desde donde la mayoría de los viajeros sigue hacia el sur en avión o hacia el norte en tren o en crucero.
 
 ---
 
@@ -50,13 +50,13 @@ Tu conductor y tu guía te recogen en tu hotel de Luxor. El trayecto hacia el su
 ### Día 2 · Asuán → Abu Simbel → Asuán
 **Los templos de Ramsés II**
 
-Desayuno en tu hotel y salida hacia las 06:00 para las tres horas de trayecto hacia el sur. El Gran Templo, excavado para Ramsés II en el siglo XIII a. C., tiene en su fachada cuatro figuras sedentes de más de 20 metros de altura, y la batalla de Qadesh recorre su gran sala. El templo menor honra a Nefertari y a Hathor, con la reina representada a la misma escala que el rey. Toda la montaña que los rodea es artificial: entre 1964 y 1968 los templos se cortaron en bloques, se elevaron 65 metros y se reconstruyeron dentro de una cúpula hueca, y el sol sigue iluminando el santuario hacia el 22 de febrero y el 22 de octubre. Almuerzo en Abu Simbel y regreso a Asuán, donde el viaje termina en tu hotel, la estación de tren o el aeropuerto.
+Desayuno en tu hotel y salida hacia las 06:00 para las tres horas y media de trayecto hacia el sur. El Gran Templo, excavado para Ramsés II en el siglo XIII a. C., tiene en su fachada cuatro figuras sedentes de más de 20 metros de altura, y la batalla de Qadesh recorre su gran sala. El templo menor honra a Nefertari y a Hathor, con la reina representada a la misma escala que el rey. Toda la montaña que los rodea es artificial: entre 1964 y 1968 los templos se cortaron en bloques, se elevaron 65 metros y se reconstruyeron dentro de una cúpula hueca, y el sol sigue iluminando el santuario hacia el 22 de febrero y el 22 de octubre. Almuerzo en Abu Simbel y regreso a Asuán, donde el viaje termina en tu hotel, la estación de tren o el aeropuerto.
 
 **El día:** Gran Templo de Ramsés II · Templo de Nefertari y Hathor
 **Noche:** —
 **Comidas:** desayuno · almuerzo
 **Traslados:** coche privado, Asuán → Abu Simbel → Asuán · llegada a tu hotel de Asuán, la estación de tren o el aeropuerto de Asuán
-**Ritmo:** salida temprano, unas tres horas de trayecto en cada sentido
+**Ritmo:** salida temprano, unas tres horas y media de trayecto en cada sentido
 
 > Más sobre esta etapa → *(despliega el pasaje del ensayo sobre Abu Simbel, con las correcciones aprobadas)*
 

@@ -121,7 +121,7 @@ El barco sigue hasta Luxor y el resto del día es libre.
 ### Día 8 · Luxor → Hurghada
 **Al este, cruzando el desierto**
 
-Dejas el barco y cruzas el desierto oriental, seco, mineral y en gran parte vacío, hasta Hurghada y tu resort todo incluido, unas tres horas. Sin programa el resto del día.
+Dejas el barco y cruzas el desierto oriental, seco, mineral y en gran parte vacío, hasta Hurghada y tu resort todo incluido, de cuatro a cinco horas. Sin programa el resto del día.
 
 **Noche:** resort en Hurghada
 **Comidas:** desayuno (en el crucero)

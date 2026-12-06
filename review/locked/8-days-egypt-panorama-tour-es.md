@@ -22,7 +22,7 @@ Una primera mirada a Egipto para familias, en ocho días: el museo y la ciudad a
 
 ## Por qué funciona esta ruta
 
-Los días exigentes quedan a ambos lados del mar Rojo. El Cairo y Luxor van primero, cuando todos llegan con fuerzas; el tren nocturno convierte el viaje al sur en una noche en lugar de un día. Hurghada está a tres horas de Luxor por carretera, así que los templos dan paso directamente al mar. El vuelo de vuelta a El Cairo deja Guiza para el final, así que las pirámides son lo último que ves antes de volver a casa.
+Los días exigentes quedan a ambos lados del mar Rojo. El Cairo y Luxor van primero, cuando todos llegan con fuerzas; el tren nocturno convierte el viaje al sur en una noche en lugar de un día. Hurghada está a entre cuatro y cinco horas de Luxor por carretera, así que los templos dan paso directamente al mar. El vuelo de vuelta a El Cairo deja Guiza para el final, así que las pirámides son lo último que ves antes de volver a casa.
 
 ---
 
@@ -78,7 +78,7 @@ El tren llega a Luxor a primera hora de la mañana. Primero la orilla oeste: los
 ### Día 4 · Luxor → Hurghada
 **Karnak, y después al este, hasta el mar Rojo**
 
-Karnak, una ciudad de templos construida y ampliada a lo largo de unos 1.500 años, con la Gran Sala Hipóstila de 134 columnas de hasta 21 metros de altura. Recórrela sin prisa. Después dejas el valle del Nilo y cruzas el desierto oriental hasta Hurghada, unas tres horas, mientras los campos verdes dan paso al desierto abierto y luego a la costa. Llegada a tu resort al anochecer.
+Karnak, una ciudad de templos construida y ampliada a lo largo de unos 1.500 años, con la Gran Sala Hipóstila de 134 columnas de hasta 21 metros de altura. Recórrela sin prisa. Después dejas el valle del Nilo y cruzas el desierto oriental hasta Hurghada, de cuatro a cinco horas, mientras los campos verdes dan paso al desierto abierto y luego a la costa. Llegada a tu resort al anochecer.
 
 **El día:** Karnak · Gran Sala Hipóstila
 **Noche:** resort del mar Rojo en Hurghada, todo incluido

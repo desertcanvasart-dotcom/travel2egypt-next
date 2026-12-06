@@ -102,7 +102,7 @@ El barco llega a Luxor por la mañana. El Valle de los Reyes, con más de sesent
 ### Día 6 · Luxor → Hurghada
 **El templo de Luxor y, hacia el este, el desierto**
 
-Por la mañana, el templo de Luxor, unido a Karnak por la Avenida de las Esfinges, reabierta en noviembre de 2021. Después dejas el barco y cruzas el desierto oriental hasta Hurghada, unas tres horas, y te instalas en tu resort todo incluido. El resto del día es libre.
+Por la mañana, el templo de Luxor, unido a Karnak por la Avenida de las Esfinges, reabierta en noviembre de 2021. Después dejas el barco y cruzas el desierto oriental hasta Hurghada, de cuatro a cinco horas, y te instalas en tu resort todo incluido. El resto del día es libre.
 
 **El día:** templo de Luxor · Avenida de las Esfinges
 **Noche:** resort en Hurghada, todo incluido

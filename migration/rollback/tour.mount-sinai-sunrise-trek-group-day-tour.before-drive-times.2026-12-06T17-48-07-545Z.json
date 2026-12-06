@@ -1,0 +1,1721 @@
+{
+ "_createdAt": "2026-05-28T11:45:27Z",
+ "_id": "tour.mount-sinai-sunrise-trek-group-day-tour",
+ "_rev": "z4lDGYHhnnUMuDR3571xKK",
+ "_type": "tour",
+ "_updatedAt": "2026-11-29T19:17:41Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Walkers comfortable with a three-hour night climb on uneven granite who want both the sunrise and the monastery's accessible chambers in a single trip"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros activos y amantes de amaneceres de montana"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "千五百年続く巡礼の連続性を、自分の一夜として加わりたい方／頂上の日の出と修道院図書館の両方に意味を感じる方／中程度の登山ができる方"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mount Sinai Sunrise Trek & St. Catherine's Monastery"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "— The midnight climb up the mountain Moses is said to have climbed, sunrise at the summit, and the oldest continuously inhabited Christian monastery in the world at the bottom —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Mount Sinai rises 2,285 metres above sea level in the southern Sinai peninsula, on the ground tradition associates with the place where Moses received the Ten Commandments. The midnight climb is a working pilgrimage that pre-dates tourism by centuries: monks and travellers have been making the ascent for over fifteen hundred years. The summit reach is the sunrise, which lights the surrounding granite ranges in colours no daylight repeats."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "At the base of the mountain is St. Catherine's Monastery — founded in the 6th century under the Byzantine emperor Justinian I, one of the oldest continuously inhabited Christian monasteries on earth, and the site where Coptic and Orthodox tradition places the Burning Bush. The monastery's library holds one of the most significant collections of early Christian codices and manuscripts in the world."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "This is the standard shared-departure trek. Evening pickup, midnight ascent, summit before dawn, descent for the monastery in the early morning, return to your hotel by midday or early afternoon."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "A note on 2026 access: St. Catherine's has been operating under shifting restrictions linked to surrounding development works and to the monastery's own conservation programme. The library, parts of the icon collection, and sections of the basilica have been intermittently closed; the mountain trail and the outer courtyards have remained accessible. The operator confirms current access the day of your visit."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The day, hour by hour"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Late afternoon or early evening pickup from your hotel. Air-conditioned vehicle through the Sinai interior — roughly two and a half hours from Sharm El Sheikh, less from Dahab."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Brief rest at the base of the mountain. The licensed guide gives the safety and trail briefing and explains the historical and religious context. The standard route is the Camel Trail, gentle for most of its length; the final ascent is the 750 Steps of Repentance, on foot."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Midnight start. The ascent is roughly three hours at a steady pace. Small Bedouin huts along the trail sell hot tea and rest stops. Camel hire is available for the lower section (an additional cost, paid on the day)."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Summit before dawn. The sunrise from the eastern ridge takes roughly twenty minutes — pinks turning to oranges turning to gold over the surrounding granite. Cold at the top regardless of the season; the descent starts as soon as the light is full."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Descent of around two hours. Arrival at St. Catherine's Monastery in the early morning."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "St. Catherine's Monastery."
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [],
+       "text": " Guided visit to the sections open the day of your visit — typically the chapel exterior, the courtyards, the Burning Bush, and the icon collection or library exterior as access permits. Roughly 60–90 minutes on site."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": "Light breakfast nearby — included."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000020",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [],
+       "text": "Return drive to your hotel. Arrival by midday to early afternoon."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The Mount Sinai sunrise is one of the very few tourist experiences that survives the encounter with its own reputation."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The climb is real, the summit is colder than you expect, and the moment when the light turns the granite is worth the night you lost to get there."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [],
+       "text": "This is genuinely a fitness-demanding pilgrimage trek, not a sightseeing transfer; we can talk through the camel option for the lower section, the current monastery access, and the gear list before we finalise."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Ascenso al amanecer al monte Sinaí y monasterio de Santa Catalina"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "— La subida nocturna a la montaña que la tradición atribuye a Moisés, amanecer en la cumbre y el monasterio cristiano habitado de modo continuo más antiguo del mundo a sus pies —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "El monte Sinaí se eleva 2.285 metros sobre el nivel del mar, en el sur de la península del Sinaí, sobre un terreno que la tradición asocia con el lugar donde Moisés recibió los Diez Mandamientos. La subida de medianoche es una peregrinación de trabajo que precede al turismo en siglos: monjes y viajeros llevan más de mil quinientos años haciendo el ascenso. La recompensa de la cumbre es el amanecer, que enciende las cordilleras de granito circundantes en colores que ninguna otra luz del día repite."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "A los pies de la montaña está el monasterio de Santa Catalina — fundado en el siglo VI bajo el emperador bizantino Justiniano I, uno de los monasterios cristianos habitados de modo continuo más antiguos del planeta y el sitio donde la tradición copta y ortodoxa sitúa la Zarza Ardiente. La biblioteca del monasterio conserva una de las colecciones más significativas de códices y manuscritos cristianos tempranos del mundo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Éste es el trek compartido habitual. Recogida al atardecer, ascenso de medianoche, cumbre antes del alba, descenso al monasterio a primera hora y regreso al hotel hacia el mediodía o a primera hora de la tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Nota sobre el acceso en 2026: Santa Catalina opera bajo restricciones cambiantes vinculadas a las obras del entorno y al propio programa de conservación del monasterio. La biblioteca, partes de la colección de iconos y tramos de la basílica han permanecido cerrados de forma intermitente; el sendero de la montaña y los patios exteriores se han mantenido accesibles. El operador confirma el acceso actual el día de la visita."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "El día, hora a hora"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Recogida a última hora de la tarde o a primera hora de la noche en el hotel. Vehículo climatizado por el interior del Sinaí — aproximadamente dos horas y media desde Sharm el-Sheij, menos desde Dahab."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Breve descanso en la base de la montaña. El guía colegiado ofrece la charla de seguridad y de ruta y explica el contexto histórico y religioso. La ruta estándar es el Camino del Camello, suave en la mayor parte del trayecto; el tramo final son los 750 Escalones del Arrepentimiento, exclusivamente a pie."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Inicio a medianoche. El ascenso lleva alrededor de tres horas a paso constante. Pequeñas cabañas beduinas a lo largo del sendero venden té caliente y sirven de paradas de descanso. El alquiler de camello está disponible para el tramo inferior (coste adicional, pago en el día)."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Cumbre antes del alba. El amanecer desde la cresta oriental dura aproximadamente veinte minutos — rosas que pasan a naranjas y de ahí al oro sobre las cordilleras de granito circundantes. Frío en la cumbre en cualquier estación; el descenso comienza apenas la luz se establece."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Bajada de unas dos horas. Llegada al monasterio de Santa Catalina a primera hora de la mañana."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Monasterio de Santa Catalina."
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [],
+       "text": " Visita guiada a los sectores abiertos el día de la visita — habitualmente el exterior de la capilla, los patios, la Zarza Ardiente y la colección de iconos o el exterior de la biblioteca según permita el acceso. Aproximadamente 60–90 minutos en el sitio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": "Desayuno ligero en las inmediaciones — incluido."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000020",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [],
+       "text": "Regreso por carretera al hotel. Llegada hacia el mediodía o a primera hora de la tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "El amanecer del monte Sinaí es una de las muy pocas experiencias turísticas que sobreviven al encuentro con su propia reputación."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "El ascenso es real, la cumbre más fría de lo que uno espera, y el momento en que la luz transforma el granito vale la noche perdida para llegar allí."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [],
+       "text": "No es solo mirar un amanecer. Es llegar a el caminando."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [],
+       "text": "Esta es una ruta abierta. Si quieres ajustar el ritmo, cambiar el orden de las visitas o añadir un complemento, podemos adaptarla contigo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "シナイ山サンライズ・トレッキング：千五百年続く巡礼の、現在の一夜"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "モーセが登ったと伝えられる山への真夜中の登攀、頂で迎える日の出、そして地上で最も長く人の住み続けるキリスト教修道院のひとつ——聖カタリナ修道院のガイド付き見学を含む一日。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "この登攀は、観光より千五百年以上古い実践です。修道士、巡礼者、ベドウィンの案内人、そして旅人が、この道を絶やすことなく登り続けてきました。標高2,285メートル、モーセが十戒を授かった場所と伝承が結びつけるシナイ山の頂で迎えるのは日の出——周囲の花崗岩の山並みを、どんな昼の光も再現しない色で染め上げる20分です。あなたの一夜は、その長い歴史の、最新の一夜です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "山のふもとにあるのが聖カタリナ修道院。6世紀、ビザンツ皇帝ユスティニアヌス1世のもとで創建され、地上で最も長く人の住み続けてきたキリスト教修道院のひとつ——コプトと正教の伝承が「燃える柴」を置く場所でもあります。けれど、この修道院をエジプトのほかの宗教遺跡から決定的に分けているのは、その図書館です。所蔵する初期写本・コーデックスの規模は、世界でヴァチカンに次いで第二位。砂漠の山のふもとに、ヨーロッパ中世初期の書物が、ヨーロッパよりも安全に保管されてきました——この一日のもう一方の見どころは、形のうえの修道院ではなく、その書庫の存在そのものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "出発はホテルから午後の遅い時間から夕方の早い時間にかけて。シャルムからおよそ2時間半、ダハブからはより短い道のりです。ふもとで短い休憩のあと、ガイドの安全とコースのブリーフィング。真夜中に出発、登攀は一定のペースでおよそ3時間。標準のキャメル・トレイルは大半がゆるやかで、道沿いのベドウィンの小屋で温かいお茶を補えます。下の区間ではラクダを雇うこともできます（任意、当日払い）。最後の登りは徒歩のみの「悔悛の750段」。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "頂上での日の出はピンク、オレンジ、金と、20分のあいだに移ろっていきます。光が満ちきると下山が始まります。およそ2時間で修道院へ。ガイド付きで90分の見学——礼拝堂、図書館（一般公開区域から）、燃える柴、そしてイコンのコレクション（キリスト教世界でも屈指のもの）。近くで軽い朝食を取り、正午から午後の早い時間にホテルへ戻ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "シナイ山の日の出は、その評判との出会いに耐えうる、数少ない観光体験のひとつです。登りは本物で、頂上は思ったより寒く、光が花崗岩を染める瞬間は、そこへ至るために失った一夜に見合うものです。そして下山して立つ修道院の図書館は、ヨーロッパが自らの書物を失っていた時期に、その書物を守りつづけた場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "これは出発点であり、固定パッケージではありません。プライベートの車両に切り替えたい、ふもとのベドウィン・キャンプで前泊したい、修道院の写本に関心があり許可制の閲覧について相談したい、翌日にカトリーナ山やガラル・サフサーファのハイキングを組み込みたい——そうした一日の組み立て方は、コンシェルジュとご相談ください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58927",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "If you're choosing between our two Sinai nights, tell the concierge where you're staying — the pickup differs more than the mountain does. Either way pack warm layers and real shoes, and remember the monastery keeps its own calendar; we check it before we book you."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Si dudas entre nuestras dos noches del Sinaí, dinos dónde te alojas — la recogida cambia más que la montaña. En todo caso: ropa de abrigo, calzado de verdad, y recuerda que el monasterio tiene su propio calendario; lo comprobamos antes de reservarte."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "二つのシナイ山ツアーで迷ったら、ご宿泊先をお知らせください——山よりも送迎時間のほうが違います。いずれにせよ防寒着としっかりした靴を。修道院には独自の暦があります——ご予約の前にこちらで確認いたします。"
+  }
+ ],
+ "customisationOptions": [],
+ "dayTimeline": [
+  {
+   "_key": "rs29-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "Night · To the mountain",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Your guide collects you and the group in an air-conditioned vehicle for the drive through the Sinai interior: about two and a half hours from Sharm El Sheikh, less from Dahab.",
+     "title": "Evening pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "A short rest, the safety and trail briefing, and the story of the place from your guide. A Bedouin guide joins the group for the climb.",
+     "title": "At the foot of the mountain"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Mount Sinai"
+      },
+      {
+       "_key": "x131",
+       "_type": "dayTourSite",
+       "name": "Camel Path"
+      }
+     ],
+     "text": "Up the Camel Path, the long, gradual route of about three hours, with camels available for most of it. Bedouin huts along the trail sell hot tea and offer a place to rest. The last stretch is steps, on foot.",
+     "title": "The climb"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "Dawn · The summit",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "Mount Sinai"
+      }
+     ],
+     "text": "Where Christian, Jewish and Islamic traditions place the giving of the Ten Commandments, the summit has a small chapel and a smaller mosque. At first light the ranges turn from pink to red. It’s cold at the top in every season.",
+     "title": "Sunrise at 2,285 metres"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "The monastery and the road back",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "name": "Steps of Repentance"
+      }
+     ],
+     "text": "Down by the Steps of Repentance, 3,750 stone steps, in the morning light, about two hours.",
+     "title": "The descent"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.saint-catherine.saint-catherine-monastery",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Saint Catherine’s Monastery"
+      }
+     ],
+     "text": "At the monastery for its morning opening: the Church of the Transfiguration and its 6th-century apse mosaic, the Chapel of the Burning Bush, and the bush itself in the courtyard. Which parts are open changes, and your guide shows you what is open on the day. About an hour to an hour and a half.",
+     "title": "Saint Catherine’s Monastery"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "text": "A light meal nearby before the drive.",
+     "title": "Breakfast (included)"
+    },
+    {
+     "_key": "s3-4",
+     "_type": "dayTourStop",
+     "text": "By midday or early afternoon.",
+     "title": "Back to your hotel"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "De noche · Hacia la montaña",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Tu guía te recoge a ti y al grupo en un vehículo con aire acondicionado para el trayecto por el interior del Sinaí: unas dos horas y media desde Sharm el-Sheij, menos desde Dahab.",
+     "title": "Recogida en tu hotel por la noche"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "Un breve descanso, la charla de seguridad y sobre el sendero, y la historia del lugar contada por tu guía. Un guía beduino se une al grupo para la subida.",
+     "title": "Al pie de la montaña"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Monte Sinaí"
+      },
+      {
+       "_key": "x131",
+       "_type": "dayTourSite",
+       "name": "Camino de los Camellos"
+      }
+     ],
+     "text": "Por el Camino de los Camellos, la ruta larga y gradual de unas tres horas, con camellos disponibles durante la mayor parte del trayecto. Las chozas beduinas del sendero venden té caliente y ofrecen un sitio para descansar. El último tramo es de escalones, a pie.",
+     "title": "La subida"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "Al amanecer · La cumbre",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "Monte Sinaí"
+      }
+     ],
+     "text": "Donde las tradiciones cristiana, judía e islámica sitúan la entrega de los Diez Mandamientos, la cumbre tiene una pequeña capilla y una mezquita aún más pequeña. Con la primera luz, las cordilleras pasan del rosa al rojo. Arriba hace frío en cualquier estación.",
+     "title": "El amanecer a 2.285 metros"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "El monasterio y el camino de vuelta",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "name": "Escalones del Arrepentimiento"
+      }
+     ],
+     "text": "Por los Escalones del Arrepentimiento, 3.750 escalones de piedra, con la luz de la mañana, unas dos horas.",
+     "title": "La bajada"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.saint-catherine.saint-catherine-monastery",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Monasterio de Santa Catalina"
+      }
+     ],
+     "text": "Llegada al monasterio para su apertura de la mañana: la iglesia de la Transfiguración con su mosaico del ábside del siglo VI, la capilla de la Zarza Ardiente y la propia zarza, en el patio. Lo que está abierto cambia, y tu guía te enseña lo que esté abierto ese día. De una hora a hora y media.",
+     "title": "El monasterio de Santa Catalina"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "text": "Una comida ligera cerca del monasterio antes del viaje de vuelta.",
+     "title": "Desayuno (incluido)"
+    },
+    {
+     "_key": "s3-4",
+     "_type": "dayTourStop",
+     "text": "A mediodía o a primera hora de la tarde.",
+     "title": "Regreso a tu hotel"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "深夜　·　山へ",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "ガイドが冷房付きの車でお客様とグループの皆さんをお迎えにあがり、シナイの内陸を進みます。シャルム・エル・シェイクからは約2時間半、ダハブからはそれより短い道のりです。",
+     "title": "夜、ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "text": "短い休憩をとり、安全と登山道についての説明、そしてガイドからこの地にまつわる話を聞きます。登山にはベドウィンのガイドがグループに加わります。",
+     "title": "山のふもとで"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "シナイ山"
+      },
+      {
+       "_key": "x131",
+       "_type": "dayTourSite",
+       "name": "キャメル・パス"
+      }
+     ],
+     "text": "キャメル・パスを登ります。約3時間かけてゆるやかに上る長い道で、ほとんどの区間でラクダを利用できます。道沿いのベドウィンの小屋では温かいお茶を売っており、休憩もできます。最後の区間は石段を歩いて登ります。",
+     "title": "登山"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "label",
+   "periodLabel": "夜明け　·　山頂",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "name": "シナイ山"
+      }
+     ],
+     "text": "キリスト教、ユダヤ教、イスラム教の伝承で十戒が授けられた場所とされる山頂には、小さな礼拝堂と、さらに小さなモスクがあります。夜明けとともに、連なる山々がピンクから赤へと色を変えていきます。山頂はどの季節も寒くなります。",
+     "title": "標高2,285メートルで迎える日の出"
+    }
+   ]
+  },
+  {
+   "_key": "rs29-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "修道院と帰り道",
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "name": "悔い改めの階段"
+      }
+     ],
+     "text": "朝の光の中、3,750段の石段「悔い改めの階段」を、約2時間かけて下ります。",
+     "title": "下山"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.saint-catherine.saint-catherine-monastery",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "聖カタリナ修道院"
+      }
+     ],
+     "text": "修道院が朝に開く時間に到着します。6世紀の後陣モザイクが残る変容教会、燃える柴の礼拝堂、そして中庭には燃える柴そのものがあります。公開される場所は日によって変わり、ガイドがその日に公開されている場所をご案内します。見学は1時間から1時間半ほどです。",
+     "title": "聖カタリナ修道院"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "text": "帰路の前に、近くで軽い食事をとります。",
+     "title": "朝食（含まれます）"
+    },
+    {
+     "_key": "s3-4",
+     "_type": "dayTourStop",
+     "text": "正午ごろから午後の早い時間に到着します。",
+     "title": "ホテルへお戻り"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "fitFor": [
+    "are staying in Dahab or Sharm and want the mountain as well as the sea",
+    "are a pilgrim, or drawn to the places of the Exodus story",
+    "are reasonably fit and happy to walk through the night"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "The night climb of Mount Sinai is a pilgrimage older than tourism by many centuries, and it is timed around one thing: sunrise from the summit at 2,285 metres. This shared trek collects you from Sharm El Sheikh or Dahab in the evening, climbs through the night to reach the top before dawn, and comes down to Saint Catherine’s Monastery, built under Justinian in the mid-6th century and held by its Greek Orthodox community ever since. It is a real walk, not a sightseeing transfer.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "From",
+     "text": "price on request"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "in the evening, from your hotel in Sharm El Sheikh or Dahab"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Back",
+     "text": "to your hotel by midday or early afternoon the next day"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Breakfast",
+     "text": "included, a light meal near the monastery"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Your guide speaks",
+     "text": "English, or your language when the travellers on your date share it, with a Bedouin guide on the mountain"
+    }
+   ],
+   "pickupLine": "in the evening, from your hotel in Sharm El Sheikh or Dahab",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000f",
+    "000000000011",
+    "000000000013",
+    "000000000015",
+    "000000000017",
+    "000000000019",
+    "00000000001c",
+    "00000000001e",
+    "000000000020",
+    "000000000024",
+    "000000000026",
+    "000000000035"
+   ],
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "The pilgrim route has been walked, on and off, for sixteen centuries. A night start puts you on the summit for first light and back down at the monastery for its morning opening, so the mountain and the monastery fit into one morning before the drive home. From Dahab the drive is shorter than from Sharm, so pickup times differ; the mountain doesn’t.",
+   "worthKnowing": [
+    "A date runs once four travellers have booked it.",
+    "The climb is in the dark, about three hours up; the Steps of Repentance on the way down are steep.",
+    "It’s cold on the summit in every season. Bring warm layers, a torch and proper walking shoes.",
+    "Not recommended for children under 10.",
+    "{{saint-catherine-monastery-hours}} Departures are set on days the monastery opens."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "fitFor": [
+    "te alojas en Dahab o en Sharm y quieres la montaña además del mar",
+    "eres peregrino, o te atraen los lugares del relato del Éxodo",
+    "estás en una forma física razonable y no te importa caminar de noche"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "La subida nocturna al monte Sinaí es una peregrinación muchos siglos más antigua que el turismo, y gira en torno a una sola cosa: el amanecer desde la cumbre, a 2.285 metros. Esta subida compartida te recoge por la noche en Sharm el-Sheij o en Dahab, sube durante la noche para llegar arriba antes del alba y baja hasta el monasterio de Santa Catalina, construido bajo Justiniano a mediados del siglo VI y en manos de su comunidad ortodoxa griega desde entonces. Es una caminata de verdad, no un traslado turístico.",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Desde",
+     "text": "a consultar"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "por la noche, en tu hotel de Sharm el-Sheij o Dahab"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Regreso",
+     "text": "a tu hotel a mediodía o a primera hora de la tarde del día siguiente"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Desayuno",
+     "text": "incluido, una comida ligera cerca del monasterio"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Tu guía habla",
+     "text": "inglés, o tu idioma cuando los viajeros de tu fecha lo comparten, con un guía beduino en la montaña"
+    }
+   ],
+   "pickupLine": "por la noche, en tu hotel de Sharm el-Sheij o Dahab",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000f",
+    "000000000011",
+    "000000000013",
+    "000000000015",
+    "000000000017",
+    "000000000019",
+    "00000000001c",
+    "00000000001e",
+    "000000000020",
+    "000000000024",
+    "000000000026",
+    "000000000036",
+    "000000000039"
+   ],
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "La ruta de peregrinación se recorre, con interrupciones, desde hace 16 siglos. Salir de noche te pone en la cumbre con la primera luz y de vuelta abajo, ante el monasterio, para su apertura de la mañana, así que la montaña y el monasterio caben en una sola mañana antes del viaje de vuelta. Desde Dahab el trayecto es más corto que desde Sharm, así que las horas de recogida cambian; la montaña, no.",
+   "worthKnowing": [
+    "Una fecha sale en cuanto cuatro viajeros la han reservado.",
+    "La subida es a oscuras, unas tres horas de ascenso; los Escalones del Arrepentimiento, en la bajada, son empinados.",
+    "En la cumbre hace frío en cualquier estación. Lleva capas de abrigo, una linterna y buen calzado de montaña.",
+    "No se recomienda para niños menores de 10 años.",
+    "{{saint-catherine-monastery-hours}} Las salidas se fijan en los días en que abre el monasterio."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "fitFor": [
+    "ダハブやシャルムに滞在中で、海だけでなく山も訪れたい方",
+    "巡礼の方、または出エジプト記の物語の舞台に惹かれる方",
+    "ある程度の体力があり、夜通し歩くことをいとわない方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "夜のシナイ山登山は、観光よりも何世紀も古い巡礼で、目指すものはただ一つ、標高2,285メートルの山頂から見る日の出です。他の参加者と一緒に出かけるこのトレッキングでは、夜にシャルム・エル・シェイクまたはダハブでお迎えし、夜を通して登って夜明け前に山頂に着き、聖カタリナ修道院へと下ります。修道院は6世紀半ば、ユスティニアヌス帝のもとで建てられ、以来ギリシャ正教の修道士たちが守り続けてきました。送迎つきの観光ではなく、本格的な山歩きです。",
+   "panelRows": [
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "料金",
+     "text": "お問い合わせください"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "夜、シャルム・エル・シェイクまたはダハブのホテルにて"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "お戻り",
+     "text": "翌日の正午ごろから午後の早い時間に、ホテルまで"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "朝食",
+     "text": "修道院の近くで軽い食事（含まれます）"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "ガイドの言語",
+     "text": "英語。同じ日程の参加者が同じ言語を話す場合は、その言語でご案内します。山ではベドウィンのガイドが同行します。"
+    }
+   ],
+   "pickupLine": "夜、シャルム・エル・シェイクまたはダハブのホテルにて",
+   "skipRefs": [
+    "000000000001",
+    "000000000003",
+    "000000000005",
+    "000000000007",
+    "000000000009",
+    "00000000000b",
+    "00000000000d",
+    "00000000001a"
+   ],
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "whyThisOrder": "巡礼路は、途切れながらも16世紀にわたって歩かれてきました。夜に出発すれば、夜明けとともに山頂に立ち、修道院が朝に開く時間に合わせて下山できるので、山と修道院をひと朝で見学してから帰路につけます。ダハブからはシャルムより移動が短いため、お迎えの時刻は異なりますが、山での行程は変わりません。",
+   "worthKnowing": [
+    "各日程は、4名のご予約がそろった時点で催行が決まります。",
+    "登山は暗闇の中で、登りに約3時間かかります。下りの「悔い改めの階段」は急な石段です。",
+    "山頂はどの季節も寒くなります。防寒着、懐中電灯、しっかりした登山靴をご用意ください。",
+    "10歳未満のお子様にはおすすめしません。",
+    "{{saint-catherine-monastery-hours}}出発日は、修道院が開いている日に設定しています。"
+   ]
+  }
+ ],
+ "durationHours": 15,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Overnight · ~14–16 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Noche · ~14–16 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "夜通し・約14〜16時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "rs29ex1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A camel for most of the way up: paid on the spot, only if you want one"
+  },
+  {
+   "_key": "rs29ex2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Tea and drinks at the huts on the trail"
+  },
+  {
+   "_key": "rs29ex3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Gratuities"
+  },
+  {
+   "_key": "rs29ex4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Personal expenses"
+  },
+  {
+   "_key": "rs29ex1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un camello para la mayor parte de la subida: se paga allí mismo, solo si lo quieres"
+  },
+  {
+   "_key": "rs29ex2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Té y bebidas en las chozas del sendero"
+  },
+  {
+   "_key": "rs29ex3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Propinas"
+  },
+  {
+   "_key": "rs29ex4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Gastos personales"
+  },
+  {
+   "_key": "rs29ex1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "登りのほとんどの区間でのラクダ利用：ご希望の場合のみ、現地でお支払い"
+  },
+  {
+   "_key": "rs29ex2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "登山道の小屋でのお茶と飲み物"
+  },
+  {
+   "_key": "rs29ex3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "チップ"
+  },
+  {
+   "_key": "rs29ex4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "個人的な出費"
+  }
+ ],
+ "groupSize": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4–8 guests"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4–8 personas"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "4〜8名"
+  }
+ ],
+ "heroImage": {
+  "_type": "localizedImage",
+  "asset": {
+   "_ref": "image-519e685a1a65299508a30ac373337b5836275d3a-3000x1992-jpg",
+   "_type": "reference"
+  }
+ },
+ "inclusions": [
+  {
+   "_key": "rs29in1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A shared small-group departure, four to eight travellers"
+  },
+  {
+   "_key": "rs29in2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A licensed guide, and a Bedouin guide for the climb"
+  },
+  {
+   "_key": "rs29in3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Transport in an air-conditioned vehicle, with pickup and return to your hotel in Sharm El Sheikh or Dahab"
+  },
+  {
+   "_key": "rs29in4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Entrance to Saint Catherine’s Monastery"
+  },
+  {
+   "_key": "rs29in5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "A light breakfast near the monastery"
+  },
+  {
+   "_key": "rs29in1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Una salida compartida en grupo reducido, de cuatro a ocho viajeros"
+  },
+  {
+   "_key": "rs29in2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un guía con licencia, y un guía beduino para la subida"
+  },
+  {
+   "_key": "rs29in3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Transporte en un vehículo con aire acondicionado, con recogida y regreso a tu hotel en Sharm el-Sheij o Dahab"
+  },
+  {
+   "_key": "rs29in4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Entrada al monasterio de Santa Catalina"
+  },
+  {
+   "_key": "rs29in5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "Un desayuno ligero cerca del monasterio"
+  },
+  {
+   "_key": "rs29in1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "他の参加者と一緒の少人数グループツアー（4〜8名）"
+  },
+  {
+   "_key": "rs29in2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "公認ガイドと、登山に同行するベドウィンのガイド"
+  },
+  {
+   "_key": "rs29in3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "冷房付きの車での移動（シャルム・エル・シェイクまたはダハブのホテルでのお迎えとお送り）"
+  },
+  {
+   "_key": "rs29in4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "聖カタリナ修道院の入場料"
+  },
+  {
+   "_key": "rs29in5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-reviewed copy \"mount-sinai-sunrise-trek-group-day-tour\" (EN/ES/JA), 28 Nov 2026 (Red Sea day-tour batch).",
+   "text": "修道院の近くでの軽い朝食"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/mount-sinai-sunrise-trek-group-day-tour/"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel_tour_aqua_park_cleo_park",
+   "_ref": "tour.aqua-park-cleo-park",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_dahab_blue_hole_desert_snorkel_group_day_tour_from_sharm",
+   "_ref": "tour.dahab-blue-hole-desert-snorkel-group-day-tour-from-sharm",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_dolphin_show_sharm_el_sheikh",
+   "_ref": "tour.dolphin-show-sharm-el-sheikh",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_87634",
+   "_ref": "wp-page-87634",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Shared group departure · Bedouin-led night ascent · sunrise summit · St. Catherine's currently under partial access restrictions confirmed at booking"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Trek compartido, espiritual y paisajistico · Santa Catalina con acceso parcial restringido en 2026, confirmado en la reserva · Exigente"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "乗合の小グループ出発・冷房付き車両・暗い道を知り尽くした経験豊富な地元ガイド・登攀は中程度の体力前提・修道院でのガイド付き 90 分"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Overnight trek into next-day midday, ≈14–16 hours"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Noche y manana siguiente"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "夜通し〜翌正午過ぎ（ホテル発から戻るまでおよそ15〜17時間／睡眠は車内のみ）"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Sharm El Sheikh or Dahab → Mount Sinai (Camel Trail, 750 Steps of Repentance, summit at 2,285 m) → St. Catherine's Monastery (sections open on the day) → return"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Monte Sinai y monasterio de Santa Catalina"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "シャルム／ダハブのホテル → シナイ内陸を北へ → シナイ山ふもと → 真夜中登攀（約3h） → 頂上で日の出 → 下山（約2h） → 聖カタリナ修道院 → 朝食 → ホテル着（正午〜午後の早い時間）"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "mount-sinai-sunrise-trek-group-day-tour"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "ascenso-al-amanecer-al-monte-sinai-y-monasterio-de-santa-catalina"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "shinai-san-sanraizutorekkingu-sen-go-hyaku-nen-tsuzuku"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "The night climb of Mount Sinai is a pilgrimage older than tourism by many centuries, and it is timed around one thing: sunrise from the summit at 2,285 metres. This shared trek collects you from Sharm El Sheikh or Dahab in the evening, climbs through the night to reach the top before dawn, and comes down to Saint Catherine’s Monastery, built under Justinian in the mid-6th century and held by its Greek Orthodox community ever since. It is a real walk, not a sightseeing transfer."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "La subida nocturna al monte Sinaí es una peregrinación muchos siglos más antigua que el turismo, y gira en torno a una sola cosa: el amanecer desde la cumbre, a 2.285 metros. Esta subida compartida te recoge por la noche en Sharm el-Sheij o en Dahab, sube durante la noche para llegar arriba antes del alba y baja hasta el monasterio de Santa Catalina, construido bajo Justiniano a mediados del siglo VI y en manos de su comunidad ortodoxa griega desde entonces. Es una caminata de verdad, no un traslado turístico."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "夜のシナイ山登山は、観光よりも何世紀も古い巡礼で、目指すものはただ一つ、標高2,285メートルの山頂から見る日の出です。他の参加者と一緒に出かけるこのトレッキングでは、夜にシャルム・エル・シェイクまたはダハブでお迎えし、夜を通して登って夜明け前に山頂に着き、聖カタリナ修道院へと下ります。修道院は6世紀半ば、ユスティニアヌス帝のもとで建てられ、以来ギリシャ正教の修道士たちが守り続けてきました。送迎つきの観光ではなく、本格的な山歩きです。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Mount Sinai Sunrise Trek & Saint Catherine’s Monastery: Group Tour from Sharm El Sheikh or Dahab"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Subida al monte Sinaí al amanecer y monasterio de Santa Catalina: excursión en grupo desde Sharm el-Sheij o Dahab"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "シナイ山の日の出トレッキングと聖カタリナ修道院：シャルム・エル・シェイクまたはダハブ発の少人数グループツアー"
+  }
+ ],
+ "tourMode": "group",
+ "type": "dayTour"
+}

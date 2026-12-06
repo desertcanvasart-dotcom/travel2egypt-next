@@ -23,7 +23,7 @@ Arriving at Abu Simbel by air has its own quality: the valley narrows and disapp
 
 ## Why the day runs this way
 
-The road is about 280 kilometres of open desert, three hours or more each way. The flight takes forty minutes, so the case for flying is simple. The early start is set by the flight timetable, not by us, and so is lunch: with an early flight you’re back in Aswan in time for lunch there; with a later one, lunch is in Abu Simbel before the flight home. About two hours at the temples, then the flight back, and the afternoon is free.
+The road is about 280 kilometres of open desert, about three and a half hours each way. The flight takes forty minutes, so the case for flying is simple. The early start is set by the flight timetable, not by us, and so is lunch: with an early flight you’re back in Aswan in time for lunch there; with a later one, lunch is in Abu Simbel before the flight home. About two hours at the temples, then the flight back, and the afternoon is free.
 
 ---
 
