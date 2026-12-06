@@ -1,0 +1,2355 @@
+{
+ "_createdAt": "2026-05-13T22:23:24Z",
+ "_id": "wp-page-88572",
+ "_rev": "z4lDGYHhnnUMuDR3580ZqK",
+ "_system": {
+  "base": {
+   "id": "wp-page-88572",
+   "rev": "hfH9i9C1WObc0VBSEzdJ5X"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-30T12:42:43Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Birders chasing migration peaks (October, March–April) and quieter travellers who want a dawn morning on the river before the day's heat"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Observadores que persiguen los picos migratorios (octubre, marzo-abril) y viajeros tranquilos que quieren una mañana al alba sobre el río antes del calor"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "鳥に本気の関心をもつ方、ナイルで行程のない静かな夜明けを求める方、年長のお子様や大人の小グループ"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "The Aswan Bird-Watching Tour: A Motorboat Cruise Along Africa's Great Flyway"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan sits at a remarkable convergence. The Nile here is wide, island-studded, and lined with reeds and acacia — habitat that draws an exceptional range of birds, both resident and migratory. The flyway passing through Upper Egypt connects sub-Saharan Africa to the Mediterranean and beyond, and Aswan's position near the First Cataract makes it one of the best vantage points in the country to observe that movement in action."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This half-day tour is built around an early motorboat cruise from Aswan, threading between the Nile islands that cluster around and south of the city. It suits anyone with a serious interest in birds, but also those who simply want a quiet, unhurried morning on the river before the day heats up. You do not need to be an ornithologist. You do need to be willing to rise before dawn."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The pace is slow by design. This is not a monument tour; there is no checklist of sites to get through. The point is the water, the light, and the birds — and the specific satisfaction of being on a boat at first light when most of the city is still asleep."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "The motorboat is "
+      },
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "private to your party"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": " — never shared with other guests — and the cruise "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "takes bookings from a single person upward"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": ", with no minimum group. An "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "expert English-speaking guide"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": " and "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "one bottle of mineral water per person"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " are included. There is "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "no minimum age"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", and the trip involves no walking beyond boarding the boat — though the pre-dawn start and the quiet, patient pace suit older children and adults better than restless young ones."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "You are collected from your Aswan hotel before sunrise. The timing is deliberate: the hour between first light and full dawn is when bird activity peaks, and the river has a stillness it loses once tourist feluccas and cargo vessels get moving. The motorboat departs from the Aswan waterfront and heads into the channels between the islands."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The islands around Aswan — among them Elephantine, Kitchener's Island (also known as the Botanical Garden Island), and the smaller uninhabited outcrops further south — provide layered habitat. Kitchener's Island in particular is dense with trees and flowering shrubs planted in the late nineteenth century, and it functions as a reliable rest stop for exhausted migrants arriving from the south. Your guide will know which trees are currently active and where to position the boat without disturbing roosting birds."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "What you see depends partly on the season. Aswan has strong year-round residents: the pied kingfisher hunting in its characteristic hovering style above the shallows, the Nile valley sunbird, and several species of heron and egret working the reed margins. During the migration windows, September to November and March to May, peaking in October and in March and April, the count expands sharply. Warblers, flycatchers, shrikes, bee-eaters, and raptors pass through in numbers. Your guide will explain the migratory logic: why these birds follow the Nile corridor, where they are coming from, and where most are headed."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The birds also carry cultural weight in this part of Egypt, and a good guide will draw that thread in naturally. The sacred ibis, now locally extinct along most of the Egyptian Nile but still visible further south, was the earthly form of Thoth, god of writing and knowledge. The hoopoe — a striking bird with an elaborate crest, still common here — appears in ancient Egyptian tomb paintings and carries symbolic significance in both Pharaonic and Islamic tradition. These are not digressions; they are part of understanding what you are looking at."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The cruise runs for approximately two to three hours. As the sun rises fully and the heat begins to build, the boat returns to the Aswan waterfront. You are driven back to your hotel by private vehicle."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The Nile at This Latitude"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan's stretch of the Nile is genuinely different from what most visitors see in Luxor or Cairo. The granite outcroppings of the First Cataract break the surface, the water runs clearer, and Nubian architecture — low, painted, mud-brick — lines the western bank. The islands here are not tourist constructions; they are lived-in and ecologically intact in ways that sections of the river further north are not. The birdlife reflects that. If you have spent time on the Nile elsewhere and found it degraded or overly trafficked, Aswan will likely revise that impression."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Timing and Season"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour runs year-round, but your experience will vary considerably by season. Midsummer (June to August) is quieter in terms of migration, though resident species remain and the early morning cool is arguably the best reason to be outdoors at all during those months. Winter (December to February) brings northern-wintering species that have made Aswan their seasonal home, including various waders and wildfowl. If you have flexibility in your travel dates and birds are a priority, early autumn or spring is the time to come."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Aswan's birds do not perform for tourists — they are simply going about a migration that has been running for longer than the monuments on the riverbank."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Get up early enough, and you will see it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Bring binoculars (or ask in advance whether the operator can provide them) and muted colours. The concierge can prioritise the right season window and pair this with a later felucca afternoon if you want both registers of the river."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Avistamiento de aves en Asuán: una salida al amanecer por una de las grandes rutas migratorias africanas"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "La salida privada que aprovecha la primera luz para leer el Nilo como hábitat, no solo como decorado del patrimonio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán se sitúa en una convergencia notable. El Nilo aquí es ancho, salpicado de islas y orlado de juncos y acacias: un hábitat que atrae a una variedad excepcional de aves, tanto residentes como migratorias. La ruta migratoria que atraviesa el Alto Egipto conecta el África subsahariana con el Mediterráneo y más allá, y la posición de Asuán cerca de la primera catarata convierte la ciudad en uno de los mejores puntos del país para observar ese movimiento en acción."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Este tour de medio día se articula en torno a una temprana navegación en lancha motora desde Asuán que se cuela entre las islas del Nilo agrupadas alrededor y al sur de la ciudad. Conviene a quien tiene un interés serio por las aves y, también, a quien sencillamente quiere una mañana tranquila y sin prisas sobre el río antes de que arrecie el calor. No hace falta ser ornitólogo. Sí hace falta disposición a madrugar antes del alba."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "El ritmo es lento por diseño. No es un tour de monumentos; no hay una lista de yacimientos que completar. El sentido es el agua, la luz y las aves, y la satisfacción específica de estar en una barca a primera luz cuando buena parte de la ciudad sigue dormida."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "La lancha motora es "
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "privada para su grupo"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": " —nunca compartida con otros huéspedes— y la salida "
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "se reserva desde una sola persona"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ", sin tamaño mínimo de grupo. Se incluye un "
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "guía experto de habla hispana"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": " y "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "una botella de agua mineral por persona"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ". "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "No hay edad mínima"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": ", y la salida no exige otra caminata que la del embarque, aunque el arranque antes del alba y el ritmo paciente conviene más a adolescentes mayores y adultos que a niños inquietos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Se le recoge en su hotel de Asuán antes del amanecer. El horario es deliberado: la hora entre la primera luz y el alba plena es cuando la actividad de las aves alcanza su pico, y el río conserva una quietud que pierde en cuanto las feluccas turísticas y los barcos de carga empiezan a moverse. La lancha motora zarpa del paseo fluvial de Asuán y se interna en los canales entre las islas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Las islas en torno a Asuán —entre ellas Elefantina, la isla Kitchener (conocida también como isla del Jardín Botánico) y los afloramientos más pequeños y deshabitados al sur— ofrecen un hábitat estratificado. La isla Kitchener, en particular, es densa en árboles y arbustos en flor plantados a finales del siglo XIX, y funciona como parada fiable para los migrantes exhaustos que llegan del sur. Su guía sabrá qué árboles están en actividad y dónde colocar la barca sin alterar a las aves dormideras."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Lo que se ve depende, en parte, de la estación. Asuán cuenta con residentes fuertes durante todo el año: el martín pescador pío cazando con su característico vuelo estacionario sobre los bajíos, el suimanga del valle del Nilo y varias especies de garzas y garcetas trabajando los bordes de juncia. Durante las ventanas migratorias, de septiembre a noviembre y de marzo a mayo, con picos en octubre y en marzo y abril, el número se dispara. Currucas, papamoscas, alcaudones, abejarucos y rapaces atraviesan en cantidades. Su guía le explicará la lógica migratoria: por qué estas aves siguen el corredor del Nilo, de dónde proceden y a dónde se dirige la mayoría."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Las aves cargan también peso cultural en esta parte de Egipto, y un buen guía hilará ese hilo de manera natural. El ibis sagrado, hoy localmente extinto en gran parte del Nilo egipcio, pero todavía visible más al sur, era la forma terrenal de Thoth, dios de la escritura y del conocimiento. La abubilla —ave llamativa con cresta elaborada, todavía común aquí— aparece en pinturas de tumbas del Egipto antiguo y carga significación simbólica tanto en la tradición faraónica como en la islámica. Estas no son digresiones; son parte de la comprensión de lo que se está mirando."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "La navegación dura aproximadamente entre dos y tres horas. A medida que el sol asciende del todo y comienza a apretar el calor, la barca regresa al paseo fluvial de Asuán. Se le devuelve a su hotel en vehículo privado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "El Nilo a esta latitud"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "El tramo del Nilo en Asuán es genuinamente distinto del que la mayoría de los visitantes ve en Luxor o en El Cairo. Los afloramientos de granito de la primera catarata rompen la superficie, el agua corre más limpia y la arquitectura nubia —baja, pintada, de adobe— bordea la orilla occidental. Las islas de aquí no son construcciones turísticas; están habitadas y ecológicamente íntegras de maneras que algunos tramos del río más al norte han perdido. La avifauna lo refleja. Si ha pasado tiempo en el Nilo en otros lugares y lo ha encontrado degradado o demasiado transitado, Asuán probablemente le hará revisar esa impresión."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Calendario y temporada"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El tour funciona todo el año, pero la experiencia varía considerablemente según la estación. El pleno verano (de junio a agosto) es más silencioso en términos migratorios, aunque las especies residentes permanecen y el fresco de primera hora de la mañana es, podría defenderse, la mejor razón para estar al aire libre durante esos meses. El invierno (de diciembre a febrero) trae especies que invernan en el norte y que han hecho de Asuán su residencia estacional, incluidas varias limícolas y anátidas. Si dispone de flexibilidad en las fechas del viaje y las aves son prioridad, comienzos de otoño o la primavera son el momento idóneo para venir."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Las aves de Asuán no actúan para los turistas: simplemente cumplen con una migración que lleva activa más tiempo que los monumentos de la orilla."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Madrugue lo suficiente y la verá."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Lleve prismáticos (o pregunte por adelantado si el operador puede facilitarlos) y ropa de colores apagados. El concierge puede priorizar la ventana estacional adecuada y combinar esta salida con una tarde de faluca si quiere los dos registros del río."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000040",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワン野鳥観察ツアー：アフリカの大渡り経路を行くモーターボート遊覧"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンは、ひとつの目覚ましい合流点に位置しています。ここのナイルは広く、島々が点在し、葦とアカシアが岸を縁取っています——これが、留鳥と渡り鳥の双方を含む、並外れて多彩な鳥を引き寄せる生息地です。上エジプトを通る渡りの経路は、サハラ以南のアフリカを地中海とその彼方に結び、第一急湍の近くというアスワンの位置が、その動きを実際に観察するうえで、国内でも有数の好適地のひとつにしています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "この半日ツアーは、アスワンからの早朝のモーターボート遊覧を軸に組み立てられ、街の周りや南に群れるナイルの島々のあいだを縫っていきます。鳥に真剣な関心をお持ちの方に向いていますが、ただ一日が暑くなる前に、川の上で静かにゆったりとした朝を過ごしたいという方にも向いています。鳥類学者である必要はありません。夜明け前に起きる気がありさえすればよいのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "ペースはあえてゆっくりです。これは記念建造物のツアーではありません——こなすべき遺跡のチェックリストはありません。眼目は、水と、光と、鳥です——そして街のほとんどがまだ眠っている夜明けに、ボートの上にいるという、あの格別の満ち足りた心地です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "日の出前にアスワンのホテルでお迎えします。この時間設定は意図的なものです——夜明けの最初の光から日が完全に昇るまでの一時が、鳥の活動がピークを迎えるときで、観光のフェルッカや貨物船が動き出すと失われてしまう静けさを、川がまだ湛えています。モーターボートはアスワンの水際から出発し、島々のあいだの水路へ向かいます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンの周りの島々——なかでもエレファンティネ島、キッチナー島（植物園の島としても知られます）、そしてさらに南の小さな無人の岩礁——は、重層的な生息地を提供します。とりわけキッチナー島は、19世紀末に植えられた樹木と花の咲く低木で密に覆われており、南からたどり着いた疲れた渡り鳥のための、頼りになる休息地として機能しています。ガイドは、今どの木に鳥が集まっているか、そしてねぐらの鳥を乱さずにどこへボートを寄せればよいかを心得ています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "目にするものは、一つには季節によります。アスワンには力強い一年じゅうの留鳥がいます——浅瀬の上で特徴的なホバリングの仕方で狩るカワセミ、ナイルタイヨウチョウ、そして葦の縁を渡り歩く数種のサギやシラサギ。9月から11月、そして3月から5月の渡りの時期、とくにピークとなる10月と3〜4月には、その数が一気に増えます。ムシクイ、ヒタキ、モズ、ハチクイ、そして猛禽類が、数多く通過します。ガイドが渡りの理屈を説き明かしてくれます——なぜこれらの鳥がナイル回廊をたどるのか、どこから来て、どこへ向かうのかを。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "鳥はまた、エジプトのこの地で文化的な重みも帯びており、優れたガイドはその糸を自然に手繰り寄せます。トキは、今ではエジプトのナイル沿いのほとんどで地域的に絶滅していますが、さらに南ではなお見られ、書記と知の神トトの地上の姿でした。ヤツガシラ——手の込んだ冠羽を持つ印象的な鳥で、ここではなお普通に見られます——は古代エジプトの墓の壁画に現れ、ファラオ時代とイスラムの双方の伝統で象徴的な意味を担っています。これらは脱線ではありません——目にしているものを理解することの一部なのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "遊覧はおよそ2時間から3時間続きます。日が完全に昇り、暑さが増し始めると、ボートはアスワンの水際へ戻ります。プライベート車両でホテルまでお送りします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "この緯度のナイル"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンのナイルの一区間は、ほとんどの来訪者がルクソールやカイロで目にするものとは本当に異なります。第一急湍の花崗岩の岩礁が水面を破り、水はより澄んで流れ、ヌビアの建築——低く、彩色された、日干しレンガの——が西岸を縁取っています。ここの島々は観光のために造られたものではありません——人が暮らし、北のほうの川の区間にはない仕方で、生態系として無傷に保たれています。鳥の暮らしがそれを映しています。ほかの場所でナイルに時間を費やし、それが荒れていたり過度に行き交われていたりすると感じたなら、アスワンはおそらくその印象を改めさせてくれるでしょう。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "時期と季節"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーは一年を通じて催行しますが、その体験は季節によってかなり変わります。真夏（6月から8月）は渡りという点では静かですが、留鳥は残り、早朝の涼しさは、そもそもその時期に屋外にいる理由として、まちがいなく最良のものです。冬（12月から2月）には、アスワンを季節の住まいとした北方で越冬する種——さまざまなシギ類や水鳥を含む——が訪れます。旅程に融通が利き、鳥が優先事項であれば、初秋か春が来るべき時季です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "アスワンの鳥は、観光客のために演じるわけではありません——河岸の記念建造物よりも長く続いてきた渡りを、ただ営んでいるだけです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "十分に早く起きれば、それを目にできるでしょう。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "渡りピーク（10月／3〜4月）狙いか冬季の越冬種狙いか、双眼鏡の貸し出し、フェルッカや市場と組み合わせる午後——コンシェルジュが、季節に合わせた一朝を組みます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58758",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "The honest part is the hour — the boat leaves before dawn, because that is when the river belongs to the birds. In return you are back with the whole day still ahead of you. If your party includes a photographer or a patient watcher, say so and we'll let the boat linger where the light is."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Lo más exigente es la hora: el barco zarpa antes del amanecer, porque es cuando el río pertenece a las aves. A cambio, vuelves con el día entero por delante. Si en tu grupo hay un fotógrafo o un observador paciente, dilo — el barco privado puede demorarse donde la luz acompañe."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "正直に申し上げると、出発は夜明け前です——川が鳥たちのものである時間だからです。その代わり、朝食の頃には一日がまるごと残っています。写真がお好きな方やじっくり観察したい方がいらっしゃれば、プライベートの船ですので、光の続くかぎり水路に留まることもできます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "bwopt1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Choose your water: the Nile among the islands, or the lake around Philae"
+  },
+  {
+   "_key": "bwopt2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Travelling with a photographer or a patient watcher? Tell us, and the boat will linger where the light is"
+  },
+  {
+   "_key": "bwopt3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Add a felucca afternoon for the other side of the river"
+  },
+  {
+   "_key": "bwopt1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Elige tu agua: el Nilo entre las islas o el lago alrededor de Filé"
+  },
+  {
+   "_key": "bwopt2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "¿Viajas con un fotógrafo o con alguien paciente? Dínoslo, y el barco se detendrá donde esté la luz"
+  },
+  {
+   "_key": "bwopt3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Añade una tarde en falúa para ver la otra orilla del río"
+  },
+  {
+   "_key": "bwopt1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "水辺を選ぶ：島々のあいだのナイル川、またはフィラエを囲む湖"
+  },
+  {
+   "_key": "bwopt2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "写真を撮る方や、じっくり観察したい方とご一緒ですか？お知らせいただければ、光のよい場所でボートをゆっくり止めます"
+  },
+  {
+   "_key": "bwopt3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "午後にファルーカで、川の反対側からの景色を楽しむ"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "dt-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "To the water",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Before sunrise, a private car takes you to your boat: the Nile waterfront in Aswan, or the landing for the lake at Philae.",
+     "title": "Pickup from your hotel"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Choose your water",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.elephantine-island",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Elephantine Island"
+      },
+      {
+       "_key": "x211",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.botanical-garden",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Kitchener’s Island (Botanical Garden), from the water"
+      }
+     ],
+     "text": "Through the channels around Elephantine, Kitchener’s Island and the small, empty outcrops further south, past reedbeds, sandy shores and quiet lagoons. Kitchener’s Island, planted with trees and flowering shrubs in the late 19th century, is a reliable resting place for tired migrants; your guide knows which trees are busy and how to approach without disturbing them. Here the river’s residents are the point: pied and white-throated kingfishers over the shallows, Nile Valley sunbirds, African green bee-eaters, the African swamphen and the purple heron in the reeds, the little heron at the water’s edge, Senegal thick-knees and spur-winged lapwings on the sandbanks, and the clamorous reed warbler, more often heard than seen. On calm backwaters, look for the ferruginous duck, a near-threatened species. In season, white-winged terns, wagtails, warblers and waders.",
+     "title": "The Nile among the islands"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x220",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-philae-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "the lake around Philae Island, from the water"
+      }
+     ],
+     "text": "The calm water surrounding Philae Island, open and sheltered, with the temple of Isis on its island as your backdrop. A different set of birds: Egyptian geese and tufted ducks, black-necked grebes, Eurasian spoonbills and, depending on the season, great white pelicans; overhead, ospreys, black kites and brown-necked ravens; and white-throated kingfishers along the edges.",
+     "title": "Or the lake around Philae"
+    },
+    {
+     "_key": "s2-3",
+     "_type": "dayTourStop",
+     "text": "Your guide is a specialist birder who knows these waters: where each species feeds and roosts, and how to approach without disturbing them. Binoculars are provided. Your guide also explains why the birds follow the Nile, and where birds like the ibis and the hoopoe sit in Egyptian belief.",
+     "title": "With your guide"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Back to your hotel",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "text": "As the sun rises fully, the boat returns and a private car takes you to your hotel.",
+     "title": "Back to the landing"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Hacia el agua",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Antes del amanecer, un coche privado te lleva hasta tu barco: en el muelle del Nilo en Asuán, o en el embarcadero del lago de Filé.",
+     "title": "Recogida en tu hotel"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Elige tu agua",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.elephantine-island",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "isla Elefantina"
+      },
+      {
+       "_key": "x211",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.botanical-garden",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "isla Kitchener (Jardín Botánico), desde el agua"
+      }
+     ],
+     "text": "Por los canales que rodean Elefantina, la isla Kitchener y los pequeños islotes deshabitados más al sur, junto a carrizales, orillas de arena y remansos tranquilos. La isla Kitchener, plantada con árboles y arbustos en flor a finales del siglo XIX, es un lugar de descanso seguro para las aves migratorias cansadas; tu guía sabe qué árboles tienen actividad y cómo acercarse sin molestarlas. Aquí lo importante son las aves residentes del río: el martín pescador pío y el martín pescador de Esmirna sobre las aguas poco profundas, el suimanga del Nilo, el abejaruco esmeralda, el calamón africano y la garza imperial entre los carrizos, la garcita verdosa en la orilla, el alcaraván del Senegal y el avefría espolada en los bancos de arena, y el carricero de Oriente, que se oye más de lo que se ve. En los remansos tranquilos, busca el porrón pardo, una especie casi amenazada. En temporada, fumareles aliblancos, lavanderas, currucas y limícolas.",
+     "title": "El Nilo entre las islas"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x220",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-philae-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "el lago alrededor de la isla de Filé, desde el agua"
+      }
+     ],
+     "text": "Las aguas tranquilas que rodean la isla de Filé, abiertas y resguardadas, con el templo de Isis en su isla como telón de fondo. Otras aves: gansos del Nilo y porrones moñudos, zampullines cuellinegros, espátulas y, según la temporada, pelícanos comunes; en el cielo, águilas pescadoras, milanos negros y cuervos desertícolas; y martines pescadores de Esmirna en las orillas.",
+     "title": "O el lago alrededor de Filé"
+    },
+    {
+     "_key": "s2-3",
+     "_type": "dayTourStop",
+     "text": "Tu guía es un ornitólogo especializado que conoce estas aguas: dónde se alimenta y descansa cada especie, y cómo acercarse sin molestarla. Los prismáticos están incluidos. Tu guía también te explica por qué las aves siguen el Nilo y qué lugar ocupaban aves como el ibis y la abubilla en las creencias egipcias.",
+     "title": "Con tu guía"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Regreso a tu hotel",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "text": "Cuando el sol ya ha salido del todo, el barco regresa y un coche privado te lleva a tu hotel.",
+     "title": "Vuelta al embarcadero"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "水辺へ",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "日の出前に、専用車でボート乗り場へお送りします。アスワンのナイル川の船着き場、またはフィラエの湖の乗り場です。",
+     "title": "ホテルへのお迎え"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "水辺を選ぶ",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x210",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.elephantine-island",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "エレファンティネ島"
+      },
+      {
+       "_key": "x211",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.botanical-garden",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "キッチナー島（植物園）、いずれも水上から"
+      }
+     ],
+     "text": "エレファンティネ島やキッチナー島、さらに南の小さな無人の岩島をめぐる水路を、ヨシ原や砂の岸辺、静かな入り江に沿って進みます。19世紀後半に木々や花の咲く低木が植えられたキッチナー島は、疲れた渡り鳥たちが確実に羽を休める場所です。どの木に鳥が集まっているのか、鳥を驚かせずにどう近づけばよいのかを、ガイドは心得ています。ここでの主役は、川に暮らす鳥たちです。浅瀬の上でホバリングするヒメヤマセミやアオショウビン、ナイルタイヨウチョウ、ミドリハチクイ、ヨシのあいだのセイケイとムラサキサギ、水際のササゴイ、砂州のセネガルイシチドリとツメバゲリ、そして姿より声で気づくことの多いオオヨシキリの仲間。静かな入り江では、準絶滅危惧種のメジロガモにも注目を。季節によっては、ハジロクロハラアジサシ、セキレイ、ムシクイ、シギ・チドリの仲間も見られます。",
+     "title": "島々のあいだのナイル川"
+    },
+    {
+     "_key": "s2-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x220",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.aswan.the-philae-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "フィラエ島を囲む湖、水上から"
+      }
+     ],
+     "text": "フィラエ島を囲む穏やかな水面は、開けていながら風を避けられ、島に建つイシス神殿が背景に広がります。ここでは、違う顔ぶれの鳥たちに出会えます。エジプトガンやキンクロハジロ、ハジロカイツブリ、ヘラサギ、そして季節によってはモモイロペリカン。空にはミサゴ、トビ、チャイロクビワタリガラス。岸辺ではアオショウビンも見られます。",
+     "title": "または、フィラエを囲む湖"
+    },
+    {
+     "_key": "s2-3",
+     "_type": "dayTourStop",
+     "text": "ガイドは、この水辺を知り尽くした野鳥の専門家です。それぞれの鳥がどこで餌をとり、どこで休むのか、そして驚かせずにどう近づけばよいのかを知っています。双眼鏡もご用意します。鳥たちがなぜナイル川に沿って渡るのか、トキやヤツガシラが古代エジプトの信仰でどんな存在だったのかも、ガイドがお話しします。",
+     "title": "ガイドとともに"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "ホテルへお戻り",
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "text": "日が昇りきる頃にボートが戻り、専用車でホテルへお送りします。",
+     "title": "乗り場へ戻る"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "Aswan’s birds don’t perform for visitors. They’re simply making a journey older than the monuments on the bank. Get up early enough, and you’ll see it.",
+   "closingRef": "000000000029",
+   "fitFor": [
+    "are a birder chasing the migration peaks, in October or March–April",
+    "want a quiet dawn on the water before the heat",
+    "want to see Aswan’s resident birds, whatever the season"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "At Aswan the Nile is wide, dotted with islands and broken by the granite of the First Cataract, and it sits on one of Africa’s great bird flyways. This private dawn trip takes you out by boat with a specialist birder, while the water is still and the city asleep, on one of two very different waters: the river channels between the islands, or the sheltered lake around Philae. You don’t need to be an ornithologist, only willing to get up before dawn.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "dayPanelRow",
+     "label": "Where",
+     "text": "your choice of two waters: the Nile among Aswan’s islands, or the calm lake around Philae"
+    },
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Children",
+     "text": "under 6 free · 6 to 11: 50% off"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Pickup",
+     "text": "before sunrise, from your hotel in Aswan"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Back",
+     "text": "to your hotel by private car, with the whole day ahead"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Binoculars",
+     "text": "provided"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Your guide",
+     "text": "a specialist birder, in English; translation on request"
+    }
+   ],
+   "pickupLine": "before sunrise, from your hotel in Aswan",
+   "returnNote": "to your hotel by private car, with the whole day ahead",
+   "skipRefs": [
+    "000000000013",
+    "00000000002b",
+    "000000000039",
+    "00000000003c"
+   ],
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "whyThisOrder": "The hour between first light and full dawn is when birds are most active, and before the feluccas and cargo boats get moving, the water has a stillness it soon loses. So the boat leaves before sunrise and comes back as the heat builds. The two waters suit different birds. The Nile among the islands means reedbeds, sandy shores and quiet backwaters, with the river’s residents close at hand. The lake around Philae is open, calm water, with more ducks, grebes and the larger waterbirds. Season changes everything: the migrations, peaking in October and in March and April, bring the biggest numbers.",
+   "worthKnowing": [
+    "The start is before dawn.",
+    "What you see depends on the season and on the water you choose: the Nile among the islands for the river’s residents, the lake around Philae for ducks, grebes and the larger waterbirds. Midsummer is quieter.",
+    "The lake around Philae is at its best in winter: most of its pelicans, grebes, ducks and spoonbills are winter visitors.",
+    "Your guide speaks English. If you’d like translation into another language, ask when you book.",
+    "No walking beyond stepping into the boat. The patient pace suits older children better than restless young ones.",
+    "Wear muted colours."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Las aves de Asuán no actúan para los visitantes. Simplemente hacen un viaje más antiguo que los monumentos de la orilla. Levántate lo bastante temprano y lo verás.",
+   "closingRef": "00000000002b",
+   "fitFor": [
+    "eres aficionado a las aves y buscas los picos de migración, en octubre o en marzo y abril",
+    "quieres un amanecer tranquilo en el agua antes del calor",
+    "quieres ver las aves residentes de Asuán, sea cual sea la temporada"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "En Asuán, el Nilo es ancho, salpicado de islas y roto por el granito de la Primera Catarata, y está en una de las grandes rutas migratorias de aves de África. Esta salida privada al amanecer te lleva en barco con un ornitólogo especializado, mientras el agua está quieta y la ciudad duerme, por una de dos aguas muy distintas: los canales del río entre las islas, o el lago resguardado alrededor de Filé. No hace falta ser ornitólogo; basta con estar dispuesto a levantarse antes del amanecer.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "dayPanelRow",
+     "label": "Dónde",
+     "text": "a elegir entre dos aguas: el Nilo entre las islas de Asuán, o el lago tranquilo alrededor de Filé"
+    },
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "Niños",
+     "text": "menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "Recogida",
+     "text": "antes del amanecer, en tu hotel de Asuán"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "Regreso",
+     "text": "a tu hotel en coche privado, con todo el día por delante"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "Prismáticos",
+     "text": "incluidos"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "Tu guía",
+     "text": "un ornitólogo especializado, en inglés; traducción bajo petición"
+    }
+   ],
+   "pickupLine": "antes del amanecer, en tu hotel de Asuán",
+   "returnNote": "a tu hotel en coche privado, con todo el día por delante",
+   "skipRefs": [
+    "000000000015",
+    "00000000002d",
+    "00000000003d",
+    "000000000040"
+   ],
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "whyThisOrder": "La hora entre la primera luz y el pleno amanecer es cuando las aves están más activas, y antes de que se pongan en marcha las falúas y los barcos de carga, el agua tiene una calma que pronto pierde. Por eso el barco sale antes del amanecer y vuelve cuando empieza a apretar el calor. Las dos aguas convienen a aves distintas. El Nilo entre las islas son carrizales, orillas de arena y remansos tranquilos, con las aves residentes del río al alcance de la mano. El lago alrededor de Filé es agua abierta y tranquila, con más patos, zampullines y grandes aves acuáticas. La temporada lo cambia todo: las migraciones, con su punto álgido en octubre y en marzo y abril, traen el mayor número de aves.",
+   "worthKnowing": [
+    "Se sale antes del amanecer.",
+    "Lo que veas depende de la temporada y del agua que elijas: el Nilo entre las islas para las aves residentes del río, el lago alrededor de Filé para patos, zampullines y grandes aves acuáticas. En pleno verano hay menos actividad.",
+    "El lago alrededor de Filé luce más en invierno: la mayoría de sus pelícanos, zampullines, patos y espátulas son visitantes invernales.",
+    "Tu guía habla inglés. Si quieres traducción a otro idioma, pídela al reservar.",
+    "No hay que caminar, más allá de subir al barco. El ritmo pausado va mejor con niños mayores que con pequeños inquietos.",
+    "Lleva ropa de colores discretos."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "アスワンの鳥たちは、訪れる人のために姿を見せるわけではありません。岸辺の遺跡よりも古くから続く旅を、ただ続けているだけです。早起きをすれば、それを目にすることができます。",
+   "closingRef": "000000000023",
+   "fitFor": [
+    "10月や3〜4月の渡りのピークを狙う野鳥ファンの方",
+    "暑くなる前に、水上で静かな夜明けを過ごしたい方",
+    "季節を問わず、アスワンに暮らす鳥たちを見たい方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "notIncluded"
+   },
+   "needsReview": false,
+   "opening": "アスワンのナイル川は川幅が広く、島々が点在し、第1急流の花崗岩が流れを分けています。そしてここは、アフリカ有数の渡り鳥のルート上にあります。このプライベートツアーでは、水面が静かで街がまだ眠っている夜明けに、野鳥の専門家と一緒にボートで出かけます。行き先は、まったく趣の異なる2つの水辺のどちらか。島々のあいだを流れる川の水路、またはフィラエを囲む穏やかな湖です。鳥類学者である必要はありません。夜明け前に起きる気持ちさえあれば十分です。",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "dayPanelRow",
+     "label": "場所",
+     "text": "2つの水辺から選択：アスワンの島々のあいだのナイル川、またはフィラエを囲む静かな湖"
+    },
+    {
+     "_key": "pr1",
+     "_type": "dayPanelRow",
+     "label": "お子様",
+     "text": "6歳未満は無料・6〜11歳は50％割引"
+    },
+    {
+     "_key": "pr2",
+     "_type": "dayPanelRow",
+     "label": "お迎え",
+     "text": "日の出前、アスワン市内のホテル"
+    },
+    {
+     "_key": "pr3",
+     "_type": "dayPanelRow",
+     "label": "お戻り",
+     "text": "専用車でホテルへ。1日がまるごと残ります"
+    },
+    {
+     "_key": "pr4",
+     "_type": "dayPanelRow",
+     "label": "双眼鏡",
+     "text": "ご用意します"
+    },
+    {
+     "_key": "pr5",
+     "_type": "dayPanelRow",
+     "label": "ガイド",
+     "text": "野鳥の専門家（英語）。通訳はご希望に応じて手配"
+    }
+   ],
+   "pickupLine": "日の出前、アスワン市内のホテル",
+   "returnNote": "専用車でホテルへ。1日がまるごと残ります",
+   "skipRefs": [
+    "000000000025",
+    "000000000033",
+    "000000000036"
+   ],
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "whyThisOrder": "最初の光が差してから夜が明けきるまでの1時間は、鳥たちがもっとも活発な時間です。ファルーカや貨物船が動き出す前の水面には、すぐに失われてしまう静けさがあります。そのため、ボートは日の出前に出発し、暑くなり始める頃に戻ります。2つの水辺では、見られる鳥が異なります。島々のあいだのナイル川は、ヨシ原、砂の岸辺、静かな入り江が広がり、川に暮らす鳥たちを間近に見られます。フィラエを囲む湖は開けた穏やかな水面で、カモやカイツブリ、大型の水鳥が多く見られます。季節によって、見られるものはまったく変わります。渡りの時期、特に10月と3〜4月には、もっとも多くの鳥が訪れます。",
+   "worthKnowing": [
+    "出発は夜明け前です。",
+    "見られる鳥は、季節と選ぶ水辺によって変わります。島々のあいだのナイル川では川に暮らす鳥たちを、フィラエを囲む湖ではカモやカイツブリ、大型の水鳥を見られます。真夏は鳥が少なめです。",
+    "フィラエを囲む湖の見ごろは冬です。ペリカン、カイツブリ、カモ、ヘラサギの多くは冬に渡ってくる鳥です。",
+    "ガイドは英語を話します。ほかの言語への通訳をご希望の場合は、ご予約時にお知らせください。",
+    "ボートに乗り降りする以外に歩くことはありません。ゆっくりしたペースなので、じっとしていられない小さなお子様より、年長のお子様に向いています。",
+    "落ち着いた色の服でお越しください。"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "_key": "day-1",
+   "_type": "tourDay",
+   "dayNumber": 1,
+   "morning": [
+    {
+     "_key": "en",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000004",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [],
+         "text": "Embark on an enchanting early morning motorboat cruise from Aswan, designed to captivate not only avid bird watchers but anyone intrigued by the rich tapestry of nature, history, and culture. Glide gently along the tranquil waters of"
+        },
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [
+          "000000000001"
+         ],
+         "text": " the Nile"
+        },
+        {
+         "_key": "000000000003",
+         "_type": "span",
+         "marks": [],
+         "text": ", navigating close to the lush islands that are pivotal in the great avian migration routes."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000001",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "http://travel2egypt.org/nile-cruise-holidays/"
+         },
+         "_type": "externalLink",
+         "href": "/nile-cruise-holidays",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000006",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000005",
+         "_type": "span",
+         "marks": [],
+         "text": "As dawn breaks, witness the spectacular sight of diverse bird species embarking on their annual journey from the heart of southern Africa to the northern realms of the continent. Our expert guides will enrich your experience with fascinating insights into how these birds have been woven into the fabric of ancient Egyptian and Nubian traditions."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000007",
+         "_type": "span",
+         "marks": [],
+         "text": "Throughout this serene journey, you'll have the opportunity to spot some of the rarest birds, observing them in their natural habitat, undisturbed and majestic. The cruise offers both the thrill of discovery and the peace of early morning river sounds, enhanced by the soft light of sunrise painting the riverbanks."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000009",
+         "_type": "span",
+         "marks": [],
+         "text": "Concluding this memorable tour, you'll be comfortably transported back to your hotel in Aswan, carrying with you the tranquil memories and a deeper appreciation of this unique ecological and cultural intersection."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "es",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000006",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [],
+         "text": "Embárcate en un encantador crucero en lancha motora a primera hora de la mañana desde Asuán, diseñado para cautivar no sólo a los ávidos observadores de aves, sino a cualquier persona intrigada por el rico tapiz de naturaleza, historia y "
+        },
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [
+          "000000000001"
+         ],
+         "text": "cultura"
+        },
+        {
+         "_key": "000000000003",
+         "_type": "span",
+         "marks": [],
+         "text": "."
+        },
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000005",
+         "_type": "span",
+         "marks": [],
+         "text": "Deslízate suavemente por las tranquilas aguas del Nilo, navegando cerca de las exuberantes islas que son fundamentales en las grandes rutas migratorias de las aves."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "000000000001",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/es/souq-bab-el-louk-el-mercado-fresco-de-el-cairo/"
+         },
+         "_type": "externalLink",
+         "href": "/es/blog/souq-bab-el-louk-el-mercado-fresco-de-el-cairo",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000007",
+         "_type": "span",
+         "marks": [],
+         "text": "Al amanecer, serás testigo de la espectacular visión de diversas especies de aves que emprenden su viaje anual desde el corazón del sur de África hasta los reinos del norte del continente."
+        },
+        {
+         "_key": "000000000008",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000009",
+         "_type": "span",
+         "marks": [],
+         "text": "Nuestros guías expertos enriquecerán tu experiencia con fascinantes conocimientos sobre cómo estas aves se han entretejido en el tejido de las antiguas tradiciones egipcias y "
+        },
+        {
+         "_key": "00000000000b",
+         "_type": "span",
+         "marks": [
+          "00000000000a"
+         ],
+         "text": "nubias"
+        },
+        {
+         "_key": "00000000000c",
+         "_type": "span",
+         "marks": [],
+         "text": "."
+        }
+       ],
+       "markDefs": [
+        {
+         "_key": "00000000000a",
+         "_pendingInternalRef": {
+          "sourceLocale": "en",
+          "wpUrl": "https://travel2egypt.org/es/guia-de-viaje-de-asuan/el-museo-nubio/"
+         },
+         "_type": "externalLink",
+         "href": "/es/guide/asuan/el-museo-nubio",
+         "newTab": false
+        }
+       ],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "00000000000e",
+         "_type": "span",
+         "marks": [],
+         "text": "A lo largo de este sereno viaje, tendrás la oportunidad de avistar algunas de las aves más raras, observándolas en su hábitat natural, imperturbables y majestuosas."
+        },
+        {
+         "_key": "00000000000f",
+         "_type": "span",
+         "marks": [],
+         "text": "\n"
+        },
+        {
+         "_key": "000000000010",
+         "_type": "span",
+         "marks": [],
+         "text": "El crucero ofrece tanto la emoción del descubrimiento como la paz de los sonidos del río a primera hora de la mañana, realzados por la suave luz del amanecer pintando las orillas."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000012",
+         "_type": "span",
+         "marks": [],
+         "text": "Para concluir esta memorable excursión, te llevarán cómodamente de vuelta a tu hotel en Asuán, llevándote contigo los tranquilos recuerdos y una apreciación más profunda de esta singular intersección ecológica y cultural."
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    },
+    {
+     "_key": "ja",
+     "_type": "object",
+     "value": [
+      {
+       "_key": "000000000001",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000000",
+         "_type": "span",
+         "marks": [],
+         "text": "アスワンからの魅惑的な早朝モーターボートクルーズに出発しましょう。この旅は、熱心なバードウォッチャーだけでなく、自然、歴史、文化の織りなす豊かな景観に魅了されるすべての人にとって忘れがたい体験となるでしょう。ナイル川の穏やかな水面をゆったりと進み、青々とした島々のそばを航行しながら、偉大な渡り鳥たちのルートをたどります。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000003",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000002",
+         "_type": "span",
+         "marks": [],
+         "text": "夜明けとともに、南アフリカの奥地から北アフリカへと旅を続ける多種多様な鳥たちの壮大な光景が目の前に広がります。熟練のガイドが、これらの鳥がいかにして古代エジプトやヌビアの伝統に深く根付いてきたのか、興味深い解説を交えながらご案内します。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000005",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000004",
+         "_type": "span",
+         "marks": [],
+         "text": "この静寂に包まれた旅の中で、希少な鳥たちをそのままの自然環境で観察することができる貴重な機会に恵まれます。渡り鳥たちの姿を間近で見つめながら、早朝の川辺を染める柔らかな朝日の光と、穏やかなナイルのさざめきを楽しみましょう。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      },
+      {
+       "_key": "000000000007",
+       "_type": "block",
+       "children": [
+        {
+         "_key": "000000000006",
+         "_type": "span",
+         "marks": [],
+         "text": "ツアーの締めくくりには、快適な送迎でアスワンのホテルまでお送りします。心に残る静寂のひとときと、この特別な生態系と文化の交差点への深い理解を胸に、新たな感動を持ち帰ってください。"
+        }
+       ],
+       "markDefs": [],
+       "style": "normal"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "_key": "en",
+     "value": "Aswan Nile Birdwatching Expedition: A Journey with Nature"
+    },
+    {
+     "_key": "es",
+     "value": "Día 1 Expedición de observación de aves en el Nilo de Asuán: Un viaje con la naturaleza"
+    },
+    {
+     "_key": "ja",
+     "value": "1日目 アスワン・ナイル川バードウォッチング探検：自然とともに歩む旅"
+    }
+   ]
+  }
+ ],
+ "durationDays": 1,
+ "durationHours": 2.5,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2–3 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "~2–3 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "約2〜3時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "bwout1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Translation into another language: on request"
+  },
+  {
+   "_key": "bwout2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Landings on the islands"
+  },
+  {
+   "_key": "bwout3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Meals: this is an early-morning outing, back before lunch"
+  },
+  {
+   "_key": "bwout1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Traducción a otro idioma: bajo petición"
+  },
+  {
+   "_key": "bwout2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Desembarcos en las islas"
+  },
+  {
+   "_key": "bwout3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Comidas: es una salida a primera hora, de vuelta antes del almuerzo"
+  },
+  {
+   "_key": "bwout1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "ほかの言語への通訳：ご希望に応じて手配"
+  },
+  {
+   "_key": "bwout2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "島への上陸"
+  },
+  {
+   "_key": "bwout3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "食事：早朝のツアーのため、昼食前に戻ります"
+  }
+ ],
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Gull gliding with wings spread low over the Nile against a green riverbank."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Gaviota planeando con las alas extendidas sobre el Nilo frente a una orilla verde."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "緑の岸辺を背に、翼を広げてナイル川の上を滑空するカモメ。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-404d110c1b8d8cba66ba75a441ccdd99d5e963f9-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A gull skims the Nile at dawn, wings catching the early light."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Una gaviota sobrevuela el Nilo al amanecer, con las alas iluminadas por la luz temprana."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "夜明けのナイル川を、朝の光に翼を照らしながらカモメが滑空する。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "bwin1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "A private boat for your party, from one traveller upward, on the Nile among the islands or on the lake around Philae"
+  },
+  {
+   "_key": "bwin2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "A specialist bird guide, in English"
+  },
+  {
+   "_key": "bwin3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Binoculars"
+  },
+  {
+   "_key": "bwin4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Private transfers between your hotel and the boat"
+  },
+  {
+   "_key": "bwin5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "bwin6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Tipping for your driver"
+  },
+  {
+   "_key": "bwin1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Un barco privado para tu grupo, desde una sola persona, en el Nilo entre las islas o en el lago alrededor de Filé"
+  },
+  {
+   "_key": "bwin2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Un guía ornitólogo especializado, en inglés"
+  },
+  {
+   "_key": "bwin3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Prismáticos"
+  },
+  {
+   "_key": "bwin4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Traslados privados entre tu hotel y el barco"
+  },
+  {
+   "_key": "bwin5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "bwin6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.es.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "Propina para tu conductor"
+  },
+  {
+   "_key": "bwin1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "お客様のグループだけのプライベートボート（1名様から）。島々のあいだのナイル川、またはフィラエを囲む湖で"
+  },
+  {
+   "_key": "bwin2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "野鳥の専門家ガイド（英語）"
+  },
+  {
+   "_key": "bwin3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "双眼鏡"
+  },
+  {
+   "_key": "bwin4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "ホテルとボート乗り場のあいだの専用車での送迎"
+  },
+  {
+   "_key": "bwin5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "お一人様1本のミネラルウォーター"
+  },
+  {
+   "_key": "bwin6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/aswan-bird-watching-motor-boat-day-tour.ja.md (18 Nov 2026; owner: \"per person and make it 60\").",
+   "text": "ドライバーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/private-tour-aswan-bird-watching-tour/"
+ },
+ "priceFrom": 60,
+ "relatedTours": [
+  {
+   "_key": "rel_tour_private_tour_abu_simble_by_bus_from_aswan",
+   "_ref": "tour.private-tour-abu-simble-by-bus-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_abu_simble_by_plane_from_aswan",
+   "_ref": "tour.abu-simble-by-plane-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_abu_simbel_temples_day_tour_from_aswan",
+   "_ref": "tour.abu-simbel-temples-day-tour-from-aswan",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_aswan_airport_transfer",
+   "_ref": "tour.aswan-airport-transfer",
+   "_type": "reference"
+  }
+ ],
+ "shapeOfDay": {
+  "character": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Private motorboat to your party · expert English-speaking guide with ornithological knowledge · return transfers · concludes before breakfast"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Lancha motora privada para su grupo · guía experto de habla hispana con conocimiento ornitológico · traslados de ida y vuelta · cierre antes del desayuno · Suave, con salida muy temprana"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "プライベートのモーターボート貸し切り・鳥類学に通じた英語対応ガイド・夜明け前のホテル送迎・1人1本のミネラルウォーター"
+   }
+  ],
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "2–3 hours on the water, pre-dawn departure"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "2–3 horas sobre el agua, salida antes del alba"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "半日、夜明け前出発で遊覧そのものはおよそ2〜3時間"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Aswan waterfront → channels between Elephantine, Kitchener's Island, and the smaller outcrops south of the city"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Paseo fluvial de Asuán → canales entre Elefantina, la isla Kitchener y los afloramientos menores al sur de la ciudad"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "アスワン東岸の船着場 → エレファンティネ島・キッチナー島・南の小島群 → 船着場"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "private-tour-aswan-bird-watching-tour"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "avistamiento-de-aves-en-asuan"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "asuwan-yacho-kansatsu-tsua-motaboto-de-meguru-nairu-no-yoake"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "A dawn motorboat cruise along Aswan's Nile islands, tracking migratory birds through one of Africa's great flyways. Best in autumn and spring."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Una salida al amanecer en lancha motora por las islas del Nilo de Asuán, siguiendo aves migratorias por uno de los grandes corredores de Africa. Óptima en otoño y primavera."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "アスワンのナイルの島々を巡る夜明けのモーターボート遊覧。アフリカ屈指の渡りの経路を行く渡り鳥を追います。秋と春が最適。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Aswan Bird-Watching by Private Boat: Dawn on the Nile or on the Lake at Philae"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Observación de aves en Asuán en barco privado: el amanecer en el Nilo o en el lago de Filé"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "プライベートボートでアスワンのバードウォッチング：夜明けのナイル川、またはフィラエの湖"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}
