@@ -46,6 +46,14 @@
 .tp-place dl > div { display: flex; gap: 10px; }
 .tp-place dt { flex: 0 0 6.5rem; color: var(--color-ink-muted); }
 .tp-tours { display: grid; gap: 6px; }
+.tp-added { color: var(--color-faience); font-weight: 600; }
+.tp-pick { margin: 14px 0; }
+.tp-pick legend { font-weight: 600; margin-bottom: 4px; }
+.tp-pick > div { display: flex; align-items: center; gap: 14px; border-top: 1px solid var(--color-rule); }
+.tp-pick label { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; min-height: 48px; cursor: pointer; }
+.tp-pick input { flex: 0 0 20px; width: 20px; height: 20px; margin-top: 2px; accent-color: var(--color-faience); }
+.tp-pick small { display: block; font-size: 0.875rem; color: var(--color-ink-muted); }
+.tp-pick a { flex: none; padding: 12px 0; }
 .tp-hint { color: var(--color-ink-muted); }
 .tp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 16px; }
 .tp-btn { min-height: 46px; padding: 10px 20px; background: var(--color-faience); color: #fff; border: 1px solid var(--color-faience); font-weight: 600; }
@@ -66,6 +74,9 @@
 .tp-stop { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 10px; padding: 8px 0; border-top: 1px solid var(--color-rule); }
 .tp-stop__name { grid-column: 1; min-height: 44px; display: flex; align-items: center; gap: 10px; text-align: left; font-weight: 600; font-size: 1.0625rem; }
 .tp-stop__name span { flex: 0 0 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--color-faience); color: #fff; font-size: 0.875rem; }
+.tp-stop__name small { font-size: 0.875rem; font-weight: 400; color: var(--color-ink-muted); white-space: nowrap; }
+.tp-chosen { grid-column: 1 / -1; padding-left: 36px; }
+.tp-chosen ul { display: grid; gap: 4px; padding-top: 10px; }
 .tp-move { grid-column: 2; grid-row: 1; display: flex; }
 .tp-nights { grid-column: 1 / -1; display: flex; align-items: center; padding-left: 36px; }
 .tp-nights output { min-width: 5.25rem; text-align: center; font-variant-numeric: tabular-nums; }

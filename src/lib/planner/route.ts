@@ -9,6 +9,8 @@ export interface Stop {
   id: PlaceId;
   /** null = the planner's suggestion, which changes with the route. */
   nights: number | null;
+  /** Day tours the traveller picked there: EN slugs from PLACES[id].tours. */
+  tours?: string[];
 }
 export interface RouteState {
   stops: Stop[];
@@ -29,6 +31,10 @@ export interface TripStop {
   id: PlaceId;
   nights: number;
   auto: boolean;
+  tours: string[];
+  /** Day of the trip you arrive on and leave on, counting from 1. */
+  from: number;
+  to: number;
   /** Travel from the previous stop, in order. Empty for the first. */
   arrive: TripLeg[];
 }
@@ -46,6 +52,8 @@ export interface Trip {
 }
 
 export const MAX_NIGHTS = 14;
+/** A tour this long takes the day; two shorter ones share one. */
+export const FULL_DAY_HOURS = 6;
 export const LONG_DRIVE_MINUTES = 300;
 /** Several legs in a row, changes included, beyond which one day is not enough. */
 export const ONE_DAY_MINUTES = 600;
@@ -92,8 +100,19 @@ const cruiseLeg = (from: PlaceId, to: PlaceId): TripLeg | null => {
   return nights ? { from, to, mode: 'cruise', time: `${nights} nights`, minutes: 0, cruiseNights: nights } : null;
 };
 
-export function buildTrip({ stops, cruise }: RouteState): Trip {
-  const arrivals: TripLeg[][] = [];
+/** Picking this tour turns the Aswan – Abu Simbel road into the flight the leg's note offers. */
+const ABU_SIMBEL_BY_PLANE = 'abu-simbel-by-plane-from-aswan';
+const byPlane = (l: TripLeg): TripLeg =>
+  [l.from, l.to].sort().join() === 'abu-simbel,aswan' ? { from: l.from, to: l.to, mode: 'flight', time: '40–45 min', minutes: 45 } : l;
+
+/** Days the picked tours fill. A tour we know no length for is left out. */
+function tourDays(tours: string[], hours: Record<string, number>): number {
+  return Math.ceil(tours.reduce((n, t) => n + (!hours[t] ? 0 : hours[t] >= FULL_DAY_HOURS ? 1 : 0.5), 0));
+}
+
+/** `hours` = length of each day tour by slug: picked tours stretch the suggested nights. */
+export function buildTrip({ stops, cruise }: RouteState, hours: Record<string, number> = {}): Trip {
+  let arrivals: TripLeg[][] = [];
   for (let i = 0; i < stops.length; i++) {
     const to = stops[i].id;
     if (i === 0) { arrivals.push([]); continue; }
@@ -109,13 +128,19 @@ export function buildTrip({ stops, cruise }: RouteState): Trip {
     arrivals.push(dayTripBack ? [...findWay(prev, base!), ...(base === to ? [] : go(base!))] : go(prev));
   }
 
+  if (stops.some((s) => s.tours?.includes(ABU_SIMBEL_BY_PLANE))) arrivals = arrivals.map((way) => way.map(byPlane));
+
   const cruiseEnds = new Set(arrivals.flat().filter((l) => l.mode === 'cruise').flatMap((l) => [l.from, l.to]));
-  const tripStops: TripStop[] = stops.map((s, i) => ({
-    id: s.id,
-    auto: s.nights === null,
-    nights: s.nights ?? (cruiseEnds.has(s.id) ? HOTEL_NIGHTS_BESIDE_CRUISE : PLACES[s.id].nights),
-    arrive: arrivals[i],
-  }));
+  let day = 1;
+  const tripStops: TripStop[] = stops.map((s, i) => {
+    const tours = s.tours ?? [];
+    const usual = cruiseEnds.has(s.id) ? HOTEL_NIGHTS_BESIDE_CRUISE : PLACES[s.id].nights;
+    // A day-trip place is its own tour: picking it adds no night there.
+    const nights = s.nights ?? (PLACES[s.id].base ? usual : Math.max(usual, tourDays(tours, hours)));
+    const from = day + arrivals[i].reduce((n, l) => n + (l.cruiseNights ?? 0), 0);
+    day = from + nights;
+    return { id: s.id, auto: s.nights === null, nights, tours, from, to: day, arrive: arrivals[i] };
+  });
 
   const first = stops[0] && PLACES[stops[0].id];
   const last = stops.length ? PLACES[stops[stops.length - 1].id] : undefined;
@@ -132,6 +157,8 @@ export function buildTrip({ stops, cruise }: RouteState): Trip {
     const p = PLACES[s.id];
     const min = cruiseEnds.has(s.id) ? 0 : p.minNights;
     if (s.nights < min) warnings.push(`${p.name} needs at least ${min} ${min === 1 ? 'night' : 'nights'}.`);
+    const busy = tourDays(s.tours, hours);
+    if (!p.base && busy > Math.max(1, s.nights)) warnings.push(`Your tours in ${p.name} fill ${busy} days. Add a night there, or leave one out.`);
   }
   stops.forEach((s, i) => {
     const base = PLACES[s.id].base;
@@ -172,6 +199,16 @@ export function addPlace(stops: Stop[], id: PlaceId): Stop[] {
   return at < 0 ? [...stops, { id: base, nights: null }, stop] : [...stops.slice(0, at + 1), stop, ...stops.slice(at + 1)];
 }
 
+/** Picks or drops a day tour. Picking one adds its place; a day-trip place holds one tour (by car or by plane). */
+export function toggleTour(stops: Stop[], id: PlaceId, slug: string): Stop[] {
+  return addPlace(stops, id).map((s) => {
+    if (s.id !== id) return s;
+    const had = s.tours ?? [];
+    const tours = had.includes(slug) ? had.filter((t) => t !== slug) : PLACES[id].base ? [slug] : [...had, slug];
+    return { id: s.id, nights: s.nights, ...(tours.length ? { tours } : {}) };
+  });
+}
+
 /** Removes a place, with the day trips that hang on it. */
 export function removePlace(stops: Stop[], id: PlaceId): Stop[] {
   return stops.filter((s) => s.id !== id && PLACES[s.id].base !== id);
@@ -187,11 +224,12 @@ export function moveStop(stops: Stop[], index: number, by: -1 | 1): Stop[] {
 
 export const clampNights = (n: number) => Math.max(0, Math.min(MAX_NIGHTS, Math.round(n)));
 
-// ---------- the route in the link: ?route=cairo,luxor-2,aswan&nile=road ----------
+// ---------- the route in the link: ?route=cairo,luxor-2,aswan&nile=road&tours=<slug>,<slug> ----------
 export function toQuery({ stops, cruise }: RouteState): string {
   if (!stops.length) return '';
   const route = stops.map((s) => (s.nights === null ? s.id : `${s.id}-${s.nights}`)).join(',');
-  return `?route=${route}${cruise ? '' : '&nile=road'}`;
+  const tours = stops.flatMap((s) => s.tours ?? []).join(',');
+  return `?route=${route}${cruise ? '' : '&nile=road'}${tours ? `&tours=${tours}` : ''}`;
 }
 
 export function fromQuery(query: string): RouteState {
@@ -201,6 +239,10 @@ export function fromQuery(query: string): RouteState {
     const m = part.trim().match(/^([a-z-]+?)(?:-(\d{1,2}))?$/);
     if (!m || !isPlaceId(m[1]) || stops.some((s) => s.id === m[1])) continue;
     stops.push({ id: m[1], nights: m[2] === undefined ? null : clampNights(Number(m[2])) });
+  }
+  for (const slug of new Set((q.get('tours') ?? '').slice(0, 4000).split(','))) {
+    const stop = stops.find((s) => PLACES[s.id].tours.includes(slug));
+    if (stop && !(PLACES[stop.id].base && stop.tours)) stop.tours = [...(stop.tours ?? []), slug];
   }
   return { stops, cruise: q.get('nile') !== 'road' };
 }

@@ -7,10 +7,11 @@ import { Price } from '@/components/Price';
 import { Link } from '@/i18n/navigation';
 import { arc, CRUISE_PATH, LAND_PATH, MAP_H, MAP_W, NILE_PATH, project } from '@/lib/planner/map';
 import { PLACE_IDS, PLACES, type PlaceId } from '@/lib/planner/places';
-import { addPlace, buildTrip, clampNights, fromQuery, moveStop, removePlace, toQuery, type RouteState, type Stop, type TripLeg } from '@/lib/planner/route';
+import { addPlace, buildTrip, clampNights, fromQuery, moveStop, removePlace, toggleTour, toQuery, type RouteState, type Stop, type TripLeg } from '@/lib/planner/route';
 import { similarPackage, type PricedPackage } from '@/lib/planner/similar';
 
-export interface PlannerTour { slug: string; title: string }
+/** `hours` is set on day tours only: those can be picked. Longer trips are shown as links. */
+export interface PlannerTour { slug: string; title: string; hours?: number; length?: string }
 
 const STARTERS: Array<{ label: string; route: string }> = [
   { label: 'First visit: Cairo and the Nile', route: '?route=cairo,luxor,aswan' },
@@ -56,7 +57,8 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
     setCopied(false);
   }, [route, ready]);
 
-  const trip = useMemo(() => buildTrip(route), [route]);
+  const hours = useMemo(() => Object.fromEntries(Object.values(tours).flatMap((t) => (t.hours ? [[t.slug, t.hours]] : []))), [tours]);
+  const trip = useMemo(() => buildTrip(route, hours), [route, hours]);
   const similar = useMemo(() => similarPackage(trip, packages), [trip, packages]);
   const legs = [...trip.start, ...trip.stops.flatMap((s) => s.arrive), ...trip.end];
   const order = new Map(trip.stops.map((s, i) => [s.id, i + 1]));
@@ -68,9 +70,14 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
   const setStops = (fn: (stops: Stop[]) => Stop[]) => setRoute((r) => ({ ...r, stops: fn(r.stops) }));
   const setNights = (id: PlaceId, nights: number) =>
     setStops((stops) => stops.map((s) => (s.id === id ? { ...s, nights: clampNights(nights) } : s)));
+  // One tap adds the place. The map stays where it is, so the next tap can follow.
+  const tap = (id: PlaceId) => {
+    setOpen(id);
+    setStops((s) => addPlace(s, id));
+  };
   const show = (id: PlaceId) => {
     setOpen(id);
-    // On a phone the panel sits under the map: bring it into view.
+    // From the route list: the panel sits under the map, so bring it into view.
     requestAnimationFrame(() => panel.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
   };
   const copy = async () => {
@@ -84,6 +91,9 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
 
   const place = open ? PLACES[open] : null;
   const placeTours = place ? place.tours.map((s) => tours[s]).filter(Boolean) : [];
+  const dayTours = placeTours.filter((t) => t.hours);
+  const longTrips = placeTours.filter((t) => !t.hours);
+  const picked = (place && trip.stops.find((s) => s.id === place.id)?.tours) || [];
 
   return (
     <div className="tp-grid">
@@ -115,10 +125,10 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
                 transform={`translate(${x} ${y})`}
                 role="button"
                 tabIndex={0}
-                aria-label={n ? `${p.name}, stop ${n}` : p.name}
+                aria-label={n ? `${p.name}, stop ${n}` : `Add ${p.name}`}
                 aria-pressed={open === id}
-                onClick={() => show(id)}
-                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(id); } }}
+                onClick={() => tap(id)}
+                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(id); } }}
               >
                 <circle className="tp-hit" r="24" />
                 <circle className="tp-dot" r={n ? 12 : 7} />
@@ -133,16 +143,31 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
           {place ? (
             <>
               <h2>{place.name}</h2>
+              {order.has(place.id) ? <p className="tp-added">Stop {order.get(place.id)} on your route</p> : null}
               <p>{place.note}</p>
               <dl>
                 <div><dt>Suggested</dt><dd>{place.nights ? plural(place.nights, 'night') : 'Day trip'}</dd></div>
                 <div><dt>Best months</dt><dd>{place.months}</dd></div>
               </dl>
-              {placeTours.length ? (
+              {dayTours.length ? (
+                <fieldset className="tp-pick">
+                  <legend>{place.base ? 'How would you like to go?' : 'Pick your tours'}</legend>
+                  {dayTours.map((t) => (
+                    <div key={t.slug}>
+                      <label>
+                        <input type="checkbox" checked={picked.includes(t.slug)} onChange={() => setStops((s) => toggleTour(s, place.id, t.slug))} />
+                        <span>{t.title}{t.length ? <small>{t.length}</small> : null}</span>
+                      </label>
+                      <Link href={`/${t.slug}`} target="_blank" aria-label={`See ${t.title}`}>See it</Link>
+                    </div>
+                  ))}
+                </fieldset>
+              ) : null}
+              {longTrips.length ? (
                 <>
-                  <h3>Our trips there</h3>
+                  <h3>Longer trips we run there</h3>
                   <ul className="tp-tours">
-                    {placeTours.map((t) => <li key={t.slug}><Link href={`/${t.slug}`} target="_blank">{t.title}</Link></li>)}
+                    {longTrips.map((t) => <li key={t.slug}><Link href={`/${t.slug}`} target="_blank">{t.title}</Link></li>)}
                   </ul>
                 </>
               ) : null}
@@ -156,7 +181,7 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
               </div>
             </>
           ) : (
-            <p className="tp-hint">Tap a place on the map to see what it’s like and add it.</p>
+            <p className="tp-hint">Tap a place on the map to add it. Tap another and it joins the same trip.</p>
           )}
         </div>
       </section>
@@ -190,7 +215,7 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
                   <li key={s.id}>
                     {s.arrive.length ? <Legs legs={s.arrive} /> : null}
                     <div className="tp-stop">
-                      <button type="button" className="tp-stop__name" onClick={() => show(s.id)}><span>{i + 1}</span>{p.name}</button>
+                      <button type="button" className="tp-stop__name" onClick={() => show(s.id)}><span>{i + 1}</span>{p.name}<small>{s.from === s.to ? `Day ${s.from}` : `Days ${s.from}–${s.to}`}</small></button>
                       <div className="tp-nights">
                         <button type="button" aria-label={`One night less in ${p.name}`} disabled={s.nights === 0} onClick={() => setNights(s.id, s.nights - 1)}>−</button>
                         <output>{s.nights === 0 ? 'No night' : plural(s.nights, 'night')}</output>
@@ -200,6 +225,12 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
                         <button type="button" aria-label={`Move ${p.name} earlier`} disabled={i === 0} onClick={() => setStops((x) => moveStop(x, i, -1))}>↑</button>
                         <button type="button" aria-label={`Move ${p.name} later`} disabled={i === trip.stops.length - 1} onClick={() => setStops((x) => moveStop(x, i, 1))}>↓</button>
                         <button type="button" aria-label={`Remove ${p.name}`} onClick={() => setStops((x) => removePlace(x, s.id))}>×</button>
+                      </div>
+                      <div className="tp-chosen">
+                        {s.tours.some((t) => tours[t]) ? <ul>{s.tours.map((t) => (tours[t] ? <li key={t}>{tours[t].title}</li> : null))}</ul> : null}
+                        {p.tours.some((t) => tours[t]?.hours) ? (
+                          <button type="button" className="tp-text" aria-label={`${s.tours.length ? 'Change' : 'Pick'} tours in ${p.name}`} onClick={() => show(s.id)}>{s.tours.length ? 'Change tours' : 'Pick tours'}</button>
+                        ) : null}
                       </div>
                     </div>
                   </li>
