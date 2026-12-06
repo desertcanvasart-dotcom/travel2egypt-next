@@ -1,0 +1,3175 @@
+{
+ "_createdAt": "2026-11-29T22:17:02Z",
+ "_id": "tour.lake-nasser-boat-safari-abu-simbel-to-aswan",
+ "_rev": "S27191u2VJJSgaXGCzWY05",
+ "_type": "tour",
+ "_updatedAt": "2026-12-06T13:19:41Z",
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58758",
+   "_type": "reference"
+  },
+  {
+   "_key": "city-2",
+   "_ref": "wp-page-56813",
+   "_type": "reference"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "sb3-opt-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Sail the other way, from Aswan to Abu Simbel"
+  },
+  {
+   "_key": "sb3-opt-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "A shorter trip of one or two nights, or a longer one: see Lake Nasser by Small Boat: 4 Nights, or ask for any length"
+  },
+  {
+   "_key": "sb3-opt-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "More time for fishing, birdwatching, photography or desert walking"
+  },
+  {
+   "_key": "sb3-opt-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Reach Abu Simbel by road from Aswan instead of by air"
+  },
+  {
+   "_key": "sb3-opt-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Add a day in Aswan for Philae and the Nubian Museum, or continue on a Nile cruise to Luxor"
+  },
+  {
+   "_key": "sb3-opt-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Navegar en sentido contrario, de Asuán a Abu Simbel"
+  },
+  {
+   "_key": "sb3-opt-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Un viaje más corto, de una o dos noches, o uno más largo: mira Lago Nasser en barco pequeño: 4 noches, o pídenos la duración que quieras"
+  },
+  {
+   "_key": "sb3-opt-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Más tiempo para pescar, observar aves, hacer fotos o caminar por el desierto"
+  },
+  {
+   "_key": "sb3-opt-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Llegar a Abu Simbel por carretera desde Asuán en lugar de en avión"
+  },
+  {
+   "_key": "sb3-opt-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Añadir un día en Asuán para Filé y el Museo Nubio, o seguir en un crucero por el Nilo hasta Luxor"
+  },
+  {
+   "_key": "sb3-opt-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "逆方向に、アスワンからアブ・シンベルへ航行する"
+  },
+  {
+   "_key": "sb3-opt-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "1〜2泊の短い旅や、もっと長い旅：小型ボートで巡るナセル湖：4泊をご覧いただくか、ご希望の日数をお知らせください"
+  },
+  {
+   "_key": "sb3-opt-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "釣り、バードウォッチング、写真撮影、砂漠ウォークにもっと時間をかける"
+  },
+  {
+   "_key": "sb3-opt-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "アブ・シンベルへは飛行機ではなくアスワンから陸路で"
+  },
+  {
+   "_key": "sb3-opt-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "フィラエ神殿とヌビア博物館のためにアスワンで1日を追加、またはアスワンからナイル川クルーズでルクソールへ"
+  }
+ ],
+ "durationDays": 4,
+ "exclusions": [
+  {
+   "_key": "sb3-ex-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "International flights"
+  },
+  {
+   "_key": "sb3-ex-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Domestic flight to Abu Simbel: quoted separately, as fares change with the season"
+  },
+  {
+   "_key": "sb3-ex-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Egypt visa"
+  },
+  {
+   "_key": "sb3-ex-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Travel insurance"
+  },
+  {
+   "_key": "sb3-ex-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Alcoholic drinks and personal purchases"
+  },
+  {
+   "_key": "sb3-ex-en-5",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Hotel nights in Aswan before or after the journey"
+  },
+  {
+   "_key": "sb3-ex-en-6",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Tipping for the boat crew: customary and expected, not included in the price"
+  },
+  {
+   "_key": "sb3-ex-en-7",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Tipping for your guides: not obligatory, but recommended"
+  },
+  {
+   "_key": "sb3-ex-en-8",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Entry to Wadi Allaqi or other protected areas, unless confirmed in your written proposal"
+  },
+  {
+   "_key": "sb3-ex-en-9",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Camel ride at Wadi es-Sebua"
+  },
+  {
+   "_key": "sb3-ex-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Vuelos internacionales"
+  },
+  {
+   "_key": "sb3-ex-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Vuelo interno a Abu Simbel: se cotiza aparte, porque las tarifas cambian según la temporada"
+  },
+  {
+   "_key": "sb3-ex-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Visado de Egipto"
+  },
+  {
+   "_key": "sb3-ex-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Seguro de viaje"
+  },
+  {
+   "_key": "sb3-ex-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Bebidas alcohólicas y compras personales"
+  },
+  {
+   "_key": "sb3-ex-es-5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Noches de hotel en Asuán antes o después del viaje"
+  },
+  {
+   "_key": "sb3-ex-es-6",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Propinas para la tripulación del barco: habituales y esperadas, no incluidas en el precio"
+  },
+  {
+   "_key": "sb3-ex-es-7",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Propinas para tus guías: no obligatorias, pero recomendadas"
+  },
+  {
+   "_key": "sb3-ex-es-8",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Entrada a Wadi Allaqi u otras zonas protegidas, salvo que se confirme en tu propuesta por escrito"
+  },
+  {
+   "_key": "sb3-ex-es-9",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Paseo en camello en Wadi es-Sebua"
+  },
+  {
+   "_key": "sb3-ex-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "国際線航空券"
+  },
+  {
+   "_key": "sb3-ex-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "アブ・シンベルへの国内線：運賃は季節によって変わるため、別途お見積もりします"
+  },
+  {
+   "_key": "sb3-ex-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "エジプトのビザ"
+  },
+  {
+   "_key": "sb3-ex-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "旅行保険"
+  },
+  {
+   "_key": "sb3-ex-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "アルコール飲料、個人的な買い物"
+  },
+  {
+   "_key": "sb3-ex-ja-5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "ツアー前後のアスワンでのホテル宿泊"
+  },
+  {
+   "_key": "sb3-ex-ja-6",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "ボートのクルーへのチップ：慣習として期待されるもので、料金には含まれません"
+  },
+  {
+   "_key": "sb3-ex-ja-7",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "ガイドへのチップ：任意ですが、お渡しいただくことをおすすめします"
+  },
+  {
+   "_key": "sb3-ex-ja-8",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "ワディ・アラキほかの保護区への立ち入り（書面のご提案で確定した場合を除く）"
+  },
+  {
+   "_key": "sb3-ex-ja-9",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "ワディ・エス・セブアでのラクダ乗り"
+  }
+ ],
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The Great Temple of Abu Simbel with its colossal Ramesses II statues beside Lake Nasser at sunrise."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Gran Templo de Abu Simbel con sus colosos de Ramsés II junto al lago Nasser al amanecer."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "夜明けのナセル湖畔、ラムセス2世の巨像が並ぶアブ・シンベル大神殿。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-dc1d24dfccdc888bedaeb69d701b48bc3c8d2b62-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Ramesses II's colossi front the Great Temple of Abu Simbel above the waters of Lake Nasser."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Los colosos de Ramsés II presiden el Gran Templo de Abu Simbel sobre las aguas del lago Nasser."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ナセル湖の水辺にそびえる、ラムセス2世の巨像を擁するアブ・シンベル大神殿。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "sb3-in-en-0",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Private journey: the whole boat for your party"
+  },
+  {
+   "_key": "sb3-in-en-1",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese) at the temples"
+  },
+  {
+   "_key": "sb3-in-en-2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "A naturalist guide for the birds and the desert, in English"
+  },
+  {
+   "_key": "sb3-in-en-3",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Three nights aboard a small private boat, full board from lunch on Day 1 to lunch on Day 4"
+  },
+  {
+   "_key": "sb3-in-en-4",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Drinking water, tea, coffee and soft drinks"
+  },
+  {
+   "_key": "sb3-in-en-5",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Crew and fuel for the agreed itinerary"
+  },
+  {
+   "_key": "sb3-in-en-6",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Fishing with the crew, with rods, reels and tackle"
+  },
+  {
+   "_key": "sb3-in-en-7",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Kayaks"
+  },
+  {
+   "_key": "sb3-in-en-8",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Guided birdwatching, desert walks and dune exploration"
+  },
+  {
+   "_key": "sb3-in-en-9",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "A barbecue dinner ashore, weather allowing"
+  },
+  {
+   "_key": "sb3-in-en-10",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Swimming at sheltered spots, where and when the crew says it is safe"
+  },
+  {
+   "_key": "sb3-in-en-11",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Entrance tickets to the sites in the daily programme"
+  },
+  {
+   "_key": "sb3-in-en-12",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Meet and assist at Abu Simbel airport and in Aswan (airport, station or hotel)"
+  },
+  {
+   "_key": "sb3-in-en-13",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Private transfers, and the motorboat to New Kalabsha"
+  },
+  {
+   "_key": "sb3-in-en-14",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Shore transfers, and the access permissions needed for the confirmed route"
+  },
+  {
+   "_key": "sb3-in-es-0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Viaje privado: el barco entero para tu grupo"
+  },
+  {
+   "_key": "sb3-in-es-1",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Un egiptólogo con licencia en tu idioma (español) en los templos"
+  },
+  {
+   "_key": "sb3-in-es-2",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Un guía naturalista para las aves y el desierto, en inglés"
+  },
+  {
+   "_key": "sb3-in-es-3",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Tres noches a bordo de un pequeño barco privado, en pensión completa desde el almuerzo del día 1 hasta el almuerzo del día 4"
+  },
+  {
+   "_key": "sb3-in-es-4",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Agua potable, té, café y refrescos"
+  },
+  {
+   "_key": "sb3-in-es-5",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Tripulación y combustible para el itinerario acordado"
+  },
+  {
+   "_key": "sb3-in-es-6",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Pesca con la tripulación, con cañas, carretes y aparejos"
+  },
+  {
+   "_key": "sb3-in-es-7",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Kayaks"
+  },
+  {
+   "_key": "sb3-in-es-8",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Observación de aves guiada, paseos por el desierto y exploración de dunas"
+  },
+  {
+   "_key": "sb3-in-es-9",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Una cena barbacoa en tierra, si el tiempo lo permite"
+  },
+  {
+   "_key": "sb3-in-es-10",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Baño en rincones resguardados, donde y cuando la tripulación dice que es seguro"
+  },
+  {
+   "_key": "sb3-in-es-11",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Entradas a los lugares del programa diario"
+  },
+  {
+   "_key": "sb3-in-es-12",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Asistencia en el aeropuerto de Abu Simbel y en Asuán (aeropuerto, estación u hotel)"
+  },
+  {
+   "_key": "sb3-in-es-13",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Traslados privados, y la lancha motora a Nueva Kalabsha"
+  },
+  {
+   "_key": "sb3-in-es-14",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "Traslados a la orilla y los permisos de acceso necesarios para la ruta confirmada"
+  },
+  {
+   "_key": "sb3-in-ja-0",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "プライベートの旅：ボートはお客様のグループの貸し切り"
+  },
+  {
+   "_key": "sb3-in-ja-1",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "神殿をご案内する、日本語を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "sb3-in-ja-2",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "野鳥と砂漠をご案内するナチュラリストガイド（英語）"
+  },
+  {
+   "_key": "sb3-in-ja-3",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "小型プライベートボートでの船中3泊（1日目の昼食から4日目の昼食まで全食付き）"
+  },
+  {
+   "_key": "sb3-in-ja-4",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "飲料水、紅茶、コーヒー、ソフトドリンク"
+  },
+  {
+   "_key": "sb3-in-ja-5",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "取り決めた旅程のためのクルーと燃料"
+  },
+  {
+   "_key": "sb3-in-ja-6",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "クルーと一緒の釣り（釣り竿、リール、仕掛け付き）"
+  },
+  {
+   "_key": "sb3-in-ja-7",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "カヤック"
+  },
+  {
+   "_key": "sb3-in-ja-8",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "ガイド付きのバードウォッチング、砂漠ウォーク、砂丘探索"
+  },
+  {
+   "_key": "sb3-in-ja-9",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "岸辺でのバーベキューディナー（天候が許せば）"
+  },
+  {
+   "_key": "sb3-in-ja-10",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "風の穏やかな場所での水泳（クルーが安全と判断した場所と時間に限ります）"
+  },
+  {
+   "_key": "sb3-in-ja-11",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "日々の行程に含まれる見学地の入場料"
+  },
+  {
+   "_key": "sb3-in-ja-12",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "アブ・シンベル空港とアスワン（空港、駅またはホテル）でのお出迎え・お見送り"
+  },
+  {
+   "_key": "sb3-in-ja-13",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "専用車での送迎と、ニュー・カラブシャ島へのモーターボート"
+  },
+  {
+   "_key": "sb3-in-ja-14",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "text": "確定したルートに必要な、上陸のための移動とアクセス許可"
+  }
+ ],
+ "itineraryDays": [
+  {
+   "_key": "sb3-en-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Morning."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " You’re met at Abu Simbel airport and taken to the boat, near the temples. You meet your guides and crew, settle into your cabin and get a briefing."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Midday."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Lunch aboard, then time to rest on the shaded deck."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Afternoon."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " With your Egyptologist, the Great Temple, cut into the sandstone cliff for Ramses II in the 13th century BC, its four seated figures of the king about twenty metres high, and the smaller temple of his queen Nefertari. Around 22 February and 22 October the sun reaches the sanctuary. Between 1964 and 1968 both temples were cut into blocks and rebuilt 65 metres higher."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Evening."
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " The boat sets out across the lake. On the way to the first anchorage, your naturalist helps you look for herons, egrets, cormorants, kingfishers and other waterbirds around the sheltered bays and rocky islands. Dinner is freshly prepared by the crew, and the evening is for the stars."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "private boat at anchor on Lake Nasser",
+   "overnightNeedsReview": false,
+   "pace": "An arrival, the temples in the afternoon, an evening at anchor",
+   "place": "Abu Simbel",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Great Temple of Abu Simbel"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Temple of Nefertari"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "birdwatching at dusk"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "the night sky from the deck"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "The temples of Ramses II, and the first night at anchor",
+   "travel": "Meet and assist at Abu Simbel airport · private transfer to the boat · private boat"
+  },
+  {
+   "_key": "sb3-en-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Early morning."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " The first hours belong to the lake. Fish with the crew from the boat while the water is still, the way the lake’s fishermen do it: Nile perch along the drop-offs where the old valley floor falls away, tigerfish in the shallower water. Or take the binoculars and go birdwatching with your naturalist through the sheltered inlets."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Morning."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Breakfast aboard as the boat sails north. Qasr Ibrim from the boat: it is the one site on the lake that was never moved. Its hill stood high enough to stay above the water, and it now looks like an island. Landing is not allowed."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Midday."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " Lunch, and a rest aboard. If the crew knows a shallow, sheltered spot nearby and judges it safe, there is time for a swim, or a kayak into an inlet the boat can’t enter."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Afternoon."
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " Amada, among the oldest temples in Nubia, begun in the 18th Dynasty, its reliefs still holding their colour. Beside it, Derr, a rock-cut temple of Ramses II, and the painted tomb of Pennut, an official of Lower Nubia under Ramses VI. Later, you step ashore at an approved landing site for a guided desert walk where the lake meets the desert: drought-adapted plants, rock formations and animal tracks in the sand."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s4a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Evening."
+      },
+      {
+       "_key": "s4b",
+       "_type": "span",
+       "marks": [],
+       "text": " Back aboard around sunset. Dinner aboard, and a second night on the lake."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "private boat on Lake Nasser, towards Wadi es-Sebua",
+   "overnightNeedsReview": false,
+   "pace": "An early start, a quiet middle of the day, visits and a walk in the afternoon",
+   "place": "Qasr Ibrim and Amada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "fishing or birdwatching at dawn"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.qasr-ibrim",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Qasr Ibrim (from the boat)"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-amada",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Amada"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-derr",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Derr"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "Tomb of Pennut"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "a swim or a kayak"
+    },
+    {
+     "_key": "site6",
+     "_type": "daySite",
+     "name": "desert walk at sunset"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "A line in the water at first light, a fortress from the boat, and the painted temples",
+   "travel": "Private boat · kayak · short boat transfers to landing sites · on foot"
+  },
+  {
+   "_key": "sb3-en-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Early morning."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " A short boat transfer takes you to the landing site chosen for the morning’s walk. Your naturalist leads you through shoreline and wadi habitats, stopping to read tracks and scan the landscape. Where recent local sightings support it, you search for Dorcas gazelles and desert foxes. They are wild animals in a vast landscape: you may see them, find signs that they’ve passed, or see neither."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Morning."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Breakfast aboard, then Wadi es-Sebua, the Valley of the Lions, named for the avenue of sphinxes that leads up to the temple of Ramses II. It was later used as a church, and in the sanctuary a painted figure of Saint Peter stands where the king’s cult image was. Nearby, rebuilt on the same site, Dakka, a Ptolemaic temple to Thoth finished under the Romans, and the small Roman kiosk of Maharraqa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Midday."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " Lunch, and a rest aboard as the boat sails north. A swim, if the crew finds a safe spot."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Afternoon."
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " In the late afternoon you go ashore to explore the dunes on foot: sandy slopes and the desert around them, how the wind shapes the land and how small animals leave traces of their movements."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s4a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Evening."
+      },
+      {
+       "_key": "s4b",
+       "_type": "span",
+       "marks": [],
+       "text": " The crew lights a barbecue on a small island or a quiet stretch of shore, weather allowing, and dinner is eaten there as the light goes. Then back aboard for a last night on the lake."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "Camel ride at Wadi es-Sebua: optional extra"
+    }
+   ],
+   "overnight": "private boat on Lake Nasser, towards the High Dam",
+   "overnightNeedsReview": false,
+   "pace": "An early start, a morning ashore, a quiet middle of the day, a walk and dinner ashore in the evening",
+   "place": "Wadi es-Sebua, Dakka and Maharraqa",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "dawn walk and wildlife tracking"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "Temple of Wadi es-Sebua"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Temple of Dakka"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Maharraqa"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "dune walk"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "barbecue dinner on an island"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "Tracks at dawn, the Valley of the Lions, and a barbecue on an island",
+   "travel": "Private boat · short boat transfers to landing sites · on foot"
+  },
+  {
+   "_key": "sb3-en-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Early morning."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " A last hour on the lake while it is quiet: a final cast with the crew, or the birds from the deck."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Morning."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Breakfast on board, then a short motorboat crossing takes you from the boat to New Kalabsha island, where three monuments were rebuilt: the Temple of Kalabsha, built in the Roman period for the Nubian god Mandulis; Beit el-Wali, a rock-cut temple of Ramses II whose coloured reliefs show his campaigns; and the Kiosk of Kertassi, a small Roman structure with two Hathor-headed columns."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Midday."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " Back aboard for a last lunch. Then you leave the boat near the High Dam for the transfer to Aswan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "en",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "pace": "An early hour on the water, a morning of visits, lunch aboard, then onward",
+   "place": "Kalabsha → Aswan",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "fishing or birdwatching at dawn"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-kalabsha-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Temple of Kalabsha"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Beit el-Wali"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Kiosk of Kertassi"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "A last hour on the water, three rescued temples on an island, then Aswan",
+   "travel": "Private transfers · motorboat to New Kalabsha · meet and assist at Aswan airport or station, or transfer to your Aswan hotel"
+  },
+  {
+   "_key": "sb3-es-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mañana."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " Te recibimos en el aeropuerto de Abu Simbel y te llevamos al barco, cerca de los templos. Conoces a tus guías y a la tripulación, te instalas en tu camarote y recibes las indicaciones."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mediodía."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Almuerzo a bordo y después tiempo para descansar en la cubierta a la sombra."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Tarde."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " Con tu egiptólogo, el Gran Templo, excavado en el acantilado de arenisca para Ramsés II en el siglo XIII a. C., con sus cuatro figuras sedentes del rey de unos veinte metros de altura, y el templo más pequeño de su reina Nefertari. Hacia el 22 de febrero y el 22 de octubre, el sol llega al santuario. Entre 1964 y 1968, los dos templos se cortaron en bloques y se reconstruyeron 65 metros más arriba."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Noche."
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " El barco sale a navegar por el lago. De camino al primer fondeadero, tu naturalista te ayuda a buscar garzas, garcetas, cormoranes, martines pescadores y otras aves acuáticas en las bahías resguardadas y las islas rocosas. La tripulación prepara la cena al momento, y la noche es para las estrellas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "barco privado fondeado en el lago Nasser",
+   "overnightNeedsReview": false,
+   "pace": "llegada, los templos por la tarde y una noche fondeados",
+   "place": "Abu Simbel",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Gran Templo de Abu Simbel"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "templo de Nefertari"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "observación de aves al atardecer"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "el cielo nocturno desde la cubierta"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "Los templos de Ramsés II, y la primera noche fondeados",
+   "travel": "asistencia a la llegada en el aeropuerto de Abu Simbel · traslado privado al barco · barco privado"
+  },
+  {
+   "_key": "sb3-es-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Primera hora."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " Las primeras horas son del lago. Pesca con la tripulación desde el barco mientras el agua está en calma, como pescan los pescadores del lago: percas del Nilo en los cantiles, donde el antiguo fondo del valle cae bajo la superficie, y peces tigre en las aguas menos profundas. O coge los prismáticos y sal a observar aves con tu naturalista por las ensenadas resguardadas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mañana."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Desayuno a bordo mientras el barco navega hacia el norte. Qasr Ibrim desde el barco: es el único lugar del lago que nunca se trasladó. Su colina era lo bastante alta para quedar por encima del agua, y hoy parece una isla. No se permite desembarcar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mediodía."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " Almuerzo y descanso a bordo. Si la tripulación conoce cerca un rincón poco profundo y resguardado y lo considera seguro, hay tiempo para un baño, o para entrar en kayak en una ensenada adonde el barco no llega."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Tarde."
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " Amada, uno de los templos más antiguos de Nubia, iniciado en la XVIII dinastía, con relieves que aún conservan el color. A su lado, Derr, un templo rupestre de Ramsés II, y la tumba pintada de Pennut, un funcionario de la Baja Nubia bajo Ramsés VI. Más tarde, desembarcas en un punto autorizado para un paseo guiado por el desierto, allí donde el lago se encuentra con él: plantas adaptadas a la sequía, formaciones rocosas y huellas de animales en la arena."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s4a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Noche."
+      },
+      {
+       "_key": "s4b",
+       "_type": "span",
+       "marks": [],
+       "text": " De vuelta a bordo hacia el atardecer. Cena a bordo y una segunda noche en el lago."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "barco privado en el lago Nasser, rumbo a Wadi es-Sebua",
+   "overnightNeedsReview": false,
+   "pace": "madrugón, un mediodía tranquilo, y visitas y un paseo por la tarde",
+   "place": "Qasr Ibrim y Amada",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "pesca u observación de aves al amanecer"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.qasr-ibrim",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "Qasr Ibrim (desde el barco)"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-amada",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Amada"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-derr",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Derr"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "tumba de Pennut"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "un baño o un kayak"
+    },
+    {
+     "_key": "site6",
+     "_type": "daySite",
+     "name": "paseo por el desierto al atardecer"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "Un sedal en el agua con la primera luz, una fortaleza desde el barco y los templos pintados",
+   "travel": "barco privado · kayak · breves traslados en barca a los puntos de desembarco · a pie"
+  },
+  {
+   "_key": "sb3-es-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Primera hora."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " Un breve traslado en barca te lleva al punto de desembarco elegido para el paseo de la mañana. Tu naturalista te guía por hábitats de orilla y de uadi, deteniéndose para leer huellas y escudriñar el paisaje. Donde los avistamientos locales recientes lo justifican, buscáis gacelas dorcas y zorros del desierto. Son animales salvajes en un paisaje inmenso: puede que los veas, que encuentres señales de su paso o que no veas ni lo uno ni lo otro."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mañana."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Desayuno a bordo y después Wadi es-Sebua, el Valle de los Leones, llamado así por la avenida de esfinges que sube hasta el templo de Ramsés II. Más tarde se usó como iglesia, y en el santuario una figura pintada de san Pedro ocupa el lugar donde estaba la imagen de culto del rey. Cerca, reconstruidos en el mismo lugar, Dakka, un templo ptolemaico dedicado a Thot y terminado bajo los romanos, y el pequeño quiosco romano de Maharraqa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mediodía."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " Almuerzo y descanso a bordo mientras el barco navega hacia el norte. Un baño, si la tripulación encuentra un rincón seguro."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Tarde."
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " A última hora de la tarde bajas a tierra para explorar las dunas a pie: laderas de arena y el desierto que las rodea, cómo el viento da forma al terreno y cómo los pequeños animales dejan rastro de sus movimientos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s4a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Noche."
+      },
+      {
+       "_key": "s4b",
+       "_type": "span",
+       "marks": [],
+       "text": " La tripulación enciende una barbacoa en una pequeña isla o en un tramo tranquilo de la orilla, si el tiempo lo permite, y cenáis allí mientras se va la luz. Después, de vuelta a bordo para una última noche en el lago."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "Paseo en camello en Wadi es-Sebua: extra opcional"
+    }
+   ],
+   "overnight": "barco privado en el lago Nasser, rumbo a la Gran Presa",
+   "overnightNeedsReview": false,
+   "pace": "madrugón, una mañana en tierra, un mediodía tranquilo, y un paseo y la cena en tierra por la tarde",
+   "place": "Wadi es-Sebua, Dakka y Maharraqa",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "paseo al amanecer y rastreo de fauna"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "templo de Wadi es-Sebua"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "templo de Dakka"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "Maharraqa"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "paseo por las dunas"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "cena barbacoa en una isla"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "Huellas al amanecer, el Valle de los Leones y una barbacoa en una isla",
+   "travel": "barco privado · breves traslados en barca a los puntos de desembarco · a pie"
+  },
+  {
+   "_key": "sb3-es-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Primera hora."
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " Una última hora en el lago mientras está en calma: un último lance con la tripulación, o las aves desde la cubierta."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mañana."
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " Desayuno a bordo y, después, una breve travesía en lancha motora te lleva del barco a la isla de Nueva Kalabsha, donde se reconstruyeron tres monumentos: el templo de Kalabsha, construido en época romana para el dios nubio Mandulis; Beit el-Wali, un templo rupestre de Ramsés II cuyos relieves de colores muestran sus campañas, y el quiosco de Kertassi, una pequeña construcción romana con dos columnas con cabeza de Hathor."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Mediodía."
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " De vuelta a bordo para un último almuerzo. Después dejas el barco cerca de la Gran Presa para el traslado a Asuán."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "es",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "pace": "una primera hora en el agua, una mañana de visitas, el almuerzo a bordo y, después, a seguir viaje",
+   "place": "Kalabsha → Asuán",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "pesca u observación de aves al amanecer"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-kalabsha-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "templo de Kalabsha"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "Beit el-Wali"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "quiosco de Kertassi"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "Una última hora en el agua, tres templos rescatados en una isla, y después Asuán",
+   "travel": "traslados privados · lancha motora a Nueva Kalabsha · asistencia en el aeropuerto o la estación de Asuán, o traslado a tu hotel de Asuán"
+  },
+  {
+   "_key": "sb3-ja-1",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午前"
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " アブ・シンベル空港でお出迎えし、神殿近くのボートへご案内します。ガイドとクルーにご挨拶し、キャビンに落ち着いたら説明を受けます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "昼"
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " 船上で昼食をとり、日陰のデッキでひと休み。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午後"
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " エジプト学ガイドと一緒に大神殿へ。紀元前13世紀にラムセス2世のために砂岩の崖を掘って造られた神殿で、高さ約20メートルの王の座像4体が並びます。隣には、王妃ネフェルタリのための小神殿があります。2月22日と10月22日ごろには、太陽の光が至聖所まで届きます。1964年から1968年にかけて、2つの神殿はブロックに切り分けられ、65メートル高い場所に組み直されました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "夜"
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " ボートは湖へ出発します。最初の停泊地へ向かう途中、静かな入り江や岩の島々の周りで、サギ、シラサギ、ウ、カワセミなどの水鳥をナチュラリストと一緒に探します。クルーが心を込めて用意する夕食のあとは、星空を眺めて過ごします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 1,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナセル湖に停泊するプライベートボート",
+   "overnightNeedsReview": false,
+   "pace": "到着後、午後に神殿を見学し、夜は停泊地で",
+   "place": "アブ・シンベル",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-great-temple-of-abu-simbel",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "アブ・シンベル大神殿"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "ネフェルタリ神殿"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "夕暮れのバードウォッチング"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "デッキから眺める夜空"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "ラムセス2世の神殿、そして湖に停泊する最初の夜",
+   "travel": "アブ・シンベル空港でのお出迎え・ボートまで専用車での送迎・プライベートボート"
+  },
+  {
+   "_key": "sb3-ja-2",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "早朝"
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " 最初の時間は湖のためにあります。水面が静かなうちに、湖の漁師たちと同じやり方で、クルーと一緒にボートから釣りを。かつての谷底が落ち込むかけ上がりではナイルパーチを、浅瀬ではタイガーフィッシュを狙います。あるいは双眼鏡を手に、ナチュラリストと風の穏やかな入り江でバードウォッチングを。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午前"
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " ボートが北へ航行するなか、船上で朝食。ボートからカスル・イブリムを眺めます。湖で唯一、移築されなかった遺跡です。丘が十分に高かったため水面より上に残り、今では島のように見えます。上陸は許可されていません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "昼"
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " 昼食のあと、船上でひと休み。近くにクルーがよく知る、浅くて風の穏やかな場所があり、安全だと判断した場合は、泳ぐ時間もあります。ボートが入れない入り江の奥へ、カヤックで漕ぎ出すこともできます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午後"
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " アマダへ。ヌビアで最も古い神殿のひとつで、第18王朝に建設が始まり、レリーフには今も色が残っています。隣には、ラムセス2世の岩窟神殿であるデル神殿と、ラムセス6世の時代の下ヌビアの役人ペンヌトの彩色墓があります。その後、許可された上陸地点から岸に上がり、湖と砂漠が出会う場所をガイドと歩きます。乾燥に適応した植物、岩の造形、砂の上の動物の足跡。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s4a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "夜"
+      },
+      {
+       "_key": "s4b",
+       "_type": "span",
+       "marks": [],
+       "text": " 日没の頃にボートへ戻ります。船上で夕食をとり、湖で2泊目を過ごします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 2,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnight": "ナセル湖上のプライベートボート（ワディ・エス・セブアへ航行中）",
+   "overnightNeedsReview": false,
+   "pace": "早朝に出発し、日中は静かに、午後は見学と散策",
+   "place": "カスル・イブリムとアマダ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "夜明けの釣りまたはバードウォッチング"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.qasr-ibrim",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "カスル・イブリム（ボートから）"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-amada",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "アマダ神殿"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.abu-simbel.the-temple-of-derr",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "デル神殿"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "ペンヌトの墓"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "水泳またはカヤック"
+    },
+    {
+     "_key": "site6",
+     "_type": "daySite",
+     "name": "夕暮れの砂漠ウォーク"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "夜明けの釣り糸、ボートから眺める要塞、そして彩色の残る神殿",
+   "travel": "プライベートボート・カヤック・上陸地点へのボートでの短い移動・徒歩"
+  },
+  {
+   "_key": "sb3-ja-3",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "早朝"
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " ボートで少し移動し、朝の散策のために選んだ上陸地点へ向かいます。ナチュラリストの案内で湖岸やワジ（涸れ谷）の生息環境を歩き、足跡を読み、風景に目をこらします。最近の地元の目撃情報がある場所では、ドルカスガゼルやサバクギツネを探します。広大な風景に暮らす野生動物ですから、出会えることもあれば、通った痕跡だけが見つかることも、どちらもかなわないこともあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午前"
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " 船上で朝食をとり、ワディ・エス・セブアへ。「ライオンの谷」の意味で、ラムセス2世の神殿へと続くスフィンクス参道にちなんだ名前です。のちに教会として使われ、至聖所には、王の礼拝像があった場所に聖ペテロの姿が描かれています。近くには、同じ場所に組み直されたダッカ神殿があります。トト神に捧げられたプトレマイオス朝時代の神殿で、ローマ時代に完成しました。そして、ローマ時代の小さなキオスク、マハラッカ。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "昼"
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " ボートが北へ航行するあいだ、昼食をとり、船上でひと休み。クルーが安全な場所を見つけたら、泳ぐこともできます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s3a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午後"
+      },
+      {
+       "_key": "s3b",
+       "_type": "span",
+       "marks": [],
+       "text": " 夕方近くに上陸し、歩いて砂丘を探索します。砂の斜面とそれを取り巻く砂漠を歩きながら、風が地形をつくるしくみや、小さな動物たちが残す動きの跡を見ていきます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s4a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "夜"
+      },
+      {
+       "_key": "s4b",
+       "_type": "span",
+       "marks": [],
+       "text": " 天候が許せば、クルーが小さな島や静かな湖岸でバーベキューの火をおこし、暮れていく光のなかで夕食を囲みます。そのあとボートへ戻り、湖で最後の夜を過ごします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 3,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    },
+    {
+     "_key": "m2",
+     "_type": "dayMeal",
+     "meal": "dinner"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [
+    {
+     "_key": "o0",
+     "_type": "dayOptional",
+     "text": "ワディ・エス・セブアでのラクダ乗り：オプション（別料金）"
+    }
+   ],
+   "overnight": "ナセル湖上のプライベートボート（ハイ・ダムへ航行中）",
+   "overnightNeedsReview": false,
+   "pace": "早朝に出発し、午前は上陸、日中は静かに、夕方は散策と岸辺での夕食",
+   "place": "ワディ・エス・セブア、ダッカ、マハラッカ",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "夜明けの散策と野生動物の足跡たどり"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "name": "ワディ・エス・セブア神殿"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "ダッカ神殿"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "マハラッカ"
+    },
+    {
+     "_key": "site4",
+     "_type": "daySite",
+     "name": "砂丘ウォーク"
+    },
+    {
+     "_key": "site5",
+     "_type": "daySite",
+     "name": "島でのバーベキューディナー"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "夜明けの足跡、ライオンの谷、そして島でのバーベキュー",
+   "travel": "プライベートボート・上陸地点へのボートでの短い移動・徒歩"
+  },
+  {
+   "_key": "sb3-ja-4",
+   "_type": "itineraryDay",
+   "body": [
+    {
+     "_key": "p0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s0a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "早朝"
+      },
+      {
+       "_key": "s0b",
+       "_type": "span",
+       "marks": [],
+       "text": " 湖が静かなうちに、最後のひとときを。クルーと最後の一投を楽しむか、デッキから鳥たちを眺めます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s1a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "午前"
+      },
+      {
+       "_key": "s1b",
+       "_type": "span",
+       "marks": [],
+       "text": " 船上で朝食をとったら、モーターボートに乗り換えて少し渡ると、3つの遺跡が組み直されたニュー・カラブシャ島です。ヌビアの神マンドゥリスのためにローマ時代に建てられたカラブシャ神殿。彩色のレリーフにラムセス2世の遠征が描かれた、王の岩窟神殿ベイト・エル・ワリ。そして、ハトホル女神の頭部をかたどった2本の柱をもつ、ローマ時代の小さな建物、ケルタシのキオスク。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "p2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "s2a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "昼"
+      },
+      {
+       "_key": "s2b",
+       "_type": "span",
+       "marks": [],
+       "text": " ボートに戻り、船上で最後の昼食。そのあとハイ・ダムの近くで下船し、アスワンへお送りします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ],
+   "day": 4,
+   "lang": "ja",
+   "meals": [
+    {
+     "_key": "m0",
+     "_type": "dayMeal",
+     "meal": "breakfast"
+    },
+    {
+     "_key": "m1",
+     "_type": "dayMeal",
+     "meal": "lunch"
+    }
+   ],
+   "narrativeRefs": [],
+   "needsReview": false,
+   "optional": [],
+   "overnightNeedsReview": false,
+   "pace": "早朝は湖で、午前に見学し、船上で昼食をとって、次の目的地へ",
+   "place": "カラブシャ → アスワン",
+   "sites": [
+    {
+     "_key": "site0",
+     "_type": "daySite",
+     "name": "夜明けの釣りまたはバードウォッチング"
+    },
+    {
+     "_key": "site1",
+     "_type": "daySite",
+     "guideRef": {
+      "_ref": "guideArticle.aswan.the-kalabsha-temple",
+      "_type": "reference",
+      "_weak": true
+     },
+     "name": "カラブシャ神殿"
+    },
+    {
+     "_key": "site2",
+     "_type": "daySite",
+     "name": "ベイト・エル・ワリ"
+    },
+    {
+     "_key": "site3",
+     "_type": "daySite",
+     "name": "ケルタシのキオスク"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "title": "湖で過ごす最後のひととき、島に組み直された3つの神殿、そしてアスワンへ",
+   "travel": "専用車での送迎・ニュー・カラブシャ島へはモーターボート・アスワン空港または駅での出発サポート、またはアスワン市内のホテルへの送迎"
+  }
+ ],
+ "itineraryIntro": [
+  {
+   "_key": "intro-en",
+   "_type": "itineraryIntro",
+   "closingLine": "The temples were saved from the lake in haste. Three nights on it give them, and the lake, the time the rescue never had.",
+   "daysNote": {
+    "lead": "Small boat or cruise ship?",
+    "text": "Two kinds of boat sail Lake Nasser, on much the same route. The cruise ships are floating hotels: more cabins, more passengers and a fixed timetable from temple to temple. This journey is the other way to see the lake. The boat is small and yours alone, the pace is slower, and the time between the temples goes to the lake: fishing, swimming, birdwatching, kayaking and walks in the desert. If you want the temples in comfort on a set schedule, see our Lake Nasser cruises. If you want the lake as much as the temples, this is the journey."
+   },
+   "fitFor": [
+    "want the rescued temples of Nubia and the lake around them in equal measure",
+    "would rather fish, swim and walk between the temples than keep to a ship’s timetable",
+    "enjoy early mornings, birds and an unhurried pace",
+    "would like a boat to yourselves, with the day shaped around your party"
+   ],
+   "lang": "en",
+   "makeItYoursIntro": "This is a private journey, built around your party. The boat is chartered, so the programme can be shaped to you:",
+   "needsReview": false,
+   "opening": "This is Lake Nasser at a walking pace: three nights on a small boat of two or three cabins, all of them for your party, sailing between Abu Simbel and Aswan. The temples of Lower Nubia were cut from their sites in the 1960s and rebuilt on higher ground before the water rose, and you reach them from the lake. Between them, the days belong to the lake itself: birds at dawn and dusk, a line in the water with the crew, a kayak into the inlets, walks where the water meets the desert, and nights on deck under a dark sky.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "Group size",
+     "text": "your party alone, on a two-cabin boat (up to 4 travellers) or a three-cabin boat (up to 6), two to a cabin"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "Season",
+     "text": "October to April"
+    },
+    {
+     "_key": "pr2",
+     "_type": "labelledRow",
+     "label": "Dates",
+     "text": "any date, by arrangement, booked at least 45 days ahead"
+    },
+    {
+     "_key": "pr3",
+     "_type": "labelledRow",
+     "label": "Price",
+     "text": "on request · it depends on the season, your group size, the boat and the permit fees"
+    },
+    {
+     "_key": "pr4",
+     "_type": "labelledRow",
+     "label": "Flights",
+     "text": "domestic flights not included; we advise on timing"
+    },
+    {
+     "_key": "pr5",
+     "_type": "labelledRow",
+     "label": "Your guide speaks",
+     "text": "English"
+    },
+    {
+     "_key": "pr6",
+     "_type": "labelledRow",
+     "label": "Your naturalist",
+     "text": "birds and the desert, in English"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "The boat",
+     "text": "a small private boat, either two cabins (up to 4 travellers) or three cabins (up to 6), two to a cabin, with a shaded deck. The whole boat is for your party. You sleep aboard all three nights. The crew prepares the meals, served aboard or from a supporting catering boat, depending on the vessel arrangement confirmed in your proposal. Photographs of the boat, the cabin layout and the bathroom arrangements are sent to you before you book."
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "Your guides",
+     "text": "a licensed Egyptologist in your language (English, Spanish or Japanese), who stays aboard with you all three nights and guides you at the temples, and a naturalist for the birds and the desert, in English."
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "On the water",
+     "text": "rods, reels and tackle aboard, and kayaks for the inlets. You’re welcome to bring your own tackle."
+    },
+    {
+     "_key": "sr3",
+     "_type": "labelledRow",
+     "label": "Arriving and leaving",
+     "text": "meet and assist at Abu Simbel airport, and in Aswan for your onward journey by air or rail, or a transfer to your hotel."
+    },
+    {
+     "_key": "sr4",
+     "_type": "labelledRow",
+     "label": "Every day",
+     "text": "full board from lunch on Day 1 to lunch on Day 4, with drinking water, tea, coffee and soft drinks."
+    }
+   ],
+   "whyRoute": "Starting at Abu Simbel puts Ramses II’s cliff temples first, then lets the lake settle into its own quiet. Sailing north, you meet the temples in the order a traveller coming down the river from Nubia would once have met them, and you finish at Aswan, where Philae, the Nubian Museum or a Nile cruise to Luxor can follow on. The boat can sail the other way just as well, from Aswan to Abu Simbel; you choose the direction when you book. Two guides share the days: a licensed Egyptologist in your language at the temples, and a naturalist who reads the birds and the tracks. The temples sit in the middle of the day; the early mornings and evenings, when the light is soft and the desert cooler, are for the lake.",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "**Book at least 45 days ahead.** These boats need a permit from the authorities for every journey, and it takes at least 45 days to obtain. Please enquire well before your dates, for this programme, the four-night one, or a shorter trip.",
+    "**Sightings and catches can’t be guaranteed.** Birdlife varies with the season and the habitat; gazelles, foxes and other wildlife may not appear; the fish move with the lake level, the water temperature and the season. Your guides put quiet observation first, and don’t disturb animals or approach dens and nesting sites.",
+    "**The crew decides on swimming.** Nile crocodiles live in Lake Nasser. A swim happens only at a shallow, sheltered spot the crew knows, and only when they say it is safe. Some days there is no swim.",
+    "The journey runs from October to April.",
+    "There are no towns on the lake, no shops and no evening market. The boat is where you spend your free time.",
+    "Qasr Ibrim is seen from the boat only.",
+    "Your Egyptologist speaks your language; the naturalist speaks English.",
+    "Early starts, and walks over sand, stones and uneven ground. Distances can be adapted to your group, but getting ashore needs reasonable mobility.",
+    "Bring binoculars, comfortable walking shoes, sun protection, swimwear, a refillable water bottle and a warm layer for the cool mornings and evenings.",
+    "The anchorages and landing sites depend on permissions, weather, water levels and local conditions on the day.",
+    "Tipping the boat crew is customary and expected. Budget for it separately.",
+    "**There is no fixed price.** We quote each journey on the season, your group size, the boat and its availability, and the permit fees, which the authorities change from time to time."
+   ]
+  },
+  {
+   "_key": "intro-es",
+   "_type": "itineraryIntro",
+   "closingLine": "Los templos se salvaron del lago con prisa. Tres noches en él les dan, a ellos y al lago, el tiempo que el rescate nunca tuvo.",
+   "daysNote": {
+    "lead": "¿Barco pequeño o crucero?",
+    "text": "Por el lago Nasser navegan dos tipos de barco, por una ruta muy parecida. Los cruceros son hoteles flotantes: más camarotes, más pasajeros y un horario fijo de templo en templo. Este viaje es la otra manera de ver el lago. El barco es pequeño y solo para vosotros, el ritmo es más pausado, y el tiempo entre los templos es para el lago: pesca, baño, observación de aves, kayak y paseos por el desierto. Si quieres los templos con comodidad y con un horario fijo, mira nuestros cruceros por el lago Nasser. Si quieres el lago tanto como los templos, este es tu viaje."
+   },
+   "fitFor": [
+    "quieres los templos rescatados de Nubia y el lago que los rodea a partes iguales",
+    "prefieres pescar, bañarte y caminar entre templo y templo a seguir el horario de un crucero",
+    "te gusta madrugar, las aves y caminar sin prisa",
+    "te gustaría tener un barco para vosotros solos, con el día organizado en torno a tu grupo"
+   ],
+   "lang": "es",
+   "makeItYoursIntro": "Este es un viaje privado, hecho a la medida de tu grupo. El barco es fletado, así que el programa se adapta a vosotros:",
+   "needsReview": false,
+   "opening": "Este es el lago Nasser a paso tranquilo: tres noches en un barco pequeño de dos o tres camarotes, todos para tu grupo, navegando entre Abu Simbel y Asuán. Los templos de la Baja Nubia se cortaron de sus emplazamientos en los años sesenta y se reconstruyeron en terreno más alto antes de que subiera el agua, y llegas a ellos desde el lago. Entre uno y otro, los días son del propio lago: aves al amanecer y al atardecer, un sedal en el agua con la tripulación, un kayak por las ensenadas, paseos donde el agua se encuentra con el desierto y noches en cubierta bajo un cielo oscuro.",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "Tamaño del grupo",
+     "text": "solo tu grupo, en un barco de dos camarotes (hasta 4 viajeros) o de tres camarotes (hasta 6), dos por camarote"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "Temporada",
+     "text": "de octubre a abril"
+    },
+    {
+     "_key": "pr2",
+     "_type": "labelledRow",
+     "label": "Fechas",
+     "text": "cualquier fecha, a convenir, con al menos 45 días de antelación"
+    },
+    {
+     "_key": "pr3",
+     "_type": "labelledRow",
+     "label": "Precio",
+     "text": "a consultar · depende de la temporada, el tamaño de tu grupo, el barco y las tasas de los permisos"
+    },
+    {
+     "_key": "pr4",
+     "_type": "labelledRow",
+     "label": "Vuelos",
+     "text": "vuelos internos no incluidos; te asesoramos sobre los horarios"
+    },
+    {
+     "_key": "pr5",
+     "_type": "labelledRow",
+     "label": "Tu guía habla",
+     "text": "español"
+    },
+    {
+     "_key": "pr6",
+     "_type": "labelledRow",
+     "label": "Tu naturalista",
+     "text": "aves y desierto, en inglés"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "El barco",
+     "text": "un pequeño barco privado, de dos camarotes (hasta 4 viajeros) o de tres (hasta 6), dos por camarote, con una cubierta a la sombra. El barco entero es para tu grupo. Duermes a bordo las tres noches. La tripulación prepara las comidas, que se sirven a bordo o desde un barco de apoyo, según la configuración confirmada en tu propuesta. Antes de reservar te enviamos fotos del barco, la distribución de los camarotes y el aseo."
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "Tus guías",
+     "text": "un egiptólogo con licencia en tu idioma (español), que se queda a bordo contigo las tres noches y te guía en los templos, y un naturalista para las aves y el desierto, en inglés."
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "En el agua",
+     "text": "a bordo hay cañas, carretes y aparejos, y kayaks para las ensenadas. Puedes traer tu propio equipo si quieres."
+    },
+    {
+     "_key": "sr3",
+     "_type": "labelledRow",
+     "label": "Llegada y salida",
+     "text": "asistencia en el aeropuerto de Abu Simbel, y en Asuán para tu viaje en avión o en tren, o traslado a tu hotel."
+    },
+    {
+     "_key": "sr4",
+     "_type": "labelledRow",
+     "label": "Cada día",
+     "text": "pensión completa desde el almuerzo del día 1 hasta el almuerzo del día 4, con agua potable, té, café y refrescos."
+    }
+   ],
+   "whyRoute": "Empezar en Abu Simbel pone primero los templos rupestres de Ramsés II y deja después que el lago se asiente en su propia calma. Navegando hacia el norte, encuentras los templos en el orden en que los habría encontrado un viajero que bajara por el río desde Nubia, y terminas en Asuán, donde pueden seguir Filé, el Museo Nubio o un crucero por el Nilo hasta Luxor. El barco puede navegar igual de bien en sentido contrario, de Asuán a Abu Simbel: eliges el sentido al reservar. Dos guías se reparten los días: un egiptólogo con licencia, en tu idioma, en los templos, y un naturalista que sabe leer los pájaros y las huellas. Los templos ocupan el centro del día; las primeras horas de la mañana y las tardes, cuando la luz es suave y el desierto está más fresco, son para el lago.",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "**Reserva con al menos 45 días de antelación.** Estos barcos necesitan un permiso de las autoridades para cada viaje, y conseguirlo lleva al menos 45 días. Escríbenos con tiempo antes de tus fechas, sea para este programa, para el de cuatro noches o para un viaje más corto.",
+    "**No se pueden garantizar ni los avistamientos ni las capturas.** Las aves varían según la temporada y el hábitat; puede que las gacelas, los zorros y el resto de la fauna no aparezcan; los peces se mueven con el nivel del lago, la temperatura del agua y la temporada. Tus guías dan prioridad a la observación en silencio y no molestan a los animales ni se acercan a madrigueras ni a lugares de anidación.",
+    "**El baño lo decide la tripulación.** En el lago Nasser viven cocodrilos del Nilo. Solo hay baño en un rincón poco profundo y resguardado que la tripulación conoce, y solo cuando dice que es seguro. Algunos días no hay baño.",
+    "El viaje se ofrece de octubre a abril.",
+    "En el lago no hay pueblos, ni tiendas, ni mercado por la noche. El tiempo libre se pasa en el barco.",
+    "Qasr Ibrim solo se ve desde el barco.",
+    "Tu egiptólogo habla tu idioma; el naturalista habla inglés.",
+    "Madrugones y paseos por arena, piedras y terreno irregular. Las distancias se pueden adaptar a tu grupo, pero bajar a tierra exige una movilidad razonable.",
+    "Lleva prismáticos, calzado cómodo para caminar, protección solar, bañador, una botella de agua reutilizable y algo de abrigo para las mañanas y las noches frescas.",
+    "Los fondeaderos y los puntos de desembarco dependen de los permisos, el tiempo, el nivel del agua y las condiciones locales de cada día.",
+    "La propina a la tripulación del barco es habitual y se espera. Calcúlala aparte.",
+    "**No hay un precio fijo.** Presupuestamos cada viaje según la temporada, el tamaño de tu grupo, el barco y su disponibilidad, y las tasas de los permisos, que las autoridades cambian de vez en cuando."
+   ]
+  },
+  {
+   "_key": "intro-ja",
+   "_type": "itineraryIntro",
+   "closingLine": "神殿は、湖の水から急いで救い出されました。湖の上で過ごす3泊は、神殿にも湖にも、救出のときにはなかった時間を与えてくれます。",
+   "daysNote": {
+    "lead": "小型ボートか、クルーズ船か",
+    "text": "ナセル湖には2種類の船が、ほぼ同じルートを航行しています。クルーズ船は水上のホテルです。キャビンも乗客も多く、神殿から神殿へ決まった時間割で進みます。この旅は、湖を味わうもうひとつの方法です。ボートは小さく、お客様だけのもの。ペースはゆったりとしていて、神殿と神殿のあいだの時間は湖のためにあります。釣り、水泳、バードウォッチング、カヤック、そして砂漠の散策。決まったスケジュールで快適に神殿を巡りたい方は、ナセル湖クルーズをご覧ください。神殿と同じくらい湖も味わいたい方には、この旅をおすすめします。"
+   },
+   "fitFor": [
+    "救われたヌビアの神殿と、それを取り巻く湖の両方をじっくり味わいたい方",
+    "クルーズ船の時間割に合わせるより、神殿のあいだに釣りや水泳、散策を楽しみたい方",
+    "早起きや野鳥観察、ゆったりとしたペースを楽しめる方",
+    "ボートを貸し切りにして、グループに合わせた一日を過ごしたい方"
+   ],
+   "lang": "ja",
+   "makeItYoursIntro": "これはボートを貸し切りにするプライベートの旅なので、行程はお客様に合わせて組み立てられます：",
+   "needsReview": false,
+   "opening": "ゆっくりとした歩みで味わうナセル湖の旅です。キャビンが2〜3室の小型ボートをお客様のグループだけで使い、アブ・シンベルとアスワンのあいだを3泊かけて航行します。下ヌビアの神殿は、水位が上がる前の1960年代に元の場所から切り出され、高台に組み直されました。それらの神殿を湖から訪ねます。神殿と神殿のあいだの時間は、湖そのもののためにあります。夜明けと夕暮れの鳥たち、クルーと一緒に垂らす釣り糸、入り江へ漕ぎ出すカヤック、湖と砂漠が出会う場所の散策、そして暗い夜空の下、デッキで過ごす夜。",
+   "panelRows": [
+    {
+     "_key": "pr0",
+     "_type": "labelledRow",
+     "label": "人数",
+     "text": "お客様のグループのみ。キャビン2室のボート（4名様まで）またはキャビン3室のボート（6名様まで）、1キャビン2名様"
+    },
+    {
+     "_key": "pr1",
+     "_type": "labelledRow",
+     "label": "催行期間",
+     "text": "10月〜4月"
+    },
+    {
+     "_key": "pr2",
+     "_type": "labelledRow",
+     "label": "出発日",
+     "text": "ご希望の日程で手配いたします（45日以上前までにご予約ください）"
+    },
+    {
+     "_key": "pr3",
+     "_type": "labelledRow",
+     "label": "料金",
+     "text": "お問い合わせください　·　季節、人数、ボート、許可の手数料によって変わります"
+    },
+    {
+     "_key": "pr4",
+     "_type": "labelledRow",
+     "label": "フライト",
+     "text": "国内線は含まれません。便の時間についてはアドバイスいたします"
+    },
+    {
+     "_key": "pr5",
+     "_type": "labelledRow",
+     "label": "ガイドの言語",
+     "text": "日本語"
+    },
+    {
+     "_key": "pr6",
+     "_type": "labelledRow",
+     "label": "ナチュラリスト",
+     "text": "野鳥と砂漠をご案内（英語）"
+    }
+   ],
+   "source": "Owner-approved copy \"lake-nasser-by-small-boat-3-nights\" (EN/ES/JA), 6 Dec 2026 (Lake Nasser by Small Boat).",
+   "stayRows": [
+    {
+     "_key": "sr0",
+     "_type": "labelledRow",
+     "label": "ボート",
+     "text": "キャビン2室（4名様まで）またはキャビン3室（6名様まで）の小型プライベートボートで、1キャビン2名様、日陰のデッキがあります。ボートはお客様のグループの貸し切りです。3泊とも船中泊です。食事はクルーが用意し、ご提案時に確定する船の手配に応じて、船上またはサポート用の調理船からお出しします。ご予約前に、ボートの写真、キャビンの配置、トイレ・シャワーの設備についてお知らせします。"
+    },
+    {
+     "_key": "sr1",
+     "_type": "labelledRow",
+     "label": "ガイド",
+     "text": "日本語を話す公認エジプト学ガイドが3泊とも船に同乗し、神殿をご案内します。野鳥と砂漠については、ナチュラリスト（英語）が担当します。"
+    },
+    {
+     "_key": "sr2",
+     "_type": "labelledRow",
+     "label": "湖の上で",
+     "text": "釣り竿、リール、仕掛けは船に用意してあり、入り江用のカヤックもあります。ご自身の道具をお持ちいただいてもかまいません。"
+    },
+    {
+     "_key": "sr3",
+     "_type": "labelledRow",
+     "label": "到着と出発",
+     "text": "アブ・シンベル空港でお出迎えし、アスワンでは飛行機または列車でのご出発をお手伝いするか、ホテルまでお送りします。"
+    },
+    {
+     "_key": "sr4",
+     "_type": "labelledRow",
+     "label": "毎日",
+     "text": "1日目の昼食から4日目の昼食まで全食付きで、飲料水、紅茶、コーヒー、ソフトドリンクをご用意します。"
+    }
+   ],
+   "whyRoute": "アブ・シンベルから始めることで、ラムセス2世の岩窟神殿を最初に見学し、そのあとは湖ならではの静けさに身をゆだねられます。北へ航行するにつれ、かつてヌビアから川を下ってきた旅人が出会ったのと同じ順序で神殿を訪ね、アスワンで旅を終えます。アスワンからは、フィラエ神殿、ヌビア博物館、またはルクソールへのナイル川クルーズへと続けることができます。逆方向、アスワンからアブ・シンベルへ航行することもできます。方向はご予約時にお選びください。ガイドは2人です。神殿では日本語を話す公認エジプト学ガイドが、湖では鳥や足跡を読み解くナチュラリストがご案内します。神殿の見学は日中に。光がやわらかく、砂漠がまだ涼しい早朝と夕方は、湖で過ごします。",
+   "whyRouteRefs": [],
+   "worthKnowing": [
+    "**45日以上前までにご予約ください。** これらのボートは旅ごとに当局の許可が必要で、取得には少なくとも45日かかります。このプログラムでも、4泊のプログラムでも、もっと短い旅でも、ご希望の日程より十分前にお問い合わせください。",
+    "**野生動物との出会いや釣果は保証できません。** 鳥の種類は季節や生息環境によって変わり、ガゼルやキツネなどの野生動物が姿を見せないこともあります。魚は湖の水位、水温、季節によって動きます。ガイドは静かな観察を第一とし、動物を驚かせたり、巣穴や営巣地に近づいたりすることはありません。",
+    "**泳げるかどうかはクルーが判断します。** ナセル湖にはナイルワニが生息しています。泳ぐのは、クルーがよく知る浅くて風の穏やかな場所で、クルーが安全だと判断したときに限ります。泳げない日もあります。",
+    "催行期間は10月から4月です。",
+    "湖には町も店も夜の市場もありません。自由時間はボートの上で過ごします。",
+    "カスル・イブリムはボートから眺めるのみです。",
+    "エジプト学ガイドは日本語を話します。ナチュラリストは英語を話します。",
+    "早起きがあり、砂や石、足場の悪い場所を歩きます。歩く距離はグループに合わせて調整できますが、上陸にはある程度の身体の自由が必要です。",
+    "双眼鏡、歩きやすい靴、日焼け対策、水着、詰め替え用の水筒、そして涼しい朝晩のための上着をお持ちください。",
+    "停泊地と上陸地点は、その日の許可、天候、水位、現地の状況によって決まります。",
+    "ボートのクルーへのチップは慣習として期待されています。別途ご予算に入れておいてください。",
+    "**決まった料金はありません。** 季節、人数、ボートとその空き状況、そして当局がときどき改定する許可の手数料に合わせて、旅ごとにお見積もりします。"
+   ]
+  }
+ ],
+ "migration": {
+  "createdAt": "2026-11-29T22:17:02.375Z",
+  "createdBy": "create-lake-nasser-boat-safari-2026-11-30"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel-erbysmallboat4nights",
+   "_ref": "tour.lake-nasser-by-small-boat-4-nights",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel-wppage90425",
+   "_ref": "wp-page-90425",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel-wppage90443",
+   "_ref": "wp-page-90443",
+   "_type": "reference"
+  }
+ ],
+ "routeLegs": [],
+ "shapeOfDay": {
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Abu Simbel · Qasr Ibrim · Amada · Wadi es-Sebua · Kalabsha · Aswan *(or the same route in reverse, Aswan to Abu Simbel)*"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayTextValue",
+    "value": "Abu Simbel · Qasr Ibrim · Amada · Wadi es-Sebua · Kalabsha · Asuán *(o la misma ruta al revés, de Asuán a Abu Simbel)*"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayTextValue",
+    "value": "アブ・シンベル・カスル・イブリム・アマダ・ワディ・エス・セブア・カラブシャ・アスワン（逆方向、アスワンからアブ・シンベルへのルートも可能）"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "lake-nasser-by-small-boat-3-nights"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "lago-nasser-en-barco-pequeno-3-noches"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "kogata-boto-de-meguru-naseru-ko-3-paku"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "This is Lake Nasser at a walking pace: three nights on a small boat of two or three cabins, all of them for your party, sailing between Abu Simbel and Aswan. The temples of Lower Nubia were cut from their sites in the 1960s and rebuilt on higher ground before the water rose, and you reach them from the lake. Between them, the days belong to the lake itself: birds at dawn and dusk, a line in the water with the crew, a kayak into the inlets, walks where the water meets the desert, and nights on deck under a dark sky."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Este es el lago Nasser a paso tranquilo: tres noches en un barco pequeño de dos o tres camarotes, todos para tu grupo, navegando entre Abu Simbel y Asuán. Los templos de la Baja Nubia se cortaron de sus emplazamientos en los años sesenta y se reconstruyeron en terreno más alto antes de que subiera el agua, y llegas a ellos desde el lago. Entre uno y otro, los días son del propio lago: aves al amanecer y al atardecer, un sedal en el agua con la tripulación, un kayak por las ensenadas, paseos donde el agua se encuentra con el desierto y noches en cubierta bajo un cielo oscuro."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "ゆっくりとした歩みで味わうナセル湖の旅です。キャビンが2〜3室の小型ボートをお客様のグループだけで使い、アブ・シンベルとアスワンのあいだを3泊かけて航行します。下ヌビアの神殿は、水位が上がる前の1960年代に元の場所から切り出され、高台に組み直されました。それらの神殿を湖から訪ねます。神殿と神殿のあいだの時間は、湖そのもののためにあります。夜明けと夕暮れの鳥たち、クルーと一緒に垂らす釣り糸、入り江へ漕ぎ出すカヤック、湖と砂漠が出会う場所の散策、そして暗い夜空の下、デッキで過ごす夜。"
+  }
+ ],
+ "theme": {
+  "_ref": "theme-adventure",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Lake Nasser by Small Boat: 3 Nights"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Lago Nasser en barco pequeño: 3 noches"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "小型ボートで巡るナセル湖：3泊"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}
