@@ -127,7 +127,7 @@ Tu vuelo sale temprano, así que el día queda libre: el traslado privado de tu 
 - Entrada al Gran Museo Egipcio, incluidas las galerías de Tutankamón
 - Entrada a la meseta de Giza, incluidos el mirador panorámico, la Gran Esfinge y el Templo del Valle, y el interior de una pirámide (Kefrén o Micerino)
 - Entradas a los demás lugares del programa diario
-- Visado de entrada a Egipto (de turista, una sola entrada), para las nacionalidades que pueden obtenerlo a la llegada
+- Visado de entrada a Egipto (de turista, una sola entrada), que nuestro representante te entrega antes del control de pasaportes, para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluye**
 - Vuelos internacionales

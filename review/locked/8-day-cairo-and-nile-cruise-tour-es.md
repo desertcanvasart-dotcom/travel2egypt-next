@@ -155,7 +155,7 @@ Un último desayuno y el traslado al aeropuerto de El Cairo.
 - Un paseo en falúa en Asuán y la barca a Filé
 - Recibimiento en el aeropuerto de El Cairo
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
-- Visado de entrada a Egipto (de turista, una sola entrada), para las nacionalidades que pueden obtenerlo a la llegada
+- Visado de entrada a Egipto (de turista, una sola entrada), que nuestro representante te entrega antes del control de pasaportes, para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluido**
 - Vuelos internacionales

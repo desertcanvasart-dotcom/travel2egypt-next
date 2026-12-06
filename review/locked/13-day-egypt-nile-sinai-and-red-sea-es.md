@@ -206,7 +206,7 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - La excursión a Abu Simbel, una falúa, una fiesta de galabiya y un paseo en camello en Guiza
 - Entradas a los lugares del programa diario, incluido el Gran Museo Egipcio
 - Recibimiento en el aeropuerto de El Cairo
-- Visado de entrada a Egipto (de turista, una sola entrada), para las nacionalidades que pueden obtenerlo a la llegada
+- Visado de entrada a Egipto (de turista, una sola entrada), que nuestro representante te entrega antes del control de pasaportes, para las nacionalidades que pueden obtenerlo a la llegada
 
 **No incluido**
 - Vuelos internacionales
