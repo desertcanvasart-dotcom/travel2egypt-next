@@ -13,6 +13,51 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/lake-nasser-boat-safari-abu-simbel-to-aswan",
+    "destination": "/lake-nasser-by-small-boat-3-nights",
+    "permanent": true
+  },
+  {
+    "source": "/es/lago-nasser-en-barco-pequeno-de-abu-simbel-a-asuan",
+    "destination": "/es/lago-nasser-en-barco-pequeno-3-noches",
+    "permanent": true
+  },
+  {
+    "source": "/ja/naseru-ko-kogata-boto-safari",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-3-paku",
+    "permanent": true
+  },
+  {
+    "source": "/lake-nasser-birdwatching-boat-safari",
+    "destination": "/lake-nasser-by-small-boat-3-nights",
+    "permanent": true
+  },
+  {
+    "source": "/es/safari-en-barco-y-observacion-de-aves-en-el-lago-nasser",
+    "destination": "/es/lago-nasser-en-barco-pequeno-3-noches",
+    "permanent": true
+  },
+  {
+    "source": "/ja/naseru-ko-yacho-kansatsu-boto-safari",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-3-paku",
+    "permanent": true
+  },
+  {
+    "source": "/4-day-ultimate-lake-nasser-experience",
+    "destination": "/lake-nasser-by-small-boat-4-nights",
+    "permanent": true
+  },
+  {
+    "source": "/es/cuatro-dias-en-el-lago-nasser-pesca-desierto-y-los-templos-rescatados",
+    "destination": "/es/lago-nasser-en-barco-pequeno-4-noches",
+    "permanent": true
+  },
+  {
+    "source": "/ja/naseru-ko-no-yon-nichikan-tsuri-to-sabaku-to-kyushutsu-sa-re",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-4-haku",
+    "permanent": true
+  },
+  {
     "source": "/jerusalem-dead-sea-bethlehem-group-day-tour-from-sharm",
     "destination": "/sharm-el-sheikh-small-group-day-tours",
     "permanent": true
@@ -44,17 +89,17 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/3-day-nubian-fishing-safari",
-    "destination": "/4-day-ultimate-lake-nasser-experience",
+    "destination": "/lake-nasser-by-small-boat-4-nights",
     "permanent": true
   },
   {
     "source": "/es/tres-dias-en-el-lago-nasser-un-safari-nubio-de-pesca",
-    "destination": "/es/cuatro-dias-en-el-lago-nasser-pesca-desierto-y-los-templos-rescatados",
+    "destination": "/es/lago-nasser-en-barco-pequeno-4-noches",
     "permanent": true
   },
   {
     "source": "/ja/naseru-ko-no-san-nichikan-nubianfisshingusafari",
-    "destination": "/ja/naseru-ko-no-yon-nichikan-tsuri-to-sabaku-to-kyushutsu-sa-re",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-4-haku",
     "permanent": true
   },
   {
@@ -369,17 +414,17 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/2-day-nubian-desert-nature-wildlife-retreat",
-    "destination": "/lake-nasser-birdwatching-boat-safari",
+    "destination": "/lake-nasser-by-small-boat-3-nights",
     "permanent": true
   },
   {
     "source": "/es/dos-dias-en-el-desierto-nubio-un-retiro-silencioso-cerca-del-lago-nasser",
-    "destination": "/es/safari-en-barco-y-observacion-de-aves-en-el-lago-nasser",
+    "destination": "/es/lago-nasser-en-barco-pequeno-3-noches",
     "permanent": true
   },
   {
     "source": "/ja/nubia-sabaku-no-ni-nichikan-naseru-mizuumi-chikaku-no",
-    "destination": "/ja/naseru-ko-yacho-kansatsu-boto-safari",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-3-paku",
     "permanent": true
   },
   {
@@ -1594,7 +1639,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/2-day-nubian-desert-nature-wildlife-retreat",
-    "destination": "/ja/naseru-ko-yacho-kansatsu-boto-safari",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-3-paku",
     "permanent": true
   },
   {
@@ -2049,12 +2094,12 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/3-day-nubian-fishing-safari",
-    "destination": "/ja/naseru-ko-no-yon-nichikan-tsuri-to-sabaku-to-kyushutsu-sa-re",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-4-haku",
     "permanent": true
   },
   {
     "source": "/ja/4-day-ultimate-lake-nasser-experience",
-    "destination": "/ja/naseru-ko-no-yon-nichikan-tsuri-to-sabaku-to-kyushutsu-sa-re",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-4-haku",
     "permanent": true
   },
   {
@@ -6494,7 +6539,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/2-day-nubian-desert-nature-wildlife-retreat",
-    "destination": "/es/safari-en-barco-y-observacion-de-aves-en-el-lago-nasser",
+    "destination": "/es/lago-nasser-en-barco-pequeno-3-noches",
     "permanent": true
   },
   {
@@ -6954,17 +6999,17 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/3-day-nubian-fishing-safari",
-    "destination": "/es/cuatro-dias-en-el-lago-nasser-pesca-desierto-y-los-templos-rescatados",
+    "destination": "/es/lago-nasser-en-barco-pequeno-4-noches",
     "permanent": true
   },
   {
     "source": "/es/2-day-desert-nature-wildlife-retreat",
-    "destination": "/es/safari-en-barco-y-observacion-de-aves-en-el-lago-nasser",
+    "destination": "/es/lago-nasser-en-barco-pequeno-3-noches",
     "permanent": true
   },
   {
     "source": "/es/4-day-ultimate-lake-nasser-experience",
-    "destination": "/es/cuatro-dias-en-el-lago-nasser-pesca-desierto-y-los-templos-rescatados",
+    "destination": "/es/lago-nasser-en-barco-pequeno-4-noches",
     "permanent": true
   },
   {
@@ -10659,12 +10704,12 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/2-day-desert-nature-wildlife-retreat",
-    "destination": "/lake-nasser-birdwatching-boat-safari",
+    "destination": "/lake-nasser-by-small-boat-3-nights",
     "permanent": true
   },
   {
     "source": "/ja/2-nichikan-no-nubia-sabaku-no-shizen-to-yasei-dobutsu-no",
-    "destination": "/ja/naseru-ko-yacho-kansatsu-boto-safari",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-3-paku",
     "permanent": true
   },
   {
@@ -29354,7 +29399,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/experiencia-definitiva-de-4-dias-en-el-lago-nasser",
-    "destination": "/es/cuatro-dias-en-el-lago-nasser-pesca-desierto-y-los-templos-rescatados",
+    "destination": "/es/lago-nasser-en-barco-pequeno-4-noches",
     "permanent": true
   },
   {
@@ -29434,7 +29479,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/safari-de-pesca-en-nubia-de-3-dias",
-    "destination": "/es/cuatro-dias-en-el-lago-nasser-pesca-desierto-y-los-templos-rescatados",
+    "destination": "/es/lago-nasser-en-barco-pequeno-4-noches",
     "permanent": true
   },
   {
@@ -30114,12 +30159,12 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/2日間のヌビア砂漠の自然と野生動物の隠れ家",
-    "destination": "/ja/naseru-ko-yacho-kansatsu-boto-safari",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-3-paku",
     "permanent": true
   },
   {
     "source": "/ja/4日間の究極のナセル湖体験",
-    "destination": "/ja/naseru-ko-no-yon-nichikan-tsuri-to-sabaku-to-kyushutsu-sa-re",
+    "destination": "/ja/kogata-boto-de-meguru-naseru-ko-4-haku",
     "permanent": true
   },
   {
