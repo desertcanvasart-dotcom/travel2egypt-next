@@ -17,7 +17,7 @@
 
 ## Opening
 
-There is no gentle way to put it: Luxor is about four hours from Hurghada each way, and the sites ask several more. This private day makes the crossing for five of them, on both banks of the river: Karnak and Luxor Temple, where the pharaohs stood before their gods, then the Colossi of Memnon, Hatshepsut’s temple and the Valley of the Kings, where they prepared for eternity. It is a long day, and each site gets a fair share rather than a full one. Seeing both banks makes the whole system of ancient Thebes make sense.
+There is no gentle way to put it: Luxor is four to five hours from Hurghada each way, and the sites ask several more. This private day makes the crossing for five of them, on both banks of the river: Karnak and Luxor Temple, where the pharaohs stood before their gods, then the Colossi of Memnon, Hatshepsut’s temple and the Valley of the Kings, where they prepared for eternity. It is a long day, and each site gets a fair share rather than a full one. Seeing both banks makes the whole system of ancient Thebes make sense.
 
 ---
 
@@ -65,7 +65,7 @@ The burial ground of the New Kingdom pharaohs, about 1550–1070 BC, with more t
 - Tutankhamun’s tomb (KV62): extra ticket, bought at the site
 
 **The drive back to Hurghada**
-About four hours east across the desert, arriving late in the evening.
+Four to five hours east across the desert, arriving late in the evening.
 
 > More about this day → *(expands the essay, with the corrections listed in the changes file)*
 
@@ -96,7 +96,7 @@ About four hours east across the desert, arriving late in the evening.
 - would rather spend a long day at something extraordinary than a short one at something convenient
 
 **Worth knowing:**
-- A long day, about fourteen hours, with eight of them on the road.
+- A long day, about fourteen hours, with eight to ten of them on the road.
 - The West Bank comes after several hours of sightseeing, with exposed walking and steep tomb descents.
 - From May to September, Luxor passes 40°C by midday; spring and autumn are kinder.
 - Bring water, comfortable shoes and something to read on the road.

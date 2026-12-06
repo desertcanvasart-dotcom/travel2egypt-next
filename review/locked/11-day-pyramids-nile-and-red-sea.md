@@ -102,7 +102,7 @@ The ship reaches Luxor in the morning. The Valley of the Kings, with more than s
 ### Day 6 · Luxor → Hurghada
 **Luxor Temple, then east across the desert**
 
-In the morning, Luxor Temple, joined to Karnak by the Avenue of Sphinxes, reopened in November 2021. Then you leave the ship and cross the Eastern Desert to Hurghada, about three hours, and check in to your all-inclusive resort. The rest of the day is free.
+In the morning, Luxor Temple, joined to Karnak by the Avenue of Sphinxes, reopened in November 2021. Then you leave the ship and cross the Eastern Desert to Hurghada, four to five hours, and check in to your all-inclusive resort. The rest of the day is free.
 
 **The day:** Luxor Temple · Avenue of Sphinxes
 **Overnight:** Red Sea resort, Hurghada, all-inclusive

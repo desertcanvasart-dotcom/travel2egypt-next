@@ -13,7 +13,7 @@
 
 ## Opening
 
-From the Nile Valley to the Red Sea in about four hours: irrigated fields, limestone escarpments, open desert and then, almost without warning, the long blue line of the sea. This private transfer is the comfortable way to make the crossing, with your own car and driver, your own departure time and your luggage taken care of. No stops, no commentary; just the desert going past.
+From the Nile Valley to the Red Sea in four to five hours: irrigated fields, limestone escarpments, open desert and then, almost without warning, the long blue line of the sea. This private transfer is the comfortable way to make the crossing, with your own car and driver, your own departure time and your luggage taken care of. No stops, no commentary; just the desert going past.
 
 ---
 

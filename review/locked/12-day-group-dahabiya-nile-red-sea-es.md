@@ -117,7 +117,7 @@ El templo de Horus en Edfu, con su muro de recinto, techo, salas y santuario tal
 ### Día 8 · Luxor → Hurgada
 **La orilla oeste, y después al este, al mar Rojo**
 
-Desembarque de la dahabiya después del desayuno. El Valle de los Reyes, más de sesenta tumbas reales excavadas en los acantilados. El templo con columnatas de Hatshepsut en Deir el-Bahari y los Colosos de Memnón, dos figuras sedentes de Amenhotep III de unos 18 metros. Después, unas cuatro horas por el Desierto Oriental hasta Hurgada, donde el todo incluido de tu hotel empieza con el almuerzo.
+Desembarque de la dahabiya después del desayuno. El Valle de los Reyes, más de sesenta tumbas reales excavadas en los acantilados. El templo con columnatas de Hatshepsut en Deir el-Bahari y los Colosos de Memnón, dos figuras sedentes de Amenhotep III de unos 18 metros. Después, de cuatro a cinco horas por el Desierto Oriental hasta Hurgada, donde el todo incluido de tu hotel empieza con el almuerzo.
 
 **El día:** Valle de los Reyes · templo de Hatshepsut · Colosos de Memnón
 **Noche:** hotel en Hurgada, todo incluido

@@ -109,7 +109,7 @@ The East Bank. Karnak, enlarged over about fifteen centuries, with a Great Hypos
 ### Day 7 · Luxor → Hurghada
 **East across the desert to the sea**
 
-The drive from Luxor to Hurghada takes three to four hours across the Eastern Desert, limestone plateau and then the granite Red Sea Hills. The drive is plain on purpose: a decompression between six days of dense history and four of open water. You check in to your all-inclusive resort.
+The drive from Luxor to Hurghada takes four to five hours across the Eastern Desert, limestone plateau and then the granite Red Sea Hills. The drive is plain on purpose: a decompression between six days of dense history and four of open water. You check in to your all-inclusive resort.
 
 **Overnight:** Red Sea resort, Hurghada, all-inclusive
 **Meals:** Breakfast · lunch · dinner

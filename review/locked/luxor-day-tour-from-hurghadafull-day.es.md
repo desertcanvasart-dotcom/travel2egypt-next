@@ -16,7 +16,7 @@
 
 ## Introducción
 
-No hay forma suave de decirlo: Luxor está a unas cuatro horas de Hurghada en cada sentido, y los lugares piden varias más. Este día privado hace la travesía para ver cinco de ellos, en ambas orillas del río: Karnak y el templo de Luxor, donde los faraones se presentaban ante sus dioses, y después los Colosos de Memnón, el templo de Hatshepsut y el Valle de los Reyes, donde se preparaban para la eternidad. Es un día largo, y cada lugar recibe una parte justa, no completa. Ver ambas orillas hace que todo el sistema de la antigua Tebas cobre sentido.
+No hay forma suave de decirlo: Luxor está a entre cuatro y cinco horas de Hurghada en cada sentido, y los lugares piden varias más. Este día privado hace la travesía para ver cinco de ellos, en ambas orillas del río: Karnak y el templo de Luxor, donde los faraones se presentaban ante sus dioses, y después los Colosos de Memnón, el templo de Hatshepsut y el Valle de los Reyes, donde se preparaban para la eternidad. Es un día largo, y cada lugar recibe una parte justa, no completa. Ver ambas orillas hace que todo el sistema de la antigua Tebas cobre sentido.
 
 ---
 
@@ -64,7 +64,7 @@ El lugar de enterramiento de los faraones del Imperio Nuevo, hacia 1550–1070 a
 - La tumba de Tutankamón (KV62): entrada aparte, que se compra en el lugar
 
 **El regreso a Hurghada**
-Unas cuatro horas hacia el este a través del desierto, con llegada ya entrada la noche.
+De cuatro a cinco horas hacia el este a través del desierto, con llegada ya entrada la noche.
 
 > Más sobre este día → *(despliega el ensayo, con las correcciones del archivo de cambios)*
 
@@ -95,7 +95,7 @@ Unas cuatro horas hacia el este a través del desierto, con llegada ya entrada l
 - prefieres dedicar un día largo a algo extraordinario antes que uno corto a algo cómodo
 
 **Conviene saber:**
-- Un día largo, de unas catorce horas, ocho de ellas en la carretera.
+- Un día largo, de unas catorce horas, entre ocho y diez de ellas en la carretera.
 - La orilla oeste llega después de varias horas de visitas, con caminatas al sol y bajadas empinadas a las tumbas.
 - De mayo a septiembre, Luxor supera los 40 °C a mediodía; la primavera y el otoño son más amables.
 - Lleva agua, calzado cómodo y algo para leer en la carretera.

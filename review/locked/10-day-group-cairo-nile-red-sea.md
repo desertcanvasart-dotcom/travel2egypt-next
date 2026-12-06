@@ -105,7 +105,7 @@ Edfu's Temple of Horus, its enclosure wall, roof, halls and sanctuary standing a
 ### Day 7 · Luxor → Hurghada
 **The West Bank, then east to the Red Sea**
 
-Off the cruise after breakfast. The Valley of the Kings, more than sixty royal tombs cut into the cliffs. Hatshepsut's colonnaded temple at Deir el-Bahari, and the Colossi of Memnon, two seated figures of Amenhotep III about 18 metres tall. Then about four hours across the Eastern Desert to Hurghada, where your all-inclusive hotel starts with lunch.
+Off the cruise after breakfast. The Valley of the Kings, more than sixty royal tombs cut into the cliffs. Hatshepsut's colonnaded temple at Deir el-Bahari, and the Colossi of Memnon, two seated figures of Amenhotep III about 18 metres tall. Then four to five hours across the Eastern Desert to Hurghada, where your all-inclusive hotel starts with lunch.
 
 **The day:** Valley of the Kings · Temple of Hatshepsut · Colossi of Memnon
 **Overnight:** Hurghada hotel, all-inclusive
@@ -197,7 +197,7 @@ Breakfast and the transfer to Cairo airport.
 
 **Worth knowing:**
 - Day 5 starts very early for Abu Simbel.
-- Day 7 is long: the West Bank in the morning, then about four hours by road. If the ship reaches Luxor late on Day 6, Karnak and Luxor Temple are added to it.
+- Day 7 is long: the West Bank in the morning, then four to five hours by road. If the ship reaches Luxor late on Day 6, Karnak and Luxor Temple are added to it.
 - A date runs once four travellers have booked it.
 
 ---

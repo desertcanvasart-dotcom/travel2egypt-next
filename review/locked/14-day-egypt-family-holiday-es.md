@@ -109,7 +109,7 @@ La orilla este. Karnak, ampliado a lo largo de unos quince siglos, con una Gran 
 ### Día 7 · Luxor → Hurghada
 **Al este, por el desierto, hasta el mar**
 
-El viaje de Luxor a Hurghada dura de tres a cuatro horas por el desierto oriental, primero la meseta de caliza y luego las colinas de granito del mar Rojo. El trayecto es sencillo a propósito: una descompresión entre seis días de historia densa y cuatro de mar abierto. Te instalas en tu resort todo incluido.
+El viaje de Luxor a Hurghada dura de cuatro a cinco horas por el desierto oriental, primero la meseta de caliza y luego las colinas de granito del mar Rojo. El trayecto es sencillo a propósito: una descompresión entre seis días de historia densa y cuatro de mar abierto. Te instalas en tu resort todo incluido.
 
 **Noche:** resort en Hurghada, todo incluido
 **Comidas:** desayuno · almuerzo · cena

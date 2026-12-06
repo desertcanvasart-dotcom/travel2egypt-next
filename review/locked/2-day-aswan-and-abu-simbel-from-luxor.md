@@ -22,7 +22,7 @@ Abu Simbel is a long way south of Luxor, and as a day trip it means more hours i
 
 ## Why this route works
 
-The night in Aswan is the whole point. It cuts the Abu Simbel drive to about three hours, gives Aswan and the dam their own unhurried day, and ends the trip in Aswan, where most travellers continue south by air or north by train or cruise.
+The night in Aswan is the whole point. It cuts the Abu Simbel drive to about three and a half hours, gives Aswan and the dam their own unhurried day, and ends the trip in Aswan, where most travellers continue south by air or north by train or cruise.
 
 ---
 
@@ -50,13 +50,13 @@ Your driver and guide collect you from your hotel in Luxor. The drive south reac
 ### Day 2 · Aswan → Abu Simbel → Aswan
 **The temples of Ramses II**
 
-Breakfast at your hotel, and departure around 06:00 for the three-hour drive south. The Great Temple, carved for Ramses II in the 13th century BC, is fronted by four seated figures over 20 metres tall, with the Battle of Kadesh across its great hall. The smaller temple honours Nefertari and Hathor, the queen shown at the same scale as the king. The whole mountain around them is artificial: between 1964 and 1968 the temples were cut into blocks, lifted 65 metres and rebuilt inside a hollow dome, and the sun still lights the sanctuary around 22 February and 22 October. Lunch in Abu Simbel, then the drive back to Aswan, where the trip ends at your hotel, the railway station or the airport.
+Breakfast at your hotel, and departure around 06:00 for the drive south, about three and a half hours. The Great Temple, carved for Ramses II in the 13th century BC, is fronted by four seated figures over 20 metres tall, with the Battle of Kadesh across its great hall. The smaller temple honours Nefertari and Hathor, the queen shown at the same scale as the king. The whole mountain around them is artificial: between 1964 and 1968 the temples were cut into blocks, lifted 65 metres and rebuilt inside a hollow dome, and the sun still lights the sanctuary around 22 February and 22 October. Lunch in Abu Simbel, then the drive back to Aswan, where the trip ends at your hotel, the railway station or the airport.
 
 **The day:** Great Temple of Ramses II · Temple of Nefertari and Hathor
 **Overnight:** —
 **Meals:** Breakfast · lunch
 **Travel:** Private car, Aswan → Abu Simbel → Aswan · drop-off at your Aswan hotel, the railway station or Aswan airport
-**Pace:** An early start, about three hours’ drive each way
+**Pace:** An early start, about three and a half hours’ drive each way
 
 > More about this stop → *(expands the essay’s Abu Simbel passage, with the approved corrections)*
 

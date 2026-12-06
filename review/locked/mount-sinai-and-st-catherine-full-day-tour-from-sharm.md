@@ -32,7 +32,7 @@ The pilgrim route has been walked, on and off, for sixteen centuries, and the ti
 ### Night · From Sharm to the mountain
 
 **22:30–23:00 · Pickup from your hotel**
-Your guide collects you and the group in an air-conditioned vehicle for the drive north through the Sinai interior, about two and a half to three hours, with a short comfort stop.
+Your guide collects you and the group in an air-conditioned vehicle for the drive north through the Sinai interior, about three hours, with a short comfort stop.
 
 **Around 02:00 · The foot of the mountain**
 At Saint Catherine, your guide gives the safety and trail briefing, and a Bedouin guide joins the group for the climb.

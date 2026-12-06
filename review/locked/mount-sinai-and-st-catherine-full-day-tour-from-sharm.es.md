@@ -31,7 +31,7 @@ La ruta de peregrinación se recorre, con interrupciones, desde hace 16 siglos, 
 ### De noche · De Sharm a la montaña
 
 **22:30–23:00 · Recogida en tu hotel**
-Tu guía te recoge a ti y al grupo en un vehículo con aire acondicionado para el trayecto hacia el norte por el interior del Sinaí, de unas dos horas y media a tres, con una breve parada técnica.
+Tu guía te recoge a ti y al grupo en un vehículo con aire acondicionado para el trayecto hacia el norte por el interior del Sinaí, de unas tres horas, con una breve parada técnica.
 
 **Hacia las 02:00 · Al pie de la montaña**
 En Santa Catalina, tu guía da la charla de seguridad y sobre el sendero, y un guía beduino se une al grupo para la subida.

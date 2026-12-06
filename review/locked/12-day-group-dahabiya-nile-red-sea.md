@@ -118,7 +118,7 @@ Edfu's Temple of Horus, its enclosure wall, roof, halls and sanctuary standing a
 ### Day 8 · Luxor → Hurghada
 **The West Bank, then east to the Red Sea**
 
-Off the dahabiya after breakfast. The Valley of the Kings, more than sixty royal tombs cut into the cliffs. Hatshepsut's colonnaded temple at Deir el-Bahari, and the Colossi of Memnon, two seated figures of Amenhotep III about 18 metres tall. Then about four hours across the Eastern Desert to Hurghada, where your all-inclusive hotel starts with lunch.
+Off the dahabiya after breakfast. The Valley of the Kings, more than sixty royal tombs cut into the cliffs. Hatshepsut's colonnaded temple at Deir el-Bahari, and the Colossi of Memnon, two seated figures of Amenhotep III about 18 metres tall. Then four to five hours across the Eastern Desert to Hurghada, where your all-inclusive hotel starts with lunch.
 
 **The day:** Valley of the Kings · Temple of Hatshepsut · Colossi of Memnon
 **Overnight:** Hurghada hotel, all-inclusive

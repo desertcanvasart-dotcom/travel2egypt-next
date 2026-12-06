@@ -14,7 +14,7 @@
 
 ## Opening
 
-From the Red Sea to the Nile Valley in about four hours: the coast falls behind, then the mountains, open desert and, almost without warning, the green strip of the valley. This private transfer is the comfortable way to make the crossing, with your own car and driver, your own departure time and your luggage taken care of. No stops, no commentary; just the desert going past.
+From the Red Sea to the Nile Valley in four to five hours: the coast falls behind, then the mountains, open desert and, almost without warning, the green strip of the valley. This private transfer is the comfortable way to make the crossing, with your own car and driver, your own departure time and your luggage taken care of. No stops, no commentary; just the desert going past.
 
 ---
 

@@ -104,7 +104,7 @@ El templo de Horus en Edfu, con su muro de recinto, techo, salas y santuario tal
 ### Día 7 · Luxor → Hurgada
 **La orilla oeste, y después al este, al mar Rojo**
 
-Desembarque después del desayuno. El Valle de los Reyes, más de sesenta tumbas reales excavadas en los acantilados. El templo con columnatas de Hatshepsut en Deir el-Bahari y los Colosos de Memnón, dos figuras sedentes de Amenhotep III de unos 18 metros. Después, unas cuatro horas por el Desierto Oriental hasta Hurgada, donde el todo incluido de tu hotel empieza con el almuerzo.
+Desembarque después del desayuno. El Valle de los Reyes, más de sesenta tumbas reales excavadas en los acantilados. El templo con columnatas de Hatshepsut en Deir el-Bahari y los Colosos de Memnón, dos figuras sedentes de Amenhotep III de unos 18 metros. Después, de cuatro a cinco horas por el Desierto Oriental hasta Hurgada, donde el todo incluido de tu hotel empieza con el almuerzo.
 
 **El día:** Valle de los Reyes · templo de Hatshepsut · Colosos de Memnón
 **Noche:** hotel en Hurgada, todo incluido
@@ -196,7 +196,7 @@ Desayuno y traslado al aeropuerto de El Cairo.
 
 **Conviene saber:**
 - El día 5 empieza muy temprano para ir a Abu Simbel.
-- El día 7 es largo: la orilla oeste por la mañana y después unas cuatro horas por carretera. Si el barco llega tarde a Luxor el día 6, se le suman Karnak y el templo de Luxor.
+- El día 7 es largo: la orilla oeste por la mañana y después, entre cuatro y cinco horas por carretera. Si el barco llega tarde a Luxor el día 6, se le suman Karnak y el templo de Luxor.
 - Una fecha sale en cuanto cuatro viajeros la han reservado.
 
 ---

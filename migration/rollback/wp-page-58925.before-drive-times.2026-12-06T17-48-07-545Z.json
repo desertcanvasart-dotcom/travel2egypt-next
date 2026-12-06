@@ -1,0 +1,3624 @@
+{
+ "_createdAt": "2026-04-29T12:14:53Z",
+ "_id": "wp-page-58925",
+ "_rev": "NJsxBtjT76F83W19ifa7ta",
+ "_system": {
+  "base": {
+   "id": "wp-page-58925",
+   "rev": "dJ4ZpMyfIFtQ0D7lymg2Gt"
+  }
+ },
+ "_type": "city",
+ "_updatedAt": "2026-09-26T12:30:18Z",
+ "coordinates": {
+  "_type": "coordinates",
+  "lat": 28.5619,
+  "lng": 33.9493
+ },
+ "guideBestFor": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "the monastery, the pre-dawn summit"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "el monasterio, la cumbre antes del alba"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "修道院、夜明け前の山頂"
+  }
+ ],
+ "guideDek": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "The world’s oldest working monastery, at the foot of the mountain you climb before dawn."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "El monasterio en activo más antiguo del mundo, al pie de la montaña que se asciende antes del alba."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "世界最古の現役修道院。夜明け前に登る山の麓に立つ。"
+  }
+ ],
+ "guideHonestNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "The climb is a 2am start, not a stroll."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "La subida empieza a las 2 de la madrugada; no es un paseo."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "登山は午前2時出発。散歩ではない。"
+  }
+ ],
+ "guideOrder": 3,
+ "guideRegion": "sinai",
+ "guideTier": "exceptional",
+ "guideTierLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "For pilgrims & trekkers"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Para peregrinos y montañeros"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "巡礼者・登山者に"
+  }
+ ],
+ "guideTime": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "an overnight"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "una noche"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "一泊"
+  }
+ ],
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Saint Catherine's Monastery and its fortified walls below the rugged Sinai mountains."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Monasterio de Santa Catalina y sus muros fortificados bajo las escarpadas montañas del Sinaí."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "険しいシナイ山地の麓に立つ、城壁に囲まれた聖カタリナ修道院。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-c67ff58514e07161ff52ac6ef9523ea8f800c346-3000x1000-png",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Saint Catherine's Monastery shelters beneath the granite peaks of Sinai."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Monasterio de Santa Catalina se cobija bajo los picos graníticos del Sinaí."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "シナイの花崗岩の峰の下に佇む聖カタリナ修道院。"
+   }
+  ]
+ },
+ "migration": {
+  "migratedAt": "2026-04-29T12:14:53.661Z",
+  "reviewFlag": "keyfacts-mining-failed",
+  "source": "wp-import",
+  "wpId": 58925,
+  "wpModifiedAt": "2025-07-25T20:44:01",
+  "wpTemplate": "",
+  "wpUrl": "https://travel2egypt.org/saint-catherine-travel-guide/"
+ },
+ "name": [
+  {
+   "_key": "en",
+   "value": "Saint Catherine"
+  },
+  {
+   "_key": "es",
+   "value": "Santa Catalina"
+  },
+  {
+   "_key": "ja",
+   "value": "聖カタリナ"
+  }
+ ],
+ "overview": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine is the Egypt that surprises people who think they know Egypt."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "There is no river here. No beach promenade. No resort strip. No pharaonic avenue of columns. Instead, the road climbs into the high granite mountains of South Sinai, where cold air settles after sunset, stars sharpen above dark ridges, and one of the world's oldest Christian monasteries stands beneath a mountain sacred to Judaism, Christianity, and Islam."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "This is not coastal Sinai."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "It is mountain Sinai."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine sits at around 1,570 metres above sea level, surrounded by some of Egypt's highest peaks: Jebel Musa, traditionally identified as Mount Sinai, at 2,285 metres, and Mount Catherine, the highest mountain in the country, at 2,629 metres. The town is small, the infrastructure modest, and the surrounding landscape severe in the best sense: rock, silence, gardens, wadis, chapels, Bedouin paths, and long religious memory."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Most visitors come for one of two reasons."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "To climb Mount Sinai at dawn."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "To visit Saint Catherine's Monastery."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "The best visits make time for both, then stay long enough to notice the mountains themselves."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Where Saint Catherine Is"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine lies in the interior of South Sinai, inland from the Red Sea coast and far above the resort towns of Sharm El Sheikh, Dahab, Nuweiba, and Taba."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "The altitude changes everything."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Summer is milder than the coast. Winter is genuinely cold. Snow is possible. Nights can drop below freezing. Visitors leaving Sharm in beach clothes for an overnight Mount Sinai tour are often shocked by the cold before dawn."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "The town is also isolated."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "Roads pass through checkpoints. Public transport is limited. Most visitors arrive by organised tour, private car, or bus from Cairo. Independent travel is possible, but it rewards patience and preparation. Sharm El Sheikh is roughly 3.5 to 4 hours by road; Dahab is around 4.5 to 5 hours; Cairo is roughly 7 hours."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine is not a place to rush through only because a package tour says it can be done overnight."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "It deserves time."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine's Monastery"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine's Monastery is the anchor of the region."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Built by order of the Byzantine emperor Justinian I between 548 and 565, it stands at the foot of Mount Sinai around the traditional site of the Burning Bush. It is often described as the world's oldest continuously inhabited Christian monastery, and whether one qualifies that claim or not, its continuity is extraordinary."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "The monastery is Greek Orthodox."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "It has survived in a remote Muslim-majority landscape for nearly fifteen centuries, protected at different times by imperial patronage, local Bedouin relationships, Islamic guarantees, political pragmatism, and the sheer force of its sacred reputation."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Inside its walls are the Church of the Transfiguration, the Chapel of the Burning Bush, the Well of Moses, a Fatimid mosque, chapels, monastic buildings, icons, manuscripts, relics, and one of the most important historic libraries in the Christian world. The library is recognised by Guinness World Records as the world's oldest continuously operating library and preserves the world's second-largest collection of early codices and manuscripts after the Vatican."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Visitor access is limited."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Opening hours are short, usually around 8:30 to 11:30 am, and the monastery is normally closed to visitors on Fridays, Sundays, and major Orthodox feast days. Dress modestly. Photography is restricted inside the church. The library is not generally open to ordinary visitors without special permission."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Do not treat the monastery like a museum with monks attached."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "It is first a living monastery."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "Mount Sinai"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Jebel Musa, or Mount Sinai, rises above the monastery to 2,285 metres."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "Jewish, Christian, and Islamic tradition all associate the mountain with Moses receiving the Ten Commandments. The identification is traditional rather than archaeologically proven, but its religious power is undeniable. For centuries, pilgrims have climbed through the night to pray, watch dawn, and descend toward the monastery below."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "There are two main routes."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "The camel path is longer and gentler, used by most visitors ascending before sunrise. Camels can carry travellers part of the way, though the final steps must be climbed on foot."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "The Steps of Repentance are steeper and more direct, traditionally said to number 3,750. They are demanding and best descended or climbed by fit visitors in good light."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "The standard overnight tour leaves the coast late at night, begins the climb around 2:00 to 2:30 am, reaches the summit for sunrise, descends, visits the monastery briefly, then returns to Sharm or Dahab."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "It works logistically."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000047",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000046",
+       "_type": "span",
+       "marks": [],
+       "text": "It is also rushed."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000049",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [],
+       "text": "Staying overnight in Saint Catherine gives the mountain and monastery more dignity."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004a",
+       "_type": "span",
+       "marks": [],
+       "text": "The Jebeliya Bedouin"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000004d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": "The Jebeliya are the Bedouin community most closely associated with Saint Catherine."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": "Their history is deeply tied to the monastery. According to tradition, their ancestors were brought by Justinian from lands within the Byzantine world — soldiers and workers sent from the Balkans and North Africa — to serve and protect the newly built monastery in the sixth century. That makes their continuous presence in the region roughly 1,500 years old. Over centuries they became Muslim Arabic-speaking Bedouin while maintaining a special relationship with the monks, the mountains, and the sacred landscape around them."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000051",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000050",
+       "_type": "span",
+       "marks": [],
+       "text": "Jebeliya guides know the routes."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000053",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000052",
+       "_type": "span",
+       "marks": [],
+       "text": "They know the gardens, springs, chapels, wadis, medicinal plants, weather shifts, and stories of the high mountains. Their knowledge is not decorative. It is practical, inherited, and essential to deeper travel in the region."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000055",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000054",
+       "_type": "span",
+       "marks": [],
+       "text": "Hiring local guides supports the community and improves the visit."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000057",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000056",
+       "_type": "span",
+       "marks": [],
+       "text": "For anything beyond the standard Mount Sinai path, it is also necessary."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000059",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000058",
+       "_type": "span",
+       "marks": [],
+       "text": "The Saint Catherine Area"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000005b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005a",
+       "_type": "span",
+       "marks": [],
+       "text": "The wider region is a UNESCO World Heritage Site, inscribed in 2002 for its religious, cultural, and natural significance."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005c",
+       "_type": "span",
+       "marks": [],
+       "text": "The designation covers approximately 60,100 hectares including the nature protectorate reserve, with cultural and natural recognition combined. It covers far more than the monastery walls. It includes the rugged mountain landscape, historic monastic sites, chapels, hermitages, gardens, wadis, traditional Bedouin use, and a high-altitude desert ecosystem with rare and endemic plant life."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005e",
+       "_type": "span",
+       "marks": [],
+       "text": "This is important because Saint Catherine is not only a monument."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000061",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000060",
+       "_type": "span",
+       "marks": [],
+       "text": "It is a sacred landscape."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000063",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000062",
+       "_type": "span",
+       "marks": [],
+       "text": "The monastery, mountain, paths, gardens, and surrounding peaks belong together."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000065",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000064",
+       "_type": "span",
+       "marks": [],
+       "text": "Development and Dispute"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000067",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000066",
+       "_type": "span",
+       "marks": [],
+       "text": "Visitors should be aware that Saint Catherine is not a frozen heritage landscape."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000069",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000068",
+       "_type": "span",
+       "marks": [],
+       "text": "It is under pressure."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006a",
+       "_type": "span",
+       "marks": [],
+       "text": "Construction began in 2021 on a large Egyptian government development project called the \"Great Transfiguration of Saint Catherine,\" involving an events hall, hundreds of hotel rooms, and new residential areas. Supporters describe it as a national project to improve access and services. Critics, including heritage groups, have warned that large-scale development risks damaging the remoteness and integrity that make the site significant. A World Heritage Watch report concluded that the project has damaged the historical and biblical landscape, and UNESCO in 2023 requested that Egypt halt further development and prepare a conservation plan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006c",
+       "_type": "span",
+       "marks": [],
+       "text": "In May 2025, an Egyptian court ruling declared monastery lands state property, and the monks briefly closed the gates — an unprecedented act in the monastery's fifteen-century history. Diplomatic intervention by the Greek government and Egyptian presidency followed. As of early 2026, visitor access has resumed based on recent traveller accounts, but the underlying legal dispute remains unresolved. Egyptian officials have stated that the monastery's religious and archaeological access is protected; church and heritage voices continue to scrutinise the implications."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006e",
+       "_type": "span",
+       "marks": [],
+       "text": "For visitors, the practical point is simple: check current monastery access before travelling specifically for it, and understand that the landscape you are visiting is the subject of active heritage debate."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000071",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000070",
+       "_type": "span",
+       "marks": [],
+       "text": "How Long to Stay"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000073",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000072",
+       "_type": "span",
+       "marks": [],
+       "text": "Most coastal tours compress Saint Catherine into one long night and morning."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000075",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000074",
+       "_type": "span",
+       "marks": [],
+       "text": "That is the minimum, not the ideal."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000077",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000076",
+       "_type": "span",
+       "marks": [],
+       "text": "One overnight allows Mount Sinai sunrise and a short monastery visit."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000079",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000078",
+       "_type": "span",
+       "marks": [],
+       "text": "Two nights allow a slower monastery visit, a mountain walk, time in the town, and a better understanding of the Jebeliya landscape."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007a",
+       "_type": "span",
+       "marks": [],
+       "text": "Three nights or more suit hikers, photographers, pilgrims, botanists, and travellers interested in Bedouin gardens, lesser-known peaks, and the broader protectorate."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007c",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine rewards those who stay beyond the coach schedule."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007e",
+       "_type": "span",
+       "marks": [],
+       "text": "Practical Notes"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000081",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000080",
+       "_type": "span",
+       "marks": [],
+       "text": "Bring warm clothing in every season if climbing before dawn."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000083",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000082",
+       "_type": "span",
+       "marks": [],
+       "text": "In winter, bring serious layers, hat, gloves, and wind protection."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000085",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000084",
+       "_type": "span",
+       "marks": [],
+       "text": "Wear proper walking shoes."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000087",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000086",
+       "_type": "span",
+       "marks": [],
+       "text": "Carry your passport for checkpoints."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000089",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000088",
+       "_type": "span",
+       "marks": [],
+       "text": "Check visa requirements carefully. The free Sinai resort stamp does not cover Saint Catherine; a full Egyptian visa is required if you plan to travel inland to the monastery and mountains. This is a common and significant error for visitors planning the trip from Sharm."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008a",
+       "_type": "span",
+       "marks": [],
+       "text": "Confirm monastery opening times locally and through current sources."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008c",
+       "_type": "span",
+       "marks": [],
+       "text": "Use local Jebeliya guides for mountain routes."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008e",
+       "_type": "span",
+       "marks": [],
+       "text": "Respect religious spaces, dress codes, and photography rules."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000091",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000090",
+       "_type": "span",
+       "marks": [],
+       "text": "Final Word"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000093",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000092",
+       "_type": "span",
+       "marks": [],
+       "text": "Saint Catherine is one of Egypt's great reversals."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000095",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000094",
+       "_type": "span",
+       "marks": [],
+       "text": "After heat, sea, desert resorts, Nile temples, and city noise, it gives you cold mountain air, granite silence, monastic bells, Bedouin paths, and dawn over sacred peaks."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000097",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000096",
+       "_type": "span",
+       "marks": [],
+       "text": "It is not easy in the way Sharm is easy."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000099",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000098",
+       "_type": "span",
+       "marks": [],
+       "text": "That is why it matters."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009a",
+       "_type": "span",
+       "marks": [],
+       "text": "The monastery stands because people protected it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009c",
+       "_type": "span",
+       "marks": [],
+       "text": "The mountain matters because people climbed it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009e",
+       "_type": "span",
+       "marks": [],
+       "text": "The landscape speaks because it has not yet been completely smoothed into convenience."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a0",
+       "_type": "span",
+       "marks": [],
+       "text": "Come prepared."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a2",
+       "_type": "span",
+       "marks": [],
+       "text": "Come respectfully."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a5",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a4",
+       "_type": "span",
+       "marks": [],
+       "text": "And stay long enough for the mountains to become more than a backdrop to sunrise."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Santa Catalina es el Egipto que sorprende a quienes creen conocer Egipto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Aquí no hay río. Ni paseo marítimo. Ni hilera de complejos turísticos. Ni avenida faraónica de columnas. En su lugar, la carretera asciende hasta las altas montañas de granito del sur del Sinaí, donde el aire frío se posa después del crepúsculo, las estrellas se afilan sobre las crestas oscuras y uno de los monasterios cristianos más antiguos del mundo se alza al pie de una montaña sagrada para el judaísmo, el cristianismo y el islam."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Esto no es el Sinaí costero."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Es el Sinaí de montaña."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Santa Catalina se asienta a unos 1570 metros sobre el nivel del mar, rodeada de algunas de las cumbres más altas de Egipto: el Jebel Musa, identificado por la tradición con el monte Sinaí, a 2285 metros, y el monte Catalina, la montaña más alta del país, a 2629 metros. La localidad es pequeña, las infraestructuras modestas y el paisaje circundante severo en el mejor sentido: roca, silencio, huertos, wadis, capillas, senderos beduinos y una larga memoria religiosa."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "La mayoría de los visitantes llega por uno de dos motivos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Subir al monte Sinaí al amanecer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "Visitar el Monasterio de Santa Catalina."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Las mejores visitas reservan tiempo para ambos y permanecen lo suficiente para reparar en las propias montañas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ Dónde está Santa Catalina"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Santa Catalina se encuentra en el interior del sur del Sinaí, tierra adentro desde la costa del mar Rojo y muy por encima de los complejos turísticos de Sharm El Sheikh, Dahab, Nuweiba y Taba."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "La altitud lo cambia todo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "El verano es más suave que en la costa. El invierno es genuinamente frío. La nieve es posible. Las noches pueden caer por debajo de cero. Los visitantes que salen de Sharm en ropa de playa para una excursión nocturna al monte Sinaí suelen sorprenderse con el frío antes del amanecer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "La localidad también está aislada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Las carreteras pasan por controles. El transporte público es limitado. La mayoría de los visitantes llega en excursión organizada, coche privado o autobús desde El Cairo. Viajar de forma independiente es posible, pero recompensa la paciencia y la preparación. Sharm El Sheikh queda a unas 3,5-4 h por carretera; Dahab, a unas 4,5-5 h; El Cairo, a unas 7 h."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Santa Catalina no es un lugar para atravesar a toda prisa solo porque un paquete turístico afirme que puede hacerse en una noche."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Merece tiempo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ El Monasterio de Santa Catalina"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El Monasterio de Santa Catalina es el ancla de la región."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Construido por orden del emperador bizantino Justiniano I entre los años 548 y 565, se alza al pie del monte Sinaí en torno al lugar tradicional de la Zarza Ardiente. Se le suele describir como el monasterio cristiano habitado de forma continua más antiguo del mundo, y se cualifique o no esa afirmación, su continuidad es extraordinaria."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "El monasterio es griego ortodoxo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Ha sobrevivido en un paisaje remoto de mayoría musulmana durante casi quince siglos, protegido en distintos momentos por el patrocinio imperial, las relaciones con los beduinos locales, las garantías islámicas, el pragmatismo político y la propia fuerza de su reputación sagrada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Tras sus muros se encuentran la Iglesia de la Transfiguración, la Capilla de la Zarza Ardiente, el Pozo de Moisés, una mezquita fatimí, capillas, dependencias monásticas, iconos, manuscritos, reliquias y una de las bibliotecas históricas más importantes del mundo cristiano. La biblioteca está reconocida por el Libro Guinness de los Récords como la biblioteca en funcionamiento ininterrumpido más antigua del mundo y custodia la segunda colección más grande de códices y manuscritos tempranos, solo por detrás de la Vaticana."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "El acceso de los visitantes es limitado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "El horario es breve, habitualmente de 8.30 a 11.30 h, y el monasterio cierra normalmente los viernes, los domingos y los principales días de festividad ortodoxa. La vestimenta debe ser recatada. La fotografía está restringida en el interior de la iglesia. La biblioteca no suele estar abierta a los visitantes ordinarios sin permiso especial."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "No trate el monasterio como un museo con monjes adjuntos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "Es ante todo un monasterio vivo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ El monte Sinaí"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "El Jebel Musa, o monte Sinaí, se eleva sobre el monasterio hasta los 2285 metros."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Las tradiciones judía, cristiana e islámica asocian todas la montaña con Moisés recibiendo los Diez Mandamientos. La identificación es tradicional y no está arqueológicamente probada, pero su fuerza religiosa es innegable. Durante siglos, los peregrinos han subido durante la noche para orar, contemplar el alba y descender hacia el monasterio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "Hay dos rutas principales."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "El camino de los camellos es más largo y de pendiente más suave, utilizado por la mayoría de los visitantes que ascienden antes del amanecer. Los camellos pueden llevar a los viajeros parte del trayecto, aunque los últimos peldaños deben subirse a pie."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000047",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000046",
+       "_type": "span",
+       "marks": [],
+       "text": "Los Escalones de la Penitencia son más empinados y directos, tradicionalmente 3750 peldaños. Son exigentes y conviene descenderlos —o subirlos— con buena luz y en forma."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000049",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [],
+       "text": "La excursión nocturna habitual sale de la costa a última hora de la noche, inicia la ascensión hacia las 2.00-2.30 h, alcanza la cumbre para el amanecer, desciende, visita brevemente el monasterio y regresa a Sharm o Dahab."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004a",
+       "_type": "span",
+       "marks": [],
+       "text": "Funciona desde el punto de vista logístico."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": "También es apresurada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": "Pernoctar en Santa Catalina dota a la montaña y al monasterio de mayor dignidad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000053",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000052",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ Los beduinos Jebeliya"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000055",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000054",
+       "_type": "span",
+       "marks": [],
+       "text": "Los Jebeliya son la comunidad beduina más estrechamente vinculada a Santa Catalina."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000057",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000056",
+       "_type": "span",
+       "marks": [],
+       "text": "Su historia está profundamente ligada al monasterio. Según la tradición, sus antepasados fueron traídos por Justiniano desde tierras del mundo bizantino —soldados y trabajadores enviados desde los Balcanes y el norte de África— para servir y proteger el monasterio recién construido en el siglo VI. Eso sitúa su presencia continua en la región en torno a 1500 años. A lo largo de los siglos se convirtieron en beduinos musulmanes de habla árabe sin abandonar una relación especial con los monjes, las montañas y el paisaje sagrado que los rodea."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000059",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000058",
+       "_type": "span",
+       "marks": [],
+       "text": "Los guías Jebeliya conocen las rutas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005a",
+       "_type": "span",
+       "marks": [],
+       "text": "Conocen los huertos, los manantiales, las capillas, los wadis, las plantas medicinales, los cambios meteorológicos y las historias de las altas montañas. Su saber no es decorativo. Es práctico, heredado y esencial para un viaje más profundo por la región."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005c",
+       "_type": "span",
+       "marks": [],
+       "text": "Contratar guías locales apoya a la comunidad y mejora la visita."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005e",
+       "_type": "span",
+       "marks": [],
+       "text": "Para cualquier cosa que vaya más allá de la ruta estándar del monte Sinaí, además es necesario."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000063",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000062",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ El área de Santa Catalina"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000065",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000064",
+       "_type": "span",
+       "marks": [],
+       "text": "La región en su conjunto es Patrimonio Mundial de la UNESCO, inscrito en 2002 por su valor religioso, cultural y natural."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000067",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000066",
+       "_type": "span",
+       "marks": [],
+       "text": "La declaración abarca aproximadamente 60 100 hectáreas, incluida la reserva natural protegida, con un reconocimiento que combina lo cultural y lo natural. Cubre mucho más que los muros del monasterio. Incluye el paisaje montañoso escarpado, lugares monásticos históricos, capillas, eremitorios, huertos, wadis, el uso beduino tradicional y un ecosistema desértico de alta altitud con flora rara y endémica."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000069",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000068",
+       "_type": "span",
+       "marks": [],
+       "text": "Esto importa porque Santa Catalina no es solo un monumento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006a",
+       "_type": "span",
+       "marks": [],
+       "text": "Es un paisaje sagrado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006c",
+       "_type": "span",
+       "marks": [],
+       "text": "El monasterio, la montaña, los caminos, los huertos y las cumbres del entorno se pertenecen."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000071",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000070",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ Desarrollo y litigio"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000073",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000072",
+       "_type": "span",
+       "marks": [],
+       "text": "Los visitantes deben saber que Santa Catalina no es un paisaje patrimonial congelado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000075",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000074",
+       "_type": "span",
+       "marks": [],
+       "text": "Está bajo presión."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000077",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000076",
+       "_type": "span",
+       "marks": [],
+       "text": "En 2021 comenzaron las obras de un gran proyecto de desarrollo del gobierno egipcio llamado «La Gran Transfiguración de Santa Catalina», que contempla una sala de eventos, cientos de habitaciones de hotel y nuevas zonas residenciales. Sus partidarios lo describen como un proyecto nacional para mejorar el acceso y los servicios. Sus críticos, entre ellos grupos de defensa del patrimonio, han advertido de que un desarrollo a gran escala arriesga dañar la lejanía e integridad que hacen significativo el lugar. Un informe de World Heritage Watch concluyó que el proyecto ha dañado el paisaje histórico y bíblico, y en 2023 la UNESCO solicitó a Egipto que detuviera la ejecución de nuevos proyectos y elaborara un plan de conservación."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000079",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000078",
+       "_type": "span",
+       "marks": [],
+       "text": "En mayo de 2025, un fallo judicial egipcio declaró que los terrenos del monasterio son propiedad estatal, y los monjes cerraron brevemente las puertas — un acto sin precedentes en los quince siglos de historia del monasterio. Siguió una intervención diplomática del gobierno griego y de la presidencia egipcia. A principios de 2026, el acceso de los visitantes se ha reanudado según los relatos recientes de viajeros, pero el litigio de fondo sigue sin resolverse. Las autoridades egipcias han declarado que el acceso religioso y arqueológico del monasterio está protegido; las voces de la Iglesia y del patrimonio siguen escrutando sus implicaciones."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007a",
+       "_type": "span",
+       "marks": [],
+       "text": "Para los visitantes, la cuestión práctica es simple: confirme el acceso actual al monasterio antes de viajar específicamente para él, y comprenda que el paisaje que va a visitar es objeto de un debate patrimonial activo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ Cuánto tiempo quedarse"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000081",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000080",
+       "_type": "span",
+       "marks": [],
+       "text": "La mayoría de las excursiones desde la costa comprime Santa Catalina en una noche larga y una mañana."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000083",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000082",
+       "_type": "span",
+       "marks": [],
+       "text": "Eso es el mínimo, no lo ideal."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000085",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000084",
+       "_type": "span",
+       "marks": [],
+       "text": "Una noche permite el amanecer en el monte Sinaí y una breve visita al monasterio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000087",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000086",
+       "_type": "span",
+       "marks": [],
+       "text": "Dos noches permiten una visita más pausada al monasterio, una caminata por la montaña, tiempo en la localidad y una mejor comprensión del paisaje Jebeliya."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000089",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000088",
+       "_type": "span",
+       "marks": [],
+       "text": "Tres noches o más se adaptan a senderistas, fotógrafos, peregrinos, botánicos y viajeros interesados en los huertos beduinos, los picos menos conocidos y el protectorado en sentido amplio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008a",
+       "_type": "span",
+       "marks": [],
+       "text": "Santa Catalina recompensa a quienes se quedan más allá del calendario del autocar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ Notas prácticas"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000091",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000090",
+       "_type": "span",
+       "marks": [],
+       "text": "Lleve ropa de abrigo en cualquier estación si va a subir antes del amanecer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000093",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000092",
+       "_type": "span",
+       "marks": [],
+       "text": "En invierno, lleve capas serias, gorro, guantes y protección contra el viento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000095",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000094",
+       "_type": "span",
+       "marks": [],
+       "text": "Use calzado adecuado para caminar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000097",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000096",
+       "_type": "span",
+       "marks": [],
+       "text": "Lleve el pasaporte para los controles."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000099",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000098",
+       "_type": "span",
+       "marks": [],
+       "text": "Compruebe con cuidado los requisitos del visado. El sello gratuito de la zona turística del Sinaí no cubre Santa Catalina; se necesita un visado egipcio completo si planea adentrarse hasta el monasterio y las montañas. Es un error frecuente y de consecuencias importantes para los visitantes que planifican el viaje desde Sharm."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009a",
+       "_type": "span",
+       "marks": [],
+       "text": "Confirme los horarios de apertura del monasterio localmente y por fuentes actuales."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009c",
+       "_type": "span",
+       "marks": [],
+       "text": "Use guías Jebeliya locales para las rutas de montaña."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009e",
+       "_type": "span",
+       "marks": [],
+       "text": "Respete los espacios religiosos, los códigos de vestimenta y las normas de fotografía."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a0",
+       "_type": "span",
+       "marks": [],
+       "text": "Última actualización: mayo de 2026"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "— 海のシナイではなく、山のシナイへ —"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ エジプトの印象を反転させる場所"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "セント・カトリーナは、エジプトを知っていると思う人を驚かせる場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "ここにはナイルがありません。ビーチの遊歩道も、リゾートストリップも、ファラオ時代の列柱道路もありません。代わりに、道は南シナイの高い花崗岩の山へ上がり、日没後には冷たい空気が谷に沈み、暗い稜線の上に星が鋭く現れます。その下に、世界最古級のキリスト教修道院が立ち、ユダヤ教、キリスト教、イスラーム教にとって聖なる山がそびえています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "これは海岸のシナイではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "山のシナイです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "町は標高約1,570mにあり、周囲にはエジプト最高峰群が連なります。伝統的にシナイ山とされるジェベル・ムーサは2,285m、エジプト最高峰のジェベル・カトリーナは2,629m。町は小さく、インフラは控えめで、風景はよい意味で厳しいものです。岩、沈黙、庭、ワディ、礼拝堂、ベドウィンの道、そして長い宗教的記憶。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "多くの旅行者は、二つの理由でここへ来ます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "夜明けのシナイ山へ登るため。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "聖カトリーナ修道院を訪れるため。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "よい旅は、その両方に時間を与え、さらに山そのものに気づく余白を残します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ どこにあるのか"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "セント・カトリーナは、南シナイ内陸部、紅海沿岸から離れ、シャルム・エル・シェイク、ダハブ、ヌウェイバ、タバといったリゾートの町よりはるかに高い場所にあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "標高が、すべてを変えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "夏は海岸より穏やかです。冬は本当に寒くなります。雪が降ることもあります。夜は氷点下になることもあります。シャルムをビーチ服のまま夜のシナイ山ツアーに出た旅行者が、夜明け前の寒さに驚くのは珍しくありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "町は孤立してもいます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "道路には検問があり、公共交通は限られます。多くの旅行者は、組織されたツアー、専用車、またはカイロからのバスで到着します。個人旅行も可能ですが、準備と忍耐に報いる旅です。シャルム・エル・シェイクからは車で約3時間半〜4時間、ダハブからは約2〜3時間、カイロからはおおむね6〜8時間を見ておくとよいでしょう。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "セント・カトリーナは、パッケージツアーが「一晩でできる」と言うからといって、急いで通り過ぎるだけの場所ではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "時間を与える価値があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ 聖カトリーナ修道院"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "聖カトリーナ修道院は、この地域の錨です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "ビザンツ皇帝ユスティニアヌス1世の命により548〜565年に建てられ、シナイ山の麓、伝統的に「燃える柴」の場所とされる地に立っています。世界で最も古い、継続して人が住むキリスト教修道院としてしばしば語られ、その表現に細かな議論があるとしても、継続性は並外れています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "修道院はギリシャ正教です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "イスラーム教徒が多数派の遠隔の風景の中で、約15世紀にわたり生き延びてきました。帝国の庇護、地元ベドウィンとの関係、イスラームの保証、政治的な現実感、そして聖地としての評判の純然たる力によって、時々に応じて守られてきたのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "壁の内側には、変容教会、燃える柴の礼拝堂、モーセの井戸、ファーティマ朝のモスク、礼拝堂群、修道院建築、イコン、写本、聖遺物、そしてキリスト教世界で最も重要な歴史的図書館のひとつがあります。この図書館はギネス世界記録で「継続して機能する世界最古の図書館」として認められ、バチカンに次いで世界で二番目に大きい初期写本・コーデックスのコレクションを保存しています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "一般公開は限られています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "通常、訪問時間は午前8時半から11時半ごろまでと短く、金曜、日曜、主要なギリシャ正教の祝祭日には閉まることが多いです。服装は控えめに。教会内部の写真撮影は制限されます。図書館は、特別な許可なく一般の訪問者に開かれることはふつうありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "修道院を、修道士のいる博物館として扱わないでください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "まず生きた修道院です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ シナイ山"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "ジェベル・ムーサ、つまりシナイ山は、修道院の背後に2,285mまで上がります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000047",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000046",
+       "_type": "span",
+       "marks": [],
+       "text": "ユダヤ教、キリスト教、イスラーム教の伝統はいずれも、この山をモーセが十戒を受けた場所と結びつけます。その同定は考古学的に証明されたものというより伝統的なものですが、宗教的な力は疑いようがありません。何世紀にもわたり、巡礼者は夜を徹して登り、祈り、夜明けを見て、麓の修道院へ下りてきました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000049",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [],
+       "text": "主に二つのルートがあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004a",
+       "_type": "span",
+       "marks": [],
+       "text": "ラクダ道は長く緩やかで、日の出前に登る多くの旅行者が使います。ラクダは途中まで人を運べますが、最後の階段は徒歩で登る必要があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": "悔い改めの階段は、より急で直接的です。伝統的には3,750段とされ、体力のある旅行者が明るい時間に下る、または登るのに向いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": "標準的な夜行ツアーは、海岸を夜遅く出発し、午前2時〜2時半ごろに登り始め、山頂で日の出を見て、下山し、修道院を短く訪れ、シャルムやダハブへ戻ります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000051",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000050",
+       "_type": "span",
+       "marks": [],
+       "text": "行程としては成立します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000053",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000052",
+       "_type": "span",
+       "marks": [],
+       "text": "同時に、とても急ぎ足です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000055",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000054",
+       "_type": "span",
+       "marks": [],
+       "text": "町に泊まると、山と修道院にもう少し尊厳を与えられます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000059",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000058",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ ジェベリヤ・ベドウィン"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000005b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005a",
+       "_type": "span",
+       "marks": [],
+       "text": "ジェベリヤは、セント・カトリーナと最も深く結びつくベドウィン共同体です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005c",
+       "_type": "span",
+       "marks": [],
+       "text": "その歴史は修道院と深く結びついています。伝承では、彼らの先人たちはユスティニアヌスによってビザンツ世界の各地——バルカン半島や北アフリカから送られた兵士や労働者——から連れてこられ、6世紀に新しく建てられた修道院を守り、支えたとされます。これにより、この地域での継続的な存在はおよそ1,500年に及びます。何世紀もかけて、彼らはムスリムのアラビア語話者ベドウィンとなり、修道士、山々、周囲の聖なる風景と特別な関係を保ってきました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005e",
+       "_type": "span",
+       "marks": [],
+       "text": "ジェベリヤのガイドは道を知っています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000061",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000060",
+       "_type": "span",
+       "marks": [],
+       "text": "庭、泉、礼拝堂、ワディ、薬草、天気の変化、高い山々の物語を知っています。その知識は装飾ではありません。実用的で、継承され、この地域の深い旅に不可欠です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000063",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000062",
+       "_type": "span",
+       "marks": [],
+       "text": "地元ガイドを雇うことは共同体を支え、訪問をより良くします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000065",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000064",
+       "_type": "span",
+       "marks": [],
+       "text": "標準的なシナイ山ルートを越えるものには、必要でもあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000069",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000068",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ 聖なる景観としての地域"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "00000000006b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006a",
+       "_type": "span",
+       "marks": [],
+       "text": "より広い地域は、宗教的、文化的、自然的な重要性により、2002年にユネスコ世界遺産に登録されました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006c",
+       "_type": "span",
+       "marks": [],
+       "text": "対象は自然保護区を含む約60,100ヘクタールに及び、文化と自然の双方が評価されています。修道院の壁よりはるかに広い範囲を含みます。荒々しい山岳風景、歴史的な修道院跡、礼拝堂、隠遁所、庭、ワディ、伝統的なベドウィンの利用、そして稀少で固有の植物を持つ高地砂漠の生態系です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006e",
+       "_type": "span",
+       "marks": [],
+       "text": "これは重要です。セント・カトリーナは、ひとつの記念碑ではないからです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000071",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000070",
+       "_type": "span",
+       "marks": [],
+       "text": "聖なる景観です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000073",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000072",
+       "_type": "span",
+       "marks": [],
+       "text": "修道院、山、道、庭、周囲の峰々は一緒に理解されるべきものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000077",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000076",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ 開発と紛争"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000079",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000078",
+       "_type": "span",
+       "marks": [],
+       "text": "訪問者は、セント・カトリーナが凍結された遺産風景ではないことを知っておくべきです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007a",
+       "_type": "span",
+       "marks": [],
+       "text": "圧力の下にあります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007c",
+       "_type": "span",
+       "marks": [],
+       "text": "2021年、「セント・カトリーナの大変容（Great Transfiguration of Saint Catherine）」と呼ばれるエジプト政府の大規模開発計画の工事が始まりました。イベントホール、数百室のホテル、新しい住宅地などを含みます。支持者はアクセスとサービスを改善する国家プロジェクトと説明します。批判者は、遺産団体を含め、大規模開発がこの場所を重要にしている遠隔性と完全性を損なう恐れがあると警告してきました。ある世界遺産ウォッチ（World Heritage Watch）の報告は、計画が歴史的・聖書的な景観を損なったと結論づけ、ユネスコは2023年、エジプトにさらなる開発の停止と保全計画の準備を求めました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007e",
+       "_type": "span",
+       "marks": [],
+       "text": "さらに2025年5月には、エジプトの裁判判断により修道院の土地が国有とされ、修道士が一時的に門を閉じるという、15世紀の歴史で前例のない出来事がありました。ギリシャ政府とエジプト大統領府の外交的介入が続きました。2026年初めの旅行者の報告によれば訪問アクセスは再開していますが、根底にある法的紛争は未解決のままです。エジプト当局は、修道院の宗教・考古上のアクセスは守られると述べており、教会と遺産関係者はその含意を注視し続けています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000081",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000080",
+       "_type": "span",
+       "marks": [],
+       "text": "旅行者にとっての実用的な意味は明確です。修道院を目的に旅するなら、直前にアクセスを確認してください。そして、訪れる景観が現在進行形の遺産論争の中にあることを理解してください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000085",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000084",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ 滞在日数"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000087",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000086",
+       "_type": "span",
+       "marks": [],
+       "text": "日数 · 向いている過ごし方"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000089",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000088",
+       "_type": "span",
+       "marks": [],
+       "text": "1泊 · シナイ山の日の出と短い修道院訪問。最小限の形です。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008a",
+       "_type": "span",
+       "marks": [],
+       "text": "2泊 · 修道院を少し落ち着いて訪れ、町や短い山歩きも加えられます。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008c",
+       "_type": "span",
+       "marks": [],
+       "text": "3泊以上 · ハイカー、写真家、巡礼者、植物学者、ベドウィンの庭や知られざる峰、より広い保護区に関心がある人向きです。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008e",
+       "_type": "span",
+       "marks": [],
+       "text": "セント・カトリーナは、バスの予定表を越えて滞在する人に報いてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000093",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000092",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ 実用メモ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000095",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000094",
+       "_type": "span",
+       "marks": [],
+       "text": "訪問前に確認したいこと"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000097",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000096",
+       "_type": "span",
+       "marks": [],
+       "text": "・夜明け登山には季節を問わず防寒具を持つ。冬は厚手の重ね着、帽子、手袋、防風が必要です。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000099",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000098",
+       "_type": "span",
+       "marks": [],
+       "text": "・歩きやすい靴を履く。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009a",
+       "_type": "span",
+       "marks": [],
+       "text": "・検問用にパスポートを携帯する。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009c",
+       "_type": "span",
+       "marks": [],
+       "text": "・ビザを慎重に確認する。無料のシナイ・リゾート・スタンプはセント・カトリーナをカバーしません。内陸の修道院・山岳へ行くならフルのエジプトビザが必要です。シャルムからの旅行者によくある重大な誤りです。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009e",
+       "_type": "span",
+       "marks": [],
+       "text": "・修道院の開館日、開館時間、宗教行事による閉鎖を、現地と最新情報で確認する。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a0",
+       "_type": "span",
+       "marks": [],
+       "text": "・山岳ルートではジェベリヤの地元ガイドを利用する。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a2",
+       "_type": "span",
+       "marks": [],
+       "text": "・宗教空間、服装規定、写真の規則を尊重する。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a7",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a6",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "■ 最後に"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "0000000000a9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a8",
+       "_type": "span",
+       "marks": [],
+       "text": "セント・カトリーナは、エジプトの大きな反転のひとつです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000ab",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000aa",
+       "_type": "span",
+       "marks": [],
+       "text": "暑さ、海、砂漠のリゾート、ナイルの神殿、都市の音の後に、冷たい山の空気、花崗岩の沈黙、修道院の鐘、ベドウィンの道、聖なる峰々の夜明けを差し出します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000ad",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000ac",
+       "_type": "span",
+       "marks": [],
+       "text": "シャルムのように簡単ではありません。だからこそ意味があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000af",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000ae",
+       "_type": "span",
+       "marks": [],
+       "text": "修道院が立つのは、人々が守ったからです。山が意味を持つのは、人々が登ったからです。風景が語るのは、それがまだ完全に便利さへとならされていないからです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000b0",
+       "_type": "span",
+       "marks": [],
+       "text": "準備して、敬意を持って訪れてください。そして、山が日の出の背景以上のものになるまで、少し長く留まってください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000b2",
+       "_type": "span",
+       "marks": [],
+       "text": "最終更新：2026年5月"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "placesToGo": [
+  {
+   "_key": "saint-catherine-0",
+   "_ref": "guideArticle.saint-catherine.library-of-the-monastery",
+   "_type": "reference"
+  },
+  {
+   "_key": "saint-catherine-2",
+   "_ref": "guideArticle.saint-catherine.saint-catherine-monastery",
+   "_type": "reference"
+  },
+  {
+   "_key": "saint-catherine-3",
+   "_ref": "wp-page-60744",
+   "_type": "reference"
+  },
+  {
+   "_key": "auto-fatimid-mosque",
+   "_ref": "guideArticle.saint-catherine.fatimid-mosque",
+   "_type": "reference"
+  },
+  {
+   "_key": "auto-mount-sinai-jebel-musa",
+   "_ref": "guideArticle.saint-catherine.mount-sinai-jebel-musa",
+   "_type": "reference"
+  },
+  {
+   "_key": "auto-serabit-el-khadim",
+   "_ref": "guideArticle.saint-catherine.serabit-el-khadim",
+   "_type": "reference"
+  }
+ ],
+ "region": "sinai",
+ "slug": [
+  {
+   "_key": "en",
+   "value": {
+    "_type": "slug",
+    "current": "saint-catherine"
+   }
+  },
+  {
+   "_key": "es",
+   "value": {
+    "_type": "slug",
+    "current": "santa-catalina"
+   }
+  },
+  {
+   "_key": "ja",
+   "value": {
+    "_type": "slug",
+    "current": "sei-katarina"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "value": "Embark on a journey to St. Catherine, a destination that stands out as a beacon of diversity and distinction in the Sinai Peninsula, and indeed, in all of Egypt."
+  },
+  {
+   "_key": "es",
+   "value": "Embárcate en un viaje a Santa Catalina, un destino que destaca como faro de diversidad y distinción en la península del Sinaí y, de hecho, en todo Egipto."
+  },
+  {
+   "_key": "ja",
+   "value": "聖カタリナへの旅は、シナイ半島、さらにはエジプト全体でその多様性と独自性を誇る目的地へと導きます。"
+  }
+ ]
+}
