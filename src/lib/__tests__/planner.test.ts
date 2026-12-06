@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { LEGS } from '../planner/legs';
 import { PLACE_IDS, PLACES, type PlaceId } from '../planner/places';
+import { allAnswers, BANDS, findMyEgypt, QUIZ_ROUTES } from '../planner/quiz';
 import { addPlace, buildTrip, findWay, fromQuery, moveStop, removePlace, toQuery, type Stop } from '../planner/route';
 import { PACKAGE_PLACES, similarPackage } from '../planner/similar';
 
@@ -90,4 +91,40 @@ assert.deepEqual(tooMuch(trip('aswan', 'hurghada')), ['Aswan to Hurghada is too 
 assert.equal(tooMuch(trip('st-catherine', 'siwa'))[0].includes('a night in Cairo'), true);
 assert.equal(tooMuch(trip('hurghada', 'sharm')).length, 0);
 assert.equal(tooMuch(trip('cairo', 'aswan', 'luxor', 'hurghada')).length, 0);
+
+// ---------- "Find my Egypt" ----------
+// Every route: fits its length, starts within 3 hours of an airport, ends at one, has enough nights, and skips the permit road.
+for (const r of QUIZ_ROUTES) {
+  const state = fromQuery(r.route);
+  const t = buildTrip(state);
+  const [min, max] = BANDS[r.band];
+  assert.ok(t.days >= min && t.days <= max, `${r.route}: ${t.days} days`);
+  assert.equal(toQuery(state), r.route); // no misspelt place
+  assert.equal(t.end.length, 0, `${r.route} must end at an airport`);
+  assert.ok(t.start.reduce((n, l) => n + l.minutes, 0) <= 180, `${r.route} starts with a long drive`);
+  const legs = t.stops.flatMap((s) => s.arrive);
+  assert.ok(!legs.some((l) => l.note?.includes('permit')), `${r.route} uses the permit road`);
+  // Siwa has no short road; nothing else may carry a warning.
+  for (const w of t.warnings) assert.ok(w.includes('Siwa') && w.includes('long day'), `${r.route}: ${w}`);
+}
+assert.equal(new Set(QUIZ_ROUTES.map((r) => r.route)).size, QUIZ_ROUTES.length);
+// Every combination of answers.
+const used = new Set<string>();
+for (const a of allAnswers()) {
+  const x = findMyEgypt(a);
+  const r = QUIZ_ROUTES.find((q) => q.route === x.route)!;
+  const hot = a.month >= 5 && a.month <= 9;
+  const ids = x.state.stops.map((s) => s.id);
+  used.add(x.route);
+  if (r.band !== a.days || !x.why.length) assert.fail(JSON.stringify(a));
+  if (hot && ids.some((p) => p === 'siwa' || p === 'bahariya' || p === 'fayoum')) assert.fail(`desert in summer: ${JSON.stringify(a)}`);
+  if (a.visit === 'first' && a.days !== '3-5' && !ids.includes('cairo')) assert.fail(`no Cairo: ${JSON.stringify(a)}`);
+  if (!a.interests.some((i) => r.fits.includes(i)) && !(hot && a.interests.length === 1 && a.interests[0] === 'desert')) assert.fail(`nothing they asked for: ${JSON.stringify(a)}`);
+}
+const couple = { who: 'couple', days: '6-9', month: 1, interests: ['temples', 'desert', 'food'], pace: 'balanced', stay: 'comfortable', visit: 'return' } as const;
+const demo = findMyEgypt({ ...couple, interests: [...couple.interests] });
+assert.equal(demo.state.stops.at(-1)!.id, 'cairo'); // the demo's answer to this ended in Siwa, with no way back
+assert.ok(demo.why.every((w) => !w.includes('leaves out')), demo.why.join(' ')); // Cairo has the pyramids
+assert.ok(findMyEgypt({ ...couple, month: 8, interests: ['desert'] }).why.some((w) => w.includes('too hot in August')));
+assert.equal(used.size, QUIZ_ROUTES.length, 'a route nobody can get');
 console.log('planner: ok');
