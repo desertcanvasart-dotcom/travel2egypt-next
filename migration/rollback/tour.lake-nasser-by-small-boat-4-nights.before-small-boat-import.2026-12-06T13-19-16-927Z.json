@@ -1,0 +1,121 @@
+{
+ "_createdAt": "2026-12-06T13:19:11Z",
+ "_id": "tour.lake-nasser-by-small-boat-4-nights",
+ "_rev": "S27191u2VJJSgaXGCzWUMV",
+ "_type": "tour",
+ "_updatedAt": "2026-12-06T13:19:11Z",
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58758",
+   "_type": "reference"
+  },
+  {
+   "_key": "city-2",
+   "_ref": "wp-page-56813",
+   "_type": "reference"
+  }
+ ],
+ "durationDays": 5,
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The Great Temple of Abu Simbel with its colossal Ramesses II statues beside Lake Nasser at sunrise."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Gran Templo de Abu Simbel con sus colosos de Ramsés II junto al lago Nasser al amanecer."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "夜明けのナセル湖畔、ラムセス2世の巨像が並ぶアブ・シンベル大神殿。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-dc1d24dfccdc888bedaeb69d701b48bc3c8d2b62-3000x2000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Ramesses II's colossi front the Great Temple of Abu Simbel above the waters of Lake Nasser."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Los colosos de Ramsés II presiden el Gran Templo de Abu Simbel sobre las aguas del lago Nasser."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ナセル湖の水辺にそびえる、ラムセス2世の巨像を擁するアブ・シンベル大神殿。"
+   }
+  ]
+ },
+ "migration": {
+  "createdAt": "2026-12-06T13:19:11.654Z",
+  "createdBy": "create-lake-nasser-small-boat-2026-12-06"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel-3-nights",
+   "_ref": "tour.lake-nasser-boat-safari-abu-simbel-to-aswan",
+   "_type": "reference"
+  }
+ ],
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "lake-nasser-by-small-boat-4-nights"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "lago-nasser-en-barco-pequeno-4-noches"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "kogata-boto-de-meguru-naseru-ko-4-haku"
+   }
+  }
+ ],
+ "theme": {
+  "_ref": "theme-adventure",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Lake Nasser by Small Boat: 4 Days from Abu Simbel to Aswan, Temples and the Desert Shore"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Lago Nasser en barco pequeño: 4 días de Abu Simbel a Asuán, templos y la orilla del desierto"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "小型ボートで巡るナセル湖：アブ・シンベルからアスワンへの4日間、神殿と砂漠の湖岸"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}
