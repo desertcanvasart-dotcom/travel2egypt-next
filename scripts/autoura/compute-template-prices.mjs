@@ -4,6 +4,7 @@
  *
  *   node scripts/autoura/compute-template-prices.mjs [--code T2E-DT-ASW-02[,…]] --out <file.json>
  *        [--as-of 2026-11-19T13:00:00Z]   # calibration: price with the rates + EUR/EGP rate of that moment
+ *   AUTOURA_DIR=<checkout> … — price with another Autoura checkout (default /Users/islamhussein/autoura-saas)
  *
  * Method (the website's rule = Autoura's publish rule, lib/publish/public-rate.ts):
  *   · engine: lib/auto-pricing-service.ts calculateMultiTierPricing(template, tenant, tiers, 2, isEu,
@@ -32,7 +33,8 @@ import { spawn } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
-const AUTOURA = '/Users/islamhussein/autoura-saas'
+// AUTOURA_DIR: another checkout (a worktree) of Autoura, e.g. to price with a branch before it is merged.
+const AUTOURA = process.env.AUTOURA_DIR || '/Users/islamhussein/autoura-saas'
 const TENANT = '11271ceb-709a-40ef-ba14-81cac60953a9'
 const LANGS = { en: 'English', es: 'Spanish', ja: 'Japanese' }
 const PAX = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -178,11 +180,15 @@ for (const t of templates) {
   row.autouraPublishComplete = Object.fromEntries(Object.keys(LANGS).map((l) => [l, per[l].best.autouraComplete]))
   const notes = [...new Set(Object.values(per).flatMap((p) => p.notes))]
   if (notes.length) row.notes = notes.map((n) => `Does not affect 1–8 travellers, but Autoura's Publish panel needs it: ${n}`)
-  // Website rule: flights are never in the price. The engine includes them; flag rather than guess.
-  const flights = [...new Set(Object.values(per).flatMap((p) => p.best.services.filter((s) => s.type === 'flight').map((s) => `${s.name} (cost €${s.line.toFixed(2)}${s.perPax ? ' per person' : ''})`)))]
-  if (flights.length) (row.notes ??= []).push(`The engine's figure INCLUDES a flight, which the website never sells in the price: ${flights.join('; ')}. Remove it from the template, or subtract it (× 1.30 margin) before publishing.`)
+  // Website rule: flights are never in the price. Autoura leaves them out itself when the company's public price
+  // is land-only (Settings → Pricing → Flights in the public price: Not included; migration 482) — the flight
+  // stays in the programme, its airport assistance stays in the price. A fare still IN the price means the
+  // setting is off: say so, never subtract it here.
+  const flights = [...new Set(Object.values(per).flatMap((p) => p.best.services.filter((s) => s.type === 'flight' && !s.excluded && s.line > 0).map((s) => `${s.name} (cost €${s.line.toFixed(2)}${s.perPax ? ' per person' : ''})`)))]
+  if (flights.length) (row.notes ??= []).push(`The engine's figure INCLUDES a flight, which the website never sells in the price: ${flights.join('; ')}. In Autoura, set Settings → Pricing → Flights in the public price to Not included.`)
+  if (flights.length) { for (const l of Object.keys(LANGS)) row.prices[l] = null; row.missing.push('A flight fare is in the price (see notes); not synced until the public price is land-only.') }
   // What the 2-traveller price is made of (other-passport basis, chosen/closest tier), per language.
-  row.lines = Object.fromEntries(Object.keys(LANGS).map((l) => [l, per[l].best.services.map((s) => ({ day: s.day, type: s.type, name: s.name, qty: s.qty, costEur: Math.round(s.line * 10000) / 10000, perPerson: s.perPax, ...(s.unpriced ? { unpriced: true, issue: s.issue } : {}) }))]))
+  row.lines = Object.fromEntries(Object.keys(LANGS).map((l) => [l, per[l].best.services.map((s) => ({ day: s.day, type: s.type, name: s.name, qty: s.qty, costEur: Math.round(s.line * 10000) / 10000, perPerson: s.perPax, ...(s.excluded ? { excluded: true } : {}), ...(s.unpriced ? { unpriced: true, issue: s.issue } : {}) }))]))
   result.push(row)
 }
 
