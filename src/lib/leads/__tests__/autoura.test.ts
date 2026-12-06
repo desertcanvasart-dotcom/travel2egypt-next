@@ -23,7 +23,7 @@ const lead: LeadInput = {
   travelMonth: '2027-03', startDate: null, endDate: null, days: null, adults: 2, children: 1, childAges: '9',
   budget: null, notes: 'Anniversary', tourSlug: 'nile-8', tourTitle: 'Nile 8 days', pagePath: '/en/tours/nile-8',
   utm: { utm_source: 'google' }, estimatedTotal: 1200, estimatedCurrency: 'EUR', journey: null, formLocation: 'home_hero',
-  interest: null, landingPage: null, referrerDomain: null, styleAnswer: ['culture', 'relaxed'], enquiryType: null, departure: null,
+  interest: null, landingPage: '/guide', referrerDomain: 'chatgpt.com', styleAnswer: ['culture', 'relaxed'], enquiryType: null, departure: null,
 };
 
 async function run() {
@@ -36,6 +36,7 @@ async function run() {
   const body = toAutouraLead('T2E-ABC234', lead, { brand: 'travel2egypt', site: 'https://travel2egypt.org', budgetLabel: null, journeyLabel: null });
   eq([body.brand, body.reference, body.email, body.adults, body.children], ['travel2egypt', 'T2E-ABC234', 'jane@example.com', 2, 1], 'body fields');
   eq([body.tour_url, body.page_url, body.estimate], ['https://travel2egypt.org/nile-8', 'https://travel2egypt.org/en/tours/nile-8', '1200 EUR'], 'body urls + estimate');
+  eq([body.landing_page, body.referrer_domain], ['/guide', 'chatgpt.com'], 'first page + referrer');
 
   // Sending: signed over the exact bytes; retries on 5xx; stops on 4xx.
   const calls: Array<{ headers: Record<string, string>; body: string }> = [];
