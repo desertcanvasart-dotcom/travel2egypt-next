@@ -129,7 +129,7 @@ El lado vivo de Tebas. Karnak, ampliado por casi todos los faraones a lo largo d
 ### Día 9 · Luxor → Hurghada
 **Hacia el este, a través del desierto, hasta el mar**
 
-El viaje de Luxor a Hurghada dura de tres a cuatro horas por el desierto oriental, meseta de caliza y luego las colinas de granito del mar Rojo. Te instalas en tu resort todo incluido. Tras ocho días de madrugones, el resto del día es tuyo.
+El viaje de Luxor a Hurghada dura de cuatro a cinco horas por el desierto oriental, meseta de caliza y luego las colinas de granito del mar Rojo. Te instalas en tu resort todo incluido. Tras ocho días de madrugones, el resto del día es tuyo.
 
 **Noche:** resort en Hurghada, todo incluido
 **Comidas:** desayuno · almuerzo · cena
@@ -166,11 +166,11 @@ Una mañana libre y, por la tarde, el desierto oriental a su manera: una visita 
 ### Día 12 · Hurghada → Sharm el-Sheij
 **Cruzando el mar Rojo por aire**
 
-Un vuelo a Sharm el-Sheij, en la punta de la península del Sinaí. Es más desarrollada e internacional que Hurghada, y Ras Mohamed, un parque marino protegido justo al sur, es conocido por los buceadores de todo el mundo. El resto del día es libre.
+Dos vuelos cortos, con escala en El Cairo, te llevan a Sharm el-Sheij, en la punta de la península del Sinaí. Es más desarrollada e internacional que Hurghada, y Ras Mohamed, un parque marino protegido justo al sur, es conocido por los buceadores de todo el mundo. Lo que quede del día es libre.
 
 **Noche:** resort en Sharm el-Sheij
 **Comidas:** desayuno
-**Traslados:** vuelo interno Hurghada → Sharm el-Sheij · traslados privados
+**Traslados:** vuelos internos Hurghada → El Cairo y El Cairo → Sharm el-Sheij · traslados privados
 **Ritmo:** tranquilo
 
 ---
@@ -284,7 +284,7 @@ Desayuno y traslado al aeropuerto de El Cairo.
 
 **No incluido**
 - Vuelos internacionales
-- Vuelos internos El Cairo → Abu Simbel, Abu Simbel → Asuán y Hurghada → Sharm el-Sheij: se cotizan aparte, porque las tarifas cambian según la temporada
+- Vuelos internos El Cairo → Abu Simbel, Abu Simbel → Asuán, Hurghada → El Cairo y El Cairo → Sharm el-Sheij: se cotizan aparte, porque las tarifas cambian según la temporada
 - Visado de Egipto
 - Propinas
 - Bebidas en el barco y fuera del plan todo incluido

@@ -129,7 +129,7 @@ The living side of Thebes. Karnak, expanded by nearly every pharaoh over some 1,
 ### Day 9 · Luxor → Hurghada
 **East across the desert to the sea**
 
-The drive from Luxor to Hurghada takes three to four hours across the Eastern Desert, limestone plateau and then the granite Red Sea Hills. You check in to your all-inclusive resort. After eight days of early starts, the rest of the day is yours.
+The drive from Luxor to Hurghada takes four to five hours across the Eastern Desert, limestone plateau and then the granite Red Sea Hills. You check in to your all-inclusive resort. After eight days of early starts, the rest of the day is yours.
 
 **Overnight:** Red Sea resort, Hurghada, all-inclusive
 **Meals:** Breakfast · lunch · dinner
@@ -166,11 +166,11 @@ A free morning, then an afternoon in the Eastern Desert on its own terms: a visi
 ### Day 12 · Hurghada → Sharm El Sheikh
 **Across the Red Sea by air**
 
-A flight to Sharm El Sheikh, at the tip of the Sinai Peninsula. It is more developed and more international than Hurghada, and Ras Mohammed, a protected marine park just to the south, is known to divers around the world. The rest of the day is free.
+Two short flights, changing in Cairo, take you to Sharm El Sheikh, at the tip of the Sinai Peninsula. It is more developed and more international than Hurghada, and Ras Mohammed, a protected marine park just to the south, is known to divers around the world. Whatever is left of the day is free.
 
 **Overnight:** Red Sea resort, Sharm El Sheikh
 **Meals:** Breakfast
-**Travel:** Domestic flight Hurghada → Sharm El Sheikh · private transfers
+**Travel:** Domestic flights Hurghada → Cairo and Cairo → Sharm El Sheikh · private transfers
 **Pace:** Easy
 
 ---
@@ -284,7 +284,7 @@ Breakfast, and the transfer to Cairo airport.
 
 **Not included**
 - International flights
-- Domestic flights Cairo → Abu Simbel, Abu Simbel → Aswan and Hurghada → Sharm El Sheikh: quoted separately, as fares change with the season
+- Domestic flights Cairo → Abu Simbel, Abu Simbel → Aswan, Hurghada → Cairo and Cairo → Sharm El Sheikh: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks on the ship and outside the all-inclusive plan
