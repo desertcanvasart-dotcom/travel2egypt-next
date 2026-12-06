@@ -2396,8 +2396,8 @@ export const tourLandingBySlugQuery = (locale: Locale) => groq`
     // auto-filtered list when set — any type × mode, in the editor's order
     // (implemented 2026-11-14 for the Christmas & New Year landing).
     "tours": select(
-      count(relatedTours[@->_id != null && !(@->_id in path("drafts.**"))]) > 0 =>
-        relatedTours[]->{
+      count(relatedTours[@->_id != null && @->hidden != true && !(@->_id in path("drafts.**"))]) > 0 =>
+        relatedTours[@->hidden != true]->{
       _id, type, tourMode, durationDays, durationHours, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)}, "groupBands": ${groupBands(locale)},
       "enSlug": slug[_key=="en"][0].value.current,
       "cities": cities[]->{ _id, "name": ${localizedField('name', locale)}, "slug": ${localizedSlug('slug', locale)}, "enSlug": slug[_key=="en"][0].value.current },
@@ -2410,8 +2410,10 @@ export const tourLandingBySlugQuery = (locale: Locale) => groq`
         "alt": coalesce(alt[_key=="${locale}"][0].value, alt[_key=="en"][0].value)
       }
     },
+      // Retired (hidden) tours are never listed: their URLs are 301s.
       *[
       _type == "tour" &&
+      hidden != true &&
       !(_id in path("drafts.**")) &&
       (
         // Discriminator filter:
