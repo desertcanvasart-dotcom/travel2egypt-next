@@ -1,0 +1,2057 @@
+{
+ "_createdAt": "2026-05-28T11:45:20Z",
+ "_id": "tour.day-tour-to-karnak-luxor-temples-luxor-museum",
+ "_rev": "S27191u2VJJSgaXGCzTnnv",
+ "_system": {
+  "base": {
+   "id": "tour.day-tour-to-karnak-luxor-temples-luxor-museum",
+   "rev": "B7L5bIbjR2v02KBAZGMcdQ"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-12-06T12:45:39Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Adults who want the East Bank done properly — Karnak's accumulated 1,500 years, Luxor Temple's continuous sacred use, and a museum that edits the story rather than overwhelming it"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Adultos que quieren la orilla oriental tratada en profundidad: los 1.500 años acumulados de Karnak, el uso sagrado continuo del templo de Luxor y un museo que edita el relato en lugar de saturarlo"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "カルナック、ルクソール神殿、そして博物館を、急がず一日でじっくり読み解きたい大人の旅人"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "One Day on the East Bank: Karnak, Luxor Temple & the Luxor Museum"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor is not a city that requires imagination to appreciate. The monuments are simply there — enormous, intact, and on a scale that still takes adjusting to. This eight-hour tour covers the three strongest reasons to spend a day on the east bank: the Karnak complex, Luxor Temple, and the Luxor Museum. Together they form the most coherent single-day argument for why the ancient Egyptians built the way they did, and why the city they called Waset held the centre of Egyptian religious life for more than a thousand years."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour is pitched at adults with a genuine interest in ancient history. If you want a quick photograph rather than an explanation, this day will feel long. It’s built for people who want a guide who can explain why a hypostyle hall was built to that proportion, what a pylon actually communicated to a visitor arriving by boat, and how the statuary in the museum connects to the temples you have just walked through. The pace is full but not punishing. You will be on your feet for most of the morning and into early afternoon, across two outdoor complexes and one museum, before finishing in time to spend the evening on your own terms."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "A note on timing: Luxor in summer is brutally hot by mid-morning. The tour begins early for good reason. Treat the early start as part of the deal, not an inconvenience."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "This is a private tour, operated for your party alone — never shared with other guests. Because it is private, it runs for as few as one traveller, with no minimum group size and no waiting on other bookings; larger parties are accommodated in a suitable vehicle. A private, air-conditioned vehicle, a licensed Egyptologist guide in your language, and one bottle of mineral water per person are included."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "The tour comes in three tiers, so you only pay for what you want: a "
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": " package (private vehicle, guide, water, and all logistics); "
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + Entrance Fees"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " (the same, plus entry to all three sites); and "
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + Entrance Fees & Lunch"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": " (those entrance fees plus a midday meal). Egyptian entrance fees are revised often, so keeping them separate keeps the base fare honest. Tier prices are shown at booking."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "The Route"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "The day opens at Karnak — and rightly so, because few sites prepare you for what this complex turns out to be. Most visitors arrive expecting a temple. What they find is closer to a religious city, accumulated across roughly 1,500 years from the Middle Kingdom through the Ptolemaic period. The dominant structure is the Precinct of Amun-Ra, entered through a sequence of pylons that increase in age as you move inward — the outermost, First Pylon, was begun under the Thirtieth Dynasty and never fully completed, which means the raw mudbrick ramps used to raise it are still partially visible. Behind it lies the Great Hypostyle Hall, built principally under Seti I and his son Ramses II in the thirteenth century BC: 134 sandstone columns arranged in 16 rows, the central columns rising to nearly 21 metres. The scale is not rhetorical. It genuinely requires adjustment."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Beyond the Hypostyle Hall, the complex deepens — obelisks raised by Thutmose I and Hatshepsut, a sacred lake, the Festival Temple of Thutmose III tucked at the rear, its unusual tent-pole columns reflecting the king's military campaigns in Canaan. Your Egyptologist guide will calibrate how deeply you move into the complex based on the group's pace and interest, but Karnak repays time. An hour feels preliminary; two hours begins to feel proportionate."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "From Karnak, the tour moves south along what was once the Avenue of Sphinxes — the 2.7-kilometre processional road connecting the two great temples of ancient Thebes, lined with ram-headed sphinxes at the Karnak end and human-headed sphinxes near Luxor Temple. Excavation and restoration of the avenue was completed in 2021; walking even a section of it changes how you understand the relationship between the two sites."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor Temple itself is a study in what happens when successive pharaohs each want to leave their mark on a working sacred space. The core of the structure was raised by Amenhotep III in the fourteenth century BC, but Ramses II added substantially to the entrance — including a pylon decorated with scenes from the Battle of Kadesh and, originally, two obelisks and six colossal statues of himself. One obelisk still stands; the other has been in the Place de la Concorde in Paris since 1836. The mosque of Abu Haggag sits embedded in the northeast corner of the complex, built when the temple precinct had silted up to roof level — a visual reminder that Luxor Temple was not rediscovered so much as it never fully disappeared from use. The coexistence of pharaonic stonework, Roman alterations, and a working mosque is not a curiosity but a fact of the site's continuous occupation."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon concludes at the Luxor Museum, a small, exceptionally well-curated institution on the Corniche, opened in 1975 and expanded in the 1990s. Where the Cairo Museum overwhelms, the Luxor Museum edits. The permanent collection concentrates on New Kingdom material from Thebes, displayed at a pace that allows each object to register properly. Among the highlights: the reconstructed Akhenaten wall from a dismantled Aten temple at Karnak, showing the heretic king in his characteristic elongated style; the cache of statuary discovered beneath the Luxor Temple courtyard in 1989, including a polished quartzite figure of Amenhotep III in near-perfect condition; and military equipment and chariots from the reigns of Ahmose I and Thutmose III. If the temples have left you with questions about how these kings actually lived and fought, the museum tends to answer them."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "The day ends with a complimentary walk through Luxor’s local market."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "That is not a selling point. It is simply true."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "The concierge can sequence the day to avoid the midday heat at Karnak’s open courts."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día en la orilla oriental: Karnak, templo de Luxor y Museo de Luxor"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "La jornada privada que articula los tres argumentos más sólidos para entender por qué Tebas fue, durante más de mil años, el centro religioso de Egipto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor no es una ciudad que pida imaginación al visitante. Los monumentos están sencillamente ahí —enormes, intactos y a una escala a la que todavía cuesta acostumbrarse—. Este tour de ocho horas cubre las tres razones más sólidas para dedicar un día a la orilla oriental: el complejo de Karnak, el templo de Luxor y el Museo de Luxor. Juntos componen el argumento más coherente que puede ofrecerse en una sola jornada sobre la manera en que los antiguos egipcios construían y sobre por qué la ciudad que llamaron Waset sostuvo el corazón de la vida religiosa egipcia durante más de un milenio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "El recorrido está pensado para adultos con un interés genuino en la historia antigua. Si busca una foto rápida más que una explicación, este día se le hará largo. Está pensado para viajeros que esperan de su guía la capacidad de explicar por qué una sala hipóstila se construyó con esa proporción concreta, qué transmitía en realidad un pilono al visitante que llegaba en barca y cómo la estatuaria del museo enlaza con los templos por los que se acaba de caminar. El ritmo es pleno, sin llegar a castigar. Estará usted de pie buena parte de la mañana y entrada la tarde, entre dos complejos al aire libre y un museo, antes de cerrar con tiempo para administrar la velada por su cuenta."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Una observación sobre el horario: en Luxor, el verano resulta brutalmente caluroso desde media mañana. El tour arranca temprano por una razón concreta. La salida madrugadora forma parte del trato, no es un inconveniente."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Se trata de un tour estrictamente privado, operado en exclusiva para su grupo y nunca compartido con otros viajeros. Por su carácter privado, opera desde un único viajero, sin tamaño mínimo de grupo y sin esperar otras reservas; los grupos más amplios se acomodan en un vehículo adecuado. Se incluyen un vehículo privado con aire acondicionado, un guía egiptólogo licenciado en su idioma y una botella de agua mineral por persona."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "Se ofrece en tres niveles, para pagar solo por lo que se desea: un nivel "
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": " (vehículo privado, guía, agua y toda la logística); "
+      },
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + entradas"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": " (lo anterior más el acceso a los tres yacimientos); y "
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Base + entradas y almuerzo"
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": " (las entradas más una comida al mediodía). Las tarifas egipcias se revisan con frecuencia, y mantenerlas separadas evita inflar el precio base. Los precios por nivel se confirman en el momento de reservar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "La ruta"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "El día arranca en Karnak, y con razón, porque pocos yacimientos preparan al visitante para lo que este complejo termina por revelar. La mayoría de los viajeros llega esperando un templo. Lo que encuentran se parece más a una ciudad religiosa, acumulada a lo largo de unos 1.500 años, desde el Imperio Medio hasta el periodo ptolemaico. La estructura dominante es el Recinto de Amón-Ra, al que se accede por una secuencia de pilonos cuya antigüedad aumenta a medida que se avanza hacia el interior: el más exterior, el Primer Pilono, se inició bajo la dinastía XXX y nunca llegó a completarse, de modo que las rampas de adobe utilizadas para levantarlo todavía resultan parcialmente visibles. Detrás se abre la Gran Sala Hipóstila, levantada principalmente bajo Seti I y su hijo Ramsés II en el siglo XIII a. C.: 134 columnas de arenisca dispuestas en 16 filas, con las columnas centrales que alcanzan los 21 metros. La escala no es retórica. Exige, literalmente, un ajuste de mirada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Más allá de la Sala Hipóstila, el complejo se profundiza: los obeliscos levantados por Tutmosis I y Hatshepsut, el lago sagrado, el Templo de la Fiesta de Tutmosis III escondido al fondo, cuyas columnas inusuales en forma de mástil de tienda evocan las campañas militares del rey en Canaán. Su guía egiptólogo calibrará hasta dónde se entra en el complejo según el ritmo y los intereses del grupo, pero Karnak recompensa el tiempo. Una hora resulta preliminar; dos horas empiezan a parecer proporcionadas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Desde Karnak, el tour avanza hacia el sur por lo que en su día fue la Avenida de las Esfinges, los 2,7 kilómetros de vía procesional que conectaban los dos grandes templos de la antigua Tebas, flanqueados por esfinges con cabeza de carnero en el extremo de Karnak y por esfinges con cabeza humana cerca del templo de Luxor. La excavación y restauración de la avenida concluyó con la reapertura ceremonial de noviembre de 2021; recorrer aunque solo sea un tramo cambia la manera de entender la relación entre los dos templos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El propio templo de Luxor es un estudio de lo que ocurre cuando faraones sucesivos quieren dejar su huella en un espacio sagrado activo. El núcleo de la estructura lo levantó Amenhotep III en el siglo XIV a. C., pero Ramsés II amplió de modo sustancial la entrada, incluido un pilono decorado con escenas de la batalla de Qadesh y, en origen, dos obeliscos y seis colosos suyos. Uno de los obeliscos sigue en pie; el otro se encuentra desde 1836 en la plaza de la Concordia, en París. La mezquita de Abu Haggag se inscribe en el ángulo nororiental del recinto, construida cuando el templo se había rellenado de aluvión hasta el nivel del techo: un recordatorio visual de que el templo de Luxor no fue tanto redescubierto como nunca abandonado del todo. La convivencia entre la cantería faraónica, las modificaciones romanas y una mezquita aún en funcionamiento no es una curiosidad, sino un dato concreto de la ocupación continua del lugar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde se cierra en el Museo de Luxor, una institución pequeña y excepcionalmente bien curada situada sobre la Corniche, inaugurada en 1975 y ampliada en los años noventa. Donde el Museo de El Cairo abruma, el de Luxor edita. La colección permanente se concentra en el material del Imperio Nuevo procedente de Tebas, expuesto a un ritmo que permite que cada pieza se registre como corresponde. Entre los puntos destacados: el muro de Akenatón reconstruido a partir de un templo de Atón desmantelado en Karnak, que muestra al rey hereje en su característico estilo alargado; el escondrijo de estatuaria descubierto bajo el patio del templo de Luxor en 1989, con una figura pulida en cuarcita de Amenhotep III en estado casi perfecto; y el equipamiento militar y los carros de los reinados de Ahmose I y Tutmosis III. Si los templos han dejado abiertas preguntas sobre cómo vivían y guerreaban estos reyes, el museo tiende a responderlas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "El día termina con un paseo de regalo por el mercado local de Luxor."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Eso no es un argumento de venta. Es, sencillamente, un hecho."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "El concierge puede ordenar el día para evitar el calor de mediodía en los patios abiertos de Karnak."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000042",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "東岸で過ごす一日：カルナック、ルクソール神殿、そしてルクソール博物館"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソールは、その良さを味わうのに想像力を要する街ではありません。記念建造物はただそこにあります——巨大で、無傷で、いまなお目が慣れるまでに時間のかかる規模です。この8時間のデイツアーは、東岸で一日を過ごすべき三つの最も有力な理由を取り込みます——カルナック複合体、ルクソール神殿、そしてルクソール博物館です。この三つは合わせて、古代エジプト人がなぜあのような造り方をしたのか、そして彼らがワセトと呼んだ街がなぜ千年以上にわたってエジプトの宗教生活の中心を占めたのかについて、一日でなしうる最も筋の通った論証を形づくります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "このツアーは、古代史に真の関心をもつ大人に向けられています。解説よりも手早く写真を撮りたい方には、この一日は長く感じられるでしょう。このツアーが向いているのは、列柱室がなぜその比率で築かれたのか、塔門が船で到着する訪問者に実際に何を伝えていたのか、そして博物館の彫像が、たったいま歩いてきた神殿群とどう結びつくのかを説明できるガイドを求める方々です。ペースは充実していますが、過酷ではありません。午前の大半から午後のはやい時刻にかけて、二つの屋外複合体と一つの博物館を、歩きづめで過ごし、そのあとは夕方をご自身のやり方で過ごせるよう、ちょうどよく終えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "時間についての注記です。ルクソールの夏は、午前なかばにはすでに容赦なく暑くなります。ツアーが早くに始まるのには十分な理由があります。早い出発は、不都合ではなく、取り決めの一部としてお受け止めください。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "行程"
+      }
+     ],
+     "markDefs": [],
+     "style": "h4"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "一日はカルナックに始まります——それは正しいことです。この複合体が結局いったい何であるのかに、前もって備えさせてくれる遺跡はほとんどないからです。大半の訪問者は神殿を予期して到着します。彼らが見いだすのは、宗教都市にこそ近いもので、中王国からプトレマイオス朝の時代まで、およそ1,500年にわたって積み重ねられたものです。中心をなす構造物はアメン・ラー神域で、内へ進むほどに古くなる一連の塔門を抜けて入ります——最も外側の第一塔門は第三十王朝のもとで着工されながら完全には仕上げられず、つまりそれを立ち上げるために用いられた剥き出しの日干し煉瓦の傾斜路が、いまも部分的に見えています。その奥に大列柱室が横たわり、主としてセティ1世とその子ラムセス2世のもとで紀元前13世紀に築かれました——134本の砂岩の柱が16列に並び、中央の柱は21メートル近くまでそびえます。この規模は誇張ではありません。文字どおり、目の慣らしを要するのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "大列柱室の先で、複合体はさらに深まります——トトメス1世とハトシェプストが立てたオベリスク、聖なる湖、そして後方にひっそりと収まったトトメス3世の祝祭殿です。その風変わりなテントの支柱を模した柱は、王のカナンでの軍事遠征を映しています。エジプト学ガイドは、ご一行のペースと関心に応じて、どこまで深く複合体に分け入るかを加減しますが、カルナックは時間に報います。1時間では序の口に感じられ、2時間でようやくほどよく感じられはじめます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "カルナックから、ツアーはかつてのスフィンクス参道に沿って南へ進みます——古代テーベの二つの大神殿を結ぶ2.7キロメートルの行進路で、カルナック側では雄羊の頭をもつスフィンクスが、ルクソール神殿の近くでは人の頭をもつスフィンクスが、両側に並びます。参道の発掘と修復は2021年11月の式典で公開されました。その一部だけでも歩けば、二つの遺跡の関係についての理解が変わります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソール神殿そのものは、歴代のファラオがそれぞれ、機能している聖なる空間に自らの印を残そうとするときに何が起こるかの一研究です。構造の核は紀元前14世紀にアメンホテプ3世が立てましたが、ラムセス2世が入口に大きく加えました——カデシュの戦いの場面で飾られた塔門、そして当初は二基のオベリスクと自身の六体の巨像を含みます。一基のオベリスクはいまも立っており、もう一基は1836年以来パリのコンコルド広場にあります。アブ・ハッガーグのモスクは複合体の北東の隅に埋め込まれて建っており、神殿の境内が屋根の高さまで埋もれたときに建てられました——ルクソール神殿が再発見されたというより、むしろ使われることをすっかりやめはしなかったことを、視覚的に思い起こさせます。ファラオ時代の石造り、ローマの改変、そして機能しているモスクの共存は、好奇の的ではなく、この遺跡が継続して占有されてきたことのひとつの事実です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "午後はルクソール博物館で締めくくられます。コルニッシュ沿いにある、小ぶりながら格別によく管理された施設で、1975年に開館し、1990年代に拡張されました。カイロ博物館が圧倒するところを、ルクソール博物館は刈り込みます。常設展示はテーベの新王国時代の資料に集中し、一点一点がきちんと心にとどまるペースで並べられています。見どころのなかには——カルナックの解体されたアテン神殿から復元されたアクエンアテンの壁があり、異端の王をその特徴的な引き伸ばされた様式で示しています。1989年にルクソール神殿の中庭の地下で発見された彫像の隠し場所もあり、磨かれた珪岩のアメンホテプ3世像を含みます。そしてアハメス1世とトトメス3世の治世の軍装と戦車もあります。これらの王が実際にどう生き、どう戦ったのかについて神殿があなたに問いを残したなら、博物館はおおむねそれに答えてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "一日の締めくくりは、ルクソールの地元の市場の散策です。この散策は私たちからのサービスです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "それは売り文句ではありません。ただ、そうなのです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "東岸の三つの遺跡をどんなペースで結ぶか、博物館にどれだけ時間を割くか、夜のルクソール神殿への再訪を加えるか——コンシェルジュが、お客様の関心の強さに合わせて一日を組みます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": ""
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "_key": "city-1",
+   "_ref": "wp-page-58877",
+   "_type": "reference"
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Three great monuments in eight hours is a full plate, and Karnak alone could swallow a morning. Because the day is yours, the order and the dwell times bend to your party — more temple, less museum, or the reverse. Tell our concierge where the West Bank sits in your plans and we'll place this day accordingly."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Tres grandes monumentos en ocho horas es un plato fuerte, y Karnak por sí solo puede llenar una mañana. Como el día es tuyo, el orden y los tiempos se ajustan a tu grupo — más templo, menos museo, o al revés. Dile a nuestro concierge dónde encaja la orilla oeste en tus planes y colocaremos este día en su sitio."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "8時間で三つの大遺跡を巡る一日は、決して軽くありません——カルナックだけでも午前が埋まるほどです。完全プライベートですから、順序も滞在時間もご一行の関心に合わせて組み替えられます。西岸をいつ訪れるご予定か、コンシェルジュにお聞かせください。この一日を旅程の最適な位置に据えます。"
+  }
+ ],
+ "customisationOptions": [
+  {
+   "_key": "kmopt1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Spend longer in the temples or longer in the museum"
+  },
+  {
+   "_key": "kmopt2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Tell us when your West Bank day is, and we’ll place this one around it"
+  },
+  {
+   "_key": "kmopt1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Pasa más tiempo en los templos o en el museo"
+  },
+  {
+   "_key": "kmopt2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Dinos qué día haces la orilla oeste, y colocaremos este en torno a él"
+  },
+  {
+   "_key": "kmopt1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "神殿を長めにするか、博物館を長めにするか選べます"
+  },
+  {
+   "_key": "kmopt2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "西岸の見学日をお知らせいただければ、それに合わせてこの日を組み込みます"
+  }
+ ],
+ "dayTimeline": [
+  {
+   "_key": "dt-en-1",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Karnak and Luxor Temple",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Your driver and Egyptologist collect you early.",
+     "title": "Pickup from your hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-karnak-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Karnak"
+      },
+      {
+       "_key": "x121",
+       "_type": "dayTourSite",
+       "name": "Great Hypostyle Hall"
+      },
+      {
+       "_key": "x122",
+       "_type": "dayTourSite",
+       "name": "Sacred Lake"
+      },
+      {
+       "_key": "x123",
+       "_type": "dayTourSite",
+       "name": "Festival Temple of Thutmose III"
+      }
+     ],
+     "text": "Less a temple than a religious city, built over roughly 1,500 years. You enter the Precinct of Amun-Ra through pylons that grow older as you move in, to the Great Hypostyle Hall of Seti I and Ramses II: 134 sandstone columns in 16 rows, the central ones nearly 21 metres high. Beyond it lie the obelisks of Thutmose I and Hatshepsut, the sacred lake and the Festival Temple of Thutmose III. An hour here feels preliminary; two begins to feel right.",
+     "title": "Karnak"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Avenue of Sphinxes"
+      }
+     ],
+     "text": "The 2.7-kilometre processional road between Karnak and Luxor Temple, lined with ram-headed sphinxes at one end and human-headed ones at the other, reopened in 2021 after excavation and restoration. Walking a section of it shows how the two temples belonged together.",
+     "title": "The Avenue of Sphinxes"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Luxor Temple"
+      },
+      {
+       "_key": "x141",
+       "_type": "dayTourSite",
+       "name": "Mosque of Abu Haggag"
+      }
+     ],
+     "text": "Built mainly under Amenhotep III and extended by Ramses II, whose entrance pylon carries the Battle of Kadesh. Of the two obelisks that stood in front of it, one remains; the other has been in the Place de la Concorde in Paris since 1836. The mosque of Abu Haggag sits in the north-east corner, built when the precinct had silted up to roof level. The temple never entirely went out of use.",
+     "title": "Luxor Temple"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-2",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Lunch",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Drinks aren’t included.",
+     "title": "Lunch at a local restaurant (included)"
+    }
+   ]
+  },
+  {
+   "_key": "dt-en-3",
+   "_type": "dayTourPeriod",
+   "lang": "en",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "The Luxor Museum and the market",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-museum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Luxor Museum"
+      }
+     ],
+     "text": "Small, and carefully edited: where the Cairo museum overwhelms, this one lets each object register. Look for the reconstructed Akhenaten wall from a dismantled Aten temple at Karnak; the statues found beneath Luxor Temple’s courtyard in 1989, among them a polished quartzite Amenhotep III in near-perfect condition; and the chariots and weapons from the reigns of Ahmose I and Thutmose III.",
+     "title": "The Luxor Museum"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "name": "Luxor market"
+      }
+     ],
+     "text": "To finish, a walk through the town’s market, with its spices, fabrics and everyday trade: the living city around the temples. The visit is our gift; anything you buy is your own.",
+     "title": "Luxor’s local market (complimentary)"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "text": "In the afternoon, with the evening yours.",
+     "title": "Back to your hotel"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-1",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "Karnak y el templo de Luxor",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "Tu conductor y tu egiptólogo te recogen temprano.",
+     "title": "Recogida en tu hotel"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-karnak-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Karnak"
+      },
+      {
+       "_key": "x121",
+       "_type": "dayTourSite",
+       "name": "Gran Sala Hipóstila"
+      },
+      {
+       "_key": "x122",
+       "_type": "dayTourSite",
+       "name": "Lago Sagrado"
+      },
+      {
+       "_key": "x123",
+       "_type": "dayTourSite",
+       "name": "Templo de los Festivales de Tutmosis III"
+      }
+     ],
+     "text": "Más que un templo, una ciudad religiosa, construida a lo largo de unos 1500 años. Entras en el recinto de Amón-Ra por pilonos que son más antiguos a medida que avanzas, hasta la Gran Sala Hipóstila de Seti I y Ramsés II: 134 columnas de arenisca en 16 filas, las centrales de casi 21 metros de altura. Más allá están los obeliscos de Tutmosis I y Hatshepsut, el lago sagrado y el templo de los Festivales de Tutmosis III. Una hora aquí parece solo un aperitivo; con dos empieza a sentirse justo.",
+     "title": "Karnak"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "Avenida de las Esfinges"
+      }
+     ],
+     "text": "El camino procesional de 2,7 kilómetros entre Karnak y el templo de Luxor, flanqueado por esfinges con cabeza de carnero en un extremo y con cabeza humana en el otro, reabierto en 2021 tras su excavación y restauración. Recorrer a pie un tramo muestra cómo ambos templos formaban un todo.",
+     "title": "La Avenida de las Esfinges"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Templo de Luxor"
+      },
+      {
+       "_key": "x141",
+       "_type": "dayTourSite",
+       "name": "Mezquita de Abu Haggag"
+      }
+     ],
+     "text": "Construido sobre todo bajo Amenhotep III y ampliado por Ramsés II, cuyo pilono de entrada narra la batalla de Qadesh. De los dos obeliscos que se alzaban delante, queda uno; el otro está en la plaza de la Concordia de París desde 1836. La mezquita de Abu Haggag ocupa la esquina noreste, construida cuando el recinto estaba cubierto de sedimentos hasta la altura del techo. El templo nunca dejó del todo de usarse.",
+     "title": "El templo de Luxor"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-2",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "Almuerzo",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "Las bebidas no están incluidas.",
+     "title": "Almuerzo en un restaurante local (incluido)"
+    }
+   ]
+  },
+  {
+   "_key": "dt-es-3",
+   "_type": "dayTourPeriod",
+   "lang": "es",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "El Museo de Luxor y el mercado",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-museum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "Museo de Luxor"
+      }
+     ],
+     "text": "Pequeño y cuidadosamente seleccionado: si el museo de El Cairo abruma, este deja que cada objeto cuente. Busca el muro reconstruido de Akenatón, procedente de un templo de Atón desmantelado en Karnak; las estatuas halladas bajo el patio del templo de Luxor en 1989, entre ellas un Amenhotep III de cuarcita pulida en un estado casi perfecto; y los carros y las armas de los reinados de Ahmose I y Tutmosis III.",
+     "title": "El Museo de Luxor"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "name": "Mercado de Luxor"
+      }
+     ],
+     "text": "Para terminar, un paseo por el mercado de la ciudad, con sus especias, sus telas y su comercio de todos los días: la ciudad viva que rodea los templos. La visita es un regalo nuestro; lo que compres corre de tu cuenta.",
+     "title": "El mercado local de Luxor (de regalo)"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "text": "Por la tarde, con la noche para ti.",
+     "title": "Regreso a tu hotel"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-1",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "morning",
+   "periodLabel": "カルナック神殿とルクソール神殿",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s1-1",
+     "_type": "dayTourStop",
+     "text": "ドライバーとエジプト学ガイドが、早朝にお迎えにあがります。",
+     "title": "ホテルでのお迎え"
+    },
+    {
+     "_key": "s1-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x120",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-karnak-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "カルナック神殿"
+      },
+      {
+       "_key": "x121",
+       "_type": "dayTourSite",
+       "name": "大列柱室"
+      },
+      {
+       "_key": "x122",
+       "_type": "dayTourSite",
+       "name": "聖なる池"
+      },
+      {
+       "_key": "x123",
+       "_type": "dayTourSite",
+       "name": "トトメス3世の祝祭殿"
+      }
+     ],
+     "text": "神殿というより宗教都市で、約1,500年をかけて築かれました。アメン・ラーの神域へは、奥へ進むほど古くなる塔門をくぐって入り、セティ1世とラムセス2世の大列柱室へ。砂岩の柱134本が16列に並び、中央の柱は高さ約21メートルに達します。その先には、トトメス1世とハトシェプスト女王のオベリスク、聖なる池、トトメス3世の祝祭殿があります。ここでの1時間はほんの手始めにすぎず、二時間あってようやくちょうどよく感じられます。",
+     "title": "カルナック神殿"
+    },
+    {
+     "_key": "s1-3",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x130",
+       "_type": "dayTourSite",
+       "name": "スフィンクス参道"
+      }
+     ],
+     "text": "カルナック神殿とルクソール神殿を結ぶ全長2.7キロの参道で、一方の端には牡羊頭のスフィンクス、もう一方の端には人頭のスフィンクスが並びます。発掘と修復を経て、2021年に再び公開されました。その一部を歩くと、二つの神殿がひとつのものであったことがわかります。",
+     "title": "スフィンクス参道"
+    },
+    {
+     "_key": "s1-4",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x140",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-temple",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ルクソール神殿"
+      },
+      {
+       "_key": "x141",
+       "_type": "dayTourSite",
+       "name": "アブ・ハッガーグ・モスク"
+      }
+     ],
+     "text": "主にアメンヘテプ3世の時代に建てられ、ラムセス2世が増築しました。入口の塔門には、ラムセス2世のカデシュの戦いが刻まれています。神殿の前に立っていた二本のオベリスクのうち、一本は今もここにあり、もう一本は1836年からパリのコンコルド広場に立っています。北東の角にあるアブ・ハッガーグ・モスクは、神域が屋根の高さまで土砂に埋もれていた時代に建てられたものです。この神殿が完全に使われなくなったことは、一度もありません。",
+     "title": "ルクソール神殿"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-2",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "midday",
+   "periodLabel": "昼食",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s2-1",
+     "_type": "dayTourStop",
+     "text": "飲み物は含まれません。",
+     "title": "地元のレストランで昼食（含まれます）"
+    }
+   ]
+  },
+  {
+   "_key": "dt-ja-3",
+   "_type": "dayTourPeriod",
+   "lang": "ja",
+   "needsReview": false,
+   "period": "afternoon",
+   "periodLabel": "ルクソール博物館と市場",
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "stops": [
+    {
+     "_key": "s3-1",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x310",
+       "_type": "dayTourSite",
+       "guideRef": {
+        "_ref": "guideArticle.luxor.the-luxor-museum",
+        "_type": "reference",
+        "_weak": true
+       },
+       "name": "ルクソール博物館"
+      }
+     ],
+     "text": "小規模で、展示品が丁寧に選び抜かれています。カイロの博物館が圧倒してくるのに対し、ここでは一点一点がしっかりと心に残ります。注目は、カルナックで解体されたアテン神殿から復元されたアクエンアテンの壁、1989年にルクソール神殿の中庭の地下から見つかった彫像群（ほぼ完璧な状態で残る、磨き上げられた珪岩のアメンヘテプ3世像を含む）、そしてアフメス1世とトトメス3世の時代の戦車や武器です。",
+     "title": "ルクソール博物館"
+    },
+    {
+     "_key": "s3-2",
+     "_type": "dayTourStop",
+     "sites": [
+      {
+       "_key": "x320",
+       "_type": "dayTourSite",
+       "name": "ルクソールの市場"
+      }
+     ],
+     "text": "締めくくりは、香辛料や布地、日々の商いが行き交う街の市場の散策です。神殿を取り巻く、今を生きる街の姿がここにあります。この見学は私たちからのサービスで、お買い物はお客様のご負担となります。",
+     "title": "ルクソールの地元の市場（サービス）"
+    },
+    {
+     "_key": "s3-3",
+     "_type": "dayTourStop",
+     "text": "午後にお戻りになり、夜はご自由にお過ごしください。",
+     "title": "ホテルへお戻り"
+    }
+   ]
+  }
+ ],
+ "dayTourIntro": [
+  {
+   "_key": "dti-en",
+   "_type": "dayTourIntro",
+   "closingLine": "If the temples have left you with questions about how these kings actually lived and fought, the museum tends to answer them.",
+   "closingRef": "00000000002d",
+   "fitFor": [
+    "want the East Bank explained, not just seen",
+    "enjoy a full day of ancient history at your own pace",
+    "are planning the West Bank on another day and want the two to fit together",
+    "are travelling with older children who enjoy a well-told history day"
+   ],
+   "lang": "en",
+   "lunch": {
+    "status": "included",
+    "text": "included, at a local restaurant"
+   },
+   "needsReview": false,
+   "opening": "Karnak, Luxor Temple and the Luxor Museum are the three strongest reasons to spend a day on Luxor’s East Bank, and this private day takes in all three with an Egyptologist. Two open-air temple complexes in the morning, then a museum that shows you the statues and objects those temples were built around, and a walk through Luxor’s local market to finish. It’s a full day, for people who want the reasons behind what they’re looking at, not just the photograph.",
+   "pickupLine": "early morning, from your hotel in Luxor",
+   "returnNote": "in the afternoon, with the evening free",
+   "skipRefs": [
+    "00000000001d",
+    "00000000003e"
+   ],
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "whyThisOrder": "Karnak comes first, before the heat builds in its open courts. In summer, Luxor is brutally hot by mid-morning, and the early start is part of the deal. From Karnak you follow the Avenue of Sphinxes south to Luxor Temple, the route the ancient processions took between the two. The museum comes in the afternoon, out of the sun, and it makes more sense after the temples than before them; the local market closes the day. Because the tour is private, the time at each stop is yours: more temple, less museum, or the reverse.",
+   "worthKnowing": [
+    "You’re on your feet for most of the morning and into the early afternoon, across two open-air sites and a museum.",
+    "In summer, the heat on Karnak’s open courts is serious by mid-morning.",
+    "The Valley of the Kings and Hatshepsut’s temple are on the West Bank, a separate day.",
+    "If you want a quick photograph rather than an explanation, eight hours will feel long."
+   ]
+  },
+  {
+   "_key": "dti-es",
+   "_type": "dayTourIntro",
+   "closingLine": "Si los templos te han dejado preguntas sobre cómo vivían y combatían de verdad estos reyes, el museo suele responderlas.",
+   "closingRef": "00000000002f",
+   "fitFor": [
+    "quieres que te expliquen la orilla este, no solo verla",
+    "disfrutas de un día entero de historia antigua a tu ritmo",
+    "tienes previsto ver la orilla oeste otro día y quieres que ambos encajen",
+    "viajas con niños mayores a los que les gusta un día de historia bien contada"
+   ],
+   "lang": "es",
+   "lunch": {
+    "status": "included",
+    "text": "incluido, en un restaurante local"
+   },
+   "needsReview": false,
+   "opening": "Karnak, el templo de Luxor y el Museo de Luxor son las tres mejores razones para pasar un día en la orilla este de Luxor, y este día privado los recorre los tres con un egiptólogo. Dos grandes conjuntos de templos al aire libre por la mañana, después un museo que te muestra las estatuas y los objetos en torno a los cuales se construyeron esos templos y, para terminar, un paseo por el mercado local de Luxor. Es un día completo, para quienes quieren entender el porqué de lo que ven, no solo la foto.",
+   "pickupLine": "a primera hora de la mañana, en tu hotel de Luxor",
+   "returnNote": "por la tarde, con la noche libre",
+   "skipRefs": [
+    "000000000003",
+    "00000000001f",
+    "000000000042"
+   ],
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "whyThisOrder": "Karnak va primero, antes de que el calor se acumule en sus patios abiertos. En verano, Luxor es tremendamente caluroso a media mañana, y madrugar forma parte del trato. Desde Karnak sigues la Avenida de las Esfinges hacia el sur hasta el templo de Luxor, la ruta que seguían las procesiones antiguas entre ambos. El museo llega por la tarde, a resguardo del sol, y se entiende mejor después de los templos que antes; el mercado local cierra el día. Como la excursión es privada, el tiempo en cada parada es tuyo: más templo y menos museo, o al revés.",
+   "worthKnowing": [
+    "Pasas de pie la mayor parte de la mañana y el comienzo de la tarde, entre dos recintos al aire libre y un museo.",
+    "En verano, el calor en los patios abiertos de Karnak va en serio a media mañana.",
+    "El Valle de los Reyes y el templo de Hatshepsut están en la orilla oeste: es otro día.",
+    "Si buscas una foto rápida más que una explicación, ocho horas se te harán largas."
+   ]
+  },
+  {
+   "_key": "dti-ja",
+   "_type": "dayTourIntro",
+   "closingLine": "神殿を見て、王たちが実際にどう生き、どう戦ったのかという疑問が残ったら、たいていは博物館がその答えをくれます。",
+   "closingRef": "00000000001d",
+   "fitFor": [
+    "東岸をただ見るだけでなく、解説とともに理解したい方",
+    "古代史に浸る1日を、ご自分のペースで楽しみたい方",
+    "西岸は別の日に予定していて、二つの日をうまくつなげたい方",
+    "上手に語られる歴史の1日を楽しめる、年長のお子様連れの方"
+   ],
+   "lang": "ja",
+   "lunch": {
+    "status": "included",
+    "text": "地元のレストランにて（含まれます）"
+   },
+   "needsReview": false,
+   "opening": "カルナック神殿、ルクソール神殿、ルクソール博物館。ルクソール東岸で1日を過ごすなら、この三つが何よりの理由になります。このプライベートな1日では、エジプト学者とともにその三つをすべて巡ります。午前中は野外の二つの大神殿へ、続いて、それらの神殿の中心にあった彫像や品々を見せてくれる博物館へ、そして最後にルクソールの地元の市場を歩きます。写真を撮るだけでなく、目の前にあるものの意味を知りたい方のための、充実した1日です。",
+   "pickupLine": "早朝、ルクソールのホテルにて",
+   "returnNote": "午後。夜はご自由に",
+   "skipRefs": [
+    "00000000002b",
+    "00000000002e"
+   ],
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "whyThisOrder": "開けた中庭に熱がこもる前に、まずカルナック神殿へ。夏のルクソールは午前中から猛烈に暑くなるので、早朝の出発は欠かせません。カルナックからは、古代の行列が二つの神殿のあいだをたどった道、スフィンクス参道を南へ進み、ルクソール神殿へ。博物館は午後、日差しを避けて訪れます。神殿を見たあとのほうが、博物館はずっとよく理解できます。そして地元の市場で1日を締めくくります。プライベートツアーなので、それぞれの場所での時間はご自由に。神殿を長めにして博物館を短めにしても、その逆でも構いません。",
+   "worthKnowing": [
+    "二つの野外遺跡と博物館を巡るため、午前中から午後の早い時間まで、ほとんど立ちっぱなしです。",
+    "夏は、午前中のうちにカルナックの開けた中庭がかなり暑くなります。",
+    "王家の谷とハトシェプスト女王葬祭殿は西岸にあり、別の日の見学になります。",
+    "解説よりも手早く写真を撮りたい方には、八時間は長く感じられるでしょう。"
+   ]
+  }
+ ],
+ "durationHours": 8,
+ "durationLabel": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Full day · ~8 hrs"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayStringValue",
+   "value": "Día completo · ~8 h"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayStringValue",
+   "value": "1日・約8時間"
+  }
+ ],
+ "exclusions": [
+  {
+   "_key": "kmout1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Drinks, and anything you buy at the market"
+  },
+  {
+   "_key": "kmout2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Tipping for your guide: not obligatory, but recommended"
+  },
+  {
+   "_key": "kmout1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Bebidas, y lo que compres en el mercado"
+  },
+  {
+   "_key": "kmout2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Propina del guía: no es obligatoria, pero se recomienda"
+  },
+  {
+   "_key": "kmout1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "飲み物、市場でのお買い物"
+  },
+  {
+   "_key": "kmout2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ガイドへのチップ：義務ではありませんが、おすすめします"
+  }
+ ],
+ "groupPrices": [
+  {
+   "_key": "en",
+   "_type": "groupPriceLang",
+   "bands": [
+    {
+     "_key": "p1",
+     "_type": "groupPriceBand",
+     "maxPax": 1,
+     "minPax": 1,
+     "perPerson": 132
+    },
+    {
+     "_key": "p2",
+     "_type": "groupPriceBand",
+     "maxPax": 2,
+     "minPax": 2,
+     "perPerson": 90
+    },
+    {
+     "_key": "p3",
+     "_type": "groupPriceBand",
+     "maxPax": 3,
+     "minPax": 3,
+     "perPerson": 79
+    },
+    {
+     "_key": "p4",
+     "_type": "groupPriceBand",
+     "maxPax": 4,
+     "minPax": 4,
+     "perPerson": 71
+    },
+    {
+     "_key": "p5",
+     "_type": "groupPriceBand",
+     "maxPax": 5,
+     "minPax": 5,
+     "perPerson": 67
+    },
+    {
+     "_key": "p6",
+     "_type": "groupPriceBand",
+     "maxPax": 6,
+     "minPax": 6,
+     "perPerson": 64
+    },
+    {
+     "_key": "p7",
+     "_type": "groupPriceBand",
+     "maxPax": 7,
+     "minPax": 7,
+     "perPerson": 62
+    },
+    {
+     "_key": "p8",
+     "_type": "groupPriceBand",
+     "maxPax": 8,
+     "minPax": 8,
+     "perPerson": 60
+    }
+   ],
+   "lang": "en"
+  },
+  {
+   "_key": "es",
+   "_type": "groupPriceLang",
+   "bands": [
+    {
+     "_key": "p1",
+     "_type": "groupPriceBand",
+     "maxPax": 1,
+     "minPax": 1,
+     "perPerson": 154
+    },
+    {
+     "_key": "p2",
+     "_type": "groupPriceBand",
+     "maxPax": 2,
+     "minPax": 2,
+     "perPerson": 102
+    },
+    {
+     "_key": "p3",
+     "_type": "groupPriceBand",
+     "maxPax": 3,
+     "minPax": 3,
+     "perPerson": 86
+    },
+    {
+     "_key": "p4",
+     "_type": "groupPriceBand",
+     "maxPax": 4,
+     "minPax": 4,
+     "perPerson": 77
+    },
+    {
+     "_key": "p5",
+     "_type": "groupPriceBand",
+     "maxPax": 5,
+     "minPax": 5,
+     "perPerson": 71
+    },
+    {
+     "_key": "p6",
+     "_type": "groupPriceBand",
+     "maxPax": 6,
+     "minPax": 6,
+     "perPerson": 67
+    },
+    {
+     "_key": "p7",
+     "_type": "groupPriceBand",
+     "maxPax": 7,
+     "minPax": 7,
+     "perPerson": 65
+    },
+    {
+     "_key": "p8",
+     "_type": "groupPriceBand",
+     "maxPax": 8,
+     "minPax": 8,
+     "perPerson": 63
+    }
+   ],
+   "lang": "es"
+  },
+  {
+   "_key": "ja",
+   "_type": "groupPriceLang",
+   "bands": [
+    {
+     "_key": "p1",
+     "_type": "groupPriceBand",
+     "maxPax": 1,
+     "minPax": 1,
+     "perPerson": 188
+    },
+    {
+     "_key": "p2",
+     "_type": "groupPriceBand",
+     "maxPax": 2,
+     "minPax": 2,
+     "perPerson": 118
+    },
+    {
+     "_key": "p3",
+     "_type": "groupPriceBand",
+     "maxPax": 3,
+     "minPax": 3,
+     "perPerson": 98
+    },
+    {
+     "_key": "p4",
+     "_type": "groupPriceBand",
+     "maxPax": 4,
+     "minPax": 4,
+     "perPerson": 85
+    },
+    {
+     "_key": "p5",
+     "_type": "groupPriceBand",
+     "maxPax": 5,
+     "minPax": 5,
+     "perPerson": 78
+    },
+    {
+     "_key": "p6",
+     "_type": "groupPriceBand",
+     "maxPax": 6,
+     "minPax": 6,
+     "perPerson": 73
+    },
+    {
+     "_key": "p7",
+     "_type": "groupPriceBand",
+     "maxPax": 7,
+     "minPax": 7,
+     "perPerson": 70
+    },
+    {
+     "_key": "p8",
+     "_type": "groupPriceBand",
+     "maxPax": 8,
+     "minPax": 8,
+     "perPerson": 67
+    }
+   ],
+   "lang": "ja"
+  }
+ ],
+ "groupPricesSource": "T2E-DT-LXR-07 · synced 2026-12-06",
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 63,
+  "ja": 67
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A man in a grey galabeya stands among the ram-headed sphinxes lining the avenue at Karnak Temple, Luxor"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un hombre con galabiya gris entre las esfinges con cabeza de carnero de la avenida del templo de Karnak, en Luxor"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "ルクソールのカルナック神殿、羊頭スフィンクスが並ぶ参道に立つグレーのガラベーヤ姿の男性"
+   }
+  ],
+  "asset": {
+   "_ref": "image-de97a0581c2e800eaee09fd7a49db43be4e9739a-3000x2255-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Ram-headed sphinxes line the approach to Karnak Temple."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Esfinges con cabeza de carnero flanquean la entrada al Templo de Karnak."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "カルナック神殿の参道に並ぶ牡羊頭のスフィンクス。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "kmin1-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Private tour for your party, from one traveller upward"
+  },
+  {
+   "_key": "kmin2-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "A licensed Egyptologist guide in your language (English, Spanish or Japanese)"
+  },
+  {
+   "_key": "kmin3-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Transport in a private air-conditioned car, with pickup and return to your hotel in Luxor"
+  },
+  {
+   "_key": "kmin4-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Entrance to Karnak, Luxor Temple and the Luxor Museum"
+  },
+  {
+   "_key": "kmin5-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "A complimentary visit to Luxor’s local market"
+  },
+  {
+   "_key": "kmin6-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Lunch at a local restaurant"
+  },
+  {
+   "_key": "kmin7-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "A bottle of water per person"
+  },
+  {
+   "_key": "kmin8-en",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Tipping for your driver"
+  },
+  {
+   "_key": "kmin1-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Excursión privada para tu grupo, desde un viajero"
+  },
+  {
+   "_key": "kmin2-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Un guía egiptólogo con licencia en tu idioma (inglés, español o japonés)"
+  },
+  {
+   "_key": "kmin3-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Transporte en coche privado con aire acondicionado, con recogida y regreso a tu hotel en Luxor"
+  },
+  {
+   "_key": "kmin4-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Entradas a Karnak, el templo de Luxor y el Museo de Luxor"
+  },
+  {
+   "_key": "kmin5-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Una visita de regalo al mercado local de Luxor"
+  },
+  {
+   "_key": "kmin6-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Almuerzo en un restaurante local"
+  },
+  {
+   "_key": "kmin7-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Una botella de agua por persona"
+  },
+  {
+   "_key": "kmin8-es",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.es.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "Propina del conductor"
+  },
+  {
+   "_key": "kmin1-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "お客様だけのプライベートツアー（1名様から）"
+  },
+  {
+   "_key": "kmin2-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ご希望の言語（英語・スペイン語・日本語）を話す公認エジプト学ガイド"
+  },
+  {
+   "_key": "kmin3-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "冷房付き専用車での移動、ルクソールのホテルでのお迎えとお送り"
+  },
+  {
+   "_key": "kmin4-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "カルナック神殿、ルクソール神殿、ルクソール博物館の入場料"
+  },
+  {
+   "_key": "kmin5-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ルクソールの地元の市場の見学（サービス）"
+  },
+  {
+   "_key": "kmin6-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "地元のレストランでの昼食"
+  },
+  {
+   "_key": "kmin7-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "お一人様につき水一本"
+  },
+  {
+   "_key": "kmin8-ja",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": false,
+   "source": "Owner's locked file review/locked/karnak-luxor-temple-luxor-museum-day-tour.ja.md (21 Nov 2026; prices from Autoura for 2 travellers).",
+   "text": "ドライバーへのチップ"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/day-tour-to-karnak-luxor-temples-luxor-museum/"
+ },
+ "priceFrom": 60,
+ "relatedTours": [
+  {
+   "_key": "rel_wp_page_88178",
+   "_ref": "wp-page-88178",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_88167",
+   "_ref": "wp-page-88167",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_esna_edfu_kom_ombo_temples_group_day_tour_from_luxor",
+   "_ref": "tour.esna-edfu-kom-ombo-temples-group-day-tour-from-luxor",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_wp_page_88170",
+   "_ref": "wp-page-88170",
+   "_type": "reference"
+  }
+ ],
+ "routeLegs": [],
+ "shapeOfDay": {
+  "duration": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Roughly 8 hours, single bank"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Cerca de 8 horas, en una sola orilla"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "終日、およそ8時間"
+   }
+  ],
+  "where": [
+   {
+    "_key": "en",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Luxor East Bank — Karnak, Luxor Temple, Luxor Museum"
+   },
+   {
+    "_key": "es",
+    "_type": "internationalizedArrayStringValue",
+    "value": "Orilla oriental de Luxor: Karnak, templo de Luxor y Museo de Luxor"
+   },
+   {
+    "_key": "ja",
+    "_type": "internationalizedArrayStringValue",
+    "value": "ルクソール東岸（カルナック → スフィンクス参道 → ルクソール神殿 → ルクソール博物館）"
+   }
+  ]
+ },
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "day-tour-to-karnak-luxor-temples-luxor-museum"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "karnak-templo-de-luxor-y-museo-de-luxor"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "karunakku-rukusoru-shinden-soshite-rukusoru-hakubutsukan"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Karnak, Luxor Temple and the Luxor Museum are the three strongest reasons to spend a day on Luxor’s East Bank, and this private day takes in all three with an Egyptologist. Two open-air temple complexes in the morning, then a museum that shows you the statues and objects those temples were built around, and a walk through Luxor’s local market to finish."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Karnak, el templo de Luxor y el Museo de Luxor son las tres mejores razones para pasar un día en la orilla este de Luxor, y este día privado los recorre los tres con un egiptólogo. Dos grandes conjuntos de templos al aire libre por la mañana, después un museo que te muestra las estatuas y los objetos en torno a los cuales se construyeron esos templos y, para terminar, un paseo por el mercado local de Luxor."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "カルナック神殿、ルクソール神殿、ルクソール博物館。ルクソール東岸で1日を過ごすなら、この三つが何よりの理由になります。このプライベートな1日では、エジプト学者とともにその三つをすべて巡ります。午前中は野外の二つの大神殿へ、続いて、それらの神殿の中心にあった彫像や品々を見せてくれる博物館へ、そして最後にルクソールの地元の市場を歩きます。"
+  }
+ ],
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Karnak, Luxor Temple & the Luxor Museum: Private Day Tour"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Karnak, el templo de Luxor y el Museo de Luxor: excursión privada de un día"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "カルナック神殿、ルクソール神殿、ルクソール博物館：プライベート日帰りツアー"
+  }
+ ],
+ "tourMode": "private",
+ "type": "dayTour"
+}
