@@ -192,7 +192,6 @@ Breakfast, and the transfer to Cairo airport.
 - Private air-conditioned transfers throughout
 - Three nights in Cairo hotels, with breakfast
 - Seven nights on a five-star Nile cruise ship, full board
-- Domestic flights Cairo → Luxor and Luxor → Cairo
 - Lunch on sightseeing days in Cairo
 - A horse-drawn carriage in Luxor and at Edfu, a felucca at Aswan, a boat to Philae, and a Nile dinner cruise in Cairo
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
@@ -202,6 +201,7 @@ Breakfast, and the transfer to Cairo airport.
 
 **Not included**
 - International flights
+- Domestic flights Cairo → Luxor and Luxor → Cairo: quoted separately, as fares change with the season
 - Tipping
 - Drinks on the ship
 - Inside the pyramids and the special tombs: see Days 1 and 3

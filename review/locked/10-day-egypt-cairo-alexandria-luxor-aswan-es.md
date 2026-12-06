@@ -159,7 +159,7 @@ El traslado al aeropuerto de El Cairo; las salidas más tardías se organizan si
 
 **Hoteles:** cinco noches en El Cairo, dos en Luxor y dos en Asuán.
 
-**Vuelos:** de El Cairo a Luxor, de Asuán a Abu Simbel y vuelta, y de Asuán a El Cairo.
+**Vuelos:** de El Cairo a Luxor, de Asuán a Abu Simbel y vuelta, y de Asuán a El Cairo; se cotizan aparte.
 
 **Cada día:** tu propio egiptólogo con licencia en tu idioma y traslados privados.
 
@@ -171,7 +171,6 @@ El traslado al aeropuerto de El Cairo; las salidas más tardías se organizan si
 - Un egiptólogo con licencia en tu idioma (español)
 - Traslados privados en todo el viaje, incluidos Alejandría y de Luxor a Asuán
 - Nueve noches de hotel
-- Vuelos internos
 - Almuerzos en Alejandría y el día 3, cena en Asuán, una falúa y una cena en un crucero por el Nilo
 - Entradas a los lugares del programa diario, incluidos los dos museos
 - Recibimiento en el aeropuerto de El Cairo
@@ -179,6 +178,7 @@ El traslado al aeropuerto de El Cairo; las salidas más tardías se organizan si
 
 **No incluido**
 - Vuelos internacionales
+- Vuelos internos El Cairo → Luxor, Asuán ⇄ Abu Simbel y Asuán → El Cairo: se cotizan aparte, porque las tarifas cambian según la temporada
 - Propinas
 - Bebidas
 - El interior de las pirámides, las tumbas especiales y el NMEC: ver los días 1, 5 y 9

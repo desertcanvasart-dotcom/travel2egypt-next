@@ -221,7 +221,6 @@ Breakfast and the transfer to Cairo airport.
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese)
 - Private transfers throughout
 - Eight hotel nights and four nights on a five-star Nile cruise
-- Domestic flights Cairo → Luxor, Aswan → Cairo and Sharm El Sheikh → Cairo
 - The Abu Simbel excursion, a felucca, a galabiya party and a camel ride at Giza
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
 - Meet and greet at Cairo airport
@@ -229,6 +228,7 @@ Breakfast and the transfer to Cairo airport.
 
 **Not included**
 - International flights
+- Domestic flights Cairo → Luxor, Aswan → Cairo and Sharm El Sheikh → Cairo: quoted separately, as fares change with the season
 - Diving
 - Tipping
 - Drinks
