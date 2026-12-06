@@ -223,7 +223,6 @@ Breakfast, and the transfer to Cairo airport.
 - Five nights in Cairo hotels and one night in Luxor, with breakfast
 - Three nights on a five-star Nile cruise ship, full board
 - Four nights all-inclusive in Hurghada
-- Domestic flights Cairo → Aswan and Hurghada → Cairo
 - Lunch on sightseeing days
 - A farewell Nile dinner cruise in Cairo
 - Entrance tickets to the sights in the daily programme, including the Grand Egyptian Museum
@@ -231,6 +230,7 @@ Breakfast, and the transfer to Cairo airport.
 
 **Not included**
 - International flights
+- Domestic flights Cairo → Aswan and Hurghada → Cairo: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks outside the all-inclusive plan and on the ship

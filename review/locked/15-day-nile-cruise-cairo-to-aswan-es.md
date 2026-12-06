@@ -233,12 +233,12 @@ Un último desayuno a bordo, desembarco y vuelo a El Cairo para tu viaje de regr
 - Un egiptólogo con licencia en tu idioma (español) en cada excursión
 - Traslados privados con aire acondicionado en tierra
 - Catorce noches en un crucero de cinco estrellas por el Nilo, en pensión completa
-- Vuelo interno Asuán → El Cairo
 - Entradas a los lugares del programa diario
 - El entretenimiento nocturno del barco
 
 **No incluido**
 - Vuelos internacionales
+- Vuelo interno Asuán → El Cairo: se cotiza aparte, porque las tarifas cambian según la temporada
 - Visado de Egipto
 - Propinas
 - Bebidas

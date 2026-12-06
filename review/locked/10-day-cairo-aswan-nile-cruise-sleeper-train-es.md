@@ -172,7 +172,7 @@ Desayuno y traslado al aeropuerto de El Cairo.
 
 **En el río:** tres noches a bordo de un crucero por el Nilo de cinco estrellas de Asuán a Luxor, en pensión completa. El barco se elige al reservar.
 
-**De vuelta al norte:** un vuelo interno de Luxor a El Cairo.
+**De vuelta al norte:** un vuelo interno de Luxor a El Cairo; se cotiza aparte.
 
 ---
 
@@ -182,13 +182,13 @@ Desayuno y traslado al aeropuerto de El Cairo.
 - Un egiptólogo con licencia en tu idioma (español)
 - Traslados privados con aire acondicionado en todo el viaje
 - Cinco noches de hotel, una noche en tren cama y tres noches de crucero
-- El vuelo interno de Luxor a El Cairo
 - Almuerzo en los días de visitas, cena y desayuno en el tren, pensión completa en el crucero
 - Una falúa en Asuán y una cena en crucero por el Nilo en El Cairo
 - Entradas a los lugares del programa diario
 
 **No incluido**
 - Vuelos internacionales
+- El vuelo interno de Luxor a El Cairo: se cotiza aparte, porque las tarifas cambian según la temporada
 - Visado de Egipto
 - Propinas
 - Bebidas

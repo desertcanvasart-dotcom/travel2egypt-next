@@ -253,12 +253,12 @@ A last breakfast on board, disembarkation and the flight to Cairo for your onwar
 - A licensed Egyptologist guide in your language (English, Spanish or Japanese) on every excursion
 - Private air-conditioned transfers ashore
 - Fourteen nights on a five-star Nile cruise ship, full board
-- Domestic flight Aswan → Cairo
 - Entrance tickets to the sights in the daily programme
 - The ship’s evening entertainment
 
 **Not included**
 - International flights
+- Domestic flight Aswan → Cairo: quoted separately, as fares change with the season
 - Egypt visa
 - Tipping
 - Drinks
