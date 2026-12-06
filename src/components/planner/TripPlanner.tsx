@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 
+import { TripQuiz } from '@/components/planner/TripQuiz';
 import { Price } from '@/components/Price';
 import { Link } from '@/i18n/navigation';
 import { arc, CRUISE_PATH, LAND_PATH, MAP_H, MAP_W, NILE_PATH, project } from '@/lib/planner/map';
@@ -86,6 +87,7 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
 
   return (
     <div className="tp-grid">
+      {ready ? <TripQuiz current={toQuery(route)} onRoute={(r) => { setRoute(r); setOpen(null); }} /> : null}
       <section className="tp-mapcol" aria-label="Map of Egypt">
         <svg className="tp-map" viewBox={`0 0 ${MAP_W} ${MAP_H}`} role="group" aria-label="Places you can add">
           <path className="tp-land" d={LAND_PATH} />
