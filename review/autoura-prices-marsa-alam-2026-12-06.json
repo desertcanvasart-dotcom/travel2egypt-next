@@ -1,0 +1,576 @@
+[
+ {
+  "code": "T2E-DT-RMF-01",
+  "templateId": "610d6763-e0a1-4f32-931f-c1c399c765aa",
+  "name": "Aswan in a Day from Marsa Alam: the Unfinished Obelisk, the High Dam & Philae, Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 421.07,
+    "2": 224.18,
+    "3": 232.92,
+    "4": 181.51,
+    "5": 150.67,
+    "6": 130.1,
+    "7": 115.41,
+    "8": 104.4
+   },
+   "es": {
+    "1": 443.38,
+    "2": 235.33,
+    "3": 240.35,
+    "4": 187.09,
+    "5": 155.13,
+    "6": 133.82,
+    "7": 118.6,
+    "8": 107.19
+   },
+   "ja": {
+    "1": 476.85,
+    "2": 252.07,
+    "3": 251.51,
+    "4": 195.45,
+    "5": 161.82,
+    "6": 139.4,
+    "7": 123.38,
+    "8": 111.37
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": false,
+   "es": false,
+   "ja": false
+  },
+  "notes": [
+   "Does not affect 1–8 travellers, but Autoura's Publish panel needs it: No intercity day trip marsa alam → aswan rate for coaster in Aswan. Add it in Rates → Transportation. (9–12 travellers)",
+   "Does not affect 1–8 travellers, but Autoura's Publish panel needs it: No intercity day trip marsa alam → aswan rate for bus in Aswan. Add it in Rates → Transportation. (13–45 travellers)"
+  ],
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Aswan",
+     "qty": 1,
+     "costEur": 243.7004,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Aswan",
+     "qty": 1,
+     "costEur": 243.7004,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Aswan",
+     "qty": 1,
+     "costEur": 243.7004,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Philae Temple Boat Ride ",
+     "qty": 1,
+     "costEur": 13.73,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Unfinished Obelisk",
+     "qty": 1,
+     "costEur": 4.6337,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Aswan High Dam",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Philae Temple",
+     "qty": 1,
+     "costEur": 9.4391,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-RMF-08",
+  "templateId": "b4b2c01c-5f13-4f63-8518-47af563c7cfe",
+  "name": "Luxor in a Day from Marsa Alam: Both Banks by Road, Private Day Tour",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 250.84,
+    "2": 154.35,
+    "3": 142.26,
+    "4": 121.16,
+    "5": 108.5,
+    "6": 100.06,
+    "7": 94.03,
+    "8": 89.51
+   },
+   "es": {
+    "1": 273.15,
+    "2": 165.5,
+    "3": 149.7,
+    "4": 126.74,
+    "5": 112.96,
+    "6": 103.78,
+    "7": 97.22,
+    "8": 92.3
+   },
+   "ja": {
+    "1": 306.62,
+    "2": 182.23,
+    "3": 160.85,
+    "4": 135.1,
+    "5": 119.65,
+    "6": 109.35,
+    "7": 102,
+    "8": 96.48
+   }
+  },
+  "missing": [],
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Luxor",
+     "qty": 1,
+     "costEur": 102.972,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "English Speaking Guide",
+     "qty": 1,
+     "costEur": 42.905,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Luxor",
+     "qty": 1,
+     "costEur": 102.972,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Spanish Speaking Guide",
+     "qty": 1,
+     "costEur": 60.067,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Marsa Alam - Luxor",
+     "qty": 1,
+     "costEur": 102.972,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "guide",
+     "name": "Japanese Speaking Guide",
+     "qty": 1,
+     "costEur": 85.81,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip — Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Valley Of Kings",
+     "qty": 1,
+     "costEur": 13.7296,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Hatshepsut Temple",
+     "qty": 1,
+     "costEur": 7.5513,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Colossi of Memnon",
+     "qty": 1,
+     "costEur": 0,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Karnak Temple",
+     "qty": 1,
+     "costEur": 10.2972,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "entrance",
+     "name": "Luxor Temple",
+     "qty": 1,
+     "costEur": 8.581,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "water",
+     "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 4,
+     "perPerson": true
+    }
+   ]
+  }
+ }
+]

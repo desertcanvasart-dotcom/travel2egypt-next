@@ -74,6 +74,9 @@ export const MAP = {
   'T2E-DT-ASW-14': 'private-tour-aswan-bird-watching-tour',
   // Tanoura (owner, 6 Dec): ticket EGP 100 pp, OUTSIDE-DINNER car, S&L assistant/tip/water, no guide
   'T2E-DT-CAI-24': 'sufi-dance-tanoura-show-in-the-wikala-of-el-ghoury',
+  // Marsa Alam to the Nile by road (owner, 6 Dec): day city = sightseeing city (Luxor/Aswan guide), Marsa Alam day-trip car
+  'T2E-DT-RMF-01': 'aswan-city-tour-from-marsa-alam',
+  'T2E-DT-RMF-08': 'luxor-full-day-excursion-from-marsa-alam',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
