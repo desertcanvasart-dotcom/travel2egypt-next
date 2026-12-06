@@ -4310,5 +4310,183 @@
     }
    ]
   }
+ },
+ {
+  "code": "T2E-DT-ASW-13",
+  "templateId": "1fe78c91-9318-447b-a7aa-3fd5542cb73a",
+  "name": "Aswan Felucca Sail with Lunch on a Nile Beach: Private Boat",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 48.02,
+    "2": 30.73,
+    "3": 24.97,
+    "4": 22.09,
+    "5": 20.36,
+    "6": 19.21,
+    "7": 18.39,
+    "8": 19.72
+   },
+   "es": {
+    "1": 48.02,
+    "2": 30.73,
+    "3": 24.97,
+    "4": 22.09,
+    "5": 20.36,
+    "6": 19.21,
+    "7": 18.39,
+    "8": 19.72
+   },
+   "ja": {
+    "1": 48.02,
+    "2": 30.73,
+    "3": 24.97,
+    "4": 22.09,
+    "5": 20.36,
+    "6": 19.21,
+    "7": 18.39,
+    "8": 19.72
+   }
+  },
+  "missing": [],
+  "lunch": "aswan: Duka 600 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip \u2014 Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip \u2014 Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip \u2014 Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
  }
 ]

@@ -1,6 +1,6 @@
 # Luxor and Aswan day tours on the new car rates — old and new prices
 
-*6 Dec 2026. Applied to the site on 6 Dec after the owner's "Apply all 20" (all except the felucca, ASW-13). EUR per person, whole euros, 30% margin. Sedan for 1–2 people, van for 3–8. "From" on the site is the 8-person price.*
+*6 Dec 2026. Applied to the site on 6 Dec after the owner's "Apply all 20", and the felucca (ASW-13) after "Yes, all three". EUR per person, whole euros, 30% margin. Sedan for 1–2 people, van for 3–8. "From" on the site is the 8-person price.*
 
 Two things changed in Autoura on 6 Dec: the Luxor and Aswan car rates, and the Aswan lunch/dinner rate (Duka, EGP 709 → 600).
 
@@ -11,9 +11,9 @@ Two things changed in Autoura on 6 Dec: the Luxor and Aswan car rates, and the A
 - **Karnak and Luxor Temple:** the old price used a Karnak-only car; the new one uses the car for both temples.
 - **Nubian Museum and market:** the museum car plus the evening dinner car. Autoura picked a Cairo deluxe dinner (EGP 2,363); replaced by Duka in Aswan (EGP 600).
 - **Balloon and bird-watching:** Autoura picked cars to Aswan and Kom Ombo; replaced by the local Luxor and Aswan city transfers.
-- **Duka is in Autoura twice,** at EGP 600 and EGP 500. These prices use 600.
+- **Duka:** EGP 600 (owner, 6 Dec). The extra EGP 500 entry in Autoura is switched off.
 - **Luxor lunch:** Sofra (EGP 591), as before. El Hussein is now EGP 350, which would take off about €5 per person.
-- **Felucca with lunch:** held back. The Autoura entry was changed on 6 Dec to no lunch, but the page promises lunch. The figures below keep lunch.
+- **Felucca with lunch:** lunch is included (owner, 6 Dec), priced at Duka, EGP 600.
 
 ## Prices
 
@@ -94,7 +94,7 @@ Two things changed in Autoura on 6 Dec: the Luxor and Aswan car rates, and the A
 | Japanese, now | 334 | 184 | 153 | 123 | 105 | 94 | 85 | 79 |
 | Japanese, new | 334 | 183 | 149 | 120 | 102 | 91 | 82 | 76 |
 
-### Aswan Felucca Sail with Lunch on a Nile Beach: Private Boat (ASW-13) — HELD BACK
+### Aswan Felucca Sail with Lunch on a Nile Beach: Private Boat (ASW-13)
 
 | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|
