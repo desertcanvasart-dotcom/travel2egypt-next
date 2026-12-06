@@ -62,6 +62,10 @@ export const MAP = {
   'T2E-DT-LXR-12': 'esna-el-kab-and-gebel-silsila-from-luxor',
   // Mapped 1 Dec 2026 (owner: "map the 4 Autoura tours to pages"): same sites, same day plan.
   'T2E-DT-CAI-09': 'giza-pyramids-sultan-hassan-and-khan-el-khalili',
+  // Group A day tours (owner, 6 Dec 2026: "go with group A"): drafts made on 5 Dec, fixed to the page's own inclusions.
+  'T2E-DT-ASW-12': 'abu-simbel-by-car-from-aswan',
+  'T2E-DT-CAI-26': 'minya-day-tour',
+  'T2E-DT-CAI-29': 'private-tour-day-tour-to-alexandria-from-cairo',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
