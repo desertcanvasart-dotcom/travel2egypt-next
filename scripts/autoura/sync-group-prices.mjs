@@ -4,7 +4,7 @@
  * show up as needing attention.
  *
  * Input: the JSON from scripts/autoura/compute-template-prices.mjs (Autoura's own pricing engine, read-only:
- * per person, 30 % house margin, lowest season, higher of EU/other passport, for 1–8 travellers, per guide
+ * per person, at Autoura's house markup, lowest season, higher of EU/other passport, for 1–8 travellers, per guide
  * language). This script rounds each price UP to the euro and writes, on the mapped tour:
  *   - groupPrices[]: { lang, bands: [{minPax:n, maxPax:n, perPerson}] } for every language Autoura prices fully
  *   - groupPricesSource: "<template code> · synced <date>"
@@ -79,6 +79,12 @@ export const MAP = {
   'T2E-DT-RMF-08': 'luxor-full-day-excursion-from-marsa-alam',
   // Cairo by plane from Marsa Alam (owner, 6 Dec): engine Cairo side + North Hotels return car added by hand (see JSON handAdded); flights excluded
   'T2E-DT-RMF-03': 'marsa-alam-to-cairo-full-day-tour-by-plane',
+  // Safaga and El Gouna by road (owner, 6 Dec: "Apply all four"). Priced on corrected copies, the Autoura drafts are unchanged:
+  // day city = Luxor / Abydos (Luxor guide), both temples' tickets, transport_lines intercity_day_trip from the resort.
+  'T2E-DT-SGA-01': 'dendera-and-abydos-temples-day-tour',
+  'T2E-DT-SGA-03': 'safaga-to-luxor-full-day-ancient-city-exploration',
+  'T2E-DT-GOU-01': 'dendera-and-abydos-temples-from-al-gouna',
+  'T2E-DT-GOU-02': 'luxor-day-tour-from-al-gouna',
   // 7 days, sleeper train, 3-night cruise, flight Luxor → Cairo. Not priceable yet: Autoura has no Luxor car card for
   // both banks in one day, and its figure includes the flight (never in a website price). Synced once both are fixed.
   'T2E-PKG-07-SLP': 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',

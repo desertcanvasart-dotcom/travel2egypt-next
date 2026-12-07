@@ -468,6 +468,7 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
               variant="multi"
               durationDays={durationDays || null}
               fromNote={sawaUrl ? tp('fromSawaNote') : tp('fromGroupNote')}
+              basis={pricing ? tp('basisGroupOf8') : undefined}
               sawaUrl={sawaUrl}
             />
           </header>
@@ -522,6 +523,7 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
               waHref={waHref}
               fromEur={typeof fromAmount === 'number' && fromAmount > 0 ? fromAmount : null}
               durationDays={durationDays || null}
+              basis={pricing ? tp('basisGroupOf8') : undefined}
               ticks={trustSignals}
               accred={trustLine}
               sawaUrl={sawaUrl}

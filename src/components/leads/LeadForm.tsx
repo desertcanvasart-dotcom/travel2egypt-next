@@ -487,16 +487,19 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
         </>
       )}
 
-      {bands && (adults >= NINE_PLUS || bandPP !== null) ? (
+      {bands ? (
         <p className="lead-estimate" aria-live="polite">
-          {adults >= NINE_PLUS || bandPP === null
+          {adults >= NINE_PLUS
             ? c.ninePlusNote
-            : c.groupPrice(
+            : bandPP === null
+              ? c.oddAdultsNote
+              : c.groupPrice(
                 formatConverted(bandPP, currency, L),
                 adults,
                 estimatedTotal !== null ? formatConverted(estimatedTotal, currency, L) : null,
               )}
           {children > 0 && bandChildPP !== null && adults < NINE_PLUS && ` ${(isDay ? c.childPriceDay : c.childPriceTrip)(formatConverted(bandChildPP, currency, L))}`}
+          {!isDay && bandPP !== null && adults < NINE_PLUS && `${L === 'ja' ? '' : ' '}${c.winterNote}`}
         </p>
       ) : (
         isDay &&

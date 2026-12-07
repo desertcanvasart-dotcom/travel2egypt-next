@@ -581,7 +581,7 @@ export interface LeadEmailParams {
   enquiryType?: string | null;
   departure?: string | null;
   /** Planner enquiry: titled "Own-route enquiry", route first. */
-  route?: { text: string; url: string } | null;
+  route?: { text: string; tours?: string | null; url: string } | null;
 }
 
 export function leadTeamEmail(p: LeadEmailParams): { subject: string; html: string; text: string } {
@@ -591,7 +591,7 @@ export function leadTeamEmail(p: LeadEmailParams): { subject: string; html: stri
   const rows: Array<[string, string]> = [
     // Small-group hub: the chosen departure leads the email.
     ...(isSmallGroup ? ([['Departure', p.departure || 'Not sure']] as Array<[string, string]>) : []),
-    ...(p.route ? ([['Route', p.route.text], ['See it on the map', p.route.url]] as Array<[string, string]>) : []),
+    ...(p.route ? ([['Route', p.route.text], ...(p.route.tours ? [['Tours picked', p.route.tours]] : []), ['See it on the map', p.route.url]] as Array<[string, string]>) : []),
     // Journey pages Phase A: the travel style and its answer lead the email.
     ...(p.journey ? ([['Travel style', p.journey]] as Array<[string, string]>) : []),
     ...(p.journey ? ([['Style answer', p.styleAnswer ?? '(not answered)']] as Array<[string, string]>) : []),

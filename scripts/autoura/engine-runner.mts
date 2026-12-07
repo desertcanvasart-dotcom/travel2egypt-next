@@ -155,7 +155,7 @@ const req = createRequire(`${process.cwd()}/package.json`)
 const { createClient } = req('@supabase/supabase-js')
 const { calculateMultiTierPricing } = await import('@/lib/auto-pricing-service')
 const { tierLadderForTenant, vehicleBandsForTenant } = await import('@/lib/vocabulary-server')
-const { houseMarginPercent } = await import('@/lib/publish/public-rate')
+const { houseMarkup } = await import('@/lib/pricing/house-markup')
 
 // Keep stdout to one JSON line per template: the engine's own logging goes to stderr.
 // Results go to a file (outPath): a large stdout pipe write can be cut off by process.exit on macOS.
@@ -165,7 +165,8 @@ console.info = console.log
 console.warn = console.log
 
 const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
-const marginPercent = await houseMarginPercent(db, tenantId)
+// The general markup, and the types of service with their own (Autoura: Settings › Pricing defaults).
+const { marginPercent, markupByType } = await houseMarkup(db, tenantId)
 const tiers: string[] = await tierLadderForTenant(db as never, tenantId)
 const vehicleBands = await vehicleBandsForTenant(db as never, tenantId)
 
@@ -191,16 +192,16 @@ for (const templateId of templateIds) {
   }
   try {
     for (const [code, language] of Object.entries(languages) as [string, string][]) {
-      // As public-rate runEngine: house margin, guide by language name, HEADLINE_PAX = 2 (the engine
+      // As public-rate runEngine: house markup (general and by type), guide by language name, HEADLINE_PAX = 2 (the engine
       // prices the whole 1..40 sheet in the same run), no travel date (= lowest season), both bases.
-      const options = { marginPercent, language }
+      const options = { marginPercent, markupByType, language }
       const [eu, other] = await Promise.all([true, false].map((isEu) => calculateMultiTierPricing(templateId, tenantId, tiers as never, 2, isEu, options)))
       byLanguage[code] = {
         eu: Object.fromEntries(tiers.map((t) => [t, slim(eu.get(t as never))])),
         other: Object.fromEntries(tiers.map((t) => [t, slim(other.get(t as never))])),
       }
     }
-    out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, byLanguage, lunch: lunchCity ? `${lunchCity}: ${lunchLog[lunchCity] ?? '?'}` : null }))
+    out(JSON.stringify({ templateId, marginPercent, markupByType, tiers, vehicleBands, byLanguage, lunch: lunchCity ? `${lunchCity}: ${lunchLog[lunchCity] ?? '?'}` : null }))
   } catch (e: any) {
     out(JSON.stringify({ templateId, marginPercent, tiers, vehicleBands, error: String(e?.message ?? e) }))
   }

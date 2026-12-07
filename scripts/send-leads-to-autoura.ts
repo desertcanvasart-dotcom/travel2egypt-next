@@ -36,7 +36,7 @@ function storedRoute(r: Row) {
   const route = r.route as { stops?: Stop[]; cruise?: boolean } | null | undefined;
   const stops = (route?.stops ?? []).filter((s) => s.id in PLACES);
   const summary = routeSummary(toQuery({ stops, cruise: route?.cruise !== false }));
-  return summary ? { text: summary.text, url: `${SITE}${summary.path}` } : null;
+  return summary ? { text: summary.text, tours: summary.tours, url: `${SITE}${summary.path}` } : null;
 }
 
 /** A stored lead row → the shape toAutouraLead reads. */

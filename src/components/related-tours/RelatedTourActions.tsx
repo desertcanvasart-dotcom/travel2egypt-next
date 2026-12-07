@@ -63,7 +63,7 @@ export function TourRequestButton({
         open(
           isDay
             ? { source, kind: 'day_tour', tourSlug, tourTitle, priceFromEur, groupBands }
-            : { source, kind: 'trip', tourSlug, tourTitle, durationDays },
+            : { source, kind: 'trip', tourSlug, tourTitle, durationDays, groupBands },
         );
       }}
     >

@@ -114,7 +114,7 @@ export async function POST(req: NextRequest) {
       styleAnswer: Array.isArray(lead.styleAnswer) ? lead.styleAnswer.join(', ') : lead.styleAnswer,
       enquiryType: lead.enquiryType,
       departure: lead.departure,
-      route: route ? { text: route.text, url: `${SITE}${route.path}` } : null,
+      route: route ? { text: route.text, tours: route.tours, url: `${SITE}${route.path}` } : null,
     });
     emailed = true;
   } catch (err) {
@@ -191,7 +191,7 @@ export async function POST(req: NextRequest) {
       site: SITE,
       budgetLabel: lead.budget ? BUDGET_LABELS[lead.budget] : null,
       journeyLabel: lead.journey ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
-      route: route ? { text: route.text, url: `${SITE}${route.path}` } : null,
+      route: route ? { text: route.text, tours: route.tours, url: `${SITE}${route.path}` } : null,
     });
     void sendLeadToAutoura(payload).then(async result => {
       if (result.status !== 'sent') console.error('[lead] not delivered to Autoura:', reference, result.status, result.httpStatus, JSON.stringify(result.response)?.slice(0, 300));

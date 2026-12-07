@@ -37,7 +37,7 @@ export interface AutouraLeadResult {
 export function toAutouraLead(
   reference: string,
   lead: LeadInput,
-  extra: { brand: RoutedBrand; site: string; budgetLabel: string | null; journeyLabel: string | null; route?: { text: string; url: string } | null },
+  extra: { brand: RoutedBrand; site: string; budgetLabel: string | null; journeyLabel: string | null; route?: { text: string; tours?: string | null; url: string } | null },
 ) {
   const estimate =
     lead.estimatedTotal != null ? `${lead.estimatedTotal} ${lead.estimatedCurrency ?? 'USD'}` : null;
@@ -60,10 +60,13 @@ export function toAutouraLead(
     tour_url: lead.tourSlug ? `${extra.site}/${lead.tourSlug}` : null,
     // Autoura has no route field: it goes first in the notes, which the CRM shows as the message.
     notes: extra.route
-      ? [`Route: ${extra.route.text}\n${extra.route.url}`, lead.notes].filter(Boolean).join('\n\n')
+      ? [`Route: ${extra.route.text}${extra.route.tours ? `\nTours picked: ${extra.route.tours}` : ''}\n${extra.route.url}`, lead.notes].filter(Boolean).join('\n\n')
       : lead.notes,
     page_url: lead.pagePath ? `${extra.site}${lead.pagePath}` : null,
     utm: lead.utm,
+    // The visit's first page and the site it came from (page_url is the page the form was sent from).
+    landing_page: lead.landingPage,
+    referrer_domain: lead.referrerDomain,
     enquiry_type: lead.enquiryType,
     journey: extra.journeyLabel,
     style_answer: lead.styleAnswer,

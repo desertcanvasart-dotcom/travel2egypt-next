@@ -21,14 +21,17 @@ interface Props {
 
 export const metadata: Metadata = {
   title: 'Design your own Egypt',
-  description: 'Tap the places you want to see and build your own route through Egypt.',
+  description: 'Tap the places you want to see, pick your tours and build one trip through Egypt.',
   robots: { index: false, follow: false },
 };
 
 const toursQuery = groq`*[_type == "tour" && hidden != true && slug[_key == "en"][0].value.current in $slugs]{
   "slug": slug[_key == "en"][0].value.current,
   "title": title[_key == "en"][0].value,
+  type,
   durationDays,
+  durationHours,
+  "length": durationLabel[_key == "en"][0].value,
   tourMode,
   priceFrom
 }`;
@@ -39,14 +42,18 @@ export default async function DesignYourTripPage({ params }: Props) {
   setRequestLocale(locale);
 
   const slugs = [...new Set([...PLACE_IDS.flatMap((id) => PLACES[id].tours), ...Object.keys(PACKAGE_PLACES)])];
-  const rows = await client.fetch<Array<{ slug: string; title: string | null; durationDays: number | null; tourMode: string | null; priceFrom: number | null }>>(
+  const rows = await client.fetch<Array<{ slug: string; title: string | null; type: string | null; durationDays: number | null; durationHours: number | null; length: string | null; tourMode: string | null; priceFrom: number | null }>>(
     toursQuery, { slugs }, { next: { revalidate: 3600 } },
   );
   const tours: Record<string, PlannerTour> = {};
   const packages: PricedPackage[] = [];
   for (const r of rows) {
     if (!r.title) continue;
-    tours[r.slug] = { slug: r.slug, title: r.title };
+    tours[r.slug] = {
+      slug: r.slug,
+      title: r.title,
+      ...(r.type === 'dayTour' && r.durationHours ? { hours: r.durationHours, length: r.length ?? undefined } : {}),
+    };
     if (PACKAGE_PLACES[r.slug] && r.priceFrom && r.durationDays && r.tourMode === 'private') {
       packages.push({ slug: r.slug, title: r.title, days: r.durationDays, priceFrom: r.priceFrom });
     }
@@ -58,7 +65,7 @@ export default async function DesignYourTripPage({ params }: Props) {
       <span data-end-form hidden />
       <header className="tp-head">
         <h1>Design your own Egypt</h1>
-        <p>Tap the places you want to see. We’ll show you how they join up, how many days it takes, and where the long roads are.</p>
+        <p>Tap the places you want to see and pick your tours in each. They join up into one trip, with the days and the travel between them.</p>
       </header>
       <TripPlanner tours={tours} packages={packages} />
     </div>
