@@ -2,8 +2,11 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
+import { useLocale } from 'next-intl';
+
 import { usePathname } from '@/i18n/navigation';
 import { LeadButton } from '@/components/leads/LeadProvider';
+import { DesignTripButton } from '@/components/planner/DesignTripButton';
 import { track } from '@/lib/analytics';
 
 import { FromPrice, NavLinkItem } from './NavLinkItem';
@@ -21,6 +24,7 @@ export function MobileMenu({ chrome, switchers }: { chrome: NavChrome; switchers
   const [section, setSection] = useState<string | null>(null);
   const panelRef = useRef<HTMLDivElement | null>(null);
   const btnRef = useRef<HTMLButtonElement | null>(null);
+  const locale = useLocale();
   const pathname = usePathname();
 
   useEffect(() => {
@@ -92,9 +96,9 @@ export function MobileMenu({ chrome, switchers }: { chrome: NavChrome; switchers
       {open && (
         <div id="t2e-mobile-menu" ref={panelRef} className="t2e-mm" role="dialog" aria-modal="true" aria-label={chrome.primaryNavLabel}>
           <div className="t2e-mm-actions" onClickCapture={close}>
-            <LeadButton source="mobile_menu" className="t2e-mm-lead" openEvent={{ name: 'form_open', params: { location: 'mobile_menu' } }}>
+            <DesignTripButton locale={locale} source="mobile_menu" menu="mobile" className="t2e-mm-lead" formOpen="mobile_menu">
               {chrome.lead}
-            </LeadButton>
+            </DesignTripButton>
             <a
               className="t2e-mm-wa"
               href={chrome.whatsappHref}
