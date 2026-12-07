@@ -9,6 +9,7 @@ import { loadResolvedLinkMap } from '@/lib/linkMap/loader';
 import { resolveTourContext } from '@/lib/concierge/tourContext';
 import { buildStaticMetadata } from '@/lib/seo';
 import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import { iataItem, licenceShort } from '@/lib/accreditations';
 import { TRIPADVISOR_RATING, TRIPADVISOR_REVIEW_COUNT } from '@/lib/company';
@@ -82,7 +83,7 @@ export default async function Page({ params, searchParams }: Props) {
   const chatOn = isChatEnabled() && chatLocale !== null;
 
   const [settings, formTour, tourContext, linkMap, t] = await Promise.all([
-    client.fetch<{
+    sharedFetch<{
       responseTimeFull?: string | null;
       responseTimeShort?: string | null;
       ministryLicenceNumber?: string | null;

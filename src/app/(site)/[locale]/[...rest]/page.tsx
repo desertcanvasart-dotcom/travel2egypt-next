@@ -24,6 +24,7 @@ import { isRedirectSource, localizedPath } from '@/lib/redirect-sources';
 import { redirectForeignSlug } from '@/lib/foreign-slug';
 import { groq } from 'next-sanity';
 import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { urlFor } from '@/sanity/lib/image';
 import {
   slugLookupQuery,
@@ -208,7 +209,7 @@ export default async function CatchAllPage({ params }: Props) {
   if (hit._type === 'tour') {
     const [tour, siteSettings] = await Promise.all([
       getTour(locale as Locale, rest[0]),
-      client.fetch(siteSettingsQuery(locale as Locale)),
+      sharedFetch<any>(siteSettingsQuery(locale as Locale)),
     ]);
     if (!tour) notFound();
     // Single day tours render in the reconciled journey-3 design; standard/private

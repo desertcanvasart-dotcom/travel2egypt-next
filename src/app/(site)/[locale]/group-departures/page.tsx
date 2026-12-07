@@ -10,6 +10,9 @@ import { LOCAL_SLUG } from '@/lib/products/bySlug';
 import { buildCalendar, type CalendarTour } from '@/lib/groupDepartures';
 import { GroupDeparturesView } from '@/components/group-departures/GroupDeparturesView';
 
+// Departures leave this page by date, so it refreshes hourly, not daily like the rest of the site.
+export const revalidate = 3600;
+
 export async function generateMetadata({
   params,
 }: {

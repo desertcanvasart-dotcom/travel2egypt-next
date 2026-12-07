@@ -20,7 +20,7 @@
 import { cache } from 'react';
 import { groq } from 'next-sanity';
 
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { guidePriceParam, guidePricedParam } from '@/sanity/lib/guidePrice';
 import { EN_SLUG, PRODUCTS_BY_SLUGS_FILTER } from '@/lib/products/bySlug';
 import { ONE_DAY_CHECK_FIELDS, multiDayOnly } from '@/lib/products/multiDay';
@@ -159,7 +159,7 @@ export const getNavData = cache(async (locale: Locale): Promise<NavChrome> => {
   const t = L[locale] ?? L.en;
   const p = t.paths;
   const [prices, live] = await Promise.all([
-    client.fetch<NavPrices>(navPricesQuery, {
+    sharedFetch<NavPrices>(navPricesQuery, {
       journeySlugs: Object.values(JOURNEY_PRICE_SLUG),
       landingIds: Object.values(CITY_LANDINGS),
       locale,

@@ -20,7 +20,7 @@ import { cache } from 'react';
 
 import type { Metadata } from 'next';
 
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { urlFor } from '@/sanity/lib/image';
 import { routing, type Locale } from '@/i18n/routing';
 import { getPathname } from '@/i18n/navigation';
@@ -111,7 +111,7 @@ interface Options {
 const getSiteDefaultOgImage = cache(
   async (): Promise<{ asset?: unknown; alt?: string } | null> => {
     try {
-      return await client.fetch(`*[_type == "siteSettings"][0].defaultOgImage`);
+      return await sharedFetch(`*[_type == "siteSettings"][0].defaultOgImage`);
     } catch {
       return null;
     }

@@ -5,7 +5,7 @@ import type { Locale } from '@/i18n/routing';
 import { JsonLd } from '@/components/JsonLd';
 import { buildStaticMetadata } from '@/lib/seo';
 import { absoluteUrl, buildBreadcrumbList, buildPageArticleSchema } from '@/lib/structured-data';
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import { getNavData } from '@/lib/nav/navData';
 import { getRates } from '@/lib/fx';
@@ -68,7 +68,7 @@ export function journeyPage(key: JourneyKey, content: LocalizedJourney) {
     const [live, nav, settings, tNav] = await Promise.all([
       getJourneysLive(lc),
       getNavData(lc),
-      client.fetch<{ responseTimeFull?: string | null } | null>(siteSettingsQuery(lc)),
+      sharedFetch<{ responseTimeFull?: string | null } | null>(siteSettingsQuery(lc)),
       getTranslations({ locale, namespace: 'nav' }),
     ]);
 

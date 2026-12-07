@@ -4,6 +4,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { buildStaticMetadata } from '@/lib/seo';
 import type { Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import { SalesHomeView } from '@/components/home-sales/SalesHomeView';
 import { getJourneyCardPrices, getJourneysLive } from '@/lib/journeys/data';
@@ -68,7 +69,7 @@ export default async function HomePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const siteSettings = await client.fetch<{ siteName?: string; tagline?: string } | null>(
+  const siteSettings = await sharedFetch<{ siteName?: string; tagline?: string } | null>(
     siteSettingsQuery(locale as Locale),
   );
   // WebSite is homepage-only: it identifies the canonical site entity for

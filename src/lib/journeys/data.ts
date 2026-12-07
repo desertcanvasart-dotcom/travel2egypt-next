@@ -3,7 +3,7 @@ import 'server-only';
 import { cache } from 'react';
 import { groq } from 'next-sanity';
 
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { groupBandsParam, guidePriceParam, guidePricedParam } from '@/sanity/lib/guidePrice';
 import { EN_SLUG, LOCAL_SLUG, PRODUCTS_BY_SLUGS_FILTER } from '@/lib/products/bySlug';
 import type { SalesProduct } from '@/components/home-sales/query';
@@ -67,7 +67,7 @@ export const getJourneysLive = cache(async (locale: string): Promise<Record<Jour
     hubs: [],
   };
   try {
-    data = await client.fetch(query, { slugs, hubIds, locale: L });
+    data = await sharedFetch(query, { slugs, hubIds, locale: L });
   } catch (err) {
     console.error('[journeys] live data fetch failed:', err);
   }
@@ -117,7 +117,7 @@ export const getJourneyCardPrices = cache(async (locale: string): Promise<Record
   const slugs = STYLE_CARDS.map((c) => c.priceSlug).filter((s): s is string => Boolean(s));
   let rows: Array<{ slug: string; priceFrom?: number | null }> = [];
   try {
-    rows = await client.fetch(
+    rows = await sharedFetch(
       groq`*[${PRODUCTS_BY_SLUGS_FILTER}]{ "slug": ${EN_SLUG}, "priceFrom": ${guidePriceParam} }`,
       { slugs, locale },
     );

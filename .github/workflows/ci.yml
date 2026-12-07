@@ -46,6 +46,8 @@ jobs:
         run: npm run test:analytics
       - name: Price calculator rules (tier pricing)
         run: npm run test:price-form
+      - name: Sanity requests (shared reads, refresh on publish)
+        run: npm run test:sanity-requests
       - name: Trip planner rules
         run: npm run test:planner
       - name: Monastery hours data
