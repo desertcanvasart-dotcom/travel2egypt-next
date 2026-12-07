@@ -4,7 +4,7 @@
  * show up as needing attention.
  *
  * Input: the JSON from scripts/autoura/compute-template-prices.mjs (Autoura's own pricing engine, read-only:
- * per person, 30 % house margin, lowest season, higher of EU/other passport, for 1–8 travellers, per guide
+ * per person, at Autoura's house markup, lowest season, higher of EU/other passport, for 1–8 travellers, per guide
  * language). This script rounds each price UP to the euro and writes, on the mapped tour:
  *   - groupPrices[]: { lang, bands: [{minPax:n, maxPax:n, perPerson}] } for every language Autoura prices fully
  *   - groupPricesSource: "<template code> · synced <date>"

@@ -7,12 +7,12 @@
  *
  * Method (the website's rule = Autoura's publish rule, lib/publish/public-rate.ts):
  *   · engine: lib/auto-pricing-service.ts calculateMultiTierPricing(template, tenant, tiers, 2, isEu,
- *     { marginPercent: house margin, language: 'English' | 'Spanish' | 'Japanese' }) — exactly what
+ *     { marginPercent + markupByType: house markup, language: 'English' | 'Spanish' | 'Japanese' }) — exactly what
  *     public-rate runEngine() calls. One run prices the whole per-traveller sheet (1..40):
  *       cost(pax)  = groupFixed (guide, car-less fixed lines) + transport(pax) (vehicle re-chosen by
  *                    group size: sedan / hiace / coaster / bus bands) + perPerson × pax (tickets,
  *                    meals, water, activities)
- *       selling    = cost + cost × 30 %;  per person = selling / pax
+ *       selling    = cost + cost × markup (Autoura's general one, or the type of service's own);  per person = selling / pax
  *     No travel date → lowest season; T2E has no operator season premium (pricing_seasons empty).
  *   · both passport bases (EU, other); each count takes the HIGHER of the two;
  *   · one tier per language: the cheapest whose every count 1..8 is complete on both bases.
@@ -181,7 +181,7 @@ for (const t of templates) {
   if (notes.length) row.notes = notes.map((n) => `Does not affect 1–8 travellers, but Autoura's Publish panel needs it: ${n}`)
   // Website rule: flights are never in the price. The engine includes them; flag rather than guess.
   const flights = [...new Set(Object.values(per).flatMap((p) => p.best.services.filter((s) => s.type === 'flight').map((s) => `${s.name} (cost €${s.line.toFixed(2)}${s.perPax ? ' per person' : ''})`)))]
-  if (flights.length) (row.notes ??= []).push(`The engine's figure INCLUDES a flight, which the website never sells in the price: ${flights.join('; ')}. Remove it from the template, or subtract it (× 1.30 margin) before publishing.`)
+  if (flights.length) (row.notes ??= []).push(`The engine's figure INCLUDES a flight, which the website never sells in the price: ${flights.join('; ')}. Remove it from the template, or subtract it (× ${(1 + (run.markupByType?.flights ?? run.marginPercent) / 100).toFixed(2)} markup) before publishing.`)
   // What the 2-traveller price is made of (other-passport basis, chosen/closest tier), per language.
   row.lines = Object.fromEntries(Object.keys(LANGS).map((l) => [l, per[l].best.services.map((s) => ({ day: s.day, type: s.type, name: s.name, qty: s.qty, costEur: Math.round(s.line * 10000) / 10000, perPerson: s.perPax, ...(s.unpriced ? { unpriced: true, issue: s.issue } : {}) }))]))
   result.push(row)
@@ -196,6 +196,8 @@ const seasonOut = {
 writeFileSync(outFile.replace(/\.json$/, '') + '.seasons.json', JSON.stringify(seasonOut, null, 1))
 
 // ---------- 4. Summary ----------
+const used = lines.find((l) => l.marginPercent !== undefined)
+if (used) console.log(`markup used: ${used.marginPercent}%${used.markupByType ? `, by type ${JSON.stringify(used.markupByType)}` : ' on everything'}`)
 const count = (l) => result.filter((r) => r.prices[l]).length
 console.log(`${result.length} templates${asOf ? ` (as of ${asOf})` : ''} → ${outFile}`)
 for (const l of Object.keys(LANGS)) console.log(`  ${l}: ${count(l)} fully priced for 1–8`)
