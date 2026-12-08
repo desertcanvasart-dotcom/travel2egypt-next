@@ -3,7 +3,7 @@ import type { Locale } from '@/i18n/routing';
 
 import { LocaleSwitcher } from './LocaleSwitcher';
 import { CurrencySwitcher } from './CurrencySwitcher';
-import { LeadButton } from './leads/LeadProvider';
+import { DesignTripButton } from './planner/DesignTripButton';
 import { NavDropdown } from './nav/NavDropdown';
 import { MobileMenu } from './nav/MobileMenu';
 import { TrackedWhatsApp } from './nav/TrackedWhatsApp';
@@ -20,7 +20,7 @@ const MENU_SUFFIX: Record<string, string> = { en: 'menu', es: 'menú', ja: 'メ�
 /**
  * Site header (nav rebuild, 2026-11-10):
  *   Logo · Tour Packages ▾ · Day Tours ▾ · Nile Cruises ▾ · Travel Guide ▾ ·
- *   About ▾ · [currency] [language] · WhatsApp · [Get a free itinerary]
+ *   About ▾ · [currency] [language] · WhatsApp · [Design your trip]
  * Desktop ≥1024px; below that the bar is Logo · WhatsApp icon · menu button
  * and everything else lives in the mobile menu. Menu data: src/lib/nav/navData.ts.
  */
@@ -54,9 +54,9 @@ export function Header({ locale, nav }: HeaderProps) {
               </svg>
               <span className="t2e-nav-wa-text">{nav.whatsappLabel}</span>
             </TrackedWhatsApp>
-            <LeadButton source="header" className="t2e-nav-lead" openEvent={{ name: 'form_open', params: { location: 'header' } }}>
+            <DesignTripButton locale={locale} source="header" menu="header" className="t2e-nav-lead" formOpen="header">
               {nav.lead}
-            </LeadButton>
+            </DesignTripButton>
             <MobileMenu
               chrome={nav}
               switchers={

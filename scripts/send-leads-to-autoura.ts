@@ -21,12 +21,23 @@ import { DEFAULT_BRAND } from '../src/lib/concierge/brands';
 import { JOURNEYS } from '../src/lib/journeys/registry';
 import { sendLeadToAutoura, toAutouraLead, leadWebhookUrl } from '../src/lib/leads/autoura';
 import { BUDGET_LABELS, type LeadInput } from '../src/lib/leads/schema';
+import { PLACES } from '../src/lib/planner/places';
+import { toQuery, type Stop } from '../src/lib/planner/route';
+import { routeSummary } from '../src/lib/planner/summary';
 import { conciergeDb } from '../src/lib/supabase/server';
 
 const SITE = 'https://travel2egypt.org';
 const send = process.argv.includes('--send');
 
 type Row = Record<string, unknown>;
+
+/** The planner route kept in leads.route (migration 0014), read back through the planner. */
+function storedRoute(r: Row) {
+  const route = r.route as { stops?: Stop[]; cruise?: boolean } | null | undefined;
+  const stops = (route?.stops ?? []).filter((s) => s.id in PLACES);
+  const summary = routeSummary(toQuery({ stops, cruise: route?.cruise !== false }));
+  return summary ? { text: summary.text, tours: summary.tours, url: `${SITE}${summary.path}` } : null;
+}
 
 /** A stored lead row → the shape toAutouraLead reads. */
 function asLead(r: Row): LeadInput {
@@ -60,6 +71,7 @@ function asLead(r: Row): LeadInput {
     styleAnswer: (r.style_answer as LeadInput['styleAnswer']) ?? null,
     enquiryType: (r.enquiry_type as LeadInput['enquiryType']) ?? null,
     departure: null,
+    route: null,
   };
 }
 
@@ -86,6 +98,7 @@ async function main() {
       site: SITE,
       budgetLabel: lead.budget ? BUDGET_LABELS[lead.budget] : null,
       journeyLabel: lead.journey && JOURNEYS[lead.journey] ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
+      route: storedRoute(r),
     });
     const result = await sendLeadToAutoura(payload);
     const status = (result.response as { data?: { status?: string } } | null)?.data?.status ?? '';

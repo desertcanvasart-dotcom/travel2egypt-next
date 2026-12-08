@@ -2,13 +2,17 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 
+import { LeadForm } from '@/components/leads/LeadForm';
+import { TrackedWhatsApp } from '@/components/nav/TrackedWhatsApp';
 import { TripQuiz } from '@/components/planner/TripQuiz';
 import { Price } from '@/components/Price';
 import { Link } from '@/i18n/navigation';
+import { whatsappUrl } from '@/lib/concierge/constants';
 import { arc, CRUISE_PATH, LAND_PATH, MAP_H, MAP_W, NILE_PATH, project } from '@/lib/planner/map';
 import { PLACE_IDS, PLACES, type PlaceId } from '@/lib/planner/places';
 import { addPlace, buildTrip, clampNights, fromQuery, moveStop, removePlace, toggleTour, toQuery, type RouteState, type Stop, type TripLeg } from '@/lib/planner/route';
 import { similarPackage, type PricedPackage } from '@/lib/planner/similar';
+import { routeSummary } from '@/lib/planner/summary';
 
 /** `hours` is set on day tours only: those can be picked. Longer trips are shown as links. */
 export interface PlannerTour { slug: string; title: string; hours?: number; length?: string }
@@ -59,6 +63,9 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
 
   const hours = useMemo(() => Object.fromEntries(Object.values(tours).flatMap((t) => (t.hours ? [[t.slug, t.hours]] : []))), [tours]);
   const trip = useMemo(() => buildTrip(route, hours), [route, hours]);
+  // Sent with the nights as shown: the server doesn't know the tours' lengths, so it couldn't work them out again.
+  const query = toQuery({ stops: trip.stops, cruise: route.cruise });
+  const summary = useMemo(() => routeSummary(query, (slug) => tours[slug]?.title), [query, tours]);
   const similar = useMemo(() => similarPackage(trip, packages), [trip, packages]);
   const legs = [...trip.start, ...trip.stops.flatMap((s) => s.arrive), ...trip.end];
   const order = new Map(trip.stops.map((s, i) => [s.id, i + 1]));
@@ -275,6 +282,27 @@ export function TripPlanner({ tours, packages }: { tours: Record<string, Planner
           </>
         )}
       </section>
+
+      {summary ? (
+        <section className="tp-send" aria-labelledby="h-planner-send">
+          <div>
+            <h2 id="h-planner-send">Send us this route</h2>
+            <p>We’ll check it, suggest anything we’d change, and send back a day-by-day plan with a firm price. It’s free, with no obligation.</p>
+            <p className="tp-send__route">{summary.text}</p>
+            {summary.tours ? <p>With: {summary.tours}</p> : null}
+            <p>
+              Rather talk it through?{' '}
+              <TrackedWhatsApp
+                href={whatsappUrl(`Hello, I’ve planned this route through Egypt: ${summary.text}${summary.tours ? `\nTours: ${summary.tours}` : ''}\nhttps://travel2egypt.org${summary.path}`)}
+                location="planner"
+              >
+                Send this route on WhatsApp
+              </TrackedWhatsApp>
+            </p>
+          </div>
+          <LeadForm source="planner" locale="en" tone="light" headingId="h-planner-send" prefill={{ kind: 'trip', route: query, durationDays: summary.days }} />
+        </section>
+      ) : null}
     </div>
   );
 }

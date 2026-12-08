@@ -1,7 +1,7 @@
 import { Link } from '@/i18n/navigation';
 import { Price } from '@/components/Price';
 import { JourneyImage } from '@/components/tour-system/JourneyImage';
-import { LeadButton } from '@/components/leads/LeadProvider';
+import { DesignTripButton } from '@/components/planner/DesignTripButton';
 import { LeadForm } from '@/components/leads/LeadForm';
 import { isChatEnabled } from '@/lib/concierge/chatEnabled';
 import { WHATSAPP_LINK } from '@/lib/concierge/constants';
@@ -92,9 +92,9 @@ export function SalesHomeView({
               <h1>{c.hero.h1}</h1>
               <p className="sub">{c.hero.sub(price(multiDayFrom), price(dayFrom))}</p>
               <div className="hero-cta">
-                <LeadButton source="home_hero" className="btn primary">
-                  {c.hero.primary} <span className="cta-arrow" aria-hidden>→</span>
-                </LeadButton>
+                <DesignTripButton locale={locale} source="home_hero" menu="home_hero" className="btn primary" after={<> <span className="cta-arrow" aria-hidden>→</span></>}>
+                  {c.hero.primary}
+                </DesignTripButton>
                 <Link className="btn text" href="/egypt-travel-packages">
                   {c.hero.secondary}
                 </Link>

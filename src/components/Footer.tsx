@@ -12,6 +12,7 @@ import { CookiePreferencesButton } from './CookiePreferencesButton';
 import { CurrencySwitcher } from './CurrencySwitcher';
 import { LocaleSwitcher } from './LocaleSwitcher';
 import { LeadButton } from './leads/LeadProvider';
+import { DesignTripButton } from './planner/DesignTripButton';
 import { NavLinkItem } from './nav/NavLinkItem';
 import { TrackedWhatsApp } from './nav/TrackedWhatsApp';
 import type { NavChrome, NavLeaf } from './nav/types';
@@ -53,7 +54,7 @@ const COPY = {
     bandLine: 'Tell us your dates and interests, and our Egypt travel specialists will shape your itinerary.',
     bandLead: 'Get a free itinerary',
     cols: ['Tour packages', 'Day tours & cruises', 'Plan your trip', 'Why Travel2Egypt', 'Contact & help'],
-    nileCruises: 'Nile cruises', hotelGrades: 'Hotel categories explained', costs: 'What Egypt costs',
+    planTrip: 'Plan your Egypt trip', nileCruises: 'Nile cruises', hotelGrades: 'Hotel categories explained', costs: 'What Egypt costs',
     lead: 'Get a free itinerary', fieldGuides: 'Field guides:',
     brands: { intro: 'Looking for something different?', sillage: 'Bespoke luxury', affordegypt: 'Budget travel', sawa: 'Group journeys' },
   },
@@ -62,7 +63,7 @@ const COPY = {
     bandLine: 'Cuéntanos tus fechas e intereses y nuestros especialistas en Egipto darán forma a tu itinerario.',
     bandLead: 'Quiero mi itinerario gratis',
     cols: ['Viajes por Egipto', 'Excursiones y cruceros', 'Planifica tu viaje', 'Por qué Travel2Egypt', 'Contacto y ayuda'],
-    nileCruises: 'Cruceros por el Nilo', hotelGrades: 'Categorías de hotel, explicadas', costs: 'Lo que cuesta Egipto',
+    planTrip: 'Planifica tu viaje a Egipto', nileCruises: 'Cruceros por el Nilo', hotelGrades: 'Categorías de hotel, explicadas', costs: 'Lo que cuesta Egipto',
     lead: 'Itinerario gratis', fieldGuides: 'Guías temáticas:',
     brands: { intro: '¿Buscas algo distinto?', sillage: 'Lujo a medida', affordegypt: 'Viajar con presupuesto ajustado', sawa: 'Viajes en grupo' },
   },
@@ -71,7 +72,7 @@ const COPY = {
     bandLine: '日程とご興味をお知らせください。エジプト旅行の専門スタッフが旅程をお作りします。',
     bandLead: '無料で旅程を受け取る',
     cols: ['エジプトツアー', '日帰りツアーとクルーズ', '旅の準備', 'Travel2Egyptが選ばれる理由', 'お問い合わせとサポート'],
-    nileCruises: 'ナイル川クルーズ', hotelGrades: 'ホテルのカテゴリーについて', costs: 'エジプト旅行の費用',
+    planTrip: 'エジプト旅行を計画する', nileCruises: 'ナイル川クルーズ', hotelGrades: 'ホテルのカテゴリーについて', costs: 'エジプト旅行の費用',
     lead: '無料で旅程作成', fieldGuides: 'フィールドガイド：',
     brands: { intro: '別の旅をお探しですか？', sillage: 'オーダーメイドのラグジュアリー', affordegypt: '予算重視の旅', sawa: 'グループの旅' },
   },
@@ -109,6 +110,7 @@ export function Footer({ locale, nav, accreditations, responseTimeFull }: Footer
       { id: 'nile_cruises', label: c.nileCruises, href: '/nile-cruises' },
     ],
     [
+      { id: 'plan_your_tour', label: c.planTrip, href: '/plan-your-tour' },
       ...pick(['best_time', 'how_many_days']),
       ...pick(['costs']).map((i) => ({ ...i, label: byId.get('costs')?.label ?? c.costs })),
       ...pick(['visa', 'faq']),
@@ -183,9 +185,9 @@ export function Footer({ locale, nav, accreditations, responseTimeFull }: Footer
                 <li><NavLinkItem item={terms} menu="footer" group="col5" position={4} /></li>
               )}
               <li>
-                <LeadButton source="footer" className="t2e-foot-lead" openEvent={{ name: 'form_open', params: { location: 'footer' } }}>
+                <DesignTripButton locale={locale} source="footer" menu="footer" className="t2e-foot-lead" formOpen="footer">
                   {c.lead}
-                </LeadButton>
+                </DesignTripButton>
               </li>
             </ul>
           </div>

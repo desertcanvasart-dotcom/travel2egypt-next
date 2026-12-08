@@ -299,6 +299,7 @@
 .t2e-nav-wa svg { color: #128c7e; flex: none; }
 .t2e-nav-right .t2e-nav-wa:hover { color: var(--gold-dark); }
 .t2e-nav-right .t2e-nav-lead {
+  display: inline-flex; align-items: center; text-decoration: none;
   background: var(--navy); color: var(--paper); padding: 10px 16px; min-height: 40px;
   font-family: var(--ui); font-size: 13px; letter-spacing: .03em; white-space: nowrap;
 }

@@ -8,7 +8,7 @@ import { track } from '@/lib/analytics';
 
 import type { NavLeaf } from './types';
 
-export type NavSurface = 'header' | 'mobile' | 'footer' | 'footer_band' | 'brand_route';
+export type NavSurface = 'header' | 'mobile' | 'footer' | 'footer_band' | 'brand_route' | 'home_hero';
 
 /** "from {price}" with the price in the visitor's currency (client <Price>). */
 export function FromPrice({ eur, template }: { eur: number; template: string }) {
