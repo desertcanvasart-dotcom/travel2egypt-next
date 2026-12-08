@@ -1,3 +1,6 @@
+import { leadTeamEmail } from '@/lib/email/templates';
+import { normalizeLead } from '@/lib/leads/schema';
+import { routeSummary } from '@/lib/planner/summary';
 import assert from 'node:assert/strict';
 import { LEGS } from '../planner/legs';
 import { PLACE_IDS, PLACES, type PlaceId } from '../planner/places';
@@ -115,6 +118,33 @@ assert.equal(tooMuch(trip('st-catherine', 'siwa'))[0].includes('a night in Cairo
 assert.equal(tooMuch(trip('hurghada', 'sharm')).length, 0);
 assert.equal(tooMuch(trip('cairo', 'aswan', 'luxor', 'hurghada')).length, 0);
 
+// The enquiry: readable route, nights fixed in the link, unknown places dropped.
+const sum = routeSummary('?route=cairo,luxor,aswan')!;
+assert.equal(sum.text, 'Cairo & Giza 3 nights → Luxor 1 night → Nile cruise 4 nights → Aswan 1 night · 10 days');
+assert.equal(sum.path, '/design-your-trip?route=cairo-3,luxor-1,aswan-1');
+assert.equal(routeSummary(sum.path.split('/design-your-trip')[1])!.text, sum.text);
+assert.equal(routeSummary('?route=cairo,luxor,aswan&nile=road')!.text.includes('cruise'), false);
+assert.equal(routeSummary('?route=paris'), null);
+assert.equal(routeSummary(null), null);
+const lead = (b: object) => { const r = normalizeLead({ email: 'a@b.co', source: 'planner', kind: 'trip', ...b }); assert.ok(r.ok === true); return r.lead; };
+const sent = lead({ enquiryType: 'custom_route', route: '?route=cairo,luxor-2&nile=road' });
+assert.deepEqual([sent.source, sent.enquiryType, sent.route], ['planner', 'custom_route', '?route=cairo,luxor-2&nile=road']);
+assert.equal(lead({ enquiryType: 'custom_route', route: '?route=<b>x</b>' }).route, null);
+assert.equal(lead({ route: '?route=cairo' }).route, null);
+const mail = leadTeamEmail({
+  reference: 'T2E-TEST01', kind: 'trip', source: 'planner', locale: 'en', email: 'a@b.co', whatsapp: null, when: 'March 2027', days: '10-14',
+  party: '2 adults', budget: null, tour: null, tourUrl: null, notes: null, pagePath: '/design-your-trip', utm: {}, enquiryType: 'custom_route',
+  route: { text: sum.text, url: `https://travel2egypt.org${sum.path}` },
+});
+// Picked tours travel with the route, with the nights the traveller saw.
+const withTours = `?route=cairo-3,luxor-2&tours=${PLACES.cairo.tours[0]},${PLACES.luxor.tours[0]}`;
+assert.equal(lead({ enquiryType: 'custom_route', route: withTours }).route, withTours);
+const picks = routeSummary(withTours, (s) => (s === PLACES.cairo.tours[0] ? 'Pyramids' : undefined))!;
+assert.ok(picks.tours!.startsWith('Pyramids; '));
+assert.equal(picks.path, `/design-your-trip${withTours}`);
+assert.equal(sum.tours, null);
+assert.ok(mail.subject.includes('Own-route enquiry'));
+assert.ok(mail.text.includes(`Route: ${sum.text}\nSee it on the map: https://travel2egypt.org${sum.path}`));
 // ---------- "Find my Egypt" ----------
 // Every route: fits its length, starts within 3 hours of an airport, ends at one, has enough nights, and skips the permit road.
 for (const r of QUIZ_ROUTES) {
