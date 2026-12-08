@@ -12,6 +12,7 @@ import { CookiePreferencesButton } from './CookiePreferencesButton';
 import { CurrencySwitcher } from './CurrencySwitcher';
 import { LocaleSwitcher } from './LocaleSwitcher';
 import { LeadButton } from './leads/LeadProvider';
+import { DesignTripButton } from './planner/DesignTripButton';
 import { NavLinkItem } from './nav/NavLinkItem';
 import { TrackedWhatsApp } from './nav/TrackedWhatsApp';
 import type { NavChrome, NavLeaf } from './nav/types';
@@ -184,9 +185,9 @@ export function Footer({ locale, nav, accreditations, responseTimeFull }: Footer
                 <li><NavLinkItem item={terms} menu="footer" group="col5" position={4} /></li>
               )}
               <li>
-                <LeadButton source="footer" className="t2e-foot-lead" openEvent={{ name: 'form_open', params: { location: 'footer' } }}>
+                <DesignTripButton locale={locale} source="footer" menu="footer" className="t2e-foot-lead" formOpen="footer">
                   {c.lead}
-                </LeadButton>
+                </DesignTripButton>
               </li>
             </ul>
           </div>
