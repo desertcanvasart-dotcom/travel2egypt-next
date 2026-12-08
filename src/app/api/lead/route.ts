@@ -8,6 +8,7 @@ import { conciergeDb } from '@/lib/supabase/server';
 import { BUDGET_LABELS, isTestEmail, leadReference, normalizeLead, type LeadInput } from '@/lib/leads/schema';
 import { JOURNEYS } from '@/lib/journeys/registry';
 import { DEFAULT_BRAND } from '@/lib/concierge/brands';
+import { routeSummary } from '@/lib/planner/summary';
 import { sendLeadToAutoura, toAutouraLead } from '@/lib/leads/autoura';
 
 /**
@@ -58,6 +59,8 @@ export async function POST(req: NextRequest) {
   if (v.ok === 'spam') return NextResponse.json({ ok: true, reference });
   if (!v.ok) return NextResponse.json({ error: v.error, field: v.field }, { status: 422 });
   const lead = v.lead;
+  // Planner enquiry: the route re-read from its link, known places only.
+  const route = routeSummary(lead.route);
 
   // Test mode: @test.travel2egypt.org addresses, or the X-T2E-Test header
   // carrying T2E_TEST_SECRET. Stored with is_test = true; no team email, no
@@ -111,6 +114,7 @@ export async function POST(req: NextRequest) {
       styleAnswer: Array.isArray(lead.styleAnswer) ? lead.styleAnswer.join(', ') : lead.styleAnswer,
       enquiryType: lead.enquiryType,
       departure: lead.departure,
+      route: route ? { text: route.text, tours: route.tours, url: `${SITE}${route.path}` } : null,
     });
     emailed = true;
   } catch (err) {
@@ -155,7 +159,10 @@ export async function POST(req: NextRequest) {
     // 0012: the enquiry type (small_group). Until it is applied the lead is
     // stored without it (fail-soft); the team email still names it.
     const m0012 = { enquiry_type: lead.enquiryType };
+    // 0014: the planner route. Only planner enquiries try it, so no other lead depends on it.
+    const m0014 = route ? { route: { text: route.text, days: route.days, cruise: route.cruise, stops: route.stops } } : null;
     const tiers = [
+      ...(m0014 ? [{ label: '0014', row: { ...base, ...m0010, ...m0011, ...m0012, ...m0014 } }] : []),
       { label: '0012', row: { ...base, ...m0010, ...m0011, ...m0012 } },
       { label: '0011', row: { ...base, ...m0010, ...m0011 } },
       { label: '0010', row: { ...base, ...m0010 } },
@@ -184,6 +191,7 @@ export async function POST(req: NextRequest) {
       site: SITE,
       budgetLabel: lead.budget ? BUDGET_LABELS[lead.budget] : null,
       journeyLabel: lead.journey ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
+      route: route ? { text: route.text, tours: route.tours, url: `${SITE}${route.path}` } : null,
     });
     void sendLeadToAutoura(payload).then(async result => {
       if (result.status !== 'sent') console.error('[lead] not delivered to Autoura:', reference, result.status, result.httpStatus, JSON.stringify(result.response)?.slice(0, 300));
