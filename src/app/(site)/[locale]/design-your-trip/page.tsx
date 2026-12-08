@@ -6,12 +6,13 @@ import { setRequestLocale } from 'next-intl/server';
 import { TripPlanner, type PlannerTour } from '@/components/planner/TripPlanner';
 import { PLACE_IDS, PLACES } from '@/lib/planner/places';
 import { PACKAGE_PLACES, type PricedPackage } from '@/lib/planner/similar';
+import { buildStaticMetadata } from '@/lib/seo';
 import { client } from '@/sanity/lib/client';
 import '@/styles/planner.css';
 
 /**
- * "Design your own Egypt": hidden preview. English only, noindex, not in the sitemap and not linked from anywhere.
- * The enquiry form sends the route to /api/lead (source `planner`, enquiry type `custom_route`).
+ * "Design your own Egypt": map route-builder with an enquiry form. English only. Open to Google since 8 Dec 2026
+ * (owner); a route in the link (?route=…) has this page as its canonical.
  */
 export const revalidate = 3600;
 
@@ -19,11 +20,15 @@ interface Props {
   params: Promise<{ locale: string }>;
 }
 
-export const metadata: Metadata = {
-  title: 'Design your own Egypt',
-  description: 'Tap the places you want to see, pick your tours and build one trip through Egypt.',
-  robots: { index: false, follow: false },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  return buildStaticMetadata({
+    locale: 'en',
+    path: '/design-your-trip',
+    title: 'Design Your Own Egypt Trip: Map & Route Planner | Travel2Egypt',
+    description: 'Tap the places you want to see on the map, pick your day tours and build one trip through Egypt. Send us your route for a free day-by-day plan and a firm price.',
+    availableLocales: ['en'],
+  });
+}
 
 const toursQuery = groq`*[_type == "tour" && hidden != true && slug[_key == "en"][0].value.current in $slugs]{
   "slug": slug[_key == "en"][0].value.current,

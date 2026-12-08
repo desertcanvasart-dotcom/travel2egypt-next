@@ -74,7 +74,7 @@ export const routing = defineRouting({
     '/about': '/about',
     '/contact': '/contact',
     '/plan-your-tour': '/plan-your-tour',
-    // Hidden preview (noindex, not linked, EN only) until the owner launches it.
+    // Trip planner: English only (404 in the other languages).
     '/design-your-trip': '/design-your-trip',
     '/wiki': '/wiki',
     '/your-name-in-hieroglyphs': '/your-name-in-hieroglyphs',
