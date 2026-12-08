@@ -7,7 +7,7 @@
  *    page, so a price never differs between a tour and the cards that sell it;
  *  - site-wide settings refresh everything.
  *
- * Paths are the internal ones (/en/… included); `page` entries are route files.
+ * Paths are the internal ones (/en/… included), plus the public English ones; `page` entries are route files.
  * Refreshing only marks a page as old: it is rebuilt when someone next opens it.
  */
 import { routing } from '@/i18n/routing';
@@ -72,7 +72,11 @@ function ownPaths(type: string, state: SlugState | null | undefined, citySlugs: 
   const out: string[] = [];
   const add = (locale: string, slug: string | null, city: string | null) => {
     const path = slug ? pathFromDoc({ type: type as SitemapDocType, slug, parentCitySlug: city }) : null;
-    if (path) out.push(`/${locale}${path}`);
+    if (!path) return;
+    out.push(`/${locale}${path}`);
+    // Next stores a page under the address it was rendered for: /en/… at build
+    // time, but the visitor's address (no /en) once it has been refreshed.
+    if (locale === routing.defaultLocale) out.push(path);
   };
   for (const locale of routing.locales) {
     if (state.language) {

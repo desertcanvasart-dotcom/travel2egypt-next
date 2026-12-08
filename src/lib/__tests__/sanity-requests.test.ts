@@ -51,12 +51,12 @@ async function main() {
 
   // ── Which pages refresh ──
   const tour = targetsFor({ _id: 'tour.x', _type: 'tour', before: { slugs: s('old', 'viejo', null) }, after: { slugs: s('new', 'viejo', null) } });
-  assert.deepEqual(tour.paths.sort(), ['/en/new', '/en/old', '/es/viejo', '/ja/new', '/ja/old']);
+  assert.deepEqual(tour.paths.sort(), ['/en/new', '/en/old', '/es/viejo', '/ja/new', '/ja/old', '/new', '/old']);
   assert.ok(tour.routes.includes('/(site)/[locale]') && tour.routes.includes('/(site)/[locale]/[...rest]'));
   assert.deepEqual(targetsFor({ _id: 'a', _type: 'article', after: { slug: 'hola', language: 'es' } }).paths, ['/es/blog/hola']);
   assert.deepEqual(
     targetsFor({ _id: 'g', _type: 'guideArticle', after: { slugs: s('m', 'mm', 'mj') }, citySlugs: s('siwa-oasis', 'siwa', null) }).paths,
-    ['/en/guide/siwa-oasis/m', '/es/guide/siwa/mm', '/ja/guide/siwa-oasis/mj'],
+    ['/en/guide/siwa-oasis/m', '/guide/siwa-oasis/m', '/es/guide/siwa/mm', '/ja/guide/siwa-oasis/mj'],
   );
   assert.equal(targetsFor({ _id: 'siteSettings', _type: 'siteSettings' }).everything, true);
   assert.deepEqual(targetsFor({ _id: 'drafts.tour.x', _type: 'tour', after: { slugs: s('d', null, null) } }), { everything: false, paths: [], routes: [] });
