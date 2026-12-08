@@ -7,7 +7,7 @@
 **Tipo:** traslados privados, crucero con cena compartido · **Duración:** media jornada, unas 4 horas
 **Dos opciones, cada una con su precio:**
 - **Cena bufé** en el *Nile Pharaoh*
-- **Cena de menú** en el *Nile Maxim*
+- **Bufé de ensaladas y un plato principal a tu elección** en el *Nile Maxim*
 
 **Desde:** {precio por persona más bajo, según el barco} · el precio depende del tamaño del grupo
 **Niños:** menores de 6 años, gratis · de 6 a 11 años, 50 % de descuento sobre el precio de adulto
@@ -26,7 +26,7 @@ De noche, El Cairo cambia. El calor afloja, los contornos se suavizan y el Nilo 
 
 ## Por qué el día va en este orden
 
-El barco tiene su propio horario: una franja fija de embarque, luego la cena y después la banda, la bailarina y la tanura, en su orden. Así que lo nuestro es organizarnos en torno a él: una recogida ajustada a la hora de embarque y elegir la noche adecuada de tu estancia en El Cairo. Nos gusta después de tu día de visitas más intenso, como recompensa. La única decisión es el tipo de cena que prefieres: bufé en el *Nile Pharaoh* o menú en el *Nile Maxim*.
+El barco tiene su propio horario: una franja fija de embarque, luego la cena y después la banda, la bailarina y la tanura, en su orden. Así que lo nuestro es organizarnos en torno a él: una recogida ajustada a la hora de embarque y elegir la noche adecuada de tu estancia en El Cairo. Nos gusta después de tu día de visitas más intenso, como recompensa. La única decisión es el tipo de cena que prefieres: bufé en el *Nile Pharaoh* o bufé de ensaladas y un plato principal a tu elección en el *Nile Maxim*.
 
 ---
 
@@ -39,7 +39,7 @@ Tu conductor pasa a buscarte en un coche privado con aire acondicionado y te lle
 
 **Elige tu barco y tu cena**
 - **El *Nile Pharaoh*: bufé.** Sírvete a tu ritmo entre clásicos egipcios, carnes a la parrilla, arroz, mezze y pan recién hecho, junto a platos internacionales.
-- **El *Nile Maxim*: menú.** Una cena servida en la mesa, plato a plato.
+- **El *Nile Maxim*: bufé de ensaladas y un plato principal a tu elección.** Sírvete del bufé de ensaladas tantas veces como quieras. Después, elige el plato principal: pescado, carne, pollo o vegetariano, cocinado a tu gusto.
 
 Los dos barcos amarran a orillas del Nilo, en el centro de El Cairo, con ventanas lo bastante grandes para ver el río.
 
@@ -61,7 +61,7 @@ La noche termina cuando llegas a tu hotel.
 
 **Incluye**
 - Traslados privados para tu grupo, desde una sola persona
-- La cena en crucero en el barco que elijas: bufé en el *Nile Pharaoh* o menú en el *Nile Maxim*
+- La cena en crucero en el barco que elijas: bufé en el *Nile Pharaoh* o bufé de ensaladas y un plato principal a tu elección en el *Nile Maxim*
 - El espectáculo en directo: danza del vientre, tanura y la banda
 - Propina para tu conductor
 
@@ -78,7 +78,7 @@ La noche termina cuando llegas a tu hotel.
 - buscas una última noche para cerrar un viaje largo por Egipto
 
 **Conviene saber**
-- Las dos opciones tienen precios distintos: el bufé en el *Nile Pharaoh* y el menú en el *Nile Maxim*. Elige al reservar.
+- Las dos opciones tienen precios distintos: el bufé en el *Nile Pharaoh* y el bufé de ensaladas con plato principal en el *Nile Maxim*. Elige al reservar.
 - El barco se comparte con otros pasajeros; tus traslados son privados.
 - Las bebidas no están incluidas. Se piden a bordo y se pagan allí, con tarjeta o en efectivo.
 - Los niños son bienvenidos. Los menores de 6 años van gratis; de 6 a 11 años pagan el 50 % del precio de adulto.
@@ -88,7 +88,7 @@ La noche termina cuando llegas a tu hotel.
 
 ## Hazlo a tu medida
 
-- Elige el bufé en el *Nile Pharaoh* o el menú en el *Nile Maxim*
+- Elige el bufé en el *Nile Pharaoh* o el bufé de ensaladas con plato principal en el *Nile Maxim*
 - Ponla la noche siguiente a tu día de visitas más intenso
 - Dinos qué noche de tu estancia en El Cairo debe coronar y te confirmaremos la hora de embarque
 
