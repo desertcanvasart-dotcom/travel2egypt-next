@@ -3655,34 +3655,34 @@
   "type": "day_tour",
   "prices": {
    "en": {
-    "1": 189.40309689999998,
-    "2": 108.11154844999999,
-    "3": 86.6656141,
-    "4": 71.704210575,
-    "5": 62.73536846,
-    "6": 56.75280705,
-    "7": 52.47669175714286,
-    "8": 49.2671052875
+    "1": 206.21,
+    "2": 116.52,
+    "3": 93.62,
+    "4": 76.92,
+    "5": 66.9,
+    "6": 60.23,
+    "7": 55.46,
+    "8": 51.88
    },
    "es": {
-    "1": 211.71309689999998,
-    "2": 119.27154844999998,
-    "3": 94.1056141,
-    "4": 77.284210575,
-    "5": 67.19536846,
-    "6": 60.462807049999995,
-    "7": 55.66669175714286,
-    "8": 52.0571052875
+    "1": 228.52,
+    "2": 127.68,
+    "3": 101.06,
+    "4": 82.5,
+    "5": 71.37,
+    "6": 63.94,
+    "7": 58.64,
+    "8": 54.67
    },
    "ja": {
-    "1": 245.17309689999996,
-    "2": 136.00154845,
-    "3": 105.2556141,
-    "4": 85.65421057500001,
-    "5": 73.88536846,
-    "6": 66.04280705,
-    "7": 60.44669175714286,
-    "8": 56.247105287500005
+    "1": 261.99,
+    "2": 144.41,
+    "3": 112.21,
+    "4": 90.87,
+    "5": 78.06,
+    "6": 69.52,
+    "7": 63.42,
+    "8": 58.85
    }
   },
   "missing": [],
@@ -3699,6 +3699,14 @@
   },
   "lines": {
    "en": [
+    {
+     "day": 1,
+     "type": "transportation",
+     "name": "Hotel \u2192 Esna + El-Kab + Gebel Silsila \u2192 Hotel",
+     "qty": 1,
+     "costEur": 92.5032,
+     "perPerson": false
+    },
     {
      "day": 1,
      "type": "guide",
@@ -3759,6 +3767,14 @@
    "es": [
     {
      "day": 1,
+     "type": "transportation",
+     "name": "Hotel \u2192 Esna + El-Kab + Gebel Silsila \u2192 Hotel",
+     "qty": 1,
+     "costEur": 92.5032,
+     "perPerson": false
+    },
+    {
+     "day": 1,
      "type": "guide",
      "name": "Spanish Speaking Guide",
      "qty": 1,
@@ -3817,6 +3833,14 @@
    "ja": [
     {
      "day": 1,
+     "type": "transportation",
+     "name": "Hotel \u2192 Esna + El-Kab + Gebel Silsila \u2192 Hotel",
+     "qty": 1,
+     "costEur": 92.5032,
+     "perPerson": false
+    },
+    {
+     "day": 1,
      "type": "guide",
      "name": "Japanese Speaking Guide",
      "qty": 1,
@@ -3872,13 +3896,6 @@
      "perPerson": true
     }
    ]
-  },
-  "handAdded": {
-   "cars": [
-    "Hotel \u2192 Edfu \u2192 Hotel"
-   ],
-   "sedanEGP": 4636.5,
-   "hiaceEGP": 5395.5
   }
  },
  {
@@ -4279,6 +4296,184 @@
      "day": 1,
      "type": "water",
      "name": "Bottled Water (1 sightseeing days)",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ]
+  }
+ },
+ {
+  "code": "T2E-DT-ASW-13",
+  "templateId": "1fe78c91-9318-447b-a7aa-3fd5542cb73a",
+  "name": "Aswan Felucca Sail with Lunch on a Nile Beach: Private Boat",
+  "type": "day_tour",
+  "prices": {
+   "en": {
+    "1": 48.02,
+    "2": 30.73,
+    "3": 24.97,
+    "4": 22.09,
+    "5": 20.36,
+    "6": 19.21,
+    "7": 18.39,
+    "8": 19.72
+   },
+   "es": {
+    "1": 48.02,
+    "2": 30.73,
+    "3": 24.97,
+    "4": 22.09,
+    "5": 20.36,
+    "6": 19.21,
+    "7": 18.39,
+    "8": 19.72
+   },
+   "ja": {
+    "1": 48.02,
+    "2": 30.73,
+    "3": 24.97,
+    "4": 22.09,
+    "5": 20.36,
+    "6": 19.21,
+    "7": 18.39,
+    "8": 19.72
+   }
+  },
+  "missing": [],
+  "lunch": "aswan: Duka 600 EGP",
+  "tier": {
+   "en": "budget",
+   "es": "budget",
+   "ja": "budget"
+  },
+  "autouraPublishComplete": {
+   "en": true,
+   "es": true,
+   "ja": true
+  },
+  "lines": {
+   "en": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip \u2014 Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "es": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip \u2014 Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
+     "qty": 1,
+     "costEur": 0.3432,
+     "perPerson": true
+    },
+    {
+     "day": 1,
+     "type": "meal",
+     "name": "Lunch",
+     "qty": 1,
+     "costEur": 10,
+     "perPerson": true
+    }
+   ],
+   "ja": [
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Felucca",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: assistant at the venue",
+     "qty": 1,
+     "costEur": 12.01,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "tips",
+     "name": "Restaurant tip \u2014 Restaurant",
+     "qty": 1,
+     "costEur": 2.5743,
+     "perPerson": false
+    },
+    {
+     "day": 1,
+     "type": "activity",
+     "name": "Sound & Light evening: bottled water",
      "qty": 1,
      "costEur": 0.3432,
      "perPerson": true
