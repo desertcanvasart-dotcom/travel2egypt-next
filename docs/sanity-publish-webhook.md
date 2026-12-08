@@ -56,6 +56,6 @@ Website service → Settings → Watch Paths, one per line:
 This is set in Railway, not in a `railway.json`: Railway is retiring those files on 1 Jan 2027.
 
 ## 4. Check
-- Publish a small change to one tour. Its page shows it on the second visit.
+- Publish a small change to one tour. Wait a few seconds, then open its page: the change is there.
 - The webhook's log in Sanity shows status 200.
-- After a week, compare API CDN requests per day. Before: about 150,000 on a day with no deployment, plus about 29,000 per deployment.
+- After a week, compare API CDN requests per day. Before: about 150,000 on a day with no deployment, plus about 29,000 per deployment. A full build now makes about 6,800 (8 Dec 2026).

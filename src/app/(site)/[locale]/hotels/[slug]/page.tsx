@@ -14,6 +14,7 @@ import {
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
 import { urlFor } from '@/sanity/lib/image';
 import {
   hotelBySlugQuery,
@@ -51,7 +52,7 @@ const CATEGORY_LABEL: Record<string, string> = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
-  const hotel: HotelDetail | null = await client.fetch(
+  const hotel: HotelDetail | null = await pageFetch(
     hotelBySlugQuery(locale as Locale),
     { slug }
   );
@@ -92,7 +93,7 @@ export default async function HotelPage({ params }: Props) {
   setRequestLocale(locale);
 
   const t = await getTranslations('hotel');
-  const hotel = await client.fetch<HotelDetail | null>(hotelBySlugQuery(locale as Locale), { slug });
+  const hotel = await pageFetch<HotelDetail | null>(hotelBySlugQuery(locale as Locale), { slug });
 
   if (!hotel) {
     // Wrong-language slug (old GSC discoveries) → 308 to the right page.

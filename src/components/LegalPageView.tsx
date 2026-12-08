@@ -4,7 +4,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 
 import type { Locale } from '@/i18n/routing';
 import { buildStaticMetadata } from '@/lib/seo';
-import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
 import { legalPageByKindQuery } from '@/sanity/lib/queries';
 import { Body } from '@/components/Body';
 
@@ -28,7 +28,7 @@ interface Props {
 export async function LegalPageView({ locale, kind }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations('legal');
-  const raw: LegalDoc | null = await client.fetch(legalPageByKindQuery(locale), { kind });
+  const raw: LegalDoc | null = await pageFetch(legalPageByKindQuery(locale), { kind });
   // Licence wording in legal text is {tokens} filled from siteSettings (fix round 2).
   const doc = raw ? applyAccreditationTokens(raw, await getAccreditations(), locale) : null;
   if (!doc) notFound();
@@ -76,7 +76,7 @@ const META_DESCRIPTION_KEY: Record<LegalKind, string> = {
  * of that; callers must pass the UNPREFIXED path (e.g. '/terms').
  */
 export async function legalMetadata(locale: Locale, kind: LegalKind, path: string) {
-  const doc: LegalDoc | null = await client.fetch(legalPageByKindQuery(locale), { kind });
+  const doc: LegalDoc | null = await pageFetch(legalPageByKindQuery(locale), { kind });
   if (!doc) return {};
   const t = await getTranslations({ locale, namespace: 'legal' });
   return buildStaticMetadata({

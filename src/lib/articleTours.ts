@@ -2,6 +2,7 @@ import type { Band } from '@/lib/pricing/travellers';
 import { groq } from 'next-sanity';
 
 import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { groupBands, groupBandsParam, guidePrice, guidePriced, guidePriceParam, guidePricedParam } from '@/sanity/lib/guidePrice';
 
 /**
@@ -71,7 +72,9 @@ export async function fallbackTours(opts: {
   if (!opts.cityIds.length) return [];
   // Small places borrow their base city's products (ranked after their own).
   const searchIds = [...new Set([...opts.cityIds, ...opts.cityIds.flatMap((id) => NEARBY[id] ?? [])])];
-  const raw = await client.fetch<Array<{ p: ArticleTour; enSlug?: string; firstCity?: string; cityRefs?: string[] }>>(
+  // The same list for every page of a city, so it is shared; a page with its own exclusions asks for itself.
+  const read: typeof sharedFetch = opts.excludeIds?.length ? (q, p) => client.fetch(q, p ?? {}) : sharedFetch;
+  const raw = await read<Array<{ p: ArticleTour; enSlug?: string; firstCity?: string; cityRefs?: string[] }>>(
     groq`*[_type == "tour" && !(_id in path("drafts.**")) && hidden != true && priceFrom > 0
       && count((cities[]._ref)[@ in $searchIds]) > 0
       && !(_id in $excludeIds)] | order(_updatedAt desc)[0...150]{

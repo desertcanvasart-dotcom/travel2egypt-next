@@ -9,6 +9,7 @@ import Image from 'next/image';
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
 import { urlFor } from '@/sanity/lib/image';
 import { monumentBySlugQuery, allWikiSlugsQuery } from '@/sanity/lib/queries';
 import { Body } from '@/components/Body';
@@ -44,7 +45,7 @@ function decodeSlug(raw: string): string {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug: rawSlug } = await params;
   const slug = decodeSlug(rawSlug);
-  const m = await client.fetch(monumentBySlugQuery(locale as Locale), { slug });
+  const m = await pageFetch(monumentBySlugQuery(locale as Locale), { slug });
   if (!m) return {};
   return buildMetadata(
     { ...m, title: m.name },
@@ -87,7 +88,7 @@ export default async function MonumentPage({ params }: Props) {
   setRequestLocale(locale);
 
   const t = await getTranslations('wiki');
-  const m = await client.fetch(monumentBySlugQuery(locale as Locale), { slug });
+  const m = await pageFetch(monumentBySlugQuery(locale as Locale), { slug });
   if (!m) {
     // Wrong-language slug (old GSC discoveries) → 308 to the right page.
     await redirectForeignSlug('wikiMonument', locale, [slug]);

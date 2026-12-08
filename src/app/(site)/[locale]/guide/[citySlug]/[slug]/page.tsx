@@ -27,6 +27,7 @@ import {
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
 import { urlFor } from '@/sanity/lib/image';
 import {
   guideArticleBySlugQuery,
@@ -41,7 +42,7 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, citySlug, slug } = await params;
-  const article = await client.fetch(guideArticleBySlugQuery(locale as Locale), {
+  const article = await pageFetch(guideArticleBySlugQuery(locale as Locale), {
     citySlug,
     slug,
   });
@@ -104,7 +105,7 @@ export default async function GuideArticlePage({ params }: Props) {
 
   const tSections = await getTranslations('guideSections');
 
-  const article = await client.fetch(guideArticleBySlugQuery(locale as Locale), {
+  const article = await pageFetch(guideArticleBySlugQuery(locale as Locale), {
     citySlug,
     slug,
   });

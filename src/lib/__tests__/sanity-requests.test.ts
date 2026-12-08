@@ -79,7 +79,7 @@ async function main() {
   assert.equal(await call(sig('s')), 200);
 
   // The settings every page needs go through sharedFetch.
-  for (const f of ['src/app/(site)/[locale]/layout.tsx', 'src/lib/nav/navData.ts', 'src/lib/journeys/data.ts', 'src/components/product/ProductPanels.tsx']) {
+  for (const f of ['src/app/(site)/[locale]/layout.tsx', 'src/lib/nav/navData.ts', 'src/lib/journeys/data.ts', 'src/components/product/ProductPanels.tsx', 'src/lib/accreditations.ts']) {
     assert.ok(!/client\s*\.fetch/.test(readFileSync(f, 'utf8')), `${f} reads Sanity once per page again: use sharedFetch`);
   }
   console.log('sanity-requests: ok');

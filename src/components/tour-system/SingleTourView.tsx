@@ -3,7 +3,7 @@ import { StickyBarProduct } from '@/components/leads/LeadProvider';
 import { getAccreditations, iataItem, licenceShort } from '@/lib/accreditations';
 
 import { Link } from '@/i18n/navigation';
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { otherTrackLandingSlugQuery } from '@/sanity/lib/queries';
 import type { Locale } from '@/i18n/routing';
 
@@ -122,8 +122,8 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
 
   const [sameLanding, otherLanding] = city?._id
     ? await Promise.all([
-        client.fetch<{ slug?: string } | null>(otherTrackLandingSlugQuery(locale), { otherKey: sameKey, cityId: city._id }),
-        client.fetch<{ slug?: string } | null>(otherTrackLandingSlugQuery(locale), { otherKey, cityId: city._id }),
+        sharedFetch<{ slug?: string } | null>(otherTrackLandingSlugQuery(locale), { otherKey: sameKey, cityId: city._id }),
+        sharedFetch<{ slug?: string } | null>(otherTrackLandingSlugQuery(locale), { otherKey, cityId: city._id }),
       ])
     : [null, null];
 

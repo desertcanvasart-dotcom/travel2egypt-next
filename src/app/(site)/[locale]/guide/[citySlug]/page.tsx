@@ -16,6 +16,7 @@ import {
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
 import { urlFor } from '@/sanity/lib/image';
 import { objectPositionFromHotspot } from '@/lib/hotspot';
 import { cityBySlugQuery, allCitySlugsQuery } from '@/sanity/lib/queries';
@@ -63,7 +64,7 @@ async function resolveRegionLabel(
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, citySlug } = await params;
-  const city = await client.fetch(cityBySlugQuery(locale as Locale), {
+  const city = await pageFetch(cityBySlugQuery(locale as Locale), {
     slug: citySlug,
   });
   if (!city) return {};
@@ -112,7 +113,7 @@ export default async function CityGuidePage({ params }: Props) {
 
   const t = await getTranslations('guide');
 
-  const city = await client.fetch(cityBySlugQuery(locale as Locale), {
+  const city = await pageFetch(cityBySlugQuery(locale as Locale), {
     slug: citySlug,
   });
 
