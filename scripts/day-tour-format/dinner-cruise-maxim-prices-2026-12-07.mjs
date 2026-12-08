@@ -3,7 +3,7 @@
  * fish, meat, chicken or vegetarian, cooked as the guest prefers (the page said "set menu"). Prices for 1–8 people:
  * Nile Pharaoh = groupPrices and From (Autoura T2E-DT-CAI-19); Nile Maxim = eight priceTiers rows in the panel.
  * No guide on this tour, so one price in every language.
- *   node --env-file=<.env> scripts/day-tour-format/dinner-cruise-maxim-prices-2026-12-07.mjs [--apply]
+ *   node --env-file=<.env> scripts/day-tour-format/dinner-cruise-maxim-prices-2026-12-07.mjs [--draft | --apply]
  */
 import { createClient } from '@sanity/client';
 import { writeRollback } from '../lib/content-gates.mjs';
@@ -23,17 +23,20 @@ export const WORDS = [
   ['Cena de menú en el Nile Maxim', 'Bufé de ensaladas y un plato principal a tu elección en el Nile Maxim'],
   ['el menú en el Nile Maxim', 'el bufé de ensaladas con plato principal en el Nile Maxim'],
   ['menú en el Nile Maxim', 'bufé de ensaladas y un plato principal a tu elección en el Nile Maxim'],
+  ['a bordo del Nilo: bufé, banda', 'a bordo del Nilo: cena, banda'],
   // JA
+  ['ナイルに浮かぶ一夜——ビュッフェの夕食、', 'ナイルに浮かぶ一夜——夕食、'],
   ['ナイル・マキシム号：コース料理。 テーブルに一皿ずつ運ばれる、サービス付きのディナーです。', 'ナイル・マキシム号：サラダビュッフェと、お好みのメイン料理。 サラダビュッフェは何度でもご利用いただけます。メイン料理は魚、肉、鶏肉、ベジタリアンからお選びいただき、お好みの調理法でご用意します。'],
   ['ナイル・マキシム号でのコースディナー', 'ナイル・マキシム号でのサラダビュッフェとお好みのメイン料理'],
   ['ナイル・マキシム号のコース料理', 'ナイル・マキシム号のサラダビュッフェとメイン料理'],
+  ['ナイル・マキシム号でのコース料理', 'ナイル・マキシム号でのサラダビュッフェとメイン料理'],
   ['ナイル・マキシム号のコースか', 'ナイル・マキシム号のサラダビュッフェとメイン料理か'],
 ];
-const LEFT = /set[- ]menu|cena de menú|menú en el|コース料理|コースディナー|号のコース|buffet dinner/i;
+const LEFT = /set[- ]menu|cena de menú|menú en el|コース料理|コースディナー|号のコース|buffet dinner,/i;
 
 const c = createClient({ projectId: 'ufallvd2', dataset: 'production', apiVersion: '2024-01-01', useCdn: false, token: process.env.SANITY_PRODUCTION_API_WRITE_TOKEN });
 const d = await c.getDocument(ID);
-if (await c.getDocument(`drafts.${ID}`)) throw new Error('a draft exists: handle it first');
+if (await c.getDocument(`drafts.${ID}`) && !process.argv.includes('--draft')) throw new Error('a draft exists: handle it first');
 const changed = {};
 const left = [];
 const fix = (v, path) => {
@@ -67,6 +70,12 @@ const set = {
 };
 console.log('\nfields:', Object.keys(set).join(', '));
 console.log('left to read:', left.length ? left : 'none');
+if (process.argv.includes('--draft') && !left.length) { // preview only: the live page keeps reading the published document
+  const { _rev, _updatedAt, _createdAt, guideLanguagePrices, ...rest } = d;
+  await c.createOrReplace({ ...rest, ...set, _id: `drafts.${ID}` });
+  console.log('DRAFT written');
+  process.exit(0);
+}
 if (!process.argv.includes('--apply')) { console.log('dry run'); process.exit(0); }
 if (left.length) throw new Error('old wording left');
 await writeRollback(c, [ID], 'before-maxim-prices');
