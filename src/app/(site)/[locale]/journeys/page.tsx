@@ -11,7 +11,7 @@ import { TrackedWhatsApp } from '@/components/nav/TrackedWhatsApp';
 import { HOME_COPY, type HomeLocale } from '@/components/home-sales/copy';
 import { buildStaticMetadata } from '@/lib/seo';
 import { absoluteUrl, buildBreadcrumbList } from '@/lib/structured-data';
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import { getNavData } from '@/lib/nav/navData';
 import { getJourneyCardPrices, getJourneysLive } from '@/lib/journeys/data';
@@ -51,7 +51,7 @@ export default async function JourneysIndex({ params }: Props) {
     getJourneysLive(lc),
     getJourneyCardPrices(lc),
     getNavData(lc),
-    client.fetch<{ responseTimeFull?: string | null } | null>(siteSettingsQuery(lc)),
+    sharedFetch<{ responseTimeFull?: string | null } | null>(siteSettingsQuery(lc)),
     getTranslations({ locale, namespace: 'nav' }),
   ]);
   const sep = L === 'ja' ? '' : ' ';

@@ -16,6 +16,9 @@ import {
   type SmallGroupTour,
 } from '@/components/small-group/SmallGroupHubView';
 
+// Departures leave this page by date, so it refreshes hourly, not daily like the rest of the site.
+export const revalidate = 3600;
+
 export async function generateMetadata({
   params,
 }: {

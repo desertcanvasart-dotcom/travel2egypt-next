@@ -7,6 +7,7 @@ import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { routing } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
 import {
   categoryBySlugQuery,
   categoryLeavesByParentIdQuery,
@@ -47,7 +48,7 @@ interface LeafSummary {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
-  const cat = await client.fetch<CategoryDoc | null>(
+  const cat = await pageFetch<CategoryDoc | null>(
     categoryBySlugQuery(locale as Locale),
     { slug }
   );
@@ -57,13 +58,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // (2026-11-10: planning-advice had 0 articles in every locale). Keep it
   // out of the index but let crawlers follow its links. Root sections with sub-categories stay
   // indexable: they list their leaves.
-  const articles = await client.fetch<ArticleCardData[]>(articlesByCategorySlugQuery, {
+  const articles = await pageFetch<ArticleCardData[]>(articlesByCategorySlugQuery, {
     locale,
     slug,
   });
   const isEmpty = articles.length === 0 && (cat.parent
     ? true
-    : (await client.fetch<LeafSummary[]>(categoryLeavesByParentIdQuery(locale as Locale), {
+    : (await pageFetch<LeafSummary[]>(categoryLeavesByParentIdQuery(locale as Locale), {
         parentId: cat._id,
       })).length === 0);
   const meta = await buildMetadata(
@@ -105,7 +106,7 @@ export default async function CategoryPage({ params }: Props) {
   const t = await getTranslations('blog');
   const tNav = await getTranslations('nav');
 
-  const category = await client.fetch<CategoryDoc | null>(
+  const category = await pageFetch<CategoryDoc | null>(
     categoryBySlugQuery(locale as Locale),
     { slug }
   );
@@ -136,11 +137,11 @@ export default async function CategoryPage({ params }: Props) {
   // Fetch leaves only when on a root page; articles always.
   const [leaves, articles] = await Promise.all([
     isRoot
-      ? client.fetch<LeafSummary[]>(categoryLeavesByParentIdQuery(locale as Locale), {
+      ? pageFetch<LeafSummary[]>(categoryLeavesByParentIdQuery(locale as Locale), {
           parentId: category._id,
         })
       : Promise.resolve<LeafSummary[]>([]),
-    client.fetch<ArticleCardData[]>(articlesByCategorySlugQuery, { locale, slug }),
+    pageFetch<ArticleCardData[]>(articlesByCategorySlugQuery, { locale, slug }),
   ]);
 
   return (

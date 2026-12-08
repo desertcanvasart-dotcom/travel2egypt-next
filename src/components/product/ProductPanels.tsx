@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { getTranslations } from 'next-intl/server';
 
 import type { Locale } from '@/i18n/routing';
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import { isChatEnabled } from '@/lib/concierge/chatEnabled';
 import { Price } from '@/components/Price';
@@ -48,7 +48,7 @@ function GuideNote({ on, note }: { on?: boolean | null; note: string }) {
 }
 
 async function responseShort(locale: Locale): Promise<string> {
-  const s = await client.fetch<{ responseTimeShort?: string | null } | null>(siteSettingsQuery(locale));
+  const s = await sharedFetch<{ responseTimeShort?: string | null } | null>(siteSettingsQuery(locale));
   return s?.responseTimeShort ?? '';
 }
 
@@ -406,7 +406,7 @@ export async function MidCta({ locale, kind, slug, title, waHref, durationDays, 
 export async function EndBlock({ locale, kind, slug, title, waHref, durationDays, fromEur, sawaUrl = null }: Common & { kind: 'multi' | 'day'; durationDays: number | null; fromEur: number | null }) {
   const t = await getTranslations({ locale, namespace: 'productPanel' });
   const ts = await getTranslations({ locale, namespace: 'tourSystem' });
-  const s = await client.fetch<{ responseTimeFull?: string | null } | null>(siteSettingsQuery(locale));
+  const s = await sharedFetch<{ responseTimeFull?: string | null } | null>(siteSettingsQuery(locale));
   const prefill =
     kind === 'multi'
       ? { kind: 'trip' as const, tourSlug: slug, tourTitle: title, durationDays }

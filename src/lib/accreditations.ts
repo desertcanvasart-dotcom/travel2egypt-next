@@ -1,6 +1,6 @@
 import { groq } from 'next-sanity';
 
-import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 
 /**
  * Licence + accreditation — read ONLY from the Sanity siteSettings document
@@ -25,7 +25,7 @@ export const accreditationsProjection = 'ministryLicenceNumber, etaaMember, iata
 export const accreditationsQuery = groq`*[_type == "siteSettings"][0]{ ${accreditationsProjection} }`;
 
 export async function getAccreditations(): Promise<Accreditations> {
-  return (await client.fetch<Accreditations | null>(accreditationsQuery)) ?? {};
+  return (await sharedFetch<Accreditations | null>(accreditationsQuery)) ?? {};
 }
 
 const clean = (v?: string | null) => (typeof v === 'string' && v.trim() ? v.trim() : null);

@@ -22,6 +22,7 @@ import { CurrencyProvider } from '@/lib/currency-context';
 import { defaultCurrencyForLocale } from '@/lib/currency';
 import { getRates } from '@/lib/fx';
 import { client } from '@/sanity/lib/client';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import {
   buildOrganizationSchema,
@@ -47,9 +48,10 @@ export const viewport: Viewport = {
 // serverExternalPackage, so its reads bypass Next's fetch cache; this
 // segment-level revalidate is what drives refresh.) Inherited by every
 // page under (site)/[locale]. At 60s, crawler traffic regenerated nearly
-// every hit and drove Sanity API overage (Oct 2026); an hour keeps edits
-// reasonably fresh without that cost.
-export const revalidate = 3600;
+// every hit and drove Sanity API overage (Oct 2026); at an hour, crawlers
+// still cost ~150k requests a day (Dec 2026). Now once a day, and publishing in
+// Sanity refreshes the affected pages at once (/api/revalidate).
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -71,7 +73,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const [siteSettings, fx, nav] = await Promise.all([
-    client.fetch(siteSettingsQuery(locale as Locale)),
+    sharedFetch<any>(siteSettingsQuery(locale as Locale)),
     getRates(),
     getNavData(locale as Locale),
   ]);

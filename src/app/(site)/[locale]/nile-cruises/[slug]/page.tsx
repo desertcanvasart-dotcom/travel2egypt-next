@@ -14,6 +14,8 @@ import {
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { urlFor } from '@/sanity/lib/image';
 import {
   cruiseBySlugQuery,
@@ -79,7 +81,7 @@ const TIER_LABEL: Record<string, string> = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
-  const cruise: CruiseDetail | null = await client.fetch(
+  const cruise: CruiseDetail | null = await pageFetch(
     cruiseBySlugQuery(locale as Locale),
     { slug }
   );
@@ -126,10 +128,10 @@ export default async function CruisePage({ params }: Props) {
 
   const t = await getTranslations('cruise');
   const [cruise, holidaysHubSlug] = await Promise.all([
-    client.fetch<CruiseDetail | null>(cruiseBySlugQuery(locale as Locale), { slug }),
+    pageFetch<CruiseDetail | null>(cruiseBySlugQuery(locale as Locale), { slug }),
     // The itinerary hub that owns "nile cruise" (owner decision 2026-11-14);
     // its slug is localized in Sanity, so resolve it per locale.
-    client.fetch<string | null>(
+    sharedFetch<string | null>(
       `*[_id == "tourLanding.nile-cruise-holidays"][0].slug[_key == $locale][0].value.current`,
       { locale },
     ),

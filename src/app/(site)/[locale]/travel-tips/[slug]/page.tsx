@@ -7,6 +7,8 @@ import Image from 'next/image';
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { client } from '@/sanity/lib/client';
+import { pageFetch } from '@/sanity/lib/pageFetch';
+import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { urlFor } from '@/sanity/lib/image';
 import {
   travelTipBySlugQuery,
@@ -54,7 +56,7 @@ interface TravelTipDoc {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
-  const tip = (await client.fetch(travelTipBySlugQuery(locale as Locale), {
+  const tip = (await pageFetch(travelTipBySlugQuery(locale as Locale), {
     slug,
   })) as TravelTipDoc | null;
   if (!tip) return {};
@@ -90,7 +92,7 @@ export default async function TravelTipDetailPage({ params }: Props) {
   const tBlog = await getTranslations('blog');
   const tNav = await getTranslations('nav');
 
-  const tip = (await client.fetch(travelTipBySlugQuery(locale as Locale), {
+  const tip = (await pageFetch(travelTipBySlugQuery(locale as Locale), {
     slug,
   })) as TravelTipDoc | null;
   if (!tip) {
@@ -106,7 +108,7 @@ export default async function TravelTipDetailPage({ params }: Props) {
           { categoryId: tip.category._id, excludeId: tip._id }
         )
       : Promise.resolve([]),
-    client.fetch<
+    sharedFetch<
       Array<{ _id: string; title: string; slug: string; category?: { name?: string } | null }>
     >(articlesByLanguageQuery, { locale }),
   ]);
