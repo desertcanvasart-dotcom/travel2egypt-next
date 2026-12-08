@@ -56,6 +56,9 @@ for (const [k, v] of Object.entries(d)) {
   const n = fix(v, k);
   if (JSON.stringify(n) !== JSON.stringify(v)) changed[k] = n;
 }
+// The "Your price" table has one set of prices: say whose.
+const NOTE = { 'dti-en': ' · “Your price” below is for the Nile Pharaoh', 'dti-es': ' · «Tu precio», más abajo, es para el Nile Pharaoh', 'dti-ja': ' · 下の「料金の目安」はナイル・ファラオ号の料金です' };
+for (const x of changed.dayTourIntro) { const r = x.panelRows.find((y) => y._key === 'pr0'); r.text += NOTE[x._key]; console.log('\n+', r.text); }
 const ia = (en, es, ja) => [['en', en], ['es', es], ['ja', ja]].map(([l, value]) => ({ _key: l, _type: 'internationalizedArrayStringValue', value }));
 const set = {
   ...changed,
