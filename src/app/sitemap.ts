@@ -66,7 +66,7 @@ interface TranslationGroup {
 }
 
 // Static landings that don't come from Sanity.
-const STATIC_PATHS: Array<{ path: string; priority?: number }> = [
+const STATIC_PATHS: Array<{ path: string; priority?: number; /** Default: every language. */ locales?: Locale[] }> = [
   { path: '/', priority: 1.0 },
   { path: '/tours', priority: 0.9 },
   { path: '/packages', priority: 0.9 },
@@ -91,6 +91,7 @@ const STATIC_PATHS: Array<{ path: string; priority?: number }> = [
   // editorial pages below it.
   { path: '/about', priority: 0.7 },
   { path: '/plan-your-tour', priority: 0.7 },
+  { path: '/design-your-trip', priority: 0.8, locales: ['en'] },
   { path: '/contact', priority: 0.5 },
   // s47 audit additions (2026-08-18) — live listings/pages that had zero
   // sitemap presence:
@@ -179,10 +180,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // ── Static landings: one entry per locale, with hreflang alternates ──
   for (const item of STATIC_PATHS) {
-    for (const locale of routing.locales) {
+    const locales = item.locales ?? routing.locales;
+    for (const locale of locales) {
       const url = buildLocaleUrl(item.path, locale as Locale);
       const languages: Record<string, string> = {};
-      for (const altLocale of routing.locales) {
+      for (const altLocale of locales) {
         languages[altLocale] = buildLocaleUrl(item.path, altLocale as Locale);
       }
       languages['x-default'] = buildLocaleUrl(item.path, 'en');
