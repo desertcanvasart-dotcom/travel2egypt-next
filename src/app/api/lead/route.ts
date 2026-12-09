@@ -12,6 +12,8 @@ import { routeSummary } from '@/lib/planner/summary';
 import { sendLeadToAutoura, toAutouraLead } from '@/lib/leads/autoura';
 import { saleForTour } from '@/lib/sales/server';
 import { saleLine } from '@/lib/sales/rules';
+import { checkCoupon } from '@/lib/sales/coupon';
+import { couponLine } from '@/lib/sales/coupon-rules';
 
 /**
  * POST /api/lead — itinerary request / day-tour date request from the new
@@ -66,6 +68,9 @@ export async function POST(req: NextRequest) {
   // The sale on the tour now, looked up here rather than taken from the browser (tour sales stage 2).
   const sale = await saleForTour(lead.tourSlug, lead.locale, null).catch(() => null);
   const saleText = sale ? saleLine(sale, { startDate: lead.startDate, travelMonth: lead.travelMonth }) : null;
+  // A coupon code, checked again here (stage 4): the team sees it either way; Autoura gets it only when it works.
+  const coupon = lead.coupon ? await checkCoupon(lead.coupon, lead.tourSlug, lead.startDate) : null;
+  const couponText = lead.coupon && coupon ? couponLine(lead.coupon, coupon) : null;
 
   // Test mode: @test.travel2egypt.org addresses, or the X-T2E-Test header
   // carrying T2E_TEST_SECRET. Stored with is_test = true; no team email, no
@@ -116,6 +121,7 @@ export async function POST(req: NextRequest) {
       estimatedTotal: lead.estimatedTotal,
       estimatedCurrency: lead.estimatedCurrency,
       sale: saleText,
+      coupon: couponText,
       journey: lead.journey ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
       styleAnswer: Array.isArray(lead.styleAnswer) ? lead.styleAnswer.join(', ') : lead.styleAnswer,
       enquiryType: lead.enquiryType,
@@ -199,6 +205,7 @@ export async function POST(req: NextRequest) {
       journeyLabel: lead.journey ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
       route: route ? { text: route.text, tours: route.tours, url: `${SITE}${route.path}` } : null,
       sale: saleText,
+      coupon: coupon?.valid ? coupon.code : null,
     });
     void sendLeadToAutoura(payload).then(async result => {
       if (result.status !== 'sent') console.error('[lead] not delivered to Autoura:', reference, result.status, result.httpStatus, JSON.stringify(result.response)?.slice(0, 300));

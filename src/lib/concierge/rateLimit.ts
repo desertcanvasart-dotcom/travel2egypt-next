@@ -27,7 +27,7 @@ import type { ConciergeDatabase } from '@/types/concierge-db';
 
 type Db = SupabaseClient<ConciergeDatabase, 'concierge'>;
 
-export type LimitAction = 'chat' | 'brief' | 'resume_email' | 'escape_hatch' | 'lead';
+export type LimitAction = 'chat' | 'brief' | 'resume_email' | 'escape_hatch' | 'lead' | 'coupon';
 
 /** Counter actions stored in rate_limits — the rate limits plus the abuse tally. */
 type CounterAction = LimitAction | 'abuse';
@@ -90,6 +90,13 @@ export const LIMITS = {
     windowMs: HOUR,
     max: envInt('RL_LEAD_HOURLY_MAX', 5),
     dailyMax: envInt('RL_LEAD_DAILY_MAX', 12),
+  },
+  // "Have a code?" on the enquiry form (tour sales stage 4): enough to fix a
+  // typo or two, too few to guess codes. Keyed by the hashed IP.
+  coupon: {
+    windowMs: HOUR,
+    max: envInt('RL_COUPON_HOURLY_MAX', 10),
+    dailyMax: envInt('RL_COUPON_DAILY_MAX', 20),
   },
 } as const;
 
@@ -252,7 +259,7 @@ export async function enforceChat(
  */
 export async function enforceExpensive(
   db: Db,
-  action: 'brief' | 'resume_email' | 'escape_hatch' | 'lead',
+  action: 'brief' | 'resume_email' | 'escape_hatch' | 'lead' | 'coupon',
   cookieId: string,
 ): Promise<LimitDecision> {
   const now = Date.now();

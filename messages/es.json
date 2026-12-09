@@ -1854,6 +1854,21 @@
     "notPeak": "No válido en fechas de temporada alta.",
     "calcPeak": "Fecha de temporada alta: no se aplica el precio de oferta.",
     "calcOutside": "Esta fecha queda fuera de las fechas de viaje de la oferta, así que se aplica el precio habitual.",
-    "formSale": "Precio de {name}."
+    "formSale": "Precio de {name}.",
+    "couponAsk": "¿Tienes un código?",
+    "couponLabel": "Tu código",
+    "couponApply": "Aplicar",
+    "couponChecking": "Comprobando…",
+    "couponRemove": "Quitar",
+    "couponOkPercent": "{name}: -{pct} %, descontado en tu presupuesto.",
+    "couponOkAmount": "{name}: {amount} menos por persona, descontado en tu presupuesto.",
+    "couponUnknown": "No reconocemos este código. Compruébalo, por favor.",
+    "couponNotOn": "Este código no está activo ahora.",
+    "couponTour": "Este código no es para este tour.",
+    "couponDate": "Este código no es para estas fechas de viaje.",
+    "couponUsedUp": "Este código ya se ha agotado.",
+    "couponPeak": "Este código no se aplica en fechas de temporada alta.",
+    "couponUnavailable": "No hemos podido comprobar el código ahora. Envía tu consulta de todos modos: lo comprobaremos nosotros.",
+    "couponTooMany": "Demasiados intentos. Inténtalo más tarde."
   }
 }

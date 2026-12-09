@@ -1854,6 +1854,21 @@
     "notPeak": "Not on peak-season dates.",
     "calcPeak": "Peak-season date: the sale price does not apply.",
     "calcOutside": "This date is outside the sale's travel dates, so the regular price applies.",
-    "formSale": "{name} price."
+    "formSale": "{name} price.",
+    "couponAsk": "Have a code?",
+    "couponLabel": "Your code",
+    "couponApply": "Apply",
+    "couponChecking": "Checking…",
+    "couponRemove": "Remove",
+    "couponOkPercent": "{name}: {pct}% off, taken off in your quote.",
+    "couponOkAmount": "{name}: {amount} off per person, taken off in your quote.",
+    "couponUnknown": "We don't know this code. Please check it.",
+    "couponNotOn": "This code isn't on now.",
+    "couponTour": "This code isn't for this tour.",
+    "couponDate": "This code isn't for these travel dates.",
+    "couponUsedUp": "This code has been used up.",
+    "couponPeak": "This code doesn't apply on peak-season dates.",
+    "couponUnavailable": "We couldn't check the code just now. Send your enquiry anyway: we'll check it for you.",
+    "couponTooMany": "Too many tries. Please try again later."
   }
 }

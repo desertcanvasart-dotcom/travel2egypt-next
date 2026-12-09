@@ -1751,6 +1751,21 @@
     "notPeak": "繁忙期の日程は対象外です。",
     "calcPeak": "繁忙期の日程のため、セール価格は適用されません。",
     "calcOutside": "この日程はセールの対象期間外のため、通常価格となります。",
-    "formSale": "{name}の価格。"
+    "formSale": "{name}の価格。",
+    "couponAsk": "クーポンコードをお持ちですか？",
+    "couponLabel": "コード",
+    "couponApply": "適用",
+    "couponChecking": "確認中…",
+    "couponRemove": "削除",
+    "couponOkPercent": "{name}：{pct}%オフ。お見積りで割り引きます。",
+    "couponOkAmount": "{name}：お一人様{amount}引き。お見積りで割り引きます。",
+    "couponUnknown": "このコードは見つかりません。ご確認ください。",
+    "couponNotOn": "このコードは現在ご利用いただけません。",
+    "couponTour": "このコードはこのツアーには使えません。",
+    "couponDate": "このコードはこのご旅行日程には使えません。",
+    "couponUsedUp": "このコードは利用上限に達しました。",
+    "couponPeak": "このコードは繁忙期の日程には使えません。",
+    "couponUnavailable": "ただいまコードを確認できませんでした。このままお問い合わせください。こちらで確認いたします。",
+    "couponTooMany": "試行回数が多すぎます。しばらくしてからお試しください。"
   }
 }

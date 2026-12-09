@@ -63,6 +63,7 @@ function asLead(r: Row): LeadInput {
     utm: (r.utm as Record<string, string>) ?? {},
     estimatedTotal: null,
     estimatedCurrency: null,
+    coupon: null,
     journey: (r.journey as LeadInput['journey']) ?? null,
     formLocation: s('form_location') ?? '',
     interest: s('interest'),

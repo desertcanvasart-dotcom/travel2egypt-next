@@ -1,4 +1,5 @@
 import { JOURNEY_KEYS, type JourneyKey } from '@/lib/journeys/registry';
+import { normalizeCode } from '@/lib/sales/coupon-rules';
 /**
  * Itinerary-request lead (homepage rebuild, 2026-11-08) — the shape the short
  * form posts to /api/lead, and its validation. Pure: unit-tested, and shared
@@ -104,6 +105,8 @@ export interface LeadInput {
   estimatedTotal: number | null;
   /** ISO code of the estimate (the viewer's display currency); USD when absent. */
   estimatedCurrency: string | null;
+  /** A coupon code the visitor typed (tour sales stage 4); the route checks it again with Autoura. */
+  coupon: string | null;
   /** Journey the form opened from, and its style-question answer (Phase A). */
   journey: JourneyKey | null;
   /** 2026-11-10 attribution: the form/button (= source), the hub or interest it
@@ -242,6 +245,7 @@ export function normalizeLead(body: unknown): LeadValidation {
         typeof b.estimatedCurrency === 'string' && /^(EUR|USD|GBP|AUD|CAD|JPY)$/.test(b.estimatedCurrency)
           ? b.estimatedCurrency
           : null,
+      coupon: normalizeCode(b.coupon),
       journey: kind === 'trip' ? oneOf(b.journey, JOURNEY_KEYS) : null,
       formLocation: source,
       interest: str(b.interest, 100),

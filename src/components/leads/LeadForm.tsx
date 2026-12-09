@@ -18,6 +18,7 @@ import { tourBandsFor } from './tourPriceBands';
 import { bandFor, CHILD_SHARE, usableBands, type Band } from '@/lib/pricing/travellers';
 import { useTranslations } from 'next-intl';
 import { useSaleOn } from '@/components/sales/SaleProvider';
+import { CouponField } from '@/components/sales/CouponField';
 
 /**
  * The short itinerary form (homepage rebuild, spec §9) — and, with
@@ -165,6 +166,8 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const route = !isDay && !isSmallGroup ? prefill?.route : undefined;
   const [state, setState] = useState<State>({ phase: 'idle' });
   const [fieldError, setFieldError] = useState<string | null>(null);
+  // "Have a code?" (tour sales stage 4): sent as typed; the server checks it again.
+  const [coupon, setCoupon] = useState('');
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -211,6 +214,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           childAges: get('childAges'),
           estimatedTotal: estimatedTotal ?? undefined,
           estimatedCurrency: estimatedTotal ? currency : undefined,
+          coupon: coupon || undefined,
           budget: isDay ? undefined : get('budget'),
           notes: get('notes'),
           tourSlug,
@@ -548,6 +552,8 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           />
         </div>
       </div>
+
+      <CouponField slug={isSmallGroup ? undefined : prefill?.tourSlug} locale={locale} onChange={setCoupon} />
 
       <div className="lead-field">
         <label htmlFor={id('notes')}>
