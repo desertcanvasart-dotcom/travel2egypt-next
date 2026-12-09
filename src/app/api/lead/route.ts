@@ -68,9 +68,6 @@ export async function POST(req: NextRequest) {
   // The sale on the tour now, looked up here rather than taken from the browser (tour sales stage 2).
   const sale = await saleForTour(lead.tourSlug, lead.locale, null).catch(() => null);
   const saleText = sale ? saleLine(sale, { startDate: lead.startDate, travelMonth: lead.travelMonth }) : null;
-  // A coupon code, checked again here (stage 4): the team sees it either way; Autoura gets it only when it works.
-  const coupon = lead.coupon ? await checkCoupon(lead.coupon, lead.tourSlug, lead.startDate) : null;
-  const couponText = lead.coupon && coupon ? couponLine(lead.coupon, coupon) : null;
 
   // Test mode: @test.travel2egypt.org addresses, or the X-T2E-Test header
   // carrying T2E_TEST_SECRET. Stored with is_test = true; no team email, no
@@ -98,6 +95,11 @@ export async function POST(req: NextRequest) {
   } catch (err) {
     console.error('[lead] rate limiter unavailable:', err);
   }
+
+  // A coupon code, checked again here (stage 4), after the rate limit so a flood of
+  // enquiries cannot use up the checks: the team sees it either way; Autoura gets it only when it works.
+  const coupon = lead.coupon ? await checkCoupon(lead.coupon, lead.tourSlug, lead.startDate) : null;
+  const couponText = lead.coupon && coupon ? couponLine(lead.coupon, coupon) : null;
 
   // 1. Email the team — the primary channel (never for test leads).
   let emailed = false;
