@@ -13,6 +13,10 @@
   letter-spacing: 0.02em;
   vertical-align: 0.1em;
   white-space: nowrap;
+  /* Inside a card's flex price line it keeps its own width instead of stretching. */
+  width: fit-content;
+  align-self: flex-start;
+  flex: none;
 }
 .sale-note { margin: 0.5rem 0 0; font-size: 0.875rem; line-height: 1.45; }
 .sale-note strong { font-weight: 600; }
