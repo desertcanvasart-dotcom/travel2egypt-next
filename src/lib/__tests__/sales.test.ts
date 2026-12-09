@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { couponAnswer, couponLine, inPeak, normalizeCode } from '../sales/coupon-rules';
 import { bestSale, coversDate, daysLeft, fairWasPrice, isLive, saleLine, saleOff, type SiteSale } from '../sales/rules';
 
 // Tour sales on the website (stage 2, 9 Dec 2026).
@@ -86,5 +87,29 @@ assert.equal(
 assert.ok(!saleLine(window, { startDate: null, travelMonth: '2027-03' }).includes('outside'));
 assert.ok(!saleLine(sale({ travelFrom: '2027-02-15', travelTo: '2027-03-31' }), { startDate: null, travelMonth: '2027-02' }).includes('outside'), 'a month reaching into the window');
 assert.ok(saleLine(window, { startDate: null, travelMonth: '2026-12' }).includes('outside'));
+
+// Coupon codes (stage 4): the code as Autoura keeps it.
+assert.deepEqual([' news10 ', 'win ter-2', 'ab', 'x!y', '', null].map(normalizeCode), ['NEWS10', 'WINTER-2', null, null, null, null]);
+
+// Peak seasons: both ends count; no date, no peak.
+const peaks = [{ ranges: [{ start: '2027-12-20', end: '2028-01-05' }] }];
+assert.deepEqual(['2027-12-19', '2027-12-20', '2028-01-05', '2028-01-06', null].map((d) => inPeak(peaks, d)), [false, true, true, false, false]);
+
+// Autoura's answer, with the peak rule on top.
+const works = { valid: true, code: 'NEWS10', name: 'News offer', kind: 'percent', value: 10, currency: null, endsOn: '2027-01-31', travelFrom: '2027-02-01', travelTo: null, minPrice: null };
+assert.deepEqual(couponAnswer(works, false), {
+  valid: true, code: 'NEWS10', name: 'News offer', kind: 'percent', value: 10, currency: null, endsOn: '2027-01-31', travelFrom: '2027-02-01', travelTo: null,
+});
+assert.deepEqual(couponAnswer(works, true), { valid: false, reason: 'peak' }, 'never on a peak-season date');
+assert.deepEqual(couponAnswer({ valid: false, reason: 'used_up' }, false), { valid: false, reason: 'used_up' });
+assert.deepEqual(couponAnswer({ valid: false, reason: 'something new' }, false), { valid: false, reason: 'unknown' });
+assert.deepEqual(couponAnswer({ ...works, kind: 'fixed', currency: undefined }, false), { valid: false, reason: 'unavailable' }, 'an amount needs its currency');
+assert.deepEqual(couponAnswer({ error: 'Unknown feed key' }, false), { valid: false, reason: 'unavailable' });
+assert.equal((couponAnswer({ ...works, kind: 'fixed', value: 20, currency: 'EUR' }, false) as { currency: string }).currency, 'EUR');
+
+// The team's line.
+assert.equal(couponLine('NEWS10', couponAnswer(works, false)), 'NEWS10: News offer, 10% off. Not on peak-season dates.');
+assert.equal(couponLine('NEWS10', couponAnswer({ ...works, kind: 'fixed', value: 20, currency: 'EUR' }, false)), 'NEWS10: News offer, EUR 20 off per person. Not on peak-season dates.');
+assert.equal(couponLine('OLD', { valid: false, reason: 'used_up' }), 'OLD (does not work: used up)');
 
 console.log('sales: all checks passed');

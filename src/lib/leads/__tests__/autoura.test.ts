@@ -22,7 +22,7 @@ const lead: LeadInput = {
   source: 'home_hero' as LeadInput['source'], kind: 'trip', locale: 'en', email: 'jane@example.com', whatsapp: '+447700900123',
   travelMonth: '2027-03', startDate: null, endDate: null, days: null, adults: 2, children: 1, childAges: '9',
   budget: null, notes: 'Anniversary', tourSlug: 'nile-8', tourTitle: 'Nile 8 days', pagePath: '/en/tours/nile-8',
-  utm: { utm_source: 'google' }, estimatedTotal: 1200, estimatedCurrency: 'EUR', journey: null, formLocation: 'home_hero',
+  utm: { utm_source: 'google' }, estimatedTotal: 1200, estimatedCurrency: 'EUR', coupon: null, journey: null, formLocation: 'home_hero',
   interest: null, landingPage: '/guide', referrerDomain: 'chatgpt.com', styleAnswer: ['culture', 'relaxed'], enquiryType: null, departure: null, route: null,
 };
 

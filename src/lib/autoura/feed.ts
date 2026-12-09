@@ -108,7 +108,8 @@ export async function getJson(pathAndQuery: string, mockFiles: string[], revalid
   const res = await fetch(`${base.replace(/\/+$/, '')}/api/publish/feed/v1/${pathAndQuery}`, {
     headers: { Authorization: `Bearer ${key}`, Accept: 'application/json' },
     signal: AbortSignal.timeout(TIMEOUT_MS),
-    next: { revalidate, tags: ['autoura-feed'] },
+    // 0: asked each time (a coupon can be used up or stopped at any moment).
+    ...(revalidate === 0 ? { cache: 'no-store' as const } : { next: { revalidate, tags: ['autoura-feed'] } }),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();

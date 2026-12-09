@@ -576,6 +576,8 @@ export interface LeadEmailParams {
   estimatedCurrency?: string | null;
   /** The website sale the visitor saw on the tour, in words (tour sales stage 2). */
   sale?: string | null;
+  /** The coupon code the visitor typed, and whether it works (tour sales stage 4). */
+  coupon?: string | null;
   /** Journey label + key, e.g. "Families (family)", and its style answer. */
   journey?: string | null;
   styleAnswer?: string | null;
@@ -607,6 +609,7 @@ export function leadTeamEmail(p: LeadEmailParams): { subject: string; html: stri
       ? ([['Estimate shown to traveller', (p.estimatedCurrency ?? 'USD') + ' ' + p.estimatedTotal.toLocaleString('en-US') + ' (adults x from price; children to confirm)']] as Array<[string, string]>)
       : []),
     ...(p.sale ? ([['Sale shown', p.sale]] as Array<[string, string]>) : []),
+    ...(p.coupon ? ([['Coupon code', p.coupon]] as Array<[string, string]>) : []),
     ...(p.budget ? ([['Budget per person (excl. flights)', p.budget]] as Array<[string, string]>) : []),
     ...(p.tour ? ([['Tour', p.tourUrl ? `${p.tour} — ${p.tourUrl}` : p.tour]] as Array<[string, string]>) : []),
     ['Form', p.source],
