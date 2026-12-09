@@ -1,0 +1,22 @@
+/* Tour sales (stage 2, 9 Dec 2026): was/now prices, the badge and the note. */
+.sale-price { white-space: nowrap; }
+.sale-was { opacity: 0.6; font-weight: 400; text-decoration-thickness: 1px; }
+.sale-now { color: #a8321e; }
+.sale-badge {
+  display: inline-block;
+  padding: 0.05em 0.5em;
+  border-radius: 999px;
+  background: #a8321e;
+  color: #fff;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+}
+.sale-note { margin: 0.5rem 0 0; font-size: 0.875rem; line-height: 1.45; }
+.sale-note strong { font-weight: 600; }
+.sale-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}

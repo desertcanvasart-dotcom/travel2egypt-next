@@ -26,6 +26,7 @@
     "test:planner": "tsx src/lib/__tests__/planner.test.ts",
     "test:nights": "tsx src/lib/__tests__/nights.test.ts",
     "test:price-form": "tsx src/lib/__tests__/price-form.test.ts",
+    "test:sales": "tsx src/lib/__tests__/sales.test.ts",
     "test:monastery-hours": "tsx src/lib/__tests__/monastery-hours.test.ts",
     "test:content-lint": "node scripts/content-lint/__tests__/lint.test.mjs",
     "content-lint": "node scripts/content-lint/index.mjs",

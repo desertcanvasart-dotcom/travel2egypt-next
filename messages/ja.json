@@ -1736,5 +1736,21 @@
     "closeTitle": "ご希望の時期を教えてください。出発日と料金をお送りします。",
     "closeFree": "無料・義務なし。",
     "closeChat": "チャットがお好みなら："
+  },
+  "sales": {
+    "was": "通常価格",
+    "now": "セール価格",
+    "badgePercent": "{pct}%オフ",
+    "badgeAmount": "<amount></amount>引き",
+    "endsOn": "{name}：{date}までのご予約。",
+    "endsIn": "残り{days}日。",
+    "lastDay": "本日最終日。",
+    "travelBetween": "{from}〜{to}出発のご旅行が対象。",
+    "travelFrom": "{from}以降出発のご旅行が対象。",
+    "travelTo": "{to}までに出発のご旅行が対象。",
+    "notPeak": "繁忙期の日程は対象外です。",
+    "calcPeak": "繁忙期の日程のため、セール価格は適用されません。",
+    "calcOutside": "この日程はセールの対象期間外のため、通常価格となります。",
+    "formSale": "{name}の価格。"
   }
 }

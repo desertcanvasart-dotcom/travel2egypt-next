@@ -8,7 +8,10 @@ import { convertPriceExact, formatConverted } from '@/lib/currency';
 import { useCurrency } from '@/lib/currency-context';
 import { useLead } from '@/components/leads/LeadProvider';
 import type { LeadPrefill } from '@/components/leads/LeadForm';
-import { MAX_ADULTS, quote, seasonFor, type Band, type Season } from '@/lib/pricing/travellers';
+import { CHILD_SHARE, MAX_ADULTS, quote, seasonFor, type Band, type Season } from '@/lib/pricing/travellers';
+import { useSales } from '@/components/sales/SaleProvider';
+import { SaleNote } from '@/components/sales/SalePrice';
+import { bestSale, coversDate } from '@/lib/sales/rules';
 
 /**
  * Price calculator (2026-11-29, ships off — see src/lib/autoura/tourPricing.ts).
@@ -88,6 +91,8 @@ export function PriceCalculator({
   bandTable: ReactNode;
 }) {
   const t = useTranslations('productPanel');
+  const ts = useTranslations('sales');
+  const { salesFor } = useSales();
   const { open } = useLead();
   const { currency, rates } = useCurrency();
   const headingId = useId();
@@ -100,7 +105,20 @@ export function PriceCalculator({
   const [date, setDate] = useState('');
 
   const season = useMemo(() => seasonFor(seasons, date), [seasons, date]);
-  const q = quote({ bands, adults, children, infants, upliftPercent: season?.upliftPercent ?? 0 });
+  const regular = quote({ bands, adults, children, infants, upliftPercent: season?.upliftPercent ?? 0 });
+  // A sale (stage 2): never on a peak-season date, only for its travel dates; children pay half the sale price.
+  const sales = salesFor(slug);
+  const saleBlocked = sales.length === 0 ? null : season ? 'peak' : date && !sales.some((s) => coversDate(s, date)) ? 'outside' : null;
+  const onSale =
+    !saleBlocked && regular.adultPerPerson !== null ? bestSale(regular.adultPerPerson, sales.filter((s) => coversDate(s, date))) : null;
+  const q = onSale
+    ? (() => {
+        const adultPerPerson = onSale.now;
+        const childPerPerson = Math.round(adultPerPerson * CHILD_SHARE * 100) / 100;
+        return { ...regular, adultPerPerson, childPerPerson, total: Math.round((adultPerPerson * adults + childPerPerson * children) * 100) / 100 };
+      })()
+    : regular;
+  const regularAdultC = onSale && regular.adultPerPerson !== null ? convertPriceExact(regular.adultPerPerson, currency, rates) : null;
   // Display in the visitor's currency to the whole unit (owner, 1 Dec), then multiply, so the lines add up. Rounding
   // to $10 first made 7 travellers look cheaper than 6.
   const adultC = q.adultPerPerson !== null ? convertPriceExact(q.adultPerPerson, currency, rates) : null;
@@ -167,7 +185,14 @@ export function PriceCalculator({
           <dl className="pdp-calc__lines">
             <div>
               <dt>{t('priceCalcPerAdult')}</dt>
-              <dd>{fmt(adultC)}</dd>
+              <dd>
+                {regularAdultC !== null && regularAdultC !== adultC && (
+                  <>
+                    <s className="sale-was">{fmt(regularAdultC)}</s>{' '}
+                  </>
+                )}
+                <span className={onSale ? 'sale-now' : undefined}>{fmt(adultC)}</span>
+              </dd>
             </div>
             {children > 0 && childC !== null && (
               <div>
@@ -181,6 +206,8 @@ export function PriceCalculator({
             </div>
           </dl>
         )}
+        {onSale && <SaleNote slug={slug} eur={regular.adultPerPerson} />}
+        {saleBlocked && <p className="pdp-calc__note">{ts(saleBlocked === 'peak' ? 'calcPeak' : 'calcOutside')}</p>}
         {season ? (
           <p className="pdp-calc__peak">{t('priceCalcPeak', { pct: season.upliftPercent })}</p>
         ) : peakNote && seasons.length === 0 ? (

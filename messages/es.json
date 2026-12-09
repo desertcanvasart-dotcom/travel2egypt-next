@@ -1839,5 +1839,21 @@
     "closeTitle": "Dinos cuándo te gustaría viajar. Te enviamos las fechas y un precio.",
     "closeFree": "Gratis y sin compromiso.",
     "closeChat": "¿Prefieres chatear?"
+  },
+  "sales": {
+    "was": "Precio habitual",
+    "now": "Precio de oferta",
+    "badgePercent": "-{pct} %",
+    "badgeAmount": "<amount></amount> menos",
+    "endsOn": "{name}: reserva hasta el {date}.",
+    "endsIn": "Termina en {days} días.",
+    "lastDay": "Hoy es el último día.",
+    "travelBetween": "Para viajes del {from} al {to}.",
+    "travelFrom": "Para viajes desde el {from}.",
+    "travelTo": "Para viajes hasta el {to}.",
+    "notPeak": "No válido en fechas de temporada alta.",
+    "calcPeak": "Fecha de temporada alta: no se aplica el precio de oferta.",
+    "calcOutside": "Esta fecha queda fuera de las fechas de viaje de la oferta, así que se aplica el precio habitual.",
+    "formSale": "Precio de {name}."
   }
 }

@@ -10,6 +10,8 @@ import { JOURNEYS } from '@/lib/journeys/registry';
 import { DEFAULT_BRAND } from '@/lib/concierge/brands';
 import { routeSummary } from '@/lib/planner/summary';
 import { sendLeadToAutoura, toAutouraLead } from '@/lib/leads/autoura';
+import { saleForTour } from '@/lib/sales/server';
+import { saleLine } from '@/lib/sales/rules';
 
 /**
  * POST /api/lead — itinerary request / day-tour date request from the new
@@ -61,6 +63,9 @@ export async function POST(req: NextRequest) {
   const lead = v.lead;
   // Planner enquiry: the route re-read from its link, known places only.
   const route = routeSummary(lead.route);
+  // The sale on the tour now, looked up here rather than taken from the browser (tour sales stage 2).
+  const sale = await saleForTour(lead.tourSlug, lead.locale, null).catch(() => null);
+  const saleText = sale ? saleLine(sale, { startDate: lead.startDate, travelMonth: lead.travelMonth }) : null;
 
   // Test mode: @test.travel2egypt.org addresses, or the X-T2E-Test header
   // carrying T2E_TEST_SECRET. Stored with is_test = true; no team email, no
@@ -110,6 +115,7 @@ export async function POST(req: NextRequest) {
       utm: lead.utm,
       estimatedTotal: lead.estimatedTotal,
       estimatedCurrency: lead.estimatedCurrency,
+      sale: saleText,
       journey: lead.journey ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
       styleAnswer: Array.isArray(lead.styleAnswer) ? lead.styleAnswer.join(', ') : lead.styleAnswer,
       enquiryType: lead.enquiryType,
@@ -192,6 +198,7 @@ export async function POST(req: NextRequest) {
       budgetLabel: lead.budget ? BUDGET_LABELS[lead.budget] : null,
       journeyLabel: lead.journey ? `${JOURNEYS[lead.journey].label.en} (${lead.journey})` : null,
       route: route ? { text: route.text, tours: route.tours, url: `${SITE}${route.path}` } : null,
+      sale: saleText,
     });
     void sendLeadToAutoura(payload).then(async result => {
       if (result.status !== 'sent') console.error('[lead] not delivered to Autoura:', reference, result.status, result.httpStatus, JSON.stringify(result.response)?.slice(0, 300));

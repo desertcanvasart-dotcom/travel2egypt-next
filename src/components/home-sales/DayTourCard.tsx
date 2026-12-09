@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 import { Price } from '@/components/Price';
+import { SaleBadge, SalePrice } from '@/components/sales/SalePrice';
 import { JourneyImage } from '@/components/tour-system/JourneyImage';
 import { LeadButton } from '@/components/leads/LeadProvider';
 import type { LeadSource } from '@/lib/leads/schema';
@@ -87,7 +88,8 @@ export function DayTourCard({
         <p className="price">
           {p.priceFrom ? (
             <>
-              <span className="price-from">{fromPerPerson(<Price eur={p.priceFrom} />)}</span>
+              <span className="price-from">{fromPerPerson(<SalePrice slug={p.slug} eur={p.priceFrom} />)}</span>
+              <SaleBadge slug={p.slug} eur={p.priceFrom} />
               {guideNote && <span className="price-basis">{guideNote}</span>}
             </>
           ) : (

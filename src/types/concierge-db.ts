@@ -400,6 +400,13 @@ export interface ConciergeDatabase {
         Update: Partial<{ day: string; description: string }>;
         Relationships: [];
       };
+      /** 0015: each tour's public price per language, a row when it changes. */
+      tour_prices: {
+        Row: { id: number; slug_en: string; locale: string; per_adult: Array<number | null>; since: string; created_at: string };
+        Insert: { slug_en: string; locale: string; per_adult: Array<number | null>; since: string };
+        Update: Partial<{ per_adult: Array<number | null>; since: string }>;
+        Relationships: [];
+      };
     };
     Views: { [_ in never]: never };
     /** 0011: cookieless page counts + report functions. */

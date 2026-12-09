@@ -1,0 +1,25 @@
+# Daily tour price record (2026-12-09, tour sales stage 2).
+#
+# Writes down each Autoura-priced tour's public price, per language, when it
+# changed (concierge.tour_prices, migration 0015). A sale may show a "was"
+# price only once the record shows the price was not lower in the 30 days
+# before the sale. Secret: repo Actions secret CRON_SECRET (as the canary).
+name: Price record
+
+on:
+  schedule:
+    - cron: '15 22 * * *' # daily 22:15 UTC ≈ 00:15 Cairo
+  workflow_dispatch: {}
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Record today's tour prices
+        run: |
+          resp=$(curl -fsS -m 60 \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            https://travel2egypt-next-production.up.railway.app/api/admin/price-record)
+          echo "$resp"
+          echo "$resp" | grep -q '"ok":true'
