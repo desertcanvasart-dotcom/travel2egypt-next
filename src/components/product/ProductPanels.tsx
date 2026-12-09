@@ -6,6 +6,7 @@ import { sharedFetch } from '@/sanity/lib/sharedFetch';
 import { siteSettingsQuery } from '@/sanity/lib/queries';
 import { isChatEnabled } from '@/lib/concierge/chatEnabled';
 import { Price } from '@/components/Price';
+import { SaleNote, SalePrice } from '@/components/sales/SalePrice';
 import { Link } from '@/i18n/navigation';
 import { journeysForProduct } from '@/lib/journeys/data';
 import { JOURNEYS, JOURNEY_UI, journeyLocale } from '@/lib/journeys/registry';
@@ -72,11 +73,11 @@ function Facts({ facts, className = '' }: { facts: PanelFact[]; className?: stri
   );
 }
 
-function FromRow({ fromEur, basis, onRequest, note, sep = ' · ' }: { fromEur: number | null; basis: string; onRequest: string; note?: string; sep?: string }) {
+function FromRow({ slug, fromEur, basis, onRequest, note, sep = ' · ' }: { slug: string; fromEur: number | null; basis: string; onRequest: string; note?: string; sep?: string }) {
   return fromEur ? (
     <span className="pdp-from">
       <strong>
-        <Price eur={fromEur} />
+        <SalePrice slug={slug} eur={fromEur} />
       </strong>
       <small>{note ? `${basis}${sep}${note}` : basis}</small>
     </span>
@@ -156,7 +157,8 @@ export async function MultiDayPanel({
       <Facts facts={facts} className="pdp-facts--details" />
       <PartOfJourneys enSlug={enSlug} locale={locale} />
       <div className="pdp-price">
-      <Facts facts={[{ label: t('from'), value: <FromRow fromEur={fromEur} basis={t('basisPerPerson')} onRequest={t('priceOnRequest')} /> }]} />
+      <Facts facts={[{ label: t('from'), value: <FromRow slug={slug} fromEur={fromEur} basis={t('basisPerPerson')} onRequest={t('priceOnRequest')} /> }]} />
+      <SaleNote slug={slug} eur={fromEur} />
       {tiers && tiers.length > 0 && (
         <ul className="pdp-tiers">
           {tiers.map((tier, i) => (
@@ -245,7 +247,7 @@ export async function DayHeroFacts({
       <Facts
         facts={[
           ...facts,
-          { label: t('from'), value: <FromRow fromEur={fromEur} basis={basis ?? (multi ? t('basisPerPerson') : t('basisDay'))} onRequest={t('priceOnRequest')} note={fromNote} sep={locale === 'ja' ? '・' : ' · '} /> },
+          { label: t('from'), value: <FromRow slug={slug} fromEur={fromEur} basis={basis ?? (multi ? t('basisPerPerson') : t('basisDay'))} onRequest={t('priceOnRequest')} note={fromNote} sep={locale === 'ja' ? '・' : ' · '} /> },
           ...afterFrom,
         ]}
         className="pdp-facts--hero"
@@ -255,10 +257,11 @@ export async function DayHeroFacts({
         {fromEur ? (
           <>
             {mobileLine ? (locale === 'ja' ? '・' : ' · ') : ''}
-            {t('from')} <strong><Price eur={fromEur} /></strong>
+            {t('from')} <strong><SalePrice slug={slug} eur={fromEur} /></strong>
           </>
         ) : null}
       </p>
+      <SaleNote slug={slug} eur={fromEur} />
       <GuideNote on={guidePriced && !!fromEur} note={ts('guidePriceNote')} />
       {fromEur ? <div className="pdp-ccy"><CurrencyNote note={ts('priceCurrencyNote')} /></div> : null}
       <div className="pdp-actions pdp-hf__actions">

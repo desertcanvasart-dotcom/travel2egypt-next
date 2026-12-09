@@ -37,7 +37,7 @@ export interface AutouraLeadResult {
 export function toAutouraLead(
   reference: string,
   lead: LeadInput,
-  extra: { brand: RoutedBrand; site: string; budgetLabel: string | null; journeyLabel: string | null; route?: { text: string; tours?: string | null; url: string } | null },
+  extra: { brand: RoutedBrand; site: string; budgetLabel: string | null; journeyLabel: string | null; route?: { text: string; tours?: string | null; url: string } | null; sale?: string | null },
 ) {
   const estimate =
     lead.estimatedTotal != null ? `${lead.estimatedTotal} ${lead.estimatedCurrency ?? 'USD'}` : null;
@@ -72,6 +72,8 @@ export function toAutouraLead(
     style_answer: lead.styleAnswer,
     departure: lead.departure,
     estimate,
+    // The website sale the visitor saw (tour sales stage 2); Autoura shows it as "Sale shown".
+    sale: extra.sale ?? null,
   };
 }
 

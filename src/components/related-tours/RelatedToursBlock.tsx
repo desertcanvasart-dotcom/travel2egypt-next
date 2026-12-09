@@ -1,5 +1,6 @@
 import { Link } from '@/i18n/navigation';
 import { Price } from '@/components/Price';
+import { SaleBadge, SalePrice } from '@/components/sales/SalePrice';
 import { JourneyImage } from '@/components/tour-system/JourneyImage';
 import type { ArticleTour } from '@/lib/articleTours';
 import { whatsappUrl } from '@/lib/concierge/constants';
@@ -98,9 +99,10 @@ export function RelatedToursBlock({
                 <p className="rt-price">
                   <span className="rt-from">
                     {t.from && `${t.from} `}
-                    <Price eur={p.priceFrom} />
+                    <SalePrice slug={p.slug} eur={p.priceFrom} />
                     {locale === 'ja' ? '〜' : ''}
                   </span>
+                  <SaleBadge slug={p.slug} eur={p.priceFrom} />
                   <span className="rt-basis">
                     {isDay ? t.perPerson : usableBands(p.groupBands) ? t.basisGroupOf8 : t.basis}
                     {p.guidePriced && t.guide ? `${locale === 'ja' ? '・' : ', '}${t.guide}` : ''}

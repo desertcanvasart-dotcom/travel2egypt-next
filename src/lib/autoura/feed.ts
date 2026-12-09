@@ -99,7 +99,7 @@ async function readMock(dir: string, files: string[]): Promise<unknown> {
   throw new Error(`no fixture (${files.join(' | ')})`);
 }
 
-async function getJson(pathAndQuery: string, mockFiles: string[]): Promise<unknown> {
+export async function getJson(pathAndQuery: string, mockFiles: string[], revalidate = REVALIDATE): Promise<unknown> {
   const dir = mockDir();
   if (dir) return readMock(dir, mockFiles);
   const base = process.env.AUTOURA_FEED_URL;
@@ -108,7 +108,7 @@ async function getJson(pathAndQuery: string, mockFiles: string[]): Promise<unkno
   const res = await fetch(`${base.replace(/\/+$/, '')}/api/publish/feed/v1/${pathAndQuery}`, {
     headers: { Authorization: `Bearer ${key}`, Accept: 'application/json' },
     signal: AbortSignal.timeout(TIMEOUT_MS),
-    next: { revalidate: REVALIDATE, tags: ['autoura-feed'] },
+    next: { revalidate, tags: ['autoura-feed'] },
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();

@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 
 import type { Locale } from '@/i18n/routing';
+import { SalePrice } from '@/components/sales/SalePrice';
 import { Price } from '@/components/Price';
 import { getAccreditations, licenceShort } from '@/lib/accreditations';
 import { TRIPADVISOR_RATING, TRIPADVISOR_REVIEW_COUNT } from '@/lib/company';
@@ -178,7 +179,7 @@ export async function CompactStickyCard({
           <>
             <span className="pdp-sticky__from">{t('from')}</span>{' '}
             <strong>
-              <Price eur={fromEur} />
+              <SalePrice slug={slug} eur={fromEur} />
             </strong>{' '}
             <small>{basis ?? (kind === 'multi' ? t('basisPerPerson') : t('basisDay'))}</small>
           </>

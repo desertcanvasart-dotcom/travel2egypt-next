@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 
 import type { Locale } from '@/i18n/routing';
-import { Price } from '@/components/Price';
+import { SalePrice } from '@/components/sales/SalePrice';
 import { MAX_ADULTS, sharedRoomsOnly } from '@/lib/pricing/travellers';
 import type { TourPricing } from '@/lib/autoura/tourPricing';
 import { PriceCalculator } from './PriceCalculator';
@@ -39,7 +39,7 @@ export async function PriceCalculatorBlock({
           <li key={r.min}>
             <span>{r.min === r.max ? t('priceCalcBand', { n: r.min }) : t('priceCalcBandRange', { min: r.min, max: r.max })}</span>
             <span>
-              <Price eur={r.perPerson} />
+              <SalePrice slug={slug} eur={r.perPerson} />
             </span>
           </li>
         ))}

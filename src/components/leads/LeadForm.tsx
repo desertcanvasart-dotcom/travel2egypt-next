@@ -16,6 +16,8 @@ import { useLead } from './LeadProvider';
 import { LEAD_COPY, leadLocale, type LeadCopy } from './copy';
 import { tourBandsFor } from './tourPriceBands';
 import { bandFor, CHILD_SHARE, usableBands, type Band } from '@/lib/pricing/travellers';
+import { useTranslations } from 'next-intl';
+import { useSaleOn } from '@/components/sales/SaleProvider';
 
 /**
  * The short itinerary form (homepage rebuild, spec §9) — and, with
@@ -131,8 +133,13 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const bands = tourBandsFor(prefill?.tourSlug) ?? usableBands(prefill?.groupBands);
   const band = bands ? bandFor(bands, adults) : null;
   // Group prices to the whole unit (owner, 1 Dec): the per-person rate and the total must add up.
-  const bandPP = band ? convertPriceExact(band.perPerson, currency, rates) : null;
-  const bandChildPP = band ? convertPriceExact(band.perPerson * CHILD_SHARE, currency, rates) : null;
+  // A sale on the tour (stage 2): the estimate is at the sale price, and says so. The team sees the sale on the
+  // enquiry (the server looks it up again, src/lib/sales/server.ts).
+  const ts = useTranslations('sales');
+  const saleOn = useSaleOn(prefill?.tourSlug, band?.perPerson);
+  const adultEur = band ? saleOn?.now ?? band.perPerson : null;
+  const bandPP = adultEur !== null ? convertPriceExact(adultEur, currency, rates) : null;
+  const bandChildPP = adultEur !== null ? convertPriceExact(adultEur * CHILD_SHARE, currency, rates) : null;
   // Per-person × adults, both to the whole unit, so the line adds up (owner, 1 Dec). Before, a per-person rate rounded
   // to $10 was multiplied, and 7 travellers ($40 × 7 = $280) looked cheaper than 6 ($50 × 6 = $300).
   const estimatedTotal: number | null = bandPP !== null && children === 0 ? bandPP * adults : null;
@@ -500,6 +507,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
               )}
           {children > 0 && bandChildPP !== null && adults < NINE_PLUS && ` ${(isDay ? c.childPriceDay : c.childPriceTrip)(formatConverted(bandChildPP, currency, L))}`}
           {!isDay && bandPP !== null && adults < NINE_PLUS && `${L === 'ja' ? '' : ' '}${c.winterNote}`}
+          {saleOn && bandPP !== null && adults < NINE_PLUS && `${L === 'ja' ? '' : ' '}${ts('formSale', { name: saleOn.sale.name })} ${ts('notPeak')}`}
         </p>
       ) : (
         isDay &&

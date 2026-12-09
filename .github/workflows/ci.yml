@@ -46,6 +46,8 @@ jobs:
         run: npm run test:analytics
       - name: Price calculator rules (tier pricing)
         run: npm run test:price-form
+      - name: Tour sale rules (was/now, 30-day rule, never below cost)
+        run: npm run test:sales
       - name: Sanity requests (shared reads, refresh on publish)
         run: npm run test:sanity-requests
       - name: Trip planner rules

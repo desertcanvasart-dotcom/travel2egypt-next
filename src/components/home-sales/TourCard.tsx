@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 import { Price } from '@/components/Price';
+import { SaleBadge, SalePrice } from '@/components/sales/SalePrice';
 import { JourneyImage } from '@/components/tour-system/JourneyImage';
 import { LeadButton } from '@/components/leads/LeadProvider';
 import type { LeadPrefill } from '@/components/leads/LeadForm';
@@ -101,7 +102,8 @@ export function TourCard({
         {why && <p className="why">{why}</p>}
         {p.priceFrom ? (
           <p className="price">
-            <span className="price-from">{c.from(<Price eur={p.priceFrom} />)}</span>
+            <span className="price-from">{c.from(<SalePrice slug={slug} eur={p.priceFrom} />)}</span>
+            <SaleBadge slug={slug} eur={p.priceFrom} />
             <span className="price-basis">
               {basis ?? (p.type !== 'dayTour' && usableBands(p.groupBands) ? c.tours.basisGroupOf8 : c.tours.basis)}
               {p.guidePriced && c.guideNote ? `${locale === 'ja' ? '・' : ', '}${c.guideNote}` : ''}

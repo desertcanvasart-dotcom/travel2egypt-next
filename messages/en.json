@@ -1839,5 +1839,21 @@
     "closeTitle": "Tell us when you'd like to travel. We'll send the dates and a price.",
     "closeFree": "Free, with no obligation.",
     "closeChat": "Prefer to chat?"
+  },
+  "sales": {
+    "was": "Regular price",
+    "now": "Sale price",
+    "badgePercent": "{pct}% off",
+    "badgeAmount": "<amount></amount> off",
+    "endsOn": "{name}: book by {date}.",
+    "endsIn": "Ends in {days} days.",
+    "lastDay": "Last day today.",
+    "travelBetween": "For trips from {from} to {to}.",
+    "travelFrom": "For trips from {from}.",
+    "travelTo": "For trips up to {to}.",
+    "notPeak": "Not on peak-season dates.",
+    "calcPeak": "Peak-season date: the sale price does not apply.",
+    "calcOutside": "This date is outside the sale's travel dates, so the regular price applies.",
+    "formSale": "{name} price."
   }
 }

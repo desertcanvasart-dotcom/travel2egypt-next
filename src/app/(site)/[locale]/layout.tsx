@@ -19,6 +19,7 @@ import { isChatEnabled } from '@/lib/concierge/chatEnabled';
 import { MobileLeadBar } from '@/components/MobileLeadBar';
 import { ConsentProvider } from '@/lib/consent';
 import { CurrencyProvider } from '@/lib/currency-context';
+import { SaleProvider } from '@/components/sales/SaleProvider';
 import { defaultCurrencyForLocale } from '@/lib/currency';
 import { getRates } from '@/lib/fx';
 import { client } from '@/sanity/lib/client';
@@ -103,6 +104,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           <ConsentProvider>
             <CurrencyProvider defaultCurrency={defaultCurrencyForLocale(locale)} rates={fx.rates}>
+            <SaleProvider locale={locale}>
               <LeadProvider
                 locale={locale}
                 chatEnabled={isChatEnabled()}
@@ -126,6 +128,7 @@ export default async function LocaleLayout({
                 <Analytics locale={locale} />
                 <PageCounter locale={locale} />
               </LeadProvider>
+            </SaleProvider>
             </CurrencyProvider>
           </ConsentProvider>
         </NextIntlClientProvider>
