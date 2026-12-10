@@ -1,0 +1,1708 @@
+{
+ "_createdAt": "2026-05-28T11:45:16Z",
+ "_id": "tour.adelaide-dahabiya-nile-cruise",
+ "_rev": "g02pRuNP754ozooCYPoDmf",
+ "_system": {
+  "base": {
+   "id": "tour.adelaide-dahabiya-nile-cruise",
+   "rev": "u771oJL7tQyayKi2DWpyAz"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-09T11:10:03Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers who have already seen the famous temples and want what surrounds them; couples; families; small groups"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros que ya conocen los templos célebres y quieren lo que los rodea; parejas; familias; grupos pequeños"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "有名な神殿はすでに見尽くされ、その周辺を訪ねたい方、ご夫妻、ご家族、少人数のグループ"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "The Adelaïde: Seven Days on the Nile Between Luxor and Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "A private week on a named traditional sailing vessel — the Adelaïde — running south from the Theban necropolis through Esna, El Kab and Gebel Silsila to Kom Ombo and the granite of Aswan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "There are two ways to travel the Nile between Luxor and Aswan, and they are not the same journey."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The large cruise ships move on a schedule designed for efficiency: temples at speed, the river visible chiefly from a deck chair between stops. A dahabiya — the traditional two-masted sailing vessel that carried Victorian travellers and nineteenth-century Egyptologists along this same stretch — moves differently. It carries a handful of cabins, sails when the wind allows, and stops where the larger boats cannot."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "The Adelaïde is one of these vessels. The boat is the trip. Days four and five are genuinely slow — a sailing day, an island swim, a desert walk to a valley of ancient inscriptions, an evening moored below a floodlit cliff face. If you need a site at every stop, this is not the right week. If you have already been to the famous temples and want what surrounds them — or you simply want to be on the river rather than beside it — this is precisely the right week."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor before the river"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The first day is on land. The programme starts with the West Bank — the side of the river the ancient Egyptians reserved for the dead."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "The Valley of the Kings is the centrepiece: more than sixty New Kingdom royal tombs cut into the cliffs from roughly 1550 BC onward. The itinerary includes the tomb of Tutankhamun — modest in size compared to those of Ramses II or the Thutmosid kings, but the one whose contents, pulled intact from the rock in 1922, defined the world's image of Egyptian royal burial. The Mortuary Temple of Hatshepsut at Deir el-Bahari rises in three colonnaded terraces against the cliff face. Medinet Habu — Ramses III's mortuary temple — adds a second great structure to the afternoon. The Colossi of Memnon mark the transition back across the river."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "The evening closes with Luxor Temple at night — Eighteenth Dynasty core, altered by rulers from Tutankhamun to the Romans, columns lit from below after the crowds clear."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna: the temple under the town"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna lies 33 miles south of Luxor, a working town on the west bank, where you join the Adelaïde. The Temple of Khnum was built during the Ptolemaic and Roman periods, between roughly the third century BC and the third century AD, and sits nine metres below the modern street, the town having grown up and over it across two thousand years. It is reached by descending into an excavated pit; the contrast between the ancient ceiling carvings and the apartment buildings above is, once seen, difficult to forget."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon is in Esna itself — a busy, unpolished market town — before the dahabiya sets off south."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "El Kab and Edfu: the temples the cruise ships skip"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "Day three is the Adelaïde doing what it does best: stopping where the cruise ships do not."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The first stop is El Kab, on the east bank — the capital of Upper Egypt in the Predynastic period, holding the Temple of Nekhbet (the vulture goddess who was one of the two patrons of Egyptian kingship) alongside a necropolis of decorated rock-cut tombs above the river. El Kab is rarely busy. The tombs repay close attention."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "From El Kab the boat continues south to Edfu and the Temple of Horus — the most completely preserved temple in Egypt. Built between 237 and 57 BC under the Ptolemaic rulers, it retains its outer walls, roof, inner sanctuary, and most of its relief decoration. The approach from the river by horse-drawn carriage is part of the Edfu experience; the temple itself gives a clearer sense of how an Egyptian sacred space functioned than almost any other site in the country."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "A day on the river, then Gebel Silsila"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "The fourth day is a deliberate change of pace."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The Adelaïde sails south under her own wind when the breeze allows, and the morning is spent watching the Nile move past. The boat moors beside an island for an afternoon swim. A walk into the desert east of the riverbank leads to a valley of ancient rock inscriptions and hieroglyphs, some dating to the Predynastic period, marking the beginning of a desert trail that once ran west toward Libya — a journey of twenty-eight days on foot in antiquity. The inscriptions are modest compared to the great temples, but their context — a dry valley above the Nile, untouched and unenclosed — gives them a weight a museum cabinet never could."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The evening mooring is at the foot of the cliff at Gebel Silsila, the temple rock face lit after dark."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "Day five stays close. Gebel Silsila is where the Nile narrows between two sandstone cliffs, and it was the most important stone quarry in ancient Egypt: the Nubian sandstone extracted here built the temples at Karnak, Luxor, Edfu, and Kom Ombo, and the quarry faces still show the tool marks and graffiti of the workers who cut them. Large cruise vessels are not permitted to stop here. The principal monument is the small rock temple of Horemheb — the general who became pharaoh after the turmoil of the Amarna period, ruling from roughly 1319 to 1292 BC — carved directly into the cliff face above the river. (A practical note: the riverside café at Gebel Silsila has been intermittently closed in recent years; the site itself is unaffected.)"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon is on the water — swimming from the riverbank, lunch on a shaded deck — before the dahabiya continues south."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo and the close at Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Day six brings the Adelaïde around the bend to Kom Ombo, one of the genuinely strange monuments of Egyptian architecture."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Built during the Ptolemaic period, it is a double temple: dedicated simultaneously to Sobek, the crocodile deity associated with fertility and the Nile's annual inundation, and to Horus the Elder. The building is laid out in perfect bilateral symmetry — two entrances, two hypostyle halls, two sanctuaries. The adjacent Crocodile Museum holds mummified crocodiles recovered from the site. The crocodile was hunted to extinction in this part of the Nile by the early twentieth century; the museum makes the case for how central it once was."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "The last day reaches Aswan, where the Adelaïde moors near the Aswan Bridge — current navigational regulations require an overnight stop here. The day is given to the three principal sites."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "The Unfinished Obelisk lies abandoned in its granite quarry, a 42-metre shaft of red Aswan granite left where it was when a crack developed during cutting, around 1500 BC. The Aswan High Dam, completed in 1970, controlled the Nile's annual flood, generated electricity, and created Lake Nasser — and displaced some 100,000 Nubian people from their ancestral villages in doing so. Philae Temple closes the day: dedicated to Isis, dismantled block by block and relocated to Agilkia Island between 1972 and 1980, one of the great UNESCO salvage operations of the twentieth century. (Abu Simbel was lifted 65 metres clear of the same rising water in the parallel rescue.) The boat crossing, the reconstructed setting on the water, and the relief carving inside make Philae one of the finest site visits in Egypt."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "How this journey works"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "The Adelaïde is a dahabiya of just a few private cabins and can be chartered whole for a single party. A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore. There is no minimum age — the pace suits families."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The large cruise ships show you the Nile as a sequence of famous stops. The Adelaïde shows you the river itself. That is not a small difference."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The shape of the journey"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Where · Luxor → Esna → El Kab → Edfu → Gebel Silsila → Kom Ombo → Aswan"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Duration · ≈7 days / 6 nights (one in a Luxor hotel, six aboard the Adelaïde)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "Character · Small traditional sailing vessel — the Adelaïde · charterable whole · your own Egyptologist · the rarely-visited sites between the headline temples"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "La Adelaïde: siete días en el Nilo entre Luxor y Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una semana privada a bordo de una embarcación tradicional con nombre propio — la Adelaïde — corriendo hacia el sur desde la necrópolis tebana por Esna, El Kab y Gebel Silsila hasta Kom Ombo y el granito de Asuán."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Hay dos maneras de recorrer el Nilo entre Luxor y Asuán, y no son el mismo viaje."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "Los grandes cruceros funcionan según un calendario diseñado para la eficiencia: templos a buen ritmo, el río visible sobre todo desde una hamaca entre paradas. Una dahabiya —la embarcación tradicional egipcia de dos mástiles que llevó a los viajeros victorianos y a los egiptólogos del siglo XIX por este mismo tramo— se mueve de otro modo. Lleva un puñado de camarotes, navega cuando el viento lo permite y se detiene donde los barcos mayores no llegan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "La Adelaïde es una de esas embarcaciones. El barco es el viaje. Los días cuarto y quinto son genuinamente lentos: una jornada de vela, un baño junto a una isla, una caminata por el desierto hasta un valle de inscripciones antiguas, una noche fondeados al pie de un acantilado iluminado. Si necesita un monumento en cada parada, esta no es la semana adecuada. Si ya ha visto los templos famosos y busca lo que los rodea —o sencillamente quiere estar en el río en lugar de junto a él—, esta es precisamente la semana adecuada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor antes del río"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "El primer día es en tierra. El programa arranca en la orilla occidental, el lado del río que los antiguos egipcios reservaron a los muertos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "El Valle de los Reyes es el centro: más de sesenta tumbas reales del Imperio Nuevo, excavadas en los acantilados desde aproximadamente 1550 a. C. El itinerario incluye la tumba de Tutankamón —modesta en tamaño frente a las de Ramsés II o los reyes tutmósidas, pero la que, por su contenido recuperado intacto en 1922, fijó la imagen mundial del enterramiento real egipcio—. El templo funerario de Hatshepsut en Deir el-Bahari se alza en tres terrazas columnadas contra el acantilado. Medinet Habu —templo funerario de Ramsés III— suma una segunda gran estructura por la tarde. Los colosos de Memnón marcan el regreso al río."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "La noche se cierra con el templo de Luxor: núcleo de la Dinastía XVIII, alterado por reyes desde Tutankamón hasta los romanos, con las columnas iluminadas desde abajo después de que se vacíe el sitio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna: el templo bajo la ciudad"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna queda 33 millas al sur de Luxor, una ciudad activa sobre la orilla oeste, donde se embarca en la Adelaïde. El templo de Jnum fue construido durante los períodos ptolemaico y romano, entre aproximadamente el siglo III a. C. y el siglo III d. C., y se asienta nueve metros bajo la calle moderna, después de que la ciudad creciera alrededor y por encima durante dos mil años. Se accede bajando a una fosa excavada; el contraste entre las tallas antiguas del techo y los edificios de viviendas sobre la cabeza, una vez visto, cuesta olvidar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde transcurre en la propia Esna —una ciudad de mercado, sin pulir para el visitante— antes de que la dahabiya zarpe hacia el sur."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "El Kab y Edfú: los templos que los cruceros saltan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "El tercer día es la Adelaïde haciendo lo que mejor hace: detenerse donde los cruceros no."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "La primera parada es El Kab, en la orilla este: capital del Alto Egipto en el período predinástico, conserva el templo de Nejbet (la diosa buitre que fue una de las dos patronas de la realeza egipcia) junto a una necrópolis de tumbas rupestres decoradas sobre el río. El Kab rara vez está concurrido. Las tumbas recompensan el examen atento."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Desde El Kab, el barco continúa hacia el sur hasta Edfú y el templo de Horus: el templo conservado de forma más completa de Egipto. Construido entre 237 y 57 a. C. bajo los gobernantes ptolemaicos, mantiene sus muros exteriores, su techo, su santuario interior y la mayor parte de su decoración en relieve. La aproximación desde el río en calesa de caballos forma parte de la experiencia; el templo en sí da una idea más clara de cómo funcionaba un espacio sagrado egipcio que casi cualquier otro sitio del país."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día sobre el río, después Gebel Silsila"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "El cuarto día es un cambio deliberado de tempo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "La Adelaïde navega hacia el sur con su propio viento cuando la brisa lo permite, y la mañana se pasa viendo cómo se desplaza el Nilo. El barco fondea junto a una isla para un baño por la tarde. Una caminata hacia el desierto al este de la orilla lleva a un valle de inscripciones rupestres y jeroglíficos antiguos, algunos del período predinástico, que marcan el comienzo de un camino del desierto que en su día corría hacia el oeste, hacia Libia: un trayecto de veintiocho días a pie en la Antigüedad. Las inscripciones son modestas en comparación con los grandes templos, pero su contexto —un valle seco sobre el Nilo, intacto y sin cerrar— les da un peso que una vitrina de museo no puede."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "El amarradero nocturno está al pie del acantilado de Gebel Silsila, con el frente rocoso del templo iluminado después del anochecer."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El quinto día se queda cerca. Gebel Silsila es donde el Nilo se estrecha entre dos acantilados de arenisca, y fue la cantera de piedra más importante del antiguo Egipto: la arenisca nubia extraída aquí construyó los templos de Karnak, Luxor, Edfú y Kom Ombo, y los frentes de cantera aún muestran las marcas de las herramientas y los grafitos de los trabajadores que las cortaron. A los grandes cruceros no se les permite detenerse aquí. El monumento principal es el pequeño templo rupestre de Horemheb —el general que se convirtió en faraón tras la convulsión del período de Amarna, gobernando aproximadamente entre 1319 y 1292 a. C.—, tallado directamente en el frente del acantilado sobre el río. (Nota práctica: el café ribereño de Gebel Silsila ha estado cerrado de manera intermitente en los últimos años; el sitio en sí no se ve afectado.)"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde es en el agua —baño desde la orilla, almuerzo en una cubierta con sombra— antes de que la dahabiya continúe hacia el sur."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo y el cierre en Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "El sexto día lleva a la Adelaïde, doblando el meandro, hasta Kom Ombo, uno de los monumentos genuinamente extraños de la arquitectura egipcia."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "Construido durante el período ptolemaico, es un templo doble: dedicado a la vez a Sobek, la divinidad cocodrilo asociada con la fertilidad y la inundación anual del Nilo, y a Horus el Viejo. El edificio se traza en perfecta simetría bilateral —dos entradas, dos salas hipóstilas, dos santuarios—. El Museo del Cocodrilo, contiguo, conserva cocodrilos momificados recuperados en el sitio. El cocodrilo fue cazado hasta su extinción en este tramo del Nilo a comienzos del siglo XX; el museo explica con claridad cuán central llegó a ser."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "El último día alcanza Asuán, donde la Adelaïde amarra cerca del puente —las normas actuales de navegación obligan a pasar aquí la última noche—. El día se dedica a los tres sitios principales."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "El obelisco inacabado yace abandonado en su cantera de granito, un fuste de 42 metros de granito rojo de Asuán dejado donde estaba cuando, hacia 1500 a. C., apareció una grieta durante el corte. La presa Alta de Asuán, completada en 1970, controló la inundación anual del Nilo, generó electricidad y creó el lago Nasser, desplazando a alrededor de 100 000 nubios de sus aldeas ancestrales. El templo de File cierra el día: dedicado a Isis, desmontado bloque a bloque y trasladado a la isla de Agilkia entre 1972 y 1980, una de las grandes operaciones de salvamento de la UNESCO del siglo XX. (Abu Simbel fue elevado 65 metros sobre la misma agua creciente en el rescate paralelo.) El cruce en barca, el emplazamiento reconstruido sobre el agua y la decoración en relieve del interior hacen de File una de las mejores visitas de Egipto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo funciona este viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "La Adelaïde es una dahabiya con apenas unos pocos camarotes privados, fletable entera para un solo grupo. Un egiptólogo titulado acompaña cada visita; los traslados en tierra se hacen en vehículos privados. No hay edad mínima: el ritmo se adapta a las familias."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Los grandes cruceros enseñan el Nilo como una secuencia de paradas célebres. La Adelaïde muestra el propio río. La diferencia no es pequeña."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La forma del viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Dónde · Luxor → Esna → El Kab → Edfú → Gebel Silsila → Kom Ombo → Asuán, a bordo de la Adelaïde"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Duración · ≈7 días / 6 noches (una en hotel de Luxor, seis a bordo de la Adelaïde)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "Carácter · Pequeña embarcación tradicional de vela — la Adelaïde · fletable entera · su propio egiptólogo · los sitios poco visitados entre los templos famosos"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "アデライド号：ルクソールとアスワンのあいだ、ナイルでの7日間"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "名前を持つ伝統帆船「アデライド号」での私的な一週間。テーベの墓地遺跡からエスナ、エル・カブ、ゲベル・シルシラを経て、コム・オンボとアスワンの花崗岩まで南行する。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソールとアスワンのあいだのナイルを旅する方法は二つあり、それらは同じ旅ではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "大型クルーズ船は効率を重視した日程で動きます：神殿は早足で、川そのものは停泊と停泊のあいだのデッキチェアからおもに眺められるもの。ダハビーヤ——ヴィクトリア時代の旅人や十九世紀のエジプト学者を同じ区間で運んだ伝統的な二本マストの帆船——は、別の流儀で動きます。客室を数室だけ備え、風が許すときに帆走し、より大きな船が止まれない場所に止まります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "アデライド号はそうした船のひとつ。船そのものが旅です。四日目と五日目は本気の意味でゆるやかに過ぎていきます——帆走の日、島での遊泳、古代の銘文の谷への砂漠歩き、投光照明に照らされた崖の下での夕方の停泊。すべての停泊地で見学が必要な方には、この週はふさわしくありません。有名な神殿はすでに見終え、その周りを覆っている景観こそを訪ねたい方、あるいはただ川のかたわらではなく川の上にいたい方には、まさにこの週です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "川に出る前のルクソール"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "最初の一日は陸の上。プログラムは西岸から始まります——古代エジプト人が死者のために取っておいた岸です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "王家の谷が中心：紀元前1550年頃以降に崖に掘り込まれた60を超える新王国時代の王墓。行程にはツタンカーメンの墓が含まれます——規模はラムセス二世やトトメス朝の王の墓に比べれば控えめながら、1922年に手付かずで岩盤から引き出された副葬品が、世界のエジプト王朝葬制のイメージを決定づけました（その副葬品本体は、2025年11月1日に全面開館した大エジプト博物館（GEM）に移管されています）。デイル・エル＝バハリのハトシェプスト葬祭殿が三段の列柱テラスをなして崖を背に立ち上がります。メディネト・ハブ——ラムセス三世の葬祭殿——が午後にもうひとつの大建築を加えます。メムノンの巨像が、川を渡り直す転換点を示します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "夕方の締めくくりはルクソール神殿の夜間訪問——第十八王朝の核に、ツタンカーメンからローマ人までの統治者が手を入れた建築が、混雑が引いたあと下方から照らし出されます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "エスナ：街の下の神殿"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "エスナはルクソールの南、約33マイル（53キロ）の西岸の働く街で、ここでアデライド号に乗船します。クヌム神殿はプトレマイオス朝とローマ期のあいだ——紀元前三世紀から紀元後三世紀にかけて——に建てられ、現在の街路面から9メートル下にあります。町が二千年にわたって周囲と上に積み上がってきたためです。発掘された竪穴を降りて達するこの神殿の、古代の天井装飾とその上に並ぶ集合住宅との対比は、一度目にすれば忘れがたいものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "午後はエスナの街そのもの——活気ある、磨かれていない市場の街——で過ごし、それからダハビーヤが南へ向けて出航します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "エル・カブとエドフ：クルーズ船が飛ばす神殿群"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "三日目はアデライド号がもっとも得意とすることをする日です：クルーズ船が止まらない場所に止まることです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "最初の停泊地は東岸のエル・カブ——先王朝時代の上エジプトの首都、ハゲワシの女神ネクベト（エジプト王権の二大守護神の一柱）の神殿と、川を見下ろす装飾された岩窟墓の墓地が並びます。エル・カブはほとんど混みません。墓は丁寧な観察に応えてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "エル・カブから船は南へ進み、エドフとホルス神殿へ——エジプトで最も完全に保存された神殿。プトレマイオス朝の歴代王の下、紀元前237年から57年に建てられ、外壁、屋根、内陣、浮き彫り装飾の大半が残ります。河岸から馬車で参道に近づくのもエドフ体験の一部です。神殿そのものは、エジプトの宗教空間がどう機能していたかを、ほかのほぼどの遺跡よりも明瞭に伝えてくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "川での一日、そしてゲベル・シルシラ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "四日目は、意図したペースの転換です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "アデライド号は風が許すときには自船の帆で南へ進み、午前はナイルが過ぎていくのを眺めて過ごします。船は島のかたわらに錨を下ろし、午後の遊泳のため。河岸の東側の砂漠への散策は、古代の岩面銘文と象形文字が残る谷に通じます——いくつかは先王朝時代に遡り、かつてはリビアへ向かっていた砂漠路の出発点を示しています。古代における徒歩で28日の旅程です。これらの銘文は偉大な神殿に比べれば慎ましいものですが、その文脈——ナイル上方の乾いた谷、囲われず手付かずの状態——が、博物館のケースには決して持ち得ない重さを与えています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "夕方の停泊はゲベル・シルシラの崖の下、神殿の岩面が日没後に照らし出されます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "五日目は近場で過ごします。ゲベル・シルシラはナイルが二つの砂岩の崖のあいだを狭く流れる場所で、古代エジプト最重要の石材採石場でした：ここから切り出されたヌビア砂岩は、カルナック、ルクソール、エドフ、コム・オンボの神殿を築き、採掘面には今も工具の痕跡と作業者たちの落書きが残っています。大型クルーズ船はここに停泊することを許されません。中心となる記念建造物は、アマルナ期の混乱の後に紀元前1319年から1292年頃まで治めたホルエムヘブ——将軍からファラオになった人物——の小規模な岩窟神殿で、川を見下ろす崖面に直接掘り込まれています。（実用的なご案内：ゲベル・シルシラの河岸の喫茶店は近年断続的に閉店していますが、遺跡そのものに影響はありません。）"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "午後は水上で——岸辺での遊泳、日陰のあるデッキでの昼食——その後、ダハビーヤは南行を続けます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "コム・オンボとアスワンでの締めくくり"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "六日目はアデライド号がカーブを回ってコム・オンボへ——エジプト建築のなかでも純粋に奇妙な記念建造物のひとつです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "プトレマイオス朝期に建てられた二重神殿で、豊穣とナイルの毎年の氾濫を司るワニの神セベクと、古いホルスに同時に捧げられています。建物は厳密な左右対称で配置されています——二つの入口、二つの多柱室、二つの内陣。隣接するワニの博物館には、この地で発見されたミイラ化されたワニが収められています。ワニは二十世紀初頭までにナイルのこの区間では絶滅へと狩り尽くされましたが、博物館はそれがかつてどれほど中心的存在だったかを伝えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "最終日はアスワンに至り、アデライド号は現行の航行規則に従い、アスワン橋付近に係留します。日中は三つの主要遺跡に割り当てられます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "未完のオベリスクは花崗岩の採石場に放棄されたまま横たわっています——紀元前1500年頃、切断中にひびが入り、長さ42メートルの赤いアスワン花崗岩のシャフトがそのままに残されました。1970年に完成したアスワン・ハイダムは、ナイルの毎年の氾濫を制御し、電力を生み出し、ナセル湖を作り出しました——そして、その過程で約10万人のヌビアの人々を祖先の村から移住させることになりました。フィラエ神殿が締めくくり：イシスに捧げられ、1972年から1980年にかけてアギルキア島へ解体・移築されたもので、二十世紀最大のUNESCO救出事業のひとつです（同じ上昇する水から、アブ・シンベルも水位より65メートル上方へ並行して救出されました）。ボートでの渡り、水上の再構成された立地、内部の浮き彫りが、フィラエをエジプトで屈指の見学地にしています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "この旅の組み立て方"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "アデライド号はわずか数室のプライベート客室を備えたダハビーヤで、ご一行のためだけに船まるごとを貸し切ることもできます。ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。年齢制限はありません——おだやかなペースはご家族に向いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "大型クルーズ船はナイルを、名のある停泊地の連なりとしてお見せします。アデライド号は、川そのものをお見せします。それは小さな違いではありません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "旅の輪郭"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "ルート · ルクソール → エスナ → エル・カブ → エドフ → ゲベル・シルシラ → コム・オンボ → アスワン"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "日数 · 7日間／6泊（ルクソールのホテルに1泊、アデライド号に6泊）"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "性格 · 名前を持つ小型伝統帆船「アデライド号」 · 貸切可 · 専属のエジプト学ガイド · 主要神殿のあいだに眠る、訪れる者の少ない遺跡へ"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "A private journey is built around your party, not the other way around. Tell our team how you'd want to shape it — a private charter of the whole boat, more time at Gebel Silsila, the Cairo monuments added at either end — and we'll build the seven days to fit."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Un viaje privado se construye alrededor de su grupo, no al revés. Cuéntenos cómo querría perfilarlo —fletar la dahabiya completa, más tiempo en Gebel Silsila, El Cairo añadido a uno u otro extremo— y diseñaremos los siete días para que encajen."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "ご一行のためだけに、旅の形を組み立てます。アデライド号まるごとの貸切、ゲベル・シルシラでの滞在時間の延長、前後にカイロの記念建造物を加える組み合わせ——どのように整えたいか、私たちのチームにお聞かせください。7日間をご一行の輪郭に合わせて整えます。"
+  }
+ ],
+ "durationDays": 7,
+ "exclusions": [],
+ "heroImage": {
+  "_type": "localizedImage",
+  "asset": {
+   "_ref": "image-ec0a2831eefdec48860ea7b6edbc78fe7a12f4c8-3200x2022-jpg",
+   "_type": "reference"
+  }
+ },
+ "inclusions": [
+  {
+   "_key": "slclz9jlfq",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore.",
+   "text": "Licensed English-speaking Egyptologist accompanies every site visit"
+  },
+  {
+   "_key": "bytii8ouer",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore.",
+   "text": "Private vehicles handle the transfers ashore"
+  },
+  {
+   "_key": "wm451fxhgf",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Duration · ≈7 days / 6 nights (one in a Luxor hotel, six aboard the Adelaïde)",
+   "text": "One night in a Luxor hotel"
+  },
+  {
+   "_key": "s48epurztg",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Duration · ≈7 days / 6 nights (one in a Luxor hotel, six aboard the Adelaïde)",
+   "text": "Six nights aboard the Adelaïde"
+  },
+  {
+   "_key": "f3qs2c0qle",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Un egiptólogo titulado acompaña cada visita; los traslados en tierra se hacen en vehículos privados.",
+   "text": "Un egiptólogo titulado acompaña cada visita"
+  },
+  {
+   "_key": "fledyrlmek",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Un egiptólogo titulado acompaña cada visita; los traslados en tierra se hacen en vehículos privados.",
+   "text": "Traslados en tierra en vehículos privados"
+  },
+  {
+   "_key": "sau2f4q6nq",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "日数 · 7日間／6泊（ルクソールのホテルに1泊、アデライド号に6泊）",
+   "text": "ルクソールのホテルに1泊"
+  },
+  {
+   "_key": "agigy1q7ti",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "日数 · 7日間／6泊（ルクソールのホテルに1泊、アデライド号に6泊）",
+   "text": "アデライド号に6泊"
+  },
+  {
+   "_key": "4kacvdpdlp",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。",
+   "text": "ライセンスを持つ英語対応のエジプト学ガイド（全ての遺跡見学に同行）"
+  },
+  {
+   "_key": "emsc7z1pw7",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。",
+   "text": "上陸時の移動はプライベートの車両"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/adelaide-dahabiya-nile-cruise/"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel_tour_7_days_dahabiya_nile_cruise_from_aswan_to_luxor",
+   "_ref": "tour.7-days-dahabiya-nile-cruise-from-aswan-to-luxor",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_7_days_luxury_dahabiya_cruise_on_the_nile",
+   "_ref": "tour.7-days-luxury-dahabiya-cruise-on-the-nile",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_7_days_luxury_dahabiya_nile_cruise",
+   "_ref": "tour.7-days-luxury-dahabiya-nile-cruise",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_7_days_of_splendor_exploring_the_nile_on_a_roman_dahabiya",
+   "_ref": "tour.7-days-of-splendor-exploring-the-nile-on-a-roman-dahabiya",
+   "_type": "reference"
+  }
+ ],
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "adelaide-dahabiya-nile-cruise"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "la-adelaide-siete-dias-en-el-nilo-entre-luxor-y-asuan"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "aderaido-go-de-meguru-nairu-7-nichikan-rukusoru-kara-asuwan"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "value": "Seven days on the Adelaïde — a private dahabiya — between Luxor and Aswan, with the West Bank tombs, the river temples, the sandstone quarries at Gebel Silsila, and the slow drift south to Kom Ombo and Philae."
+  },
+  {
+   "_key": "es",
+   "value": "Siete días a bordo de la Adelaïde, una dahabiya privada, entre Luxor y Asuán: las tumbas de la orilla occidental, los templos ribereños, las canteras de arenisca de Gebel Silsila y el descenso pausado hasta Kom Ombo y File."
+  },
+  {
+   "_key": "ja",
+   "value": "プライベート・ダハビーヤ「アデライド号」でルクソールとアスワンのあいだを7日間——西岸の墓室群、川辺の神殿、ゲベル・シルシラの砂岩採石場、そしてコム・オンボとフィラエへとゆるやかに南行する。"
+  }
+ ],
+ "theme": {
+  "_ref": "theme-dahabiya-nile-cruise",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "value": "7-Day Dahabiya Nile Cruise from Luxor to Aswan Aboard Adelaïde"
+  },
+  {
+   "_key": "es",
+   "value": "La Adelaïde: 7 días en el Nilo entre Luxor y Asuán"
+  },
+  {
+   "_key": "ja",
+   "value": "アデライド号で巡るナイル7日間：ルクソールからアスワンへ"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}

@@ -13,6 +13,96 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/7-days-luxor-to-aswan-dahabiya-cruise",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
+    "permanent": true
+  },
+  {
+    "source": "/es/la-malouka-rio-arriba-siete-dias-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/ja/maruka-go-rukusoru-kara-asuwan-e-dahabiya-de-sakanoboru-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
+    "permanent": true
+  },
+  {
+    "source": "/7-days-luxury-dahabiya-cruise-on-the-nile",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
+    "permanent": true
+  },
+  {
+    "source": "/es/el-nil-elegance-siete-dias-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/ja/erunirueregansu-go-nairu-o-meguru-joshitsu-na-dahabiya-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
+    "permanent": true
+  },
+  {
+    "source": "/7-days-luxury-dahabiya-nile-cruise",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
+    "permanent": true
+  },
+  {
+    "source": "/es/la-meroe-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/ja/meroe-go-nairu-o-iku-joshitsu-na-dahabiya-7-nichikan",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
+    "permanent": true
+  },
+  {
+    "source": "/7-days-of-splendor-exploring-the-nile-on-a-roman-dahabiya",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
+    "permanent": true
+  },
+  {
+    "source": "/es/siete-dias-en-el-nilo-de-luxor-a-asuan-a-bordo-de-la-roman",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/ja/roman-go-de-meguru-nairu-7-nichikan-joki-sen-izen-no-ryugi",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
+    "permanent": true
+  },
+  {
+    "source": "/adelaide-dahabiya-nile-cruise",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
+    "permanent": true
+  },
+  {
+    "source": "/es/la-adelaide-siete-dias-en-el-nilo-entre-luxor-y-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/ja/aderaido-go-de-meguru-nairu-7-nichikan-rukusoru-kara-asuwan",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
+    "permanent": true
+  },
+  {
+    "source": "/agatha-dahabiya-journey-along-the-nile",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
+    "permanent": true
+  },
+  {
+    "source": "/es/la-agatha-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/ja/agasa-go-de-iku-nairu-no-tabi-rukusoru-kara-asuwan-e-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
+    "permanent": true
+  },
+  {
     "source": "/lake-nasser-boat-safari-abu-simbel-to-aswan",
     "destination": "/lake-nasser-by-small-boat-3-nights",
     "permanent": true
@@ -1654,22 +1744,22 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/7-days-luxor-to-aswan-dahabiya-cruise",
-    "destination": "/ja/maruka-go-rukusoru-kara-asuwan-e-dahabiya-de-sakanoboru-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
     "source": "/ja/7-days-luxury-dahabiya-cruise-on-the-nile",
-    "destination": "/ja/erunirueregansu-go-nairu-o-meguru-joshitsu-na-dahabiya-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
     "source": "/ja/7-days-luxury-dahabiya-nile-cruise",
-    "destination": "/ja/meroe-go-nairu-o-iku-joshitsu-na-dahabiya-7-nichikan",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
     "source": "/ja/7-days-of-splendor-exploring-the-nile-on-a-roman-dahabiya",
-    "destination": "/ja/roman-go-de-meguru-nairu-7-nichikan-joki-sen-izen-no-ryugi",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
@@ -1689,12 +1779,12 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/adelaide-dahabiya-nile-cruise",
-    "destination": "/ja/aderaido-go-de-meguru-nairu-7-nichikan-rukusoru-kara-asuwan",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
     "source": "/ja/agatha-dahabiya-journey-along-the-nile",
-    "destination": "/ja/agasa-go-de-iku-nairu-no-tabi-rukusoru-kara-asuwan-e-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
@@ -6554,22 +6644,22 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/7-days-luxor-to-aswan-dahabiya-cruise",
-    "destination": "/es/la-malouka-rio-arriba-siete-dias-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/es/7-days-luxury-dahabiya-cruise-on-the-nile",
-    "destination": "/es/el-nil-elegance-siete-dias-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/es/7-days-luxury-dahabiya-nile-cruise",
-    "destination": "/es/la-meroe-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/es/7-days-of-splendor-exploring-the-nile-on-a-roman-dahabiya",
-    "destination": "/es/siete-dias-en-el-nilo-de-luxor-a-asuan-a-bordo-de-la-roman",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
@@ -6594,12 +6684,12 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/adelaide-dahabiya-nile-cruise",
-    "destination": "/es/la-adelaide-siete-dias-en-el-nilo-entre-luxor-y-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/es/agatha-dahabiya-journey-along-the-nile",
-    "destination": "/es/la-agatha-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
@@ -12239,7 +12329,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/el-nil-elegance-crucero-de-7-dias-dahabiya-por-el-nilo",
-    "destination": "/es/el-nil-elegance-siete-dias-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
@@ -13104,22 +13194,22 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/el-agatha-dahabiya-descubriendo-el-rio-eterno-de-egipto",
-    "destination": "/es/la-agatha-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/ja/アガサ・ダハビーヤ：ナイル川をたどる旅",
-    "destination": "/ja/agasa-go-de-iku-nairu-no-tabi-rukusoru-kara-asuwan-e-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
     "source": "/es/descubriendo-el-nilo-un-viaje-a-bordo-del-adelaide-dahabiya",
-    "destination": "/es/la-adelaide-siete-dias-en-el-nilo-entre-luxor-y-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/ja/ナイル探求の旅：アデライード・ダハビーヤ号で",
-    "destination": "/ja/aderaido-go-de-meguru-nairu-7-nichikan-rukusoru-kara-asuwan",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
@@ -24174,7 +24264,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/7-day-luxury-dahabiya-cruise-on-the-nile",
-    "destination": "/7-days-luxury-dahabiya-cruise-on-the-nile",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
     "permanent": true
   },
   {
@@ -27389,7 +27479,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/7日間の壮麗な旅：ローマン・ダハビーヤ号でナイ",
-    "destination": "/ja/roman-go-de-meguru-nairu-7-nichikan-joki-sen-izen-no-ryugi",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
@@ -27439,12 +27529,12 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/el-viaje-de-meroe-vacaciones-de-7-dias-en-un-crucero-de-lujo-dahabiya-desde-ee-uu",
-    "destination": "/es/la-meroe-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
     "source": "/ja/meroeの旅：アメリカからの7日間の豪華ダハビーヤク",
-    "destination": "/ja/meroe-go-nairu-o-iku-joshitsu-na-dahabiya-7-nichikan",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
@@ -27819,7 +27909,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/エル・ニル・エレガンス：7日間ダハビーヤ・ナイ",
-    "destination": "/ja/erunirueregansu-go-nairu-o-meguru-joshitsu-na-dahabiya-7",
+    "destination": "/ja/dahabiya-nairu-kuruzu-rukusoru-kara-asuwan",
     "permanent": true
   },
   {
@@ -28044,7 +28134,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/el-viaje-de-malouka-crucero-de-7-dias-de-luxor-a-asuan-dahabiya",
-    "destination": "/es/la-malouka-rio-arriba-siete-dias-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {
@@ -29114,7 +29204,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/tours/luxor-esna-edfu-kom-ombo-aswan/07-day-on-assouan-dahabiya-nile-cruise-8422_159",
-    "destination": "/7-days-luxury-dahabiya-cruise-on-the-nile",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
     "permanent": true
   },
   {
@@ -29309,7 +29399,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/07-dahabiya-nile-cruise-el-nil",
-    "destination": "/7-days-luxury-dahabiya-cruise-on-the-nile",
+    "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
     "permanent": true
   },
   {
@@ -30429,7 +30519,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/el-viaje-de-meroe-crucero-de-lujo-dahabiya-de-7-dias-por-egipto-desde-turquia",
-    "destination": "/es/la-meroe-siete-dias-en-el-nilo-de-luxor-a-asuan",
+    "destination": "/es/crucero-en-dahabiya-por-el-nilo-de-luxor-a-asuan",
     "permanent": true
   },
   {

@@ -1,0 +1,1839 @@
+{
+ "_createdAt": "2026-05-28T11:45:16Z",
+ "_id": "tour.7-days-luxury-dahabiya-nile-cruise",
+ "_rev": "FpGa507GOKtlcJVthXLEId",
+ "_system": {
+  "base": {
+   "id": "tour.7-days-luxury-dahabiya-nile-cruise",
+   "rev": "xOBLey05j0xEpfjW50ZhGC"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-14T17:46:45Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers who value sailing rhythm and river nights as much as monuments; couples and small groups; families"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros que valoran el ritmo de la navegación a vela y las noches sobre el río tanto como los monumentos; parejas y grupos pequeños; familias"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "記念建造物の数と同じくらい、帆走のリズムや川の夜を大切にされたい方、ご夫妻や少人数のグループ、ご家族"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "The Meroe: Seven Days on the Nile from Luxor to Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "A private week on a small sailing vessel — a full day at Gebel Silsila, nights moored on the river itself, the rhythm of an Upper Egypt run measured in afternoon light rather than monuments per day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "260f9a426e63",
+       "_type": "span",
+       "marks": [],
+       "text": "There are two ways to travel the Nile. One is the large cruise ship — efficient, air-conditioned, largely insulated from the river it crosses. The other is the "
+      },
+      {
+       "_key": "825cf13e9bfd",
+       "_type": "span",
+       "marks": [
+        "eaa8cd753baa"
+       ],
+       "text": "dahabiya"
+      },
+      {
+       "_key": "5bada64abb46",
+       "_type": "span",
+       "marks": [],
+       "text": ": a shallow-draught sailing vessel that moves with the current rather than against it and stops where a larger boat cannot."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "eaa8cd753baa",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "tourLanding.authentic-dahabiya-nile-cruise",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The Meroe is one of these vessels — a small dahabiya operating the classic Upper Egypt run, Luxor south to Aswan, over seven days. What this format reaches that the highway and the standard cruise cannot is the reason to travel it: the Temple of Khnum at Esna, set nine metres below the modern town; the sandstone gorge at Gebel Silsila, where Egypt quarried the stone for half its temples; the fishermen's villages near El Kab that have barely changed in living memory."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "The nights are spent aboard, moored in quiet stretches of the river — the current audible, the bank dark, the sky uncompromised by city light. A dahabiya delivers that in a way a hotel or a large ship cannot."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor: West Bank and the temple by night"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The first night is in a Luxor hotel, and the first afternoon goes directly to the West Bank — the necropolis of ancient Thebes, where the New Kingdom pharaohs were buried in the desert cliffs across the river from their palaces."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "The Valley of the Kings holds more than sixty royal tombs; the programme includes Tutankhamun's tomb, modest in scale but freighted with the story of its intact discovery in 1922, plus the grander painted corridors of the Rameside and Thutmosid burials. The Mortuary Temple of Hatshepsut rises in three colonnaded terraces at Deir el-Bahari — the monument of Egypt's most effective female pharaoh, who ruled as king for roughly twenty years in the fifteenth century BC. Medinet Habu, Ramses III's mortuary temple, carries some of the most detailed battle reliefs in Egypt. The Colossi of Memnon, two seated quartzite figures of Amenhotep III, are all that survives above ground of what was once the largest mortuary temple in Thebes."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "The evening returns to the East Bank for Luxor Temple at night — Amenhotep III's Eighteenth Dynasty core extended by Ramses II, the fourteen-metre papyrus columns thrown into relief by floodlight."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "The second morning is Karnak. Not a single temple but a religious precinct built, expanded, and rebuilt by successive pharaohs across 1,500 years — closer to a city than a building. The Great Hypostyle Hall, 134 columns in sixteen rows with the tallest reaching 21 metres, is one of the most overwhelming interior spaces left by the ancient world."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna and the temples south"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "After Karnak, the Meroe is boarded at Esna, 55 kilometres south, where the first site of the cruise is already waiting."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The Temple of Khnum is dedicated to the ram-headed creator god said to have fashioned humanity on a potter's wheel, and it sits nine metres below the level of the modern town. The ceiling of the outer hypostyle hall, added in the Roman period, carries one of the most complete astronomical texts surviving from antiquity."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "The Meroe sails south toward El Kab. El Kab — ancient Nekheb — was one of the most sacred cities of predynastic and early dynastic Egypt, the home of the vulture goddess Nekhbet, protector of kingship itself. The site holds New Kingdom tombs, a small temple complex, and the remains of a massive mudbrick enclosure wall. The villages along this stretch operate on a scale and at a pace that the main tourist corridor further south does not."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The fourth morning reaches Edfu and the Temple of Horus — the most completely preserved temple in Egypt. Most Egyptian temples are ruins of themselves: roofless, stripped of colour. Edfu is the exception. Built between 237 and 57 BC under the Ptolemaic dynasty, it was buried in sand long enough to be preserved almost intact. The roof and inner sanctuary are there. The carved reliefs recording the Festival of the Sacred Marriage and the mythological conflict between Horus and Seth survive in a legibility older temples cannot match. The approach by horse-drawn carriage is the correct speed at which to arrive."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "A full day at Gebel Silsila"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Day five most distinguishes a dahabiya journey from any other way of travelling this stretch."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Gebel Silsila is where the sandstone plateau closes in on both banks and the river narrows between cliffs. For most of Egyptian history this was the primary quarry for the temples of Upper Egypt — Karnak, Luxor, Edfu, and much of Kom Ombo all came out of these cliffs. The site holds rock shrines, votive stelae, and a small speos commissioned by Horemheb in the late Eighteenth Dynasty. A large cruise ship cannot stop here."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The day includes a morning walk through the gorge, a visit to the Horemheb speos, and time at a local café on the bank — tea, hookah if you want it, the river moving past. A swim follows in the afternoon. Overnight aboard at Gebel Silsila."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo and the approach to Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "The sixth day sails to Kom Ombo, arriving in time for the afternoon visit."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "The Temple of Kom Ombo is unusual in Egyptian architecture for being divided with precise symmetry along its central axis, the left half dedicated to Sobek — the crocodile god, lord of the Nile's dangerous waters — and the right to Horus the Elder. Two of everything: two sanctuaries, two sets of ritual halls, two axes of processional approach. The effect is not confusion but a kind of bilateral logic that rewards close reading of the layout. The adjacent museum holds a remarkable collection of mummified crocodiles recovered from the site."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "The day allows time at a beach on the Nile's western bank before the visit, and the evening is spent aboard as the Meroe approaches Aswan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan: Philae, the dam, the obelisk"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "The final morning disembarks in Aswan for the city's three principal sites."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "The Temple of Philae — relocated stone by stone to Agilkia Island in the 1970s to save it from the rising waters of Lake Nasser — is dedicated to Isis and represents one of the last flowerings of Egyptian temple building. The Aswan High Dam, completed in 1970, is the project that made the relocation necessary and that reshaped the hydrology of the entire Nile Valley. The Unfinished Obelisk, still lying in the granite quarry where it was abandoned after a crack appeared in the stone, is roughly 42 metres long — a Hatshepsut commission that shows exactly how obelisks were cut from bedrock and why this one never was."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "How this journey works"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "The Meroe carries a handful of private cabins and can be chartered whole for a single party. A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore. The sails go up when the wind allows. There is no minimum age — the pace suits families."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Seven days on the Nile by dahabiya is not the fastest way to see Upper Egypt. It is the way that lets Upper Egypt be seen."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The shape of the journey"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Where · Luxor → Esna → El Kab → Edfu → Gebel Silsila → Kom Ombo → Aswan"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Duration · ≈7 days / 6 nights (one in a Luxor hotel, five aboard the Meroe)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Character · Small private dahabiya · charterable whole · your own Egyptologist · a full day at Gebel Silsila · nights moored on the river itself"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "La Meroe: siete días en el Nilo de Luxor a Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una semana privada a bordo de una pequeña embarcación de vela — un día entero en Gebel Silsila, noches fondeados sobre el propio río, el ritmo del Alto Egipto medido en luz de tarde más que en monumentos por jornada."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "Hay dos maneras de recorrer el Nilo. Una es el gran crucero —eficiente, con aire acondicionado, en buena medida aislado del río que cruza—. La otra es la dahabiya: una embarcación de calado reducido y propulsión a vela, que se mueve con la corriente más que contra ella y que se detiene donde un barco mayor no puede."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "La Meroe es una de esas naves: una pequeña dahabiya que cubre el recorrido clásico del Alto Egipto, Luxor sur hacia Asuán, en siete días. Lo que este formato alcanza y la carretera o el crucero estándar no es precisamente la razón para escogerlo: el templo de Jnum en Esna, asentado nueve metros bajo la ciudad moderna; el desfiladero de arenisca de Gebel Silsila, donde Egipto extrajo la piedra para la mitad de sus templos; las aldeas de pescadores cerca de El Kab que apenas han cambiado en la memoria de los vivos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Las noches se pasan a bordo, amarrados en tramos tranquilos del río: la corriente audible, la orilla a oscuras, el cielo sin contaminación luminosa de ciudad. Una dahabiya entrega eso de una manera que un hotel o un gran crucero no pueden."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor: orilla occidental y el templo de noche"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "La primera noche es en un hotel de Luxor, y la primera tarde va directa a la orilla occidental, la necrópolis de la antigua Tebas, donde los faraones del Imperio Nuevo se hicieron sepultar en los acantilados del desierto, frente a sus palacios al otro lado del río."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "El Valle de los Reyes guarda más de sesenta tumbas reales; el programa incluye la tumba de Tutankamón, modesta en escala pero cargada por la historia de su descubrimiento intacto en 1922, junto con los corredores pintados, más amplios, de las sepulturas ramésidas y tutmósidas. El templo funerario de Hatshepsut se eleva en tres terrazas columnadas en Deir el-Bahari: el monumento de la faraona más eficaz de Egipto, que gobernó como rey durante unos veinte años en el siglo XV a. C. Medinet Habu, templo funerario de Ramsés III, conserva algunos de los relieves bélicos más detallados del país. Los colosos de Memnón, dos figuras sedentes de cuarcita de Amenhotep III, son todo lo que sobrevive en superficie de lo que en su día fue el mayor templo funerario de Tebas."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde vuelve a la orilla oriental para el templo de Luxor de noche: el núcleo de Amenhotep III, de la Dinastía XVIII, ampliado por Ramsés II, con las columnas papiriformes de catorce metros recortadas por los focos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "La segunda mañana es Karnak. No un solo templo, sino un recinto religioso construido, ampliado y rehecho por faraones sucesivos a lo largo de 1500 años: más cercano a una ciudad que a un edificio. La Gran Sala Hipóstila, con 134 columnas en dieciséis filas y la más alta alcanzando los 21 metros, es uno de los espacios interiores más sobrecogedores que dejó el mundo antiguo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna y los templos al sur"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "Después de Karnak, se embarca en la Meroe en Esna, a 55 kilómetros al sur, donde el primer sitio del crucero está ya esperando."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "El templo de Jnum está dedicado al dios creador de cabeza de carnero, del que se decía que había modelado a la humanidad en su torno de alfarero, y se halla nueve metros por debajo del nivel de la ciudad moderna. El techo de la sala hipóstila exterior, añadido en época romana, contiene uno de los textos astronómicos más completos conservados de la Antigüedad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "La Meroe navega hacia el sur, hacia El Kab. El Kab —la antigua Nejeb— fue una de las ciudades más sagradas del Egipto predinástico y de comienzos de las dinastías, hogar de la diosa buitre Nejbet, protectora de la realeza misma. El sitio conserva tumbas del Imperio Nuevo, un pequeño conjunto templario y los restos de una imponente muralla de adobe. Las aldeas a lo largo de este tramo funcionan a una escala y a un ritmo que el corredor turístico principal más al sur ya no permite."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "La cuarta mañana alcanza Edfú y el templo de Horus, el templo egipcio antiguo conservado de forma más completa. La mayoría de los templos egipcios son ruinas de sí mismos: sin techo, despojados de color. Edfú es la excepción. Construido entre 237 y 57 a. C. bajo la dinastía ptolemaica, quedó enterrado en arena el tiempo suficiente para conservarse casi intacto. El techo y el santuario interior están ahí. Los relieves que recogen la Fiesta del Matrimonio Sagrado y el conflicto mítico entre Horus y Seth se leen con una claridad que los templos más antiguos no pueden igualar. La aproximación en calesa de caballos es la velocidad correcta a la que llegar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Un día entero en Gebel Silsila"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El quinto día es el que más distingue un viaje en dahabiya de cualquier otra forma de recorrer este tramo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "Gebel Silsila es el lugar donde la meseta de arenisca se cierra sobre ambas orillas y el río se estrecha entre los acantilados. Durante la mayor parte de la historia egipcia, este fue el principal yacimiento de cantera para los templos del Alto Egipto: Karnak, Luxor, Edfú y buena parte de Kom Ombo salieron de estos farallones. El sitio conserva capillas rupestres, estelas votivas y un pequeño speos encargado por Horemheb a finales de la Dinastía XVIII. Un crucero grande no puede atracar aquí."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "El día incluye una caminata matinal por el desfiladero, una visita al speos de Horemheb y tiempo en un café local a la orilla del río: té, narguile si se quiere, el río pasando. Por la tarde, un baño. Noche a bordo en Gebel Silsila."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo y la aproximación a Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "El sexto día navega hacia Kom Ombo y llega a tiempo para la visita de la tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "El templo de Kom Ombo es inusual dentro de la arquitectura egipcia por estar dividido con simetría precisa a lo largo de su eje central: la mitad izquierda dedicada a Sobek, el dios cocodrilo, señor de las aguas peligrosas del Nilo, y la derecha a Horus el Viejo. Dos de cada cosa: dos santuarios, dos conjuntos de salas rituales, dos ejes de aproximación procesional. El efecto no es de confusión, sino de una lógica bilateral que recompensa una lectura atenta de la planta. El museo anexo conserva una colección notable de cocodrilos momificados recuperados en el sitio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "El día deja tiempo en una playa de la orilla oeste antes de la visita, y la tarde se pasa a bordo mientras la Meroe se aproxima a Asuán."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán: File, la presa, el obelisco"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "La última mañana desembarca en Asuán para los tres sitios principales de la ciudad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "El templo de File —trasladado piedra a piedra a la isla de Agilkia entre 1972 y 1980 para salvarlo de las aguas crecientes del lago Nasser— está dedicado a Isis y representa una de las últimas floraciones de la arquitectura templaria egipcia. La presa Alta de Asuán, completada en 1970, es el proyecto que hizo necesario el traslado y que rehizo la hidrología de todo el valle del Nilo, desplazando a alrededor de 100 000 nubios. El obelisco inacabado, aún tendido en la cantera de granito donde se abandonó después de que apareciera una grieta en la piedra, mide unos 42 metros: un encargo de Hatshepsut que muestra con exactitud cómo se cortaban los obeliscos en la roca madre y por qué este nunca se llegó a izar."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo funciona este viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "La Meroe lleva un puñado de camarotes privados y puede fletarse entera para un solo grupo. Un egiptólogo titulado acompaña cada visita y los traslados en tierra se hacen en vehículos privados. Las velas se izan cuando el viento lo permite. No hay edad mínima: el ritmo se adapta a las familias."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Siete días en el Nilo en dahabiya no es la forma más rápida de ver el Alto Egipto. Es la forma que deja que el Alto Egipto se vea."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La forma del viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Dónde · Luxor → Esna → El Kab → Edfú → Gebel Silsila → Kom Ombo → Asuán, a bordo de la Meroe"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Duración · ≈7 días / 6 noches (una en hotel de Luxor, cinco a bordo de la Meroe)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Carácter · Pequeña dahabiya privada · fletable entera · su propio egiptólogo · un día entero en Gebel Silsila · noches amarrados sobre el propio río"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "メロエ号：ナイルでの7日間、ルクソールからアスワンへ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "小型帆船での私的な一週間。ゲベル・シルシラでの丸一日、川そのものに錨を下ろす夜、上エジプトの旅のリズムを、一日あたりの遺跡数ではなく、午後の光で測る。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイルを旅するには、二つのやり方があります。ひとつは大型のクルーズ船——効率的で空調が効き、横切る川そのものから大方は切り離されています。もうひとつがダハビーヤ——流れに逆らうのではなく流れとともに進み、大きな船が止まれない場所に止まる、浅喫水の帆船です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "メロエ号はそうした船のひとつ——ルクソールからアスワンへ南行する上エジプト古典航路を、7日間で運航する小型ダハビーヤです。この形式が高速道路や標準的なクルーズには届かない場所まで運んでくれる——それが、これを選ぶ理由です：現代の街並みから9メートル下にあるエスナのクヌム神殿、エジプトの神殿の半数の石を切り出した砂岩の峡谷ゲベル・シルシラ、エル・カブ近くの、人の記憶の限りほとんど変わっていない漁村たち。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "夜は船で過ごし、川の静かな区間に錨を下ろします——流れの音が聞こえ、岸辺は暗く、空は街明かりに損なわれません。ホテルや大型船にはできない仕方で、ダハビーヤはそれをかたちにします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソール：西岸と夜の神殿"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "最初の一夜はルクソールのホテルで、最初の午後はそのまま西岸へ向かいます——古代テーベの墓地遺跡、新王国のファラオたちが川を渡った先の砂漠の崖に葬られた場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "王家の谷には60を超える王墓があります。プログラムにはツタンカーメンの墓が含まれます——規模は控えめながら、1922年の手付かずの発見がその物語を重くしています（副葬品本体は、2025年11月1日に全面開館した大エジプト博物館（GEM）に移管されています）——加えて、ラムセス朝とトトメス朝の、より壮麗な彩色廊下も。ハトシェプストの葬祭殿は、デイル・エル＝バハリで三段の列柱テラスをなして立ち上がります——紀元前十五世紀、約二十年間王として国を治めたエジプト史上最も有能な女性ファラオの記念建造物です。ラムセス三世の葬祭殿メディネト・ハブは、エジプトでも最も詳細な戦闘浮き彫りの一部を伝えます。メムノンの巨像——アムンホテプ三世の座像二体の石英岩像——は、かつてテーベで最大の葬祭殿だった建物の地上に残るすべてです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "夕方は東岸に戻ってルクソール神殿の夜間訪問へ——アムンホテプ三世の第十八王朝の核がラムセス二世により拡張され、14メートルのパピルス柱が投光照明の下に立ち上がります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "二日目の朝はカルナック。単一の神殿ではなく、歴代のファラオがおよそ1,500年にわたって築き、拡張し、改築してきた神域——建物というより都市に近いものです。大列柱室は16列に並ぶ134本の柱、最も高いものは21メートルに達し、古代世界が残した、最も身体的に圧倒する内部空間のひとつです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "エスナと南へ続く神殿群"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "カルナックの後、55キロ南のエスナでメロエ号に乗船します。クルーズ最初の見学地はすでに待っています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "クヌム神殿は、雄羊の頭を持ち、ろくろの上で人類をかたち作ったと伝えられる創造神に捧げられた建築で、現代の街路面から9メートル下にあります。ローマ期に増築された外側多柱室の天井には、古代から残る最も完全な天文学的銘文のひとつが刻まれています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "メロエ号はエル・カブへ南下します。エル・カブ——古代ネケブ——は先王朝・初期王朝エジプトで最も神聖な都市のひとつで、ハゲワシの女神ネクベト、王権そのものの守護神の住まう地でした。新王国時代の岩窟墓、小規模な神殿区、巨大な日干し煉瓦の囲壁の遺構が残ります。この区間沿いの村々は、南のはるか先にある主要観光回廊とは違う規模とペースで動いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "四日目の朝はエドフ、ホルス神殿へ——エジプトで最も完全に保存された神殿。多くのエジプトの神殿は自らの廃墟です——屋根がなく、色彩を剥ぎ取られた状態の。エドフはその例外です。プトレマイオス朝の紀元前237年から57年に建てられ、長く砂に埋もれていたためにほぼそのまま保たれました。屋根と内陣は残っています。聖婚祭やホルスとセトの神話的抗争を記録した浮き彫りは、より古い神殿が及ばないほどに読み取り可能です。河岸からは馬車で参道に近づきます——その速度こそが、ここへの正しい到着の仕方です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "ゲベル・シルシラでの丸一日"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "五日目こそが、この区間のダハビーヤの旅をほかのどんな移動形式とも最もはっきり区別する一日です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "ゲベル・シルシラは、砂岩台地が両岸から迫り、ナイルが崖のあいだを狭く流れる場所です。エジプト史の大半を通じて、上エジプトの神殿——カルナック、ルクソール、エドフ、そしてコム・オンボの多く——のための主たる採石場でした。岩窟祠堂、奉納石碑、第十八王朝末のホルエムヘブが造らせた小規模な岩窟祠堂があります。大型クルーズ船はここに停泊できません。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "その日は峡谷を歩く朝の散策、ホルエムヘブ祠堂の訪問、岸辺の地元の喫茶店での時間を含みます——茶、ご希望があれば水たばこ、傍らを流れる川。午後には遊泳が続きます。夜はゲベル・シルシラに係留した船上で。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "コム・オンボ、そしてアスワンへの接近"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "六日目はコム・オンボへ向けて帆走し、午後の見学に間に合うように到着します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "コム・オンボ神殿は、エジプト建築のなかでも中心軸に沿って精密な対称性で分かたれている点で珍しいものです——左側はワニの神で危険なナイルの水を司るセベクに、右側は古いホルスに捧げられています。すべてが二つずつ：二つの内陣、二組の儀礼室、二つの参道軸。その効果は混乱ではなく、ある種の双対の論理——配置を丁寧に読むことで報われる種類の。隣接する博物館には、この地で発見されたミイラ化されたワニの注目すべき収蔵があります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "訪問前にはナイル西岸の浜辺での時間があり、夕方はメロエ号がアスワンへ近づくなか、船上で過ごします。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワン：フィラエ、ハイダム、未完のオベリスク"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "最後の朝、アスワンで下船し、街の三つの主要遺跡を訪れます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": "フィラエ神殿は、1970年代にナセル湖の上昇する水から守るため、ブロックごとに解体されアギルキア島に移築されました——イシスに捧げられたこの神殿は、エジプトの神殿建築の最後の開花のひとつを伝えます。1970年に完成したアスワン・ハイダムは、その移築を必要とし、ナイル渓谷全体の水文学を作り変えた事業です。未完のオベリスクは、切断中に石にひびが入り放棄された花崗岩採石場に今も横たわります——長さおよそ42メートル、ハトシェプストの依頼によるもので、オベリスクが岩盤からどう切り出されたか——そしてなぜこの一本だけが切り出されなかったか——を明らかにしてくれます（同様にUNESCO主導の救出でアブ・シンベルは水位より65メートル上方へ移築されました）。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "この旅の組み立て方"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "メロエ号はプライベートな客室を数室備え、ご一行のためだけに船まるごとを貸し切ることもできます。ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。風が許すときには帆が上がります。年齢制限はありません——おだやかなペースはご家族に向いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ダハビーヤでナイルを7日間行くのは、上エジプトを見る最速の方法ではありません。上エジプトに見られることを許す方法です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "旅の輪郭"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000043",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "ルート · ルクソール → エスナ → エル・カブ → エドフ → ゲベル・シルシラ → コム・オンボ → アスワン"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000045",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "日数 · 7日間／6泊（ルクソールのホテルに1泊、メロエ号に5泊）"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000047",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000046",
+       "_type": "span",
+       "marks": [],
+       "text": "性格 · 小型プライベート・ダハビーヤ「メロエ号」 · 貸切可 · 専属のエジプト学ガイド · ゲベル・シルシラに丸一日 · 夜は川そのものに錨を下ろす"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "A private journey is built around your party, not the other way around. Tell our team how you'd want to shape it — a private charter of the whole boat, more time at Gebel Silsila, the Cairo monuments added before or after — and we'll build the seven days to fit."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Un viaje privado se construye alrededor de su grupo, no al revés. Cuéntenos cómo querría perfilarlo —fletar el barco completo, más tiempo en Gebel Silsila, El Cairo añadido antes o después— y diseñaremos los siete días para que encajen."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "ご一行のためだけに、旅の形を組み立てます。メロエ号まるごとの貸切、ゲベル・シルシラでの滞在時間の延長、前後にカイロの記念建造物を加える組み合わせ——どのように整えたいか、私たちのチームにお聞かせください。7日間をご一行の輪郭に合わせて整えます。"
+  }
+ ],
+ "durationDays": 7,
+ "exclusions": [],
+ "guideLanguagePrices": {
+  "_type": "object",
+  "es": 3656,
+  "ja": 3690
+ },
+ "heroImage": {
+  "_type": "localizedImage",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "Sunlit temple of Philae with its pylon and colonnade rising above a broad stone staircase under a bright sky"
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Templo de File iluminado por el sol, con su pilono y columnata sobre una amplia escalinata de piedra bajo un cielo claro"
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "明るい空の下、広い石段の上に塔門と列柱がそびえる、陽光を浴びたフィラエ神殿。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-3effd1aa4b30849751c32b22da72ea99a404cd75-800x450-webp",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "The Temple of Philae stands bright above the Nile near Aswan."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "El Templo de File se alza luminoso cerca de Asuán."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "アスワン近く、ナイルのほとりに明るく立つフィラエ神殿。"
+   }
+  ]
+ },
+ "inclusions": [
+  {
+   "_key": "86pt6aan8o",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "- Duration · ≈7 days / 6 nights (one in a Luxor hotel, five aboard the Meroe)",
+   "text": "One night in a Luxor hotel"
+  },
+  {
+   "_key": "vkw978w8px",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "- Duration · ≈7 days / 6 nights (one in a Luxor hotel, five aboard the Meroe)",
+   "text": "Five nights aboard the Meroe"
+  },
+  {
+   "_key": "y6xuj6e8fp",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore.",
+   "text": "Licensed English-speaking Egyptologist at every site visit"
+  },
+  {
+   "_key": "r1b8a75wb8",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore.",
+   "text": "Private vehicles for transfers ashore"
+  },
+  {
+   "_key": "ukju37xlas",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The Valley of the Kings holds more than sixty royal tombs; the programme includes Tutankhamun's tomb, modest in scale but freighted with the story of its intact discovery in 1922, plus the grander painted corridors of the Rameside and Thutmosid burials.",
+   "text": "Tutankhamun's tomb"
+  },
+  {
+   "_key": "hdxrmm9ci2",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The day includes a morning walk through the gorge, a visit to the Horemheb speos, and time at a local café on the bank — tea, hookah if you want it, the river moving past.",
+   "text": "Morning walk through the gorge, visit to the Horemheb speos, time at a local café"
+  },
+  {
+   "_key": "3wm1z4ln97",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Duración · ≈7 días / 6 noches (una en hotel de Luxor, cinco a bordo de la Meroe)",
+   "text": "Una noche en hotel de Luxor, cinco a bordo de la Meroe"
+  },
+  {
+   "_key": "l3anl35xz0",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "El Valle de los Reyes guarda más de sesenta tumbas reales; el programa incluye la tumba de Tutankamón, modesta en escala pero cargada por la historia de su descubrimiento intacto en 1922, junto con los corredores pintados, más amplios, de las sepulturas ramésidas y tutmósidas.",
+   "text": "Tumba de Tutankamón en el Valle de los Reyes"
+  },
+  {
+   "_key": "vqa7zuwhhd",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "El día incluye una caminata matinal por el desfiladero, una visita al speos de Horemheb y tiempo en un café local a la orilla del río: té, narguile si se quiere, el río pasando.",
+   "text": "Caminata matinal por el desfiladero, visita al speos de Horemheb y tiempo en un café local en Gebel Silsila"
+  },
+  {
+   "_key": "rz67r366hg",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Un egiptólogo titulado acompaña cada visita y los traslados en tierra se hacen en vehículos privados.",
+   "text": "Egiptólogo titulado en cada visita"
+  },
+  {
+   "_key": "wq5aw6c8le",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Un egiptólogo titulado acompaña cada visita y los traslados en tierra se hacen en vehículos privados.",
+   "text": "Traslados en tierra en vehículos privados"
+  },
+  {
+   "_key": "372o92cmtr",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "日数 · 7日間／6泊（ルクソールのホテルに1泊、メロエ号に5泊）",
+   "text": "ルクソールのホテルに1泊"
+  },
+  {
+   "_key": "uwda7l7j2w",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "日数 · 7日間／6泊（ルクソールのホテルに1泊、メロエ号に5泊）",
+   "text": "メロエ号に5泊"
+  },
+  {
+   "_key": "6nrvntvkid",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。",
+   "text": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行"
+  },
+  {
+   "_key": "6o6e8uw8tl",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。",
+   "text": "上陸時の移動はプライベートの車両"
+  },
+  {
+   "_key": "3u7n90glu9",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "プログラムにはツタンカーメンの墓が含まれます——規模は控えめながら、1922年の手付かずの発見がその物語を重くしています（副葬品本体は、2025年11月1日に全面開館した大エジプト博物館（GEM）に移管されています）——加えて、ラムセス朝とトトメス朝の、より壮麗な彩色廊下も。",
+   "text": "プログラムにはツタンカーメンの墓が含まれます"
+  }
+ ],
+ "itineraryDays": [
+  {
+   "_key": "buw46y3jux",
+   "_type": "itineraryDay",
+   "day": 1,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": "Luxor hotel",
+   "overnightNeedsReview": true,
+   "source": "The first night is in a Luxor hotel, and the first afternoon goes directly to the West Bank — the necropolis of ancient Thebes, where the New Kingdom pharaohs were buried in the desert cliffs across the river from their palaces.",
+   "title": "Luxor: West Bank and the temple by night"
+  },
+  {
+   "_key": "s4uvaxm9tv",
+   "_type": "itineraryDay",
+   "day": 2,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": "Aboard the Meroe",
+   "overnightNeedsReview": true,
+   "source": "After Karnak, the Meroe is boarded at Esna, 55 kilometres south, where the first site of the cruise is already waiting.",
+   "title": "Karnak, then board the Meroe at Esna"
+  },
+  {
+   "_key": "srwd9n5w6l",
+   "_type": "itineraryDay",
+   "day": 3,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": "Aboard the Meroe",
+   "overnightNeedsReview": true,
+   "source": "The Meroe sails south toward El Kab.",
+   "title": "The Meroe sails south toward El Kab"
+  },
+  {
+   "_key": "xjzbflhjon",
+   "_type": "itineraryDay",
+   "day": 4,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": "Aboard the Meroe",
+   "overnightNeedsReview": true,
+   "source": "The fourth morning reaches Edfu and the Temple of Horus — the most completely preserved temple in Egypt.",
+   "title": "Edfu and the Temple of Horus"
+  },
+  {
+   "_key": "liqhzzvb16",
+   "_type": "itineraryDay",
+   "day": 5,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": "Aboard at Gebel Silsila",
+   "overnightNeedsReview": true,
+   "source": "Overnight aboard at Gebel Silsila.",
+   "title": "A full day at Gebel Silsila"
+  },
+  {
+   "_key": "594g412y00",
+   "_type": "itineraryDay",
+   "day": 6,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": "Aboard the Meroe",
+   "overnightNeedsReview": true,
+   "source": "The day allows time at a beach on the Nile's western bank before the visit, and the evening is spent aboard as the Meroe approaches Aswan.",
+   "title": "Sails to Kom Ombo"
+  },
+  {
+   "_key": "272yc4ohnp",
+   "_type": "itineraryDay",
+   "day": 7,
+   "lang": "en",
+   "needsReview": true,
+   "overnight": null,
+   "overnightNeedsReview": true,
+   "source": "The final morning disembarks in Aswan for the city's three principal sites.",
+   "title": "Aswan: Philae, the dam, the obelisk"
+  }
+ ],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/7-days-luxury-dahabiya-nile-cruise/"
+ },
+ "priceFrom": 3600,
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "7-days-luxury-dahabiya-nile-cruise"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "la-meroe-siete-dias-en-el-nilo-de-luxor-a-asuan"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "meroe-go-nairu-o-iku-joshitsu-na-dahabiya-7-nichikan"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "Seven days on the Meroe — a small private dahabiya — from Luxor south through Esna, Edfu, a full day at Gebel Silsila, and Kom Ombo to Aswan. Nights moored on the river, days at sites the big boats cannot reach."
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "Siete días a bordo de la Meroe, una pequeña dahabiya privada, de Luxor al sur por Esna, Edfú, un día entero en Gebel Silsila y Kom Ombo hasta Asuán. Noches amarrados sobre el río, días en sitios que los barcos grandes no alcanzan."
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "小型のプライベート・ダハビーヤ「メロエ号」で、ルクソールからエスナ、エドフ、ゲベル・シルシラに丸一日、そしてコム・オンボを経てアスワンへ。夜は川に錨を下ろし、昼は大型船が立ち寄れない場所を訪ねる7日間。"
+  }
+ ],
+ "theme": {
+  "_ref": "theme-dahabiya-nile-cruise",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": "7-Day Dahabiya Nile Cruise: Luxor to Aswan Aboard Meroe"
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": "La Meroe: siete días en el Nilo de Luxor a Asuán"
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": "メロエ号：ナイルを行く上質なダハビーヤ7日間（ルクソール〜アスワン）"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}

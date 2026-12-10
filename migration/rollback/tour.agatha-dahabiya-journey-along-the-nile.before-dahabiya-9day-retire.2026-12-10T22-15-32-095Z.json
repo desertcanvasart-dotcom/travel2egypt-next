@@ -1,0 +1,1699 @@
+{
+ "_createdAt": "2026-05-28T11:45:20Z",
+ "_id": "tour.agatha-dahabiya-journey-along-the-nile",
+ "_rev": "g02pRuNP754ozooCYPoDmf",
+ "_system": {
+  "base": {
+   "id": "tour.agatha-dahabiya-journey-along-the-nile",
+   "rev": "PUXUI6sshIht1BONylWsld"
+  }
+ },
+ "_type": "tour",
+ "_updatedAt": "2026-11-09T11:10:03Z",
+ "audienceNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Travellers who want the river itself and the sites between the headline temples; couples; families; small groups"
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Viajeros que quieren el río en sí y los sitios entre los templos famosos; parejas; familias; grupos pequeños"
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "川そのものを、また主要神殿の合間に眠る場所を訪ねたい方、ご夫妻、ご家族、少人数のグループ"
+  }
+ ],
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "The Agatha: Seven Days on the Nile from Luxor to Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "A private week on a small named sailing vessel — the Agatha — moving upstream from Thebes through Esna, El Kab and Gebel Silsila to Kom Ombo and the bridge at Aswan."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "The Nile has been moving south to north for longer than Egypt has had a name for it, and the dahabiya — the traditional two-masted sailing vessel that once carried Ottoman officials and Victorian explorers — is still the most honest way to travel it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "The Agatha is one of these vessels. The boat carries a handful of guests, moves slowly, and stops where the large cruise ships are not permitted to reach: Gebel Silsila, El Kab, the sandstone quarries above Kom Ombo. The journey covers seven days and roughly 200 kilometres of river, working upstream from Luxor to Aswan by way of Esna, Edfu, and Kom Ombo. The current runs against the boat; the wind, on this stretch, usually runs with it. Each stop is separated from the next by an hour or two of open river — that rhythm between intensity and stillness is what the dahabiya does better than any other format."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor: full intensity before the river"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "The trip opens on the West Bank — the desert ridge across the Nile where the New Kingdom pharaohs hid their tombs from the grave robbers who had stripped the pyramids bare."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "The Valley of the Kings holds more than sixty royal tombs; the visit includes Tutankhamun's tomb, modest in size but carrying the full weight of its discovery in 1922, plus the grander tombs of Ramses and the Thutmosid kings. The Mortuary Temple of Hatshepsut follows — the great terraced structure at Deir el-Bahari, built for Egypt's most successful female pharaoh. Medinet Habu, Ramses III's mortuary temple, comes after lunch, its exterior walls bearing the reliefs of his military campaigns in exceptional detail. The Colossi of Memnon — the two seated figures of Amenhotep III — mark the end of the West Bank day."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "The evening returns to the East Bank for Luxor Temple at night — built largely by Amenhotep III and Ramses II, sitting at the centre of the modern town in a way that is almost surreal, with the columns lit from below after the crowds clear."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna: the descent to Khnum"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "You board the Agatha at Esna, a market town on the west bank about 55 kilometres south of Luxor. The Temple of Khnum is set roughly nine metres below the current street level — the centuries of the town having risen around and above it. Khnum was the ram-headed god believed to have shaped humanity from Nile clay on his potter's wheel; his temple here, built and extended through the Ptolemaic and Roman periods, has columns carved with an intricacy that rewards slow looking. Beyond the temple, Esna's market streets carry the ordinary commerce of a Nile town — textiles, spices, shops that have occupied these lanes for centuries."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "The dahabiya departs in the afternoon."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "El Kab and Edfu: the two banks"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "The third day demonstrates what the dahabiya format offers and nothing else does."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "El Kab sits on the east bank — once the capital of Upper Egypt before Thebes rose to supremacy. Its ruins include the Temple of Nekhbet (the vulture goddess who was one of the two patron deities of the Egyptian crown), pre-dynastic enclosure walls, rock-cut tombs, and ancient urban fabric that has never been properly excavated. The fishermen's village nearby has been there in one form or another since the settlements began. El Kab does not appear on most itineraries; the Agatha stops here because it can."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon crosses to Edfu and the Temple of Horus — the best-preserved temple in Egypt, walls, roof, and inner sanctuary intact. Built between 237 and 57 BC, it gives a clearer picture of how a functioning Egyptian temple worked than any other surviving structure: the progression from pylon to hypostyle hall to sanctuary, sacred space becoming more restricted as it approaches the inner shrine. You reach it by horse-drawn carriage from the riverbank."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "A desert valley and Gebel Silsila"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "Day four surprises most travellers who have been to Egypt before."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "The morning belongs to the river — a slow sail through open country, with the option of a walk along one of the desert trails above the bank. The valley accessible from this stretch contains ancient Egyptian hieroglyphic inscriptions and Stone Age rock carvings that predate the pharaohs entirely, the starting point of a desert route that once led west toward Libya in a journey of twenty-eight days on foot. The inscriptions are modest compared to the great temples, but their context — a dry valley above the Nile, untouched and unenclosed — gives them a weight a museum cabinet never could."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "The day ends moored at the foot of Gebel Silsila, where the Nile passes through its narrowest point between cliffs of Nubian sandstone. The stelae and rock chapels carved into these cliffs were cut here because the sandstone of Gebel Silsila was the primary building material for the temples downstream. After dark, with the temple lit against the cliff face and the river quiet, the site is genuinely remote."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "The fifth day stays close. The morning visit is to the Speos of Horemheb — a small rock-cut temple dedicated to the general-turned-pharaoh who ruled in the late Eighteenth Dynasty, carved into the same sandstone cliffs. The Agatha makes it reachable. The sandstone quarries extend beyond it along the bank, extraction marks still visible in the cliff face."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "The afternoon is open on the river — swimming from the boat where the bank allows, a lunch stop on a sandbank. There is no monument, and that is deliberate — this is the trip's single day of genuine decompression before Kom Ombo and Aswan close it with density again."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo and the close at Aswan"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "The sixth day brings the Agatha to Kom Ombo, where the temple sits directly above the river on a bend that gives it the most dramatically positioned façade on this stretch."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "The Temple of Kom Ombo is dedicated equally to two gods: Sobek the crocodile deity, associated with fertility and the Nile flood, and Haroeris, a form of Horus the Elder associated with the sun and kingship. Built primarily in the Ptolemaic period and finished under Rome, the temple is laid out in precise bilateral symmetry — two of everything, one axis for each god. The carved reliefs include a famous panel of what appear to be surgical instruments, a subject of considerable scholarly debate. The attached Crocodile Museum holds mummified crocodiles recovered from a cache near the temple, along with objects associated with the Sobek cult."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "The final morning brings the Agatha to its mooring near the Aswan bridge, where the journey formally concludes. Current regulations require the vessel to spend its final night here rather than at a more remote location further upstream."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan is a natural next chapter, though the city's monuments are not included in the standard Agatha programme and are arranged through your guide on the day of arrival. Philae Temple, rescued from the rising waters of Lake Nasser and reassembled on Agilkia Island in the 1970s, is one of the best-preserved Ptolemaic temple complexes in the country. The Unfinished Obelisk — abandoned around 1500 BC after a crack appeared during cutting — remains a 3,500-year-old interruption still lying in the bedrock. The Aswan High Dam, completed in 1970, reshaped the modern Nile and made the rescue of Abu Simbel — lifted 65 metres clear of the rising water — and Philae necessary."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "How this journey works"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "The Agatha is a dahabiya of just a few private cabins and can be chartered whole for a single party. A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore. There is no minimum age — the pace suits families."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "The Nile does not look different from a dahabiya than from any other vessel. What is different is the pace at which you are permitted to look at it."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "The shape of the journey"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Where · Luxor → Esna → El Kab → Edfu → Gebel Silsila → Kom Ombo → Aswan (with Philae, the High Dam and the Unfinished Obelisk arrangeable on the close)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Duration · ≈7 days / 6 nights (one in a Luxor hotel, six aboard the Agatha)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Character · Small traditional sailing vessel — the Agatha · charterable whole · your own Egyptologist · upstream against the current · the desert valley and Gebel Silsila as the centrepiece"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "La Agatha: siete días en el Nilo de Luxor a Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "Una semana privada a bordo de una pequeña embarcación de vela con nombre propio — la Agatha — remontando desde Tebas por Esna, El Kab y Gebel Silsila hasta Kom Ombo y el puente de Asuán."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "El Nilo lleva más tiempo moviéndose de sur a norte del que Egipto lleva teniendo un nombre para él, y la dahabiya —la embarcación tradicional de dos mástiles que en su día transportó a oficiales otomanos y a exploradores victorianos— sigue siendo la manera más honesta de recorrerlo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "La Agatha es una de esas embarcaciones. Lleva un puñado de huéspedes, se mueve despacio y se detiene allí donde a los grandes cruceros no se les permite llegar: Gebel Silsila, El Kab, las canteras de arenisca al norte de Kom Ombo. El viaje cubre siete días y unos 200 kilómetros de río, remontando desde Luxor hasta Asuán por Esna, Edfú y Kom Ombo. La corriente trabaja contra el barco; el viento, en este tramo, suele soplar a favor. Cada parada queda separada de la siguiente por una hora o dos de río abierto: ese ritmo entre intensidad y quietud es lo que la dahabiya hace mejor que ningún otro formato."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "Luxor: plena intensidad antes del río"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "El viaje abre en la orilla occidental, la cresta desértica al otro lado del Nilo donde los faraones del Imperio Nuevo escondieron sus tumbas de los ladrones que ya habían desvalijado las pirámides."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "El Valle de los Reyes guarda más de sesenta tumbas reales; la visita incluye la tumba de Tutankamón, modesta en tamaño pero cargada por todo el peso de su descubrimiento en 1922, junto con las cámaras más amplias de Ramsés y los reyes tutmósidas. Sigue el templo funerario de Hatshepsut —la gran estructura en terrazas de Deir el-Bahari, construida para la faraona de mayor éxito de Egipto—. Medinet Habu, templo funerario de Ramsés III, llega después del almuerzo, con sus muros exteriores cubiertos por relieves de sus campañas militares con un detalle excepcional. Los colosos de Memnón —las dos figuras sedentes de Amenhotep III— marcan el cierre de la jornada en la orilla occidental."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "La noche vuelve a la orilla oriental para el templo de Luxor: construido en buena parte por Amenhotep III y Ramsés II, en el centro de la ciudad moderna de una manera casi surreal, con las columnas iluminadas desde abajo después de que se vacíe el sitio."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "Esna: el descenso a Jnum"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "Se embarca en la Agatha en Esna, una ciudad de mercado sobre la orilla oeste, unos 55 kilómetros al sur de Luxor. El templo de Jnum se asienta a unos nueve metros bajo el nivel actual de la calle: los siglos de la ciudad se han levantado alrededor y por encima. Jnum era el dios con cabeza de carnero al que se atribuía haber modelado a la humanidad con barro del Nilo en su torno de alfarero; su templo aquí, edificado y ampliado durante los períodos ptolemaico y romano, tiene columnas talladas con una densidad que recompensa la mirada lenta. Más allá del templo, las calles del mercado de Esna mantienen el comercio cotidiano de una ciudad ribereña: tejidos, especias, tiendas que han ocupado esas callejuelas durante siglos."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "La dahabiya zarpa por la tarde."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "El Kab y Edfú: las dos orillas"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "El tercer día demuestra lo que el formato dahabiya ofrece y ningún otro."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "El Kab está en la orilla este: capital del Alto Egipto antes de la supremacía de Tebas. Sus ruinas incluyen el templo de Nejbet (la diosa buitre, una de las dos divinidades patronas de la corona egipcia), murallas predinásticas, tumbas rupestres y un tejido urbano antiguo que nunca se ha excavado del todo. La aldea de pescadores cercana ha estado allí de una forma u otra desde el comienzo del asentamiento. El Kab no aparece en la mayoría de los itinerarios; la Agatha se detiene aquí porque puede."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde cruza a Edfú y al templo de Horus, el mejor conservado de Egipto, con muros, techo y santuario interior íntegros. Construido entre 237 y 57 a. C., ofrece una imagen más clara que ningún otro edificio superviviente de cómo funcionaba un templo egipcio en activo: la progresión de pilono a sala hipóstila y a santuario, con el espacio sagrado volviéndose más restringido conforme se acerca a la capilla interior. Se llega en calesa de caballos desde la orilla."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "Un valle del desierto y Gebel Silsila"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "El cuarto día sorprende a la mayoría de los viajeros que ya conocen Egipto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "La mañana pertenece al río —una navegación lenta por terreno abierto, con la posibilidad de caminar por uno de los senderos del desierto sobre la orilla—. El valle accesible desde este tramo contiene inscripciones jeroglíficas egipcias antiguas y grabados rupestres de la Edad de Piedra que anteceden por completo a los faraones, en el arranque de una ruta del desierto que en su día llevó al oeste, hacia Libia, en un trayecto de veintiocho días a pie. Las inscripciones son modestas frente a los grandes templos, pero su contexto —un valle seco sobre el Nilo, intacto y sin cerrar— les da un peso que una vitrina de museo no puede."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "La jornada termina amarrados al pie de Gebel Silsila, donde el Nilo atraviesa su punto más estrecho entre acantilados de arenisca nubia. Las estelas y capillas rupestres talladas en estos farallones se hicieron aquí porque la arenisca de Gebel Silsila fue la materia prima principal de los templos río abajo. Después del anochecer, con el templo iluminado contra el muro de roca y el río en silencio, el sitio se siente genuinamente remoto."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "El quinto día se queda cerca. La visita matinal es al speos de Horemheb, un pequeño templo rupestre dedicado al general convertido en faraón que gobernó a finales de la Dinastía XVIII, tallado en los mismos acantilados de arenisca. La Agatha lo hace alcanzable. Las canteras de arenisca se extienden más allá a lo largo de la orilla, con las marcas de extracción aún visibles en el frente del acantilado."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "La tarde queda abierta sobre el río —baño desde el barco cuando la orilla lo permite, una parada de almuerzo en un banco de arena—. No hay monumento, y eso es deliberado: este es el único día de descompresión genuina del viaje antes de que Kom Ombo y Asuán lo cierren otra vez con densidad."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "Kom Ombo y el cierre en Asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "El sexto día lleva a la Agatha a Kom Ombo, donde el templo se asienta directamente sobre el río, en un meandro que le da la fachada más dramáticamente posicionada de este tramo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "El templo de Kom Ombo está dedicado por igual a dos dioses: Sobek, la divinidad cocodrilo asociada con la fertilidad y la inundación del Nilo, y Haroeris, una forma de Horus el Viejo asociada con el sol y la realeza. Construido principalmente en el período ptolemaico y rematado bajo Roma, se traza en simetría bilateral precisa —dos de todo, un eje para cada dios—. Entre los relieves aparece un famoso panel con lo que parecen instrumentos quirúrgicos, objeto de considerable debate académico. El Museo del Cocodrilo anexo conserva cocodrilos momificados recuperados en un depósito cercano, junto con objetos asociados al culto de Sobek."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "La última mañana lleva a la Agatha a su amarradero cerca del puente de Asuán, donde el viaje concluye formalmente. Las normas actuales obligan a la embarcación a pasar la última noche aquí y no en un punto más remoto, río arriba."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Asuán es el siguiente capítulo natural, aunque los monumentos de la ciudad no figuran dentro del programa estándar de la Agatha y se organizan con su guía el mismo día de la llegada. El templo de File, rescatado de las aguas crecientes del lago Nasser y reensamblado en la isla de Agilkia entre 1972 y 1980, es uno de los conjuntos templarios ptolemaicos mejor conservados del país. El obelisco inacabado —abandonado hacia 1500 a. C. después de que apareciera una grieta durante el corte— sigue siendo una interrupción de 3500 años aún tendida en la roca madre. La presa Alta de Asuán, completada en 1970, rehízo el Nilo moderno y obligó al rescate de Abu Simbel —elevado 65 metros sobre las aguas crecientes— y de File, desplazando a alrededor de 100 000 nubios."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo funciona este viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "La Agatha es una dahabiya con apenas unos pocos camarotes privados, fletable entera para un solo grupo. Un egiptólogo titulado acompaña cada visita; los traslados en tierra se hacen en vehículos privados. No hay edad mínima: el ritmo se adapta a las familias."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "El Nilo no se ve distinto desde una dahabiya que desde cualquier otra embarcación. Lo que cambia es el ritmo al que a uno se le permite mirarlo."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "La forma del viaje"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "Dónde · Luxor → Esna → El Kab → Edfú → Gebel Silsila → Kom Ombo → Asuán, a bordo de la Agatha (File, la presa Alta y el obelisco inacabado son organizables en el cierre)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "Duración · ≈7 días / 6 noches (una en hotel de Luxor, seis a bordo de la Agatha)"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "Carácter · Pequeña embarcación tradicional de vela — la Agatha · fletable entera · su propio egiptólogo · río arriba contra la corriente · el valle del desierto y Gebel Silsila como pieza central"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "アガサ号：ナイルでの7日間、ルクソールからアスワンへ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "小型の名前を持つ帆船「アガサ号」での私的な一週間。テーベからエスナ、エル・カブ、ゲベル・シルシラを経て、コム・オンボとアスワン橋まで、川を遡る。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイルがエジプトに名前を与えるよりも前から、川は南から北へ流れています。そして、ダハビーヤ——かつてオスマン帝国の高官やヴィクトリア時代の探検家を運んだ伝統的な二本マストの帆船——は、今もこの川を旅する最も正直な手段です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "アガサ号はそうした船のひとつ。客室は数室、ゆっくりと動き、大型クルーズ船が立ち入りを許されない場所——ゲベル・シルシラ、エル・カブ、コム・オンボの上の砂岩採石場——に止まります。旅は7日間、河上およそ200キロ、ルクソールからアスワンへエスナ、エドフ、コム・オンボ経由で遡上します。船には流れが逆らい、この区間では風がたいてい味方します。各停泊地のあいだは、一、二時間の開けた川で隔てられています——濃度と静けさのこの拍子は、ダハビーヤがほかのどの形式よりも巧みになしうるものです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000009",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソール：川に出る前の充実"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": "旅は西岸で幕を開けます——ナイルを挟んだ砂漠の尾根、新王国時代のファラオたちが、ピラミッドを丸裸にした墓荒らしたちから自らの墓を隠した場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "王家の谷には60を超える王墓があり、見学にはツタンカーメンの墓が含まれます——規模は控えめながら、1922年の発見の重みを十全にまとっています（副葬品本体は、2025年11月1日に全面開館した大エジプト博物館（GEM）に移管されています）——加えて、ラムセス朝とトトメス朝の、より広壮な墓も。続いてハトシェプスト葬祭殿——デイル・エル＝バハリの大きな段丘構造、エジプト史上最も成功した女性ファラオのために建てられた建築です。メディネト・ハブ——ラムセス三世の葬祭殿——が昼食の後に控え、その外壁は彼の軍事遠征の浮き彫りを格別の詳しさで伝えます。メムノンの巨像——アムンホテプ三世の座像二体——が西岸の一日を締めくくります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000000f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": "夕方は東岸に戻って夜のルクソール神殿へ——大部分はアムンホテプ三世とラムセス二世によって建てられ、現代の街の中心にあるのがほとんど現実離れして見えるほどの位置にあり、混雑が引いた後に柱が下方から照らし出されます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000011",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [],
+       "text": "エスナ：クヌムへの降下"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000013",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": "ルクソールから西岸を約55キロ南、市場の街エスナでアガサ号に乗船します。クヌム神殿は現在の街路面からおよそ9メートル下にあります——町の幾世紀が、神殿の周囲と上に積み上がってきたためです。クヌムは雄羊の頭を持つ神で、ナイルの粘土からろくろの上で人類を作り上げたとされ、ここの神殿はプトレマイオス・ローマ期にかけて建てられ、増築されてきました。柱の彫りは精緻で、ゆっくりした眼差しに応えてくれます。神殿の外では、エスナの市場通りがナイル沿いの街の日常の商いを伝えます——織物、香辛料、何世紀もこの路地を占めてきた店々。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "ダハビーヤは午後に出航します。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000017",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "エル・カブとエドフ：二つの岸"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000019",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [],
+       "text": "三日目は、ダハビーヤという形式が何を差し出すか、ほかのどんな形式が差し出さないかを実証する一日です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": "エル・カブは東岸——テーベが優位を確立する以前の、上エジプトの首都でした。遺構には、ハゲワシの女神ネクベト（エジプト王権の二大守護神の一柱）の神殿、先王朝時代の囲壁、岩窟墓、いまだに本格的に発掘されていない古代の都市織体が含まれます。近隣の漁民の村は、集落が始まった時から一形態あるいは別の形態で存在し続けてきました。エル・カブは多くの行程に現れません。アガサ号がここに止まるのは、それが可能だからです。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "午後は対岸へ渡り、エドフとホルス神殿へ——エジプトで最も完全に保存された神殿。壁、屋根、内陣がすべて無傷です。紀元前237年から57年に建てられ、機能する古代エジプト神殿がどう働いていたかを、ほかのいかなる現存建築よりも明瞭に伝えます：塔門から多柱室、内陣へと続く配列、内陣に近づくにつれて聖域がより制限されていく構造。河岸からは馬車で参道に近づきます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "砂漠の谷とゲベル・シルシラ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000021",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [],
+       "text": "四日目はエジプトに来たことがある旅人ほど驚かせる一日です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "朝は川のもの——開けた郊外をゆっくり帆走し、岸の上の砂漠路の一本を歩く選択肢もあります。この区間から到達できる谷には、ファラオたち以前にさかのぼる古代エジプトの象形文字銘文と石器時代の岩面彫刻があり、かつて西のリビアへ向かう砂漠路——古代における徒歩で28日の旅程——の出発点を示しています。これらの銘文は偉大な神殿に比べれば慎ましいものですが、その文脈——ナイル上方の乾いた谷、囲われず手付かずの状態——が、博物館のケースには決して持ち得ない重さを与えています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "日の終わりにはゲベル・シルシラの麓に停泊します。ナイルがヌビア砂岩の崖のあいだの最も狭い区間を抜けるところです。この崖面に刻まれた石碑と岩窟祠堂が、ここに切り出されたのは、ゲベル・シルシラの砂岩が下流の神殿の主たる建材だったからです。日が暮れて神殿が崖面に対して照らされ、川が静まる頃、この場所は本当に隔絶された感触を持ちます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000027",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [],
+       "text": "五日目は近場にとどまります。朝の見学はホルエムヘブの岩窟祠堂——同じ砂岩の崖に刻まれた、第十八王朝末を治めた将軍出身ファラオに捧げられた小規模な岩窟神殿。アガサ号がそれを到達可能にしてくれます。砂岩採石場はそこから岸沿いに広がり、採掘の痕跡は今も崖面に見えます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000029",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [],
+       "text": "午後は川の上で——岸の状態が許せば船からの遊泳、砂州での昼食。記念建造物はなく、それは意図したもの——コム・オンボとアスワンが再び密度をもって締めくくる前の、この旅の唯一の本当の減圧の一日です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "コム・オンボとアスワンでの締めくくり"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "六日目はアガサ号がコム・オンボへ。神殿は川の上の曲がり角に直接立ち、この区間で最も劇的に位置づけられたファサードを見せます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "コム・オンボ神殿は等しく二柱の神に捧げられています：豊穣とナイルの氾濫を司るワニの神セベクと、太陽と王権に結びついた古いホルスの一形態であるハロエリス。主にプトレマイオス朝期に建てられ、ローマの下で完成し、神殿は精密な左右対称——すべてが二つずつ、神ごとに一軸——で配置されています。浮き彫りには、外科器具に見える有名な板面が含まれ、これは学界で論争の的となっている題材です。隣接するワニの博物館には、神殿近くの貯蔵庫から発見されたミイラ化されたワニとセベク信仰に関連する遺物が収められています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": "最終朝、アガサ号はアスワン橋付近の停泊地に向かいます——現行規則により、最後の夜はここで過ごすことになります。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンは旅の続編として自然な選択ですが、街の記念建造物は標準的なアガサ号プログラムには含まれず、到着日にガイドを通じて手配します。フィラエ神殿は、ナセル湖の上昇する水から救出され、1970年代にアギルキア島に再構成されたもので、エジプトで最もよく保存されたプトレマイオス朝神殿複合体のひとつです。未完のオベリスクは——紀元前1500年頃、切断中にひびが入り放棄されたまま——3,500年の中断としていまも岩盤に横たわります。1970年に完成したアスワン・ハイダムは、現代のナイルを作り変え、アブ・シンベルの救出——水位より65メートル上方へ移築——とフィラエの救出を必要としました。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000035",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "この旅の組み立て方"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000037",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "アガサ号はわずか数室のプライベート客室を備えたダハビーヤで、ご一行のためだけに船まるごとを貸し切ることもできます。ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。年齢制限はありません——おだやかなペースはご家族に向いています。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [
+        "em"
+       ],
+       "text": "ナイルはダハビーヤから見ても、ほかのどんな船から見ても、姿そのものは変わりません。違うのは、それを眺めることを許される速度です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "旅の輪郭"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [],
+       "text": "ルート · ルクソール → エスナ → エル・カブ → エドフ → ゲベル・シルシラ → コム・オンボ → アスワン（フィラエ、ハイダム、未完のオベリスクは締めくくりに組み入れ可）"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": "日数 · 7日間／6泊（ルクソールのホテルに1泊、アガサ号に6泊）"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000041",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "性格 · 名前を持つ小型伝統帆船「アガサ号」 · 貸切可 · 専属のエジプト学ガイド · 流れに逆らって遡る · 砂漠の谷とゲベル・シルシラを旅の中心に据える"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "conciergeNote": [
+  {
+   "_key": "en",
+   "_type": "internationalizedArrayTextValue",
+   "value": "A private journey is built around your party, not the other way around. Tell our team how you'd want to shape it — a private charter of the whole boat, the Aswan monuments built into the close, more time at Gebel Silsila — and we'll build the seven days to fit."
+  },
+  {
+   "_key": "es",
+   "_type": "internationalizedArrayTextValue",
+   "value": "Un viaje privado se construye alrededor de su grupo, no al revés. Cuéntenos cómo querría perfilarlo —fletar la dahabiya completa, los monumentos de Asuán integrados en el cierre, más tiempo en Gebel Silsila— y diseñaremos los siete días para que encajen."
+  },
+  {
+   "_key": "ja",
+   "_type": "internationalizedArrayTextValue",
+   "value": "ご一行のためだけに、旅の形を組み立てます。アガサ号まるごとの貸切、アスワンの遺跡を締めくくりに組み入れる構成、ゲベル・シルシラでの滞在時間の延長——どのように整えたいか、私たちのチームにお聞かせください。7日間をご一行の輪郭に合わせて整えます。"
+  }
+ ],
+ "durationDays": 7,
+ "exclusions": [
+  {
+   "_key": "x3sdv1a9bw",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "Aswan is a natural next chapter, though the city's monuments are not included in the standard Agatha programme and are arranged through your guide on the day of arrival.",
+   "text": "Aswan's monuments are not included in the standard Agatha programme"
+  },
+  {
+   "_key": "5tdh40pso8",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Asuán es el siguiente capítulo natural, aunque los monumentos de la ciudad no figuran dentro del programa estándar de la Agatha y se organizan con su guía el mismo día de la llegada.",
+   "text": "Los monumentos de Asuán no figuran dentro del programa estándar de la Agatha"
+  },
+  {
+   "_key": "6d3lp7h1w6",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "アスワンは旅の続編として自然な選択ですが、街の記念建造物は標準的なアガサ号プログラムには含まれず、到着日にガイドを通じて手配します。",
+   "text": "アスワンの街の記念建造物は標準的なアガサ号プログラムには含まれず"
+  }
+ ],
+ "heroImage": {
+  "_type": "localizedImage",
+  "asset": {
+   "_ref": "image-5b605ae504a34f55af66d4c74eac06b16457fb8b-3200x2400-jpg",
+   "_type": "reference"
+  }
+ },
+ "inclusions": [
+  {
+   "_key": "uaujujvxbx",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "The Valley of the Kings holds more than sixty royal tombs; the visit includes Tutankhamun's tomb, modest in size but carrying the full weight of its discovery in 1922, plus the grander tombs of Ramses and the Thutmosid kings.",
+   "text": "Tutankhamun's tomb, plus the grander tombs of Ramses and the Thutmosid kings"
+  },
+  {
+   "_key": "cepiqx51r9",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore.",
+   "text": "A licensed English-speaking Egyptologist accompanies every site visit"
+  },
+  {
+   "_key": "87ivin2s86",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "A licensed English-speaking Egyptologist accompanies every site visit; private vehicles handle the transfers ashore.",
+   "text": "Private vehicles handle the transfers ashore"
+  },
+  {
+   "_key": "59v7sg8g34",
+   "_type": "productFact",
+   "lang": "en",
+   "needsReview": true,
+   "source": "- Duration · ≈7 days / 6 nights (one in a Luxor hotel, six aboard the Agatha)",
+   "text": "One night in a Luxor hotel, six aboard the Agatha"
+  },
+  {
+   "_key": "9chtrvo3tl",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Un egiptólogo titulado acompaña cada visita; los traslados en tierra se hacen en vehículos privados.",
+   "text": "Un egiptólogo titulado acompaña cada visita"
+  },
+  {
+   "_key": "i18yuvza4y",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Un egiptólogo titulado acompaña cada visita; los traslados en tierra se hacen en vehículos privados.",
+   "text": "Traslados en tierra en vehículos privados"
+  },
+  {
+   "_key": "4rrk1vsvko",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Duración · ≈7 días / 6 noches (una en hotel de Luxor, seis a bordo de la Agatha)",
+   "text": "Una noche en hotel de Luxor"
+  },
+  {
+   "_key": "cm6evndokp",
+   "_type": "productFact",
+   "lang": "es",
+   "needsReview": true,
+   "source": "Duración · ≈7 días / 6 noches (una en hotel de Luxor, seis a bordo de la Agatha)",
+   "text": "Seis noches a bordo de la Agatha"
+  },
+  {
+   "_key": "uz8sx3nrnn",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。",
+   "text": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行"
+  },
+  {
+   "_key": "icqci54k3m",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "ライセンスを持つ英語対応のエジプト学ガイドが全ての遺跡見学に同行し、上陸時の移動はプライベートの車両が担います。",
+   "text": "上陸時の移動はプライベートの車両"
+  },
+  {
+   "_key": "q09cc4qdqj",
+   "_type": "productFact",
+   "lang": "ja",
+   "needsReview": true,
+   "source": "日数 · 7日間／6泊（ルクソールのホテルに1泊、アガサ号に6泊）",
+   "text": "ルクソールのホテルに1泊、アガサ号に6泊"
+  }
+ ],
+ "itineraryDays": [],
+ "migration": {
+  "wpUrl": "https://travel2egypt.org/agatha-dahabiya-journey-along-the-nile/"
+ },
+ "relatedTours": [
+  {
+   "_key": "rel_tour_7_days_dahabiya_nile_cruise_from_aswan_to_luxor",
+   "_ref": "tour.7-days-dahabiya-nile-cruise-from-aswan-to-luxor",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_7_days_luxury_dahabiya_cruise_on_the_nile",
+   "_ref": "tour.7-days-luxury-dahabiya-cruise-on-the-nile",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_7_days_luxury_dahabiya_nile_cruise",
+   "_ref": "tour.7-days-luxury-dahabiya-nile-cruise",
+   "_type": "reference"
+  },
+  {
+   "_key": "rel_tour_7_days_of_splendor_exploring_the_nile_on_a_roman_dahabiya",
+   "_ref": "tour.7-days-of-splendor-exploring-the-nile-on-a-roman-dahabiya",
+   "_type": "reference"
+  }
+ ],
+ "slug": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "agatha-dahabiya-journey-along-the-nile"
+   }
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "la-agatha-siete-dias-en-el-nilo-de-luxor-a-asuan"
+   }
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": {
+    "_type": "slug",
+    "current": "agasa-go-de-iku-nairu-no-tabi-rukusoru-kara-asuwan-e-7"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "value": "Seven days on the Agatha, a private dahabiya, from the West Bank tombs to the granite reach of Aswan — upstream against the current, with the rarely-visited sites between the great temples."
+  },
+  {
+   "_key": "es",
+   "value": "Siete días a bordo de la Agatha, una dahabiya privada, desde las tumbas de la orilla occidental hasta el tramo granítico de Asuán — río arriba contra la corriente, con los sitios poco frecuentados entre los grandes templos."
+  },
+  {
+   "_key": "ja",
+   "value": "プライベート・ダハビーヤ「アガサ号」で、ルクソールからアスワンへ流れに逆らって遡る7日間——西岸の墓室群から花崗岩の街アスワンまで、主要神殿の合間に眠る場所たちを訪ねながら。"
+  }
+ ],
+ "theme": {
+  "_ref": "theme-dahabiya-nile-cruise",
+  "_type": "reference"
+ },
+ "title": [
+  {
+   "_key": "en",
+   "value": "7-Day Dahabiya Nile Journey from Luxor to Aswan Aboard Agatha"
+  },
+  {
+   "_key": "es",
+   "value": "La Agatha: siete días en el Nilo de Luxor a Asuán"
+  },
+  {
+   "_key": "ja",
+   "value": "アガサ号で行くナイルの旅：ルクソールからアスワンへ7日間"
+  }
+ ],
+ "tourMode": "private",
+ "type": "package"
+}

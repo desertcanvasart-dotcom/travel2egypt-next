@@ -162,14 +162,14 @@ Por la mañana, Filé. El templo de Isis se trasladó a la isla de Agilkia entre
 
 **En el Nilo:** tu dahabiya, con unos pocos camarotes privados, en pensión completa, cinco noches.
 
-**Cada día:** tu propio egiptólogo con licencia, en tu idioma, en cada lugar, y vehículos privados para los traslados en tierra.
+**Cada día:** en Luxor y Asuán, tu propio egiptólogo con licencia, en tu idioma; en el río, del día 3 al día 7, el guía de la propia dahabiya, que suele hablar inglés. Vehículos privados para los traslados en tierra.
 
 ---
 
 ## Incluido y extras
 
 **Incluido**
-- Un egiptólogo con licencia en tu idioma (español) en cada lugar
+- Un egiptólogo con licencia en tu idioma (español) en Luxor y Asuán, y el guía de la propia dahabiya en el río, del día 3 al día 7 (suele hablar inglés)
 - Vehículos privados para todos los traslados, incluido el aeropuerto de Asuán
 - Dos noches en un hotel de 5 estrellas de Luxor y una noche en uno de Asuán, con desayuno y cena en el hotel
 - Cinco noches en un camarote de tu dahabiya, en pensión completa, de Esna a Asuán
