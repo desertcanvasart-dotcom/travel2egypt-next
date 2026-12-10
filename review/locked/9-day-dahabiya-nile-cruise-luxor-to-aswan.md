@@ -162,14 +162,14 @@ In the morning, Philae. The temple of Isis was moved to Agilkia Island between 1
 
 **On the Nile:** your dahabiya, with a few private cabins, full board, five nights.
 
-**Every day:** your own licensed Egyptologist in your language at every site, and private vehicles for transfers on land.
+**Every day:** in Luxor and Aswan, your own licensed Egyptologist in your language; on the river, from day 3 to day 7, the dahabiya's own guide, who usually speaks English. Private vehicles for transfers on land.
 
 ---
 
 ## Included and extra
 
 **Included**
-- A licensed Egyptologist guide in your language (English, Spanish or Japanese) at every site
+- A licensed Egyptologist guide in your language (English, Spanish or Japanese) in Luxor and Aswan, and the dahabiya's own guide on the river, days 3 to 7 (usually English-speaking)
 - Private vehicles for all transfers, including the airport in Aswan
 - Two nights in a 5-star Luxor hotel and one night in a 5-star Aswan hotel, with breakfast and dinner at the hotel
 - Five nights in a cabin on your dahabiya, full board, from Esna to Aswan

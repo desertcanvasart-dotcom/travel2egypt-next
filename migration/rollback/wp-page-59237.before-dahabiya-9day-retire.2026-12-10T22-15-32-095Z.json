@@ -1,0 +1,3527 @@
+{
+ "_createdAt": "2026-05-06T23:05:26Z",
+ "_id": "wp-page-59237",
+ "_rev": "44OBfc3nyoMiSJNtmPav8w",
+ "_type": "wikiMonument",
+ "_updatedAt": "2026-10-31T12:03:45Z",
+ "body": [
+  {
+   "_key": "en",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Kitchener’s Island"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000003",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "Kitchener’s Island, also known as El Nabatat Island or the Botanical Island, is a lush and serene oasis in the River Nile, near Aswan, Egypt. Rich in history and botanical beauty, it offers a tranquil escape from the bustling city life."
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000004",
+     "_pendingImage": "https://travel2egypt.org/wp-content/uploads/2024/01/zeyad-goda-4bXfAFwuWIo-unsplash-1024x768.jpg",
+     "_type": "image",
+     "alt": [
+      {
+       "_key": "en",
+       "value": "Tranquil waters of the Nile River flowing by rocks and greenery with a dome structure in the distance."
+      }
+     ],
+     "caption": [
+      {
+       "_key": "en",
+       "value": "Calm on the Nile: Tranquil waters and distant domes."
+      }
+     ]
+    },
+    {
+     "_key": "000000000006",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000005",
+       "_type": "span",
+       "marks": [],
+       "text": "History and Transformation into a Botanical Haven:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000007",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Gift to Lord Horatio Kitchener"
+      },
+      {
+       "_key": "000000000008",
+       "_type": "span",
+       "marks": [],
+       "text": ": In the 1890s, the island was given to "
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [
+        "000000000009"
+       ],
+       "text": "Lord Horatio Kitchener"
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [],
+       "text": " for his services in the Sudanese campaigns. Kitchener, known for his passion for gardening and botany, transformed the island into a botanical paradise."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "000000000009",
+       "_type": "externalLink",
+       "href": "https://en.wikipedia.org/wiki/Lord_Kitchener",
+       "newTab": true
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000015",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Development of Botanical Garden"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [],
+       "text": ": Kitchener meticulously developed the island into a "
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [
+        "00000000000f"
+       ],
+       "text": "botanical garden"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [],
+       "text": ", introducing a diverse range of exotic plants and trees from around the world. These species thrived in the favorable climate of "
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [],
+       "text": "Aswan"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "00000000000f",
+       "_type": "externalLink",
+       "href": "/guide/aswan/botanical-garden",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000018",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Completion and Expansion"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [],
+       "text": ": By 1899, the garden was established, and in 1928, it saw further expansion with the introduction of more plants from equatorial regions. The objective was to test their adaptability for potential use in timber and agriculture."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [],
+       "text": "A Rich Botanical Collection:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000001d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Diverse Flora"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": ": The island is home to various species of palm trees, including the Date Palm and Sycamore Fig, alongside a collection of rare and exotic plants and flowers from different parts of the world."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Habitat for Birds"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [],
+       "text": ": The island’s rich vegetation provides a perfect habitat for a variety of bird species, making it a delightful spot for "
+      },
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [],
+       "text": "bird watching"
+      },
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Visitor Experience:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Tranquil Environment"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [],
+       "text": ": The island’s peaceful ambiance, shaded pathways lined with vibrant flora, "
+      },
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [
+        "000000000028"
+       ],
+       "text": "offers visitors a relaxing"
+      },
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": " experience amidst natural beauty."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "000000000028",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-83686",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000002e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Access and Amenities"
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [],
+       "text": ": Accessible by boat, the island invites tourists to stroll through its well-maintained walkways. A cafeteria at the southern end caters to the refreshment needs of visitors."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Exclusion of Research Station"
+      },
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": ": While the island houses a biological research station focusing on the cultivation of timber trees and exotic plants, this section is not open to tourists."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Current Ownership and Conservation:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000036",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Government Ownership"
+      },
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [],
+       "text": ": Kitchener’s Island is under the ownership of the Egyptian government, ensuring its preservation and maintenance."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Conservation Efforts"
+      },
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": ": The island serves as a living laboratory for botanical research and conservation, contributing to the study and preservation of diverse plant species."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [],
+       "text": "In summary, Kitchener’s Island is not just a testament to Lord Kitchener’s botanical legacy but also a serene and beautiful destination for nature lovers and tourists visiting Aswan. Its rich collection of flora and fauna, combined with its historical significance, makes it a "
+      },
+      {
+       "_key": "00000000003c",
+       "_type": "span",
+       "marks": [
+        "00000000003b"
+       ],
+       "text": "unique and must-visit location on the Nile"
+      },
+      {
+       "_key": "00000000003d",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000003b",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-65273",
+        "_type": "reference"
+       }
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003f",
+     "_pendingImage": "https://travel2egypt.org/wp-content/uploads/2024/03/Aswan-City-Egypt-Egypt-Tours-Portal.jpg",
+     "_type": "image",
+     "alt": [
+      {
+       "_key": "en",
+       "value": "Traditional felucca sailboats on the blue waters of the Nile River with Aswan cityscape in the background."
+      }
+     ],
+     "caption": [
+      {
+       "_key": "en",
+       "value": "Feluccas navigating the timeless flow of the Nile in Aswan, Egypt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "es",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "Isla de Kitchener"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000005",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [],
+       "text": "La Isla de Kitchener, también conocida como Isla de El Nabatat o Isla Botánica, es un exuberante y sereno oasis en el río Nilo, cerca de Asuán, Egipto."
+      },
+      {
+       "_key": "000000000003",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000004",
+       "_type": "span",
+       "marks": [],
+       "text": " Rica en historia y belleza botánica, ofrece una tranquila escapada de la bulliciosa vida de la ciudad. "
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000006",
+     "_pendingImage": "https://travel2egypt.org/wp-content/uploads/2024/01/zeyad-goda-4bXfAFwuWIo-unsplash-1024x768.jpg",
+     "_type": "image",
+     "alt": [
+      {
+       "_key": "en",
+       "value": "Tranquil waters of the Nile River flowing by rocks and greenery with a dome structure in the distance."
+      }
+     ],
+     "caption": [
+      {
+       "_key": "en",
+       "value": "Calma en el Nilo: aguas tranquilas y domos lejanos"
+      }
+     ]
+    },
+    {
+     "_key": "000000000008",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000007",
+       "_type": "span",
+       "marks": [],
+       "text": "Historia y Transformación en un Refugio Botánico:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000000d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Regalo a Lord Horatio Kitchener"
+      },
+      {
+       "_key": "00000000000a",
+       "_type": "span",
+       "marks": [],
+       "text": ": En la década de 1890, la isla fue regalada a lord Horatio Kitchener por sus servicios en las campañas de Sudán."
+      },
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "Kitchener, conocido por su pasión por la jardinería y la botánica, transformó la isla en un paraíso botánico."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000018",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Desarrollo del Jardín Botánico"
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [],
+       "text": ": Kitchener convirtió meticulosamente la isla en un "
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [
+        "000000000010"
+       ],
+       "text": "jardín botánico"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [],
+       "text": ", introduciendo una gran variedad de plantas y árboles exóticos de todo el mundo."
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000014",
+       "_type": "span",
+       "marks": [],
+       "text": "Estas especies prosperaron en el clima favorable de "
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [
+        "000000000015"
+       ],
+       "text": "Asuán"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [],
+       "text": "."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "000000000010",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-jardin-botanico",
+       "newTab": false
+      },
+      {
+       "_key": "000000000015",
+       "_type": "externalLink",
+       "href": "http://travel2egypt.org/es/excursiones-privadas-de-un-dia/",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000023",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Finalización y expansión"
+      },
+      {
+       "_key": "00000000001a",
+       "_type": "span",
+       "marks": [],
+       "text": ": En 1899, el jardín estaba establecido y, en 1928, experimentó "
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [
+        "00000000001b"
+       ],
+       "text": "una nueva expansión con"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": " la introducción de más plantas procedentes de regiones ecuatoriales."
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [],
+       "text": "El objetivo era "
+      },
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [
+        "000000000020"
+       ],
+       "text": "probar su adaptabilidad para"
+      },
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [],
+       "text": " su uso potencial en la madera y la agricultura."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "00000000001b",
+       "_type": "internalLink",
+       "reference": {
+        "_ref": "wp-page-89438",
+        "_type": "reference"
+       }
+      },
+      {
+       "_key": "000000000020",
+       "_type": "externalLink",
+       "href": "/es/guide/safaga",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000025",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000024",
+       "_type": "span",
+       "marks": [],
+       "text": "Una rica colección botánica:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000002b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000026",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Flora diversa"
+      },
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [],
+       "text": ": La isla alberga varias especies "
+      },
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [],
+       "text": "de"
+      },
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": " palmeras, como la palmera datilera y la higuera sicomoro, junto con una colección de plantas y flores raras y exóticas de distintas partes del mundo."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000031",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Hábitat para las Aves"
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [],
+       "text": ": La rica vegetación de la isla proporciona un hábitat perfecto para una gran variedad de especies de aves, lo "
+      },
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [
+        "00000000002e"
+       ],
+       "text": "que la convierte en un"
+      },
+      {
+       "_key": "000000000030",
+       "_type": "span",
+       "marks": [],
+       "text": " lugar encantador para la observación de aves."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "00000000002e",
+       "_type": "externalLink",
+       "href": "/es/blog/paquete-para-un-viaje-en-crucero-por-el-nilo-en-dahabiya",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000033",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [],
+       "text": "Experiencia del visitante:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000039",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Entorno tranquilo"
+      },
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [],
+       "text": ": El ambiente tranquilo de la isla, con senderos sombreados bordeados de vibrante flora, ofrece a los "
+      },
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [
+        "000000000036"
+       ],
+       "text": "visitantes"
+      },
+      {
+       "_key": "000000000038",
+       "_type": "span",
+       "marks": [],
+       "text": " una experiencia relajante en medio de la belleza natural."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "000000000036",
+       "_type": "externalLink",
+       "href": "/es/guide/beni-suef",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000044",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Acceso y servicios"
+      },
+      {
+       "_key": "00000000003b",
+       "_type": "span",
+       "marks": [],
+       "text": ": Accesible en barco, la isla invita a "
+      },
+      {
+       "_key": "00000000003d",
+       "_type": "span",
+       "marks": [],
+       "text": "los turistas a pasear por"
+      },
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [],
+       "text": " sus bien cuidadas pasarelas."
+      },
+      {
+       "_key": "00000000003f",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": " Una cafetería "
+      },
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [
+        "000000000041"
+       ],
+       "text": "en el"
+      },
+      {
+       "_key": "000000000043",
+       "_type": "span",
+       "marks": [],
+       "text": " extremo sur atiende las necesidades de refrigerio de los visitantes. "
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "000000000041",
+       "_type": "externalLink",
+       "href": "/es/travel-tips/el-clima-de-egipto-zonas-climaticas-estaciones-y-cuando-visitar",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000045",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Exclusión de la Estación de Investigación"
+      },
+      {
+       "_key": "000000000046",
+       "_type": "span",
+       "marks": [],
+       "text": ": Aunque la isla alberga una estación de investigación biológica centrada en el cultivo de árboles madereros y plantas exóticas, esta sección no "
+      },
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [
+        "000000000047"
+       ],
+       "text": "está abierta a los"
+      },
+      {
+       "_key": "000000000049",
+       "_type": "span",
+       "marks": [],
+       "text": " turistas."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [
+      {
+       "_key": "000000000047",
+       "_type": "externalLink",
+       "href": "/es/blog/lugares-historicos-del-sinai",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000004c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004b",
+       "_type": "span",
+       "marks": [],
+       "text": "Propiedad actual y conservación:"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000004f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000004d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Propiedad del gobierno"
+      },
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": ": La Isla de Kitchener es propiedad del gobierno egipcio, lo que garantiza su conservación y mantenimiento."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000052",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000050",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "Esfuerzos de conservación"
+      },
+      {
+       "_key": "000000000051",
+       "_type": "span",
+       "marks": [],
+       "text": ": La isla sirve de laboratorio viviente para la investigación botánica y la conservación, contribuyendo al estudio y preservación de diversas especies vegetales."
+      }
+     ],
+     "level": 1,
+     "listItem": "number",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000059",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000053",
+       "_type": "span",
+       "marks": [],
+       "text": "En resumen, la Isla de Kitchener no es sólo un testimonio del legado botánico de Lord Kitchener, sino también un destino sereno y hermoso para los amantes de la naturaleza y los turistas que visitan Asuán."
+      },
+      {
+       "_key": "000000000054",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000055",
+       "_type": "span",
+       "marks": [],
+       "text": " Su rica colección de flora y fauna, combinada con su importancia histórica, la convierten en un lugar único y de visita obligada en "
+      },
+      {
+       "_key": "000000000057",
+       "_type": "span",
+       "marks": [
+        "000000000056"
+       ],
+       "text": "el Nilo"
+      },
+      {
+       "_key": "000000000058",
+       "_type": "span",
+       "marks": [],
+       "text": ". "
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000056",
+       "_type": "externalLink",
+       "href": "/es/el-nil-elegance-siete-dias-de-luxor-a-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005a",
+       "_type": "span",
+       "marks": [],
+       "text": "Creado el 18 de marzo de 2020"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005c",
+       "_type": "span",
+       "marks": [],
+       "text": "Actualizado en Ago , 2024"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005e",
+       "_type": "span",
+       "marks": [],
+       "text": "presentación de asuán"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000062",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000061",
+       "_type": "span",
+       "marks": [
+        "000000000060"
+       ],
+       "text": "Historia"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000060",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/historia-de-asuan",
+       "newTab": true
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000065",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000064",
+       "_type": "span",
+       "marks": [
+        "000000000063"
+       ],
+       "text": "El tiempo"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000063",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-clima-de-asuan-y-la-mejor-epoca-para-visitar",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000067",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000066",
+       "_type": "span",
+       "marks": [],
+       "text": "PLANIFICA TU VIAJE"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000069",
+       "_type": "span",
+       "marks": [],
+       "text": "Cómo ir"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006c",
+       "_type": "span",
+       "marks": [
+        "00000000006b"
+       ],
+       "text": "Dónde alojarse"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000006b",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/donde-alojarse-en-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006e",
+       "_type": "span",
+       "marks": [],
+       "text": "MIENTRAS ESTÉS ALLÍ"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000072",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000071",
+       "_type": "span",
+       "marks": [
+        "000000000070"
+       ],
+       "text": "Cómo desplazarse"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000070",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000075",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000074",
+       "_type": "span",
+       "marks": [],
+       "text": "Cosas que hacer"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000077",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000076",
+       "_type": "span",
+       "marks": [],
+       "text": "LUGARES DONDE IR"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000079",
+       "_type": "span",
+       "marks": [
+        "000000000078"
+       ],
+       "text": "Isla Elefantina"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000078",
+       "_type": "externalLink",
+       "href": "/es/wiki/monuments/isla-elefantina",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000007d",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007c",
+       "_type": "span",
+       "marks": [
+        "00000000007b"
+       ],
+       "text": "El templo de Kalabsha"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000007b",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-templo-de-kalabsha",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000080",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000007f",
+       "_type": "span",
+       "marks": [
+        "00000000007e"
+       ],
+       "text": "Tumbas de los Nobles en Asuán"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000007e",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/tumbas-de-los-nobles-en-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000083",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000082",
+       "_type": "span",
+       "marks": [
+        "000000000081"
+       ],
+       "text": "El Museo de Asuán"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000081",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-museo-de-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000086",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000085",
+       "_type": "span",
+       "marks": [
+        "000000000084"
+       ],
+       "text": "Templo de Isis de Asuán – Pompeya"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000084",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000089",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000088",
+       "_type": "span",
+       "marks": [
+        "000000000087"
+       ],
+       "text": "El templo de Filae"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000087",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-templo-de-filae",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008b",
+       "_type": "span",
+       "marks": [
+        "00000000008a"
+       ],
+       "text": "El Museo Nubio"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000008a",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-museo-nubio",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008e",
+       "_type": "span",
+       "marks": [
+        "00000000008d"
+       ],
+       "text": "El Obelisco Inacabado "
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000008d",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-obelisco-inacabado",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000092",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000091",
+       "_type": "span",
+       "marks": [
+        "000000000090"
+       ],
+       "text": "Monasterio de San Simeón "
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000090",
+       "_type": "externalLink",
+       "href": "/es/wiki/monuments/monasterio-de-san-simeon",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000095",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000094",
+       "_type": "span",
+       "marks": [
+        "000000000093"
+       ],
+       "text": "La Presa Alta"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000093",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/la-presa-alta-de-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000098",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000097",
+       "_type": "span",
+       "marks": [
+        "000000000096"
+       ],
+       "text": "Isla de Kitchener"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000096",
+       "_type": "externalLink",
+       "href": "/es/wiki/monuments/isla-de-kitchener",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009b",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009a",
+       "_type": "span",
+       "marks": [
+        "000000000099"
+       ],
+       "text": "Isla de Sehel"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000099",
+       "_type": "externalLink",
+       "href": "/es/wiki/monuments/isla-de-sehel",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009d",
+       "_type": "span",
+       "marks": [
+        "00000000009c"
+       ],
+       "text": "El Jardín Botánico"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000009c",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/el-jardin-botanico",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a0",
+       "_type": "span",
+       "marks": [
+        "00000000009f"
+       ],
+       "text": "Mercado local de Asuán"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000009f",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/mercado-local-de-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a3",
+       "_type": "span",
+       "marks": [
+        "0000000000a2"
+       ],
+       "text": "El Mausoleo de Agha Khan"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000a2",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a6",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a5",
+       "_type": "span",
+       "marks": [],
+       "text": "OTROS"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a8",
+       "_type": "span",
+       "marks": [],
+       "text": "Visitas"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000ac",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000ab",
+       "_type": "span",
+       "marks": [
+        "0000000000aa"
+       ],
+       "text": "Alimentación"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000aa",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000af",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000ae",
+       "_type": "span",
+       "marks": [
+        "0000000000ad"
+       ],
+       "text": "Sólo aquí"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000ad",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan/solo-en-asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000b1",
+       "_type": "span",
+       "marks": [
+        "0000000000b0"
+       ],
+       "text": "Eventos"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000b0",
+       "_type": "externalLink",
+       "href": "/es/guide/asuan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b3",
+     "_pendingImage": "https://travel2egypt.org/wp-content/uploads/2024/03/Aswan-City-Egypt-Egypt-Tours-Portal.jpg",
+     "_type": "image",
+     "alt": [
+      {
+       "_key": "en",
+       "value": "Traditional felucca sailboats on the blue waters of the Nile River with Aswan cityscape in the background."
+      }
+     ],
+     "caption": [
+      {
+       "_key": "en",
+       "value": "Feluccas navegando el intemporal flujo del Nilo en Aswan, Egipto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "ja",
+   "_type": "object",
+   "value": [
+    {
+     "_key": "000000000001",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000000",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー島"
+      }
+     ],
+     "markDefs": [],
+     "style": "h2"
+    },
+    {
+     "_key": "000000000007",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000002",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "キッチナー島"
+      },
+      {
+       "_key": "000000000003",
+       "_type": "span",
+       "marks": [],
+       "text": "（エル・ナバタット島またはボタニカル・アイランドとも呼ばれる）は、エジプト・"
+      },
+      {
+       "_key": "000000000005",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワン"
+      },
+      {
+       "_key": "000000000006",
+       "_type": "span",
+       "marks": [],
+       "text": "近郊のナイル川に浮かぶ緑豊かで静寂に包まれたオアシスです。歴史と植物の美しさに満ちたこの島は、賑やかな都市の喧騒から離れ、心安らぐひとときを提供してくれます。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000008",
+     "_pendingImage": "https://travel2egypt.org/wp-content/uploads/2024/01/zeyad-goda-4bXfAFwuWIo-unsplash-1024x768.jpg",
+     "_type": "image",
+     "alt": [
+      {
+       "_key": "en",
+       "value": "Tranquil waters of the Nile River flowing by rocks and greenery with a dome structure in the distance."
+      }
+     ],
+     "caption": [
+      {
+       "_key": "en",
+       "value": "Calm on the Nile: Tranquil waters and distant domes."
+      }
+     ]
+    },
+    {
+     "_key": "00000000000a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000009",
+       "_type": "span",
+       "marks": [],
+       "text": "歴史と植物の楽園への変遷"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000014",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000000b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ホレイショ・キッチナー卿への贈呈:"
+      },
+      {
+       "_key": "00000000000c",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "00000000000d",
+       "_type": "span",
+       "marks": [],
+       "text": "1890年代、"
+      },
+      {
+       "_key": "00000000000e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "キッチナー島"
+      },
+      {
+       "_key": "00000000000f",
+       "_type": "span",
+       "marks": [],
+       "text": "はスーダン遠征での功績を称え、"
+      },
+      {
+       "_key": "000000000010",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ホレイショ・キッチナー卿"
+      },
+      {
+       "_key": "000000000011",
+       "_type": "span",
+       "marks": [],
+       "text": "に贈られました。園芸や植物学に情熱を持っていたキッチナーは、この島を緑あふれる"
+      },
+      {
+       "_key": "000000000012",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "植物の楽園"
+      },
+      {
+       "_key": "000000000013",
+       "_type": "span",
+       "marks": [],
+       "text": "へと変貌させました。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000001a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000015",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "植物園の開発:"
+      },
+      {
+       "_key": "000000000016",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000017",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー卿は世界各地から"
+      },
+      {
+       "_key": "000000000018",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "多種多様な珍しい植物や樹木"
+      },
+      {
+       "_key": "000000000019",
+       "_type": "span",
+       "marks": [],
+       "text": "を導入し、島全体を植物園として整備しました。アスワンの温暖な気候のもと、これらの植物は順調に育ち、島は**エル・ナバタット島（植物の島）**として知られるようになりました。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000024",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000001b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "完成と拡張:"
+      },
+      {
+       "_key": "00000000001c",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "00000000001d",
+       "_type": "span",
+       "marks": [],
+       "text": "1899年までに植物園は整備され、その後、"
+      },
+      {
+       "_key": "00000000001e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "1928年にさらなる拡張"
+      },
+      {
+       "_key": "00000000001f",
+       "_type": "span",
+       "marks": [],
+       "text": "が行われました。この時、新たに"
+      },
+      {
+       "_key": "000000000020",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "熱帯地域の植物"
+      },
+      {
+       "_key": "000000000021",
+       "_type": "span",
+       "marks": [],
+       "text": "が導入され、将来的に"
+      },
+      {
+       "_key": "000000000022",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "木材や農業利用の可能性"
+      },
+      {
+       "_key": "000000000023",
+       "_type": "span",
+       "marks": [],
+       "text": "を探る目的で適応試験が行われました。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000026",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000025",
+       "_type": "span",
+       "marks": [],
+       "text": "豊かな植物コレクション"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000030",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000027",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      },
+      {
+       "_key": "000000000028",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "多彩な植物:"
+      },
+      {
+       "_key": "000000000029",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "00000000002a",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー島には、"
+      },
+      {
+       "_key": "00000000002b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ナツメヤシ"
+      },
+      {
+       "_key": "00000000002c",
+       "_type": "span",
+       "marks": [],
+       "text": "や"
+      },
+      {
+       "_key": "00000000002d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "シカモア・フィグ（イチジクの一種）をはじめ、世界各地から集められた希少でエキゾチックな植物や花々"
+      },
+      {
+       "_key": "00000000002e",
+       "_type": "span",
+       "marks": [],
+       "text": "が育てられています。熱帯・亜熱帯の樹木が生い茂り、島全体が緑豊かな植物園となっています。"
+      },
+      {
+       "_key": "00000000002f",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000038",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000031",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      },
+      {
+       "_key": "000000000032",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "鳥類の楽園:"
+      },
+      {
+       "_key": "000000000033",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000034",
+       "_type": "span",
+       "marks": [],
+       "text": "豊かな植生は、多様な鳥類にとって理想的な生息環境を提供しており、"
+      },
+      {
+       "_key": "000000000035",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "バードウォッチング愛好家にとって魅力的なスポット"
+      },
+      {
+       "_key": "000000000036",
+       "_type": "span",
+       "marks": [],
+       "text": "となっています。島の静寂と美しい自然の中で、エジプト固有の鳥や渡り鳥を観察することができます。"
+      },
+      {
+       "_key": "000000000037",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000003a",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000039",
+       "_type": "span",
+       "marks": [],
+       "text": "訪問者の体験"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000003c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "訪問者の体験"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000046",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000003d",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      },
+      {
+       "_key": "00000000003e",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "穏やかな環境:"
+      },
+      {
+       "_key": "00000000003f",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000040",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー島は、"
+      },
+      {
+       "_key": "000000000041",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "静寂に包まれたオアシス"
+      },
+      {
+       "_key": "000000000042",
+       "_type": "span",
+       "marks": [],
+       "text": "。木陰の小道には色鮮やかな植物が並び、訪れる人々に心安らぐ"
+      },
+      {
+       "_key": "000000000043",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "リラックスできる散策体験"
+      },
+      {
+       "_key": "000000000044",
+       "_type": "span",
+       "marks": [],
+       "text": "を提供します。自然の美しさに囲まれながら、静かな時間を楽しむことができます。"
+      },
+      {
+       "_key": "000000000045",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000052",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000047",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      },
+      {
+       "_key": "000000000048",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "アクセスと施設:"
+      },
+      {
+       "_key": "000000000049",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "00000000004a",
+       "_type": "span",
+       "marks": [],
+       "text": "島へは"
+      },
+      {
+       "_key": "00000000004b",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ボートでアクセス"
+      },
+      {
+       "_key": "00000000004c",
+       "_type": "span",
+       "marks": [],
+       "text": "可能で、到着後は手入れの行き届いた"
+      },
+      {
+       "_key": "00000000004d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "遊歩道"
+      },
+      {
+       "_key": "00000000004e",
+       "_type": "span",
+       "marks": [],
+       "text": "を散策できます。島の南端には"
+      },
+      {
+       "_key": "00000000004f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "カフェテリア"
+      },
+      {
+       "_key": "000000000050",
+       "_type": "span",
+       "marks": [],
+       "text": "があり、訪問者が休憩しながら軽食や飲み物を楽しむことができます。"
+      },
+      {
+       "_key": "000000000051",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000053",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      },
+      {
+       "_key": "000000000054",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "研究施設の非公開エリア:"
+      },
+      {
+       "_key": "000000000055",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000056",
+       "_type": "span",
+       "marks": [],
+       "text": "島には"
+      },
+      {
+       "_key": "000000000057",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "木材用樹木や希少植物の栽培を目的とした生物学研究施設"
+      },
+      {
+       "_key": "000000000058",
+       "_type": "span",
+       "marks": [],
+       "text": "がありますが、このエリアは観光客には"
+      },
+      {
+       "_key": "000000000059",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "公開されていません"
+      },
+      {
+       "_key": "00000000005a",
+       "_type": "span",
+       "marks": [],
+       "text": "。"
+      },
+      {
+       "_key": "00000000005b",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000005e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005d",
+       "_type": "span",
+       "marks": [],
+       "text": "現在の所有権と保護活動"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "000000000066",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000005f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "政府の所有:"
+      },
+      {
+       "_key": "000000000060",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000061",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー島は"
+      },
+      {
+       "_key": "000000000062",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "エジプト政府の所有地"
+      },
+      {
+       "_key": "000000000063",
+       "_type": "span",
+       "marks": [],
+       "text": "であり、政府によって"
+      },
+      {
+       "_key": "000000000064",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "維持・管理"
+      },
+      {
+       "_key": "000000000065",
+       "_type": "span",
+       "marks": [],
+       "text": "が行われています。これにより、島の自然環境と歴史的価値が保護されています。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000006e",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000067",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "保全活動:"
+      },
+      {
+       "_key": "000000000068",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000069",
+       "_type": "span",
+       "marks": [],
+       "text": "島は"
+      },
+      {
+       "_key": "00000000006a",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "生きた植物研究の場"
+      },
+      {
+       "_key": "00000000006b",
+       "_type": "span",
+       "marks": [],
+       "text": "として機能し、"
+      },
+      {
+       "_key": "00000000006c",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "植物の研究と保護"
+      },
+      {
+       "_key": "00000000006d",
+       "_type": "span",
+       "marks": [],
+       "text": "に貢献しています。多種多様な植物の保存と適応研究が進められ、持続可能な自然保護の取り組みが行われています。"
+      }
+     ],
+     "level": 1,
+     "listItem": "bullet",
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000070",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000006f",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "まとめ"
+      }
+     ],
+     "markDefs": [],
+     "style": "h3"
+    },
+    {
+     "_key": "00000000007f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000071",
+       "_type": "span",
+       "marks": [],
+       "text": "キッチナー島は、単に"
+      },
+      {
+       "_key": "000000000072",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "ホレイショ・キッチナー卿の植物学的遺産"
+      },
+      {
+       "_key": "000000000073",
+       "_type": "span",
+       "marks": [],
+       "text": "を物語るだけでなく、"
+      },
+      {
+       "_key": "000000000074",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "自然愛好家や観光客にとっての静寂で美しい楽園"
+      },
+      {
+       "_key": "000000000075",
+       "_type": "span",
+       "marks": [],
+       "text": "でもあります。豊かな"
+      },
+      {
+       "_key": "000000000076",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "植物と動物相"
+      },
+      {
+       "_key": "000000000077",
+       "_type": "span",
+       "marks": [],
+       "text": "、そしてその"
+      },
+      {
+       "_key": "000000000078",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "歴史的重要性"
+      },
+      {
+       "_key": "000000000079",
+       "_type": "span",
+       "marks": [],
+       "text": "が融合したこの島は、"
+      },
+      {
+       "_key": "00000000007b",
+       "_type": "span",
+       "marks": [],
+       "text": "ナイル川"
+      },
+      {
+       "_key": "00000000007c",
+       "_type": "span",
+       "marks": [],
+       "text": "沿い"
+      },
+      {
+       "_key": "00000000007d",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "のユニークで必見のスポット"
+      },
+      {
+       "_key": "00000000007e",
+       "_type": "span",
+       "marks": [],
+       "text": "として訪れる価値のある場所です。"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000087",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000080",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "作成日:"
+      },
+      {
+       "_key": "000000000081",
+       "_type": "span",
+       "marks": [],
+       "text": " 2020年3月18日"
+      },
+      {
+       "_key": "000000000082",
+       "_type": "span",
+       "marks": [],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000083",
+       "_type": "span",
+       "marks": [],
+       "text": " "
+      },
+      {
+       "_key": "000000000084",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": "\n"
+      },
+      {
+       "_key": "000000000085",
+       "_type": "span",
+       "marks": [
+        "strong"
+       ],
+       "text": " 更新日:"
+      },
+      {
+       "_key": "000000000086",
+       "_type": "span",
+       "marks": [],
+       "text": " 2025年3月11日"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000089",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000088",
+       "_type": "span",
+       "marks": [],
+       "text": "アスワンの紹介"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008b",
+       "_type": "span",
+       "marks": [],
+       "text": "歴史"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000008f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000008e",
+       "_type": "span",
+       "marks": [],
+       "text": "天気"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000091",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000090",
+       "_type": "span",
+       "marks": [],
+       "text": "旅行の計画"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000094",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000093",
+       "_type": "span",
+       "marks": [
+        "000000000092"
+       ],
+       "text": "行き方"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000092",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwanakusesugaido",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000097",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000096",
+       "_type": "span",
+       "marks": [
+        "000000000095"
+       ],
+       "text": "宿泊先"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "000000000095",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-de-tomaru-basho",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "000000000099",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "000000000098",
+       "_type": "span",
+       "marks": [],
+       "text": "滞在中に"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009c",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009b",
+       "_type": "span",
+       "marks": [
+        "00000000009a",
+        "strong"
+       ],
+       "text": "現地での移動方法"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000009a",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-kotsu-shudan-matome",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "00000000009f",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "00000000009e",
+       "_type": "span",
+       "marks": [
+        "00000000009d",
+        "strong"
+       ],
+       "text": "おすすめのアクティビティ"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "00000000009d",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a1",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a0",
+       "_type": "span",
+       "marks": [],
+       "text": "見どころ"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a4",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a3",
+       "_type": "span",
+       "marks": [
+        "0000000000a2"
+       ],
+       "text": "エレファンティネ島"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000a2",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/erefantine-to",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000a7",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a6",
+       "_type": "span",
+       "marks": [
+        "0000000000a5"
+       ],
+       "text": "カラブシャ"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000a5",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/karabusha-shinden",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000aa",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000a9",
+       "_type": "span",
+       "marks": [
+        "0000000000a8"
+       ],
+       "text": "アスワンの貴族の墓"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000a8",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-no-kizoku-no-haka",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000ad",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000ac",
+       "_type": "span",
+       "marks": [
+        "0000000000ab"
+       ],
+       "text": "アスワン博物館"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000ab",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-hakubutsukan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000af",
+       "_type": "span",
+       "marks": [
+        "0000000000ae"
+       ],
+       "text": "アスワン・イシス神殿"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000ae",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000b2",
+       "_type": "span",
+       "marks": [
+        "0000000000b1"
+       ],
+       "text": "フィラエ神殿"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000b1",
+       "_type": "externalLink",
+       "href": "/ja/wiki/monuments/アスワンのフィラエ神殿",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b6",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000b5",
+       "_type": "span",
+       "marks": [
+        "0000000000b4"
+       ],
+       "text": "ヌビア博物館"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000b4",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/nubia-hakubutsukan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000b9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000b8",
+       "_type": "span",
+       "marks": [
+        "0000000000b7"
+       ],
+       "text": "未完成のオベリスク"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000b7",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000bc",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000bb",
+       "_type": "span",
+       "marks": [
+        "0000000000ba"
+       ],
+       "text": "聖シメオン修道院"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000ba",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/sei-shimeon-shudoin",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000bf",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000be",
+       "_type": "span",
+       "marks": [
+        "0000000000bd"
+       ],
+       "text": "ハイダム"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000bd",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-hai-damu",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000c2",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000c1",
+       "_type": "span",
+       "marks": [
+        "0000000000c0"
+       ],
+       "text": "キッチナー島"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000c0",
+       "_type": "externalLink",
+       "href": "/ja/wiki/monuments/キッチナー島",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000c5",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000c4",
+       "_type": "span",
+       "marks": [
+        "0000000000c3"
+       ],
+       "text": "セヘル島"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000c3",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/seheru-to",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000c8",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000c7",
+       "_type": "span",
+       "marks": [
+        "0000000000c6"
+       ],
+       "text": "植物園"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000c6",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000cb",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000ca",
+       "_type": "span",
+       "marks": [
+        "0000000000c9"
+       ],
+       "text": "アスワン ローカル マーケット"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000c9",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-no-rokaru-maketto",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000ce",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000cd",
+       "_type": "span",
+       "marks": [
+        "0000000000cc"
+       ],
+       "text": "アーガー・ハーン廟"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000cc",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/agahan-byo",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000d0",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000cf",
+       "_type": "span",
+       "marks": [],
+       "text": "その他"
+      }
+     ],
+     "markDefs": [],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000d3",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000d2",
+       "_type": "span",
+       "marks": [
+        "0000000000d1"
+       ],
+       "text": "ツアー"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000d1",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan/asuwan-no-tsua-to-ensoku",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000d6",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000d5",
+       "_type": "span",
+       "marks": [
+        "0000000000d4"
+       ],
+       "text": "食べ物"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000d4",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000d9",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000d8",
+       "_type": "span",
+       "marks": [
+        "0000000000d7"
+       ],
+       "text": "ここだけ"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000d7",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000dc",
+     "_type": "block",
+     "children": [
+      {
+       "_key": "0000000000db",
+       "_type": "span",
+       "marks": [
+        "0000000000da"
+       ],
+       "text": "イベント"
+      }
+     ],
+     "markDefs": [
+      {
+       "_key": "0000000000da",
+       "_type": "externalLink",
+       "href": "/ja/guide/asuwan",
+       "newTab": false
+      }
+     ],
+     "style": "normal"
+    },
+    {
+     "_key": "0000000000dd",
+     "_pendingImage": "https://travel2egypt.org/wp-content/uploads/2024/03/Aswan-City-Egypt-Egypt-Tours-Portal.jpg",
+     "_type": "image",
+     "alt": [
+      {
+       "_key": "en",
+       "value": "Traditional felucca sailboats on the blue waters of the Nile River with Aswan cityscape in the background."
+      }
+     ],
+     "caption": [
+      {
+       "_key": "en",
+       "value": "アスワン、エジプト――時の流れとともにナイルを優雅に進むファルーカ。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "city": {
+  "_ref": "wp-page-58758",
+  "_type": "reference"
+ },
+ "heroImage": {
+  "_type": "image",
+  "alt": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A seafood platter of grilled fish, prawns and calamari beside pineapple and coconut drinks."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Una bandeja de mariscos con pescado a la parrilla, gambas y calamares junto a bebidas en piña y coco."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "パイナップルとココナッツのドリンクを添えた、焼き魚・海老・イカのシーフードプレート。"
+   }
+  ],
+  "asset": {
+   "_ref": "image-8112cb96aa8359209ce3b5f97f1a71c5bfefaac1-746x1000-jpg",
+   "_type": "reference"
+  },
+  "caption": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": "A beachside seafood spread, served with fruit-shell drinks at Paradise Island."
+   },
+   {
+    "_key": "es",
+    "_type": "object",
+    "value": "Un festín de mariscos junto a la playa, con bebidas en piña y coco en Paradise Island."
+   },
+   {
+    "_key": "ja",
+    "_type": "object",
+    "value": "パラダイス島で供される、フルーツの器のドリンクを添えた浜辺のシーフード。"
+   }
+  ]
+ },
+ "migration": {
+  "migratedAt": "2026-05-07T11:15:32.062Z",
+  "reviewFlag": "superseded-by-guideArticle",
+  "source": "wp-import",
+  "supersededAt": "2026-05-20T15:23:40.818Z",
+  "supersededBy": "guideArticle.aswan.kitcheners-island",
+  "wpId": 59237,
+  "wpModifiedAt": "2025-07-13T01:03:15",
+  "wpTemplate": "elementor_header_footer",
+  "wpUrl": "https://travel2egypt.org/kitcheners-island/"
+ },
+ "monumentType": "other",
+ "name": [
+  {
+   "_key": "en",
+   "value": "Kitchener’s Island"
+  },
+  {
+   "_key": "es",
+   "value": "Isla de Kitchener"
+  },
+  {
+   "_key": "ja",
+   "value": "キッチナー島"
+  }
+ ],
+ "slug": [
+  {
+   "_key": "en",
+   "value": {
+    "_type": "slug",
+    "current": "kitcheners-island"
+   }
+  },
+  {
+   "_key": "es",
+   "value": {
+    "_type": "slug",
+    "current": "isla-de-kitchener"
+   }
+  },
+  {
+   "_key": "ja",
+   "value": {
+    "_type": "slug",
+    "current": "キッチナー島"
+   }
+  }
+ ],
+ "summary": [
+  {
+   "_key": "en",
+   "value": "Kitchener’s Island Kitchener s Island, also known as El Nabatat Island or the Botanical Island, is a lush and serene oasis in the River Nile, near Aswan, Egypt. Rich in history and botanical beauty, it offers a tranquil escape from the bust"
+  },
+  {
+   "_key": "es",
+   "value": "Isla de Kitchener La Isla de Kitchener, también conocida como Isla de El Nabatat o Isla Botánica, es un exuberante y sereno oasis en el río Nilo, cerca de Asuán, Egipto. Rica en historia y belleza botánica, ofrece una tranquila escapada de "
+  },
+  {
+   "_key": "ja",
+   "value": "キッチナー島 キッチナー島（エル・ナバタット島またはボタニカル・アイランドとも呼ばれる）は、エジプト・アスワン近郊のナイル川に浮かぶ緑豊かで静寂に包まれたオアシスです。歴史と植物の美しさに満ちたこの島は、賑やかな都市の喧騒から離れ、心安らぐひとときを提供してくれます。 Calm on the Nile: Tranquil waters and distant domes. 歴史と植物の楽園への変遷 ホレイショ・キッチナー卿への贈呈:1890年代、キッチナー島はスーダン遠征での"
+  }
+ ]
+}
