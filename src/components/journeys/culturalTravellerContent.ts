@@ -70,7 +70,7 @@ export const culturalTravellerContent: LocalizedJourney = {
         {
           // Owner-amended slot-1 sentence (replaces the draft's original).
           label: 'The 10-day private layered-history route',
-          href: '/10-day-egypt-travel-journey-through-history',
+          href: '/10-day-egypt-cairo-alexandria-luxor-aswan',
           sentence: 'The closest route in the catalogue to the trip this page describes — layered, unhurried, and finished where most trips begin.',
         },
         {

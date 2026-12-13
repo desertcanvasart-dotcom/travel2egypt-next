@@ -185,6 +185,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       path: `/${rest[0]}`,
       pathByLocale: pathByLocaleFromSlugs(tour.allSlugs, (s: string) => `/${s}`),
       priceFromEur: tour.priceFrom,
+      priceBasis: tour.priceBasis,
     });
   }
   // article / wikiMonument still routed via their explicit handlers; they own metadata there.

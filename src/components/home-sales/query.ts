@@ -32,10 +32,12 @@ export const salesHomeQuery = groq`{
     "full": coalesce(responseTimeFull[_key==$locale][0].value, responseTimeFull[_key=="en"][0].value, "")
   },
   "accreditations": *[_type == "siteSettings"][0]{ ministryLicenceNumber, etaaMember, iataNumber },
-  // The cheapest PRICED 7-day dahabiya product. The panel shows its price and
-  // duration and links to it, so the figure always equals the landing page.
-  "dahabiya": *[_type == "tour" && !(_id in path("drafts.**")) && type == "package"
-    && durationDays == 7 && priceFrom > 0
+  // The cheapest PRICED, visible, private dahabiya product. The panel shows its
+  // price and duration and links to it, so the figure always equals the
+  // landing page. Hidden (merged) products are excluded: the old 7-day page
+  // redirected to the 9-day one while the panel still said "7 days" (2026-12-14).
+  "dahabiya": *[_type == "tour" && !(_id in path("drafts.**")) && hidden != true && type == "package"
+    && tourMode != "group" && priceFrom > 0
     && slug[_key=="en"][0].value.current match "*dahabiya*"] | order(priceFrom asc)[0]{
       "slug": slug[_key=="en"][0].value.current,
       "href": coalesce(slug[_key==$locale][0].value.current, slug[_key=="en"][0].value.current),

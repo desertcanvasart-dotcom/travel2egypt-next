@@ -14,8 +14,13 @@
  * Client-safe (strings + pure functions only).
  */
 
-/** GROQ filter: published products whose slug (any language) is in $slugs. */
-export const PRODUCTS_BY_SLUGS_FILTER = `_type == "tour" && !(_id in path("drafts.**")) && count(slug[value.current in $slugs]) > 0`;
+/**
+ * GROQ filter: published, VISIBLE products whose slug (any language) is in
+ * $slugs. A hidden product is one merged into a keeper (its URL redirects);
+ * it must never be offered by slug, or the card shows the retired trip's
+ * title, days and price and then lands on a different trip (audit, 2026-12-14).
+ */
+export const PRODUCTS_BY_SLUGS_FILTER = `_type == "tour" && !(_id in path("drafts.**")) && hidden != true && count(slug[value.current in $slugs]) > 0`;
 
 /** GROQ projection: the EN slug (config key). */
 export const EN_SLUG = `slug[_key=="en"][0].value.current`;
