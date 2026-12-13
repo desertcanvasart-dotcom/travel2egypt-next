@@ -27,6 +27,8 @@ import { TourCard, type TourCardData } from '@/components/TourCard';
 import type { CruiseCardData } from '@/components/CruiseCard';
 import { ItineraryDays, type ItineraryDay } from '@/components/ItineraryDays';
 import { StickyBarProduct } from '@/components/leads/LeadProvider';
+import { RelatedToursBlock } from '@/components/related-tours/RelatedToursBlock';
+import { curatedTours, vesselTourSlugs, vesselToursHeading } from '@/lib/curatedTours';
 
 interface Props {
   params: Promise<{ locale: string; slug: string }>;
@@ -142,6 +144,10 @@ export default async function CruisePage({ params }: Props) {
     await redirectForeignSlug('nileCruise', locale, [slug]);
     notFound();
   }
+
+  // Hand-set related tours (shown in the body) win; otherwise offer the
+  // itineraries of this vessel's kind (lib/curatedTours).
+  const vesselTours = cruise.relatedTours?.length ? [] : await curatedTours(vesselTourSlugs(cruise), locale);
 
   const heroUrl = cruise.heroImage?.asset
     ? urlFor(cruise.heroImage).width(2400).height(1200).quality(85).url()
@@ -431,6 +437,17 @@ export default async function CruisePage({ params }: Props) {
           </aside>
         </div>
       </div>
+
+      {/* Itineraries of this vessel's kind, when none are hand-set above. */}
+      {vesselTours.length >= 2 && (
+        <RelatedToursBlock
+          variant="end"
+          heading={vesselToursHeading(cruise, locale)}
+          products={vesselTours}
+          locale={locale}
+          articleSlug={`nile-cruises/${slug}`}
+        />
+      )}
     </article>
   );
 }
