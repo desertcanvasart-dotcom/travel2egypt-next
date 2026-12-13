@@ -1,7 +1,8 @@
 /**
  * Next.js instrumentation hook — runs once per server process on boot.
  *
- * Two jobs:
+ * Three jobs (the third: keep redirects to one Location header, see
+ * lib/single-location-header.ts):
  *  1. (Session 9) reconcile Autoura brief deliveries left stuck by a restart.
  *     The delivery chain is Node-only (uses `node:crypto`, the service-role DB
  *     client, setTimeout backoff) and must never enter the Edge bundle — this
@@ -19,6 +20,9 @@
  */
 export async function register(): Promise<void> {
   if (process.env.NEXT_RUNTIME === 'nodejs') {
+    // One Location header per redirect (Next replays it on a cache MISS).
+    const { installSingleLocationHeader } = await import('@/lib/single-location-header');
+    installSingleLocationHeader();
     await import('./sentry.server.config');
     try {
       const { reconcileStuckBriefs } = await import('@/lib/concierge/autoura/reconcile');
