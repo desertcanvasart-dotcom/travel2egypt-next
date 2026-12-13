@@ -1,6 +1,7 @@
 import { createNavigation } from 'next-intl/navigation';
 import type { ComponentProps, FC } from 'react';
 
+import { headerSafeHref } from '@/lib/header-safe-href';
 import { routing, type Locale } from './routing';
 
 /**
@@ -34,14 +35,25 @@ interface LooseRouter {
 }
 export const useRouter = nav.useRouter as unknown as () => LooseRouter;
 
-export const redirect = nav.redirect as unknown as (
-  args: string | { href: string; locale?: Locale },
-) => never;
+type RedirectArgs = string | { href: string; locale?: Locale };
+type RedirectFn = (args: RedirectArgs) => never;
+
+/**
+ * Sanity slugs can be raw Japanese. A redirect to one must go out
+ * percent-encoded, or Node rejects the Location header and the request 500s.
+ */
+function safeArgs(args: RedirectArgs): RedirectArgs {
+  return typeof args === 'string'
+    ? headerSafeHref(args)
+    : { ...args, href: headerSafeHref(args.href) };
+}
+
+export const redirect: RedirectFn = (args) =>
+  (nav.redirect as unknown as RedirectFn)(safeArgs(args));
 
 /** 308 variant — use for legacy URLs whose canonical home has moved for good. */
-export const permanentRedirect = nav.permanentRedirect as unknown as (
-  args: string | { href: string; locale?: Locale },
-) => never;
+export const permanentRedirect: RedirectFn = (args) =>
+  (nav.permanentRedirect as unknown as RedirectFn)(safeArgs(args));
 
 export const getPathname = nav.getPathname as unknown as (args: {
   href: string;
