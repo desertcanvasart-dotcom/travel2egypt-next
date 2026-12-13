@@ -13,6 +13,86 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/ja/なぜ私たちを選ぶのか？",
+    "destination": "/ja/about",
+    "permanent": true
+  },
+  {
+    "source": "/the-four-seasons-hotel-san-stephano",
+    "destination": "/hotels/the-four-seasons-hotel-san-stephano",
+    "permanent": true
+  },
+  {
+    "source": "/ja/カイロ少人数日帰りツアー",
+    "destination": "/ja/kairo-sho-ninzu-higaeri-tsua",
+    "permanent": true
+  },
+  {
+    "source": "/es/ofertas-exclusivas",
+    "destination": "/es/paquetes-de-viaje-a-egipto",
+    "permanent": true
+  },
+  {
+    "source": "/exclusive-deals",
+    "destination": "/egypt-travel-packages",
+    "permanent": true
+  },
+  {
+    "source": "/dahab-historical-guide-5",
+    "destination": "/guide/dahab/dahab-historical-guide",
+    "permanent": true
+  },
+  {
+    "source": "/ticket-prices-for-attractions-in-cairo",
+    "destination": "/guide/cairo/ticket-prices-for-attractions-in-cairo",
+    "permanent": true
+  },
+  {
+    "source": "/es/sharm-el-sheij-excursiones-privadas-de-un-dia",
+    "destination": "/es/sharm-el-sheikh-excursiones-privadas-de-un-dia",
+    "permanent": true
+  },
+  {
+    "source": "/es/semiramis-intercontinental",
+    "destination": "/es/hotels/intercontinental-cairo-semiramis",
+    "permanent": true
+  },
+  {
+    "source": "/menya-day-tour",
+    "destination": "/minya-day-tour",
+    "permanent": true
+  },
+  {
+    "source": "/es/como-viajar-a-al-gouna",
+    "destination": "/es/guide/el-gouna/como-viajar-a-al-gouna",
+    "permanent": true
+  },
+  {
+    "source": "/es/clima-en-abu-simbel",
+    "destination": "/es/guide/abu-simbel/clima-y-mejor-epoca-para-visitar-abu-simbel",
+    "permanent": true
+  },
+  {
+    "source": "/dahshur-from-alexandria",
+    "destination": "/private-day-trip-to-memphis-saqqara-and-dahshur-from-alexandria",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ハーン・アル・ハリリ-バザール",
+    "destination": "/ja/wiki/monuments/ハーン・アル・ハリリ-バザール",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ムハンマド・アリー・パシャのサビール",
+    "destination": "/ja/wiki/monuments/ムハンマド・アリー・パシャのサビール",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ツアーリストのトップ検索",
+    "destination": "/ja/ejiputo-ryoko-pakkeeji",
+    "permanent": true
+  },
+  {
     "source": "/mount-sinai-sunrise-trek-group-day-tour",
     "destination": "/mount-sinai-and-st-catherine-full-day-tour-from-sharm",
     "permanent": true
