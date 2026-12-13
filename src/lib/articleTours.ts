@@ -51,11 +51,16 @@ export const articleTourProjectionParam = `{
 }`;
 
 export const pickedToursProjectionParam = (field: string) =>
-  `"${field}": ${field}[@->priceFrom > 0 && @->hidden != true]->${articleTourProjectionParam}`;
+  `"${field}": ${field}[defined(@->_id) && @->hidden != true]->${articleTourProjectionParam}`;
 
-/** Hand-picked refs → only published, priced, visible products, in order. */
+/**
+ * Hand-picked refs → published, visible products, in order. A product with no
+ * price yet still shows ("Price on request"): the editor chose it for this
+ * page, and a missing price never hides a product (owner, 27 Nov 2026). The
+ * automatic fallback below stays priced-only.
+ */
 export const pickedToursProjection = (field: string, locale: string) =>
-  `"${field}": ${field}[@->priceFrom > 0 && @->hidden != true]->${articleTourProjection(locale)}`;
+  `"${field}": ${field}[defined(@->_id) && @->hidden != true]->${articleTourProjection(locale)}`;
 
 const EXCLUDE = {
   transfers: /airport|transfer|traslado|送迎/i,

@@ -27,6 +27,7 @@ const COPY = {
     check: 'Get my exact price', customise: 'Get my exact price', view: 'View tour',
     concierge: 'Not sure yet? Get advice from our Egypt travel specialists →',
     guide: '',
+    onRequest: 'Price on request',
   },
   es: {
     private: 'Tour privado de un día', group: 'Tour de un día en grupo reducido', multi: 'Viaje de varios días',
@@ -35,6 +36,7 @@ const COPY = {
     check: 'Quiero mi precio exacto', customise: 'Quiero mi precio exacto', view: 'Ver viaje',
     concierge: '¿Aún no lo tienes claro? Pide consejo a nuestros especialistas en Egipto →',
     guide: 'con guía de habla hispana',
+    onRequest: 'Precio a consultar',
   },
   ja: {
     private: 'プライベート日帰りツアー', group: '少人数グループ日帰りツアー', multi: '周遊ツアー',
@@ -45,6 +47,7 @@ const COPY = {
     concierge: 'まだ迷っていますか？WhatsAppで相談する →',
     whatsappText: 'こんにちは。エジプト旅行の計画について相談したいです。',
     guide: '日本語ガイド付き',
+    onRequest: '料金はお問い合わせください',
   },
 } as const;
 
@@ -64,8 +67,9 @@ export function RelatedToursBlock({
   locale: string;
   articleSlug: string;
 }) {
-  // Drop unresolved references / unpriced entries defensively.
-  products = (products ?? []).filter((p): p is ArticleTour => Boolean(p && p.slug && p.priceFrom));
+  // Drop unresolved references defensively. Unpriced products stay and read
+  // "Price on request" (hand-picked ones only reach here; the fallback is priced).
+  products = (products ?? []).filter((p): p is ArticleTour => Boolean(p && p.slug));
   if (!products.length) return null;
   const t = COPY[(locale in COPY ? locale : 'en') as keyof typeof COPY];
   const listName = variant === 'inline' ? 'article_inline' : 'article_end';
@@ -108,7 +112,11 @@ export function RelatedToursBlock({
                     {p.guidePriced && t.guide ? `${locale === 'ja' ? '・' : ', '}${t.guide}` : ''}
                   </span>
                 </p>
-              ) : null}
+              ) : (
+                <p className="rt-price">
+                  <span className="rt-basis">{t.onRequest}</span>
+                </p>
+              )}
               <div className="rt-actions">
                 <TourRequestButton
                   listName={listName}
