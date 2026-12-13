@@ -209,7 +209,8 @@ export const guideArticleBySlugQuery = (locale: Locale) => groq`
         orderRank
       }
     },
-    "relatedTours": relatedTours[]->{
+    // A retired (hidden) tour redirects elsewhere: never offer it as a related tour.
+    "relatedTours": relatedTours[@->hidden != true]->{
       _id, type, durationDays,
       "title": ${localizedField('title', locale)},
       "slug": ${localizedSlug('slug', locale)},
