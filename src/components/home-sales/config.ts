@@ -23,8 +23,8 @@ export interface FeaturedTour {
 export const FEATURED_TOURS: FeaturedTour[] = [
   { slug: 'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs' },
   { slug: '10-days-nile-dreamer-tour-experience' },
-  { slug: '10-day-egypt-travel-journey-through-history' },
-  { slug: '9-day-classic-egypt-family-adventure' },
+  { slug: '10-day-egypt-cairo-alexandria-luxor-aswan' },
+  { slug: 'cairo-and-nile-cruise-8-day-family-package' },
   { slug: '10-day-nile-and-western-desert-tour' },
   { slug: '4-day-history-culture-escape' },
 ];
@@ -70,7 +70,7 @@ export const DAY_TOUR_CITIES: DayTourCity[] = [
     tours: [
       // Stored as a 2-day package (slug says 2-day; the page is one day) — the
       // card shows no duration until the product data is corrected.
-      { slug: '2-day-pyramids-mediterranean-tour', format: 'private' },
+      { slug: 'private-tour-day-tour-to-alexandria-from-cairo', format: 'private' },
       { slug: 'alexandria-catacombs-pompeys-pillar-group-day-tour-from-cairo', format: 'group' },
     ],
   },

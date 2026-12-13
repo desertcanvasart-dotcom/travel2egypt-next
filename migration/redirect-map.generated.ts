@@ -13,6 +13,11 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/es/guide/qena/el-templo-de-hathor",
+    "destination": "/es/wiki/monuments/el-templo-de-hathor",
+    "permanent": true
+  },
+  {
     "source": "/arrival-in-kom-ombo",
     "destination": "/guide/kom-ombo/arrival-in-kom-ombo",
     "permanent": true

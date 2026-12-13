@@ -206,7 +206,9 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
   // Half hours read as ½ ("about 8½ hours"), as the owner's locked panels write them.
   const hoursText =
     typeof tour.durationHours === 'number' && tour.durationHours > 0
-      ? tour.durationHours % 1 === 0.5
+      ? tour.durationHours === 0.5
+        ? tp('aboutHalfHour')
+        : tour.durationHours % 1 === 0.5
         ? tp('aboutHoursHalf', { hours: `${Math.floor(tour.durationHours)}½` })
         : tp('aboutHours', { hours: tour.durationHours })
       : '';

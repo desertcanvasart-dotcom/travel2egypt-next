@@ -67,9 +67,9 @@ export const desertAndQuietContent: LocalizedJourney = {
       heading: 'Where this usually leads',
       items: [
         {
-          label: 'The 3-day private White Desert camp from Cairo',
-          href: '/3-day-bahariya-white-desert-tour',
-          sentence: 'The two days and the night this page has been describing, planned by people who know which campsite catches the dawn.',
+          label: 'The 4-day private route from Wadi al-Hitan to the White Desert',
+          href: '/4-days-white-desert-wadi-al-hittan-exploration',
+          sentence: 'The White Desert and the camp night this page has been describing, planned by people who know which campsite catches the dawn.',
         },
         {
           label: 'Bahariya destination guide',
@@ -163,9 +163,9 @@ export const desertAndQuietContent: LocalizedJourney = {
       heading: 'A dónde suele llevar',
       items: [
         {
-          label: 'El campamento privado de 3 días en el Desierto Blanco',
-          href: '/3-day-bahariya-white-desert-tour',
-          sentence: 'Los dos días y la noche que esta página describe, planificados por gente que sabe qué campamento atrapa el amanecer.',
+          label: 'La ruta privada de 4 días de Wadi al-Hitan al Desierto Blanco',
+          href: '/4-days-white-desert-wadi-al-hittan-exploration',
+          sentence: 'El Desierto Blanco y la noche de campamento que esta página describe, planificados por gente que sabe qué campamento atrapa el amanecer.',
         },
         {
           label: 'La guía de Bahariya',
@@ -263,9 +263,9 @@ export const desertAndQuietContent: LocalizedJourney = {
       heading: 'この旅が導く先',
       items: [
         {
-          label: '白砂漠キャンプ、3日間のプライベート・ツアー',
-          href: '/3-day-bahariya-white-desert-tour',
-          sentence: 'このページが描いてきた2日と一夜を、どのキャンプ地が夜明けを捕まえるか知っている人間が計画します。',
+          label: 'ワディ・アル・ヒタンから白砂漠へ、4日間のプライベート・ルート',
+          href: '/4-days-white-desert-wadi-al-hittan-exploration',
+          sentence: 'このページが描いてきた白砂漠とキャンプの一夜を、どのキャンプ地が夜明けを捕まえるか知っている人間が計画します。',
         },
         {
           label: 'バハレイヤのガイド',

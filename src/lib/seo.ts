@@ -75,6 +75,12 @@ interface Options {
    * 2026-11-14, review/seo/tour-page-upgrades-2026-11-14.md U1).
    */
   priceFromEur?: number | null;
+  /**
+   * What the "from" price buys. Transfers and car-and-guide days are priced
+   * per car (tour.priceBasis === 'perCar'), and the page says so; the
+   * description must use the same unit (audit, 2026-12-14).
+   */
+  priceBasis?: 'perPerson' | 'perCar' | null;
   locale: Locale;
   /** Path under the locale prefix, e.g. "/tours/saqqara-dahshur-day-tour". */
   path?: string;
@@ -167,11 +173,20 @@ function buildLanguageAlternates(
   return out;
 }
 
-async function priceSuffix(eur: number | null | undefined, locale: string): Promise<string> {
+async function priceSuffix(
+  eur: number | null | undefined,
+  locale: string,
+  basis?: 'perPerson' | 'perCar' | null,
+): Promise<string> {
   if (typeof eur !== 'number' || !Number.isFinite(eur) || eur <= 0) return '';
   const { rates } = await getRates();
   const fig = formatPrice(eur, defaultCurrencyForLocale(locale), null, locale, rates);
   if (!fig) return '';
+  if (basis === 'perCar') {
+    if (locale === 'es') return `Desde ${fig} por coche.`;
+    if (locale === 'ja') return `1台あたり${fig}から。`;
+    return `From ${fig} per car.`;
+  }
   if (locale === 'es') return `Desde ${fig} por persona.`;
   if (locale === 'ja') return `1名様あたり${fig}から。`;
   return `From ${fig} per person.`;
@@ -192,7 +207,7 @@ export async function buildMetadata(doc: SourceDoc, options: Options): Promise<M
   // Hand-written page copy (buildStaticMetadata: code / locale files) is
   // kept as written; Sanity text — often migrated or auto-excerpted — is cut.
   const rawDescription = doc.seo?.metaDescription?.trim() || doc.summary?.trim() || SITE_TAGLINE;
-  const priceLine = await priceSuffix(options.priceFromEur, locale);
+  const priceLine = await priceSuffix(options.priceFromEur, locale, options.priceBasis);
   const description = options.keepDescription
     ? rawDescription
     : priceLine

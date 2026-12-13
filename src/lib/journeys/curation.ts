@@ -61,8 +61,7 @@ export const CURATION: Record<JourneyKey, JourneyCuration> = {
   },
   "cultural": {
     tours: [
-      { slug: "a-9-day-egypt-tour-of-culture-and-history", why: { en: "Luxor, Edfu, Kom Ombo and Aswan by river, then Saqqara and Old Cairo to close." }, needsReview: false },
-      { slug: "10-day-egypt-travel-journey-through-history", why: { en: "Cairo's older layers, Alexandria, the Nubian south and Luxor on both banks, with the pyramids reserved for the closing day." }, needsReview: false },
+      { slug: "10-day-egypt-cairo-alexandria-luxor-aswan", why: { en: "Cairo's older layers, Alexandria, the Nubian south and Luxor on both banks, with the pyramids reserved for the closing day." }, needsReview: false },
     ],
     hero: { asset: "image-f453f47b2d0a1c863c20271e32313e322886a539-3000x2000-jpg", alt: {"en": "Crowds walk the ram-headed sphinx avenue between the towering pylons of Karnak Temple, Luxor.", "es": "Multitudes recorren la avenida de esfinges con cabeza de carnero entre los pilonos del templo de Karnak, Luxor.", "ja": "ルクソールのカルナック神殿、雄羊頭スフィンクスの参道を高い塔門の間を人々が歩く。"}, needsReview: false },
     subheadings: [
@@ -78,7 +77,7 @@ export const CURATION: Record<JourneyKey, JourneyCuration> = {
   "family": {
     tours: [
       { slug: "cairo-and-alexandria-4-days-family-package", why: { en: "A short Cairo-and-Alexandria trip paced for children roughly 5 to 14." }, needsReview: false },
-      { slug: "9-day-classic-egypt-family-adventure", why: { en: "The classic Cairo-and-cruise shape, paced for school-age children on a first visit." }, needsReview: false },
+      { slug: "cairo-and-nile-cruise-8-day-family-package", why: { en: "The classic Cairo-and-cruise shape, paced for school-age children on a first visit." }, needsReview: false },
       { slug: "11-day-the-splendor-of-egypt-tour", why: { en: "Eleven family-paced days from the Giza plateau to Abu Simbel, Luxor's two banks, and the Red Sea." }, needsReview: false },
     ],
     hero: { asset: "image-92932570f3ee70b7b294ec8ba6d62bfd33d0f92c-3000x2000-jpg", alt: {"en": "Traditional felucca sailing boats on the calm Nile at Aswan with desert hills beyond", "es": "Falucas tradicionales en el Nilo en calma, en Asuán, con las colinas del desierto al fondo", "ja": "砂漠の丘を背景に、アスワンの穏やかなナイル川に浮かぶ伝統的なフェルッカ"}, needsReview: false },
@@ -94,9 +93,8 @@ export const CURATION: Record<JourneyKey, JourneyCuration> = {
   },
   "desert": {
     tours: [
-      { slug: "3-day-bahariya-white-desert-tour", why: { en: "Bahariya, the Black and White Deserts, and one night camped under the stars in the White Desert." }, needsReview: false },
       { slug: "4-days-white-desert-wadi-al-hittan-exploration", why: { en: "From the fossil whales of Fayoum to the chalk formations of the White Desert, in a short window." }, needsReview: false },
-      { slug: "bahariya-and-siwa-oasis-vacation", why: { en: "A week where the desert is the destination rather than a detour." }, needsReview: false },
+      { slug: "desert-horizons-7-day-bahariya-siwa-oasis-tour", why: { en: "A week where the desert is the destination rather than a detour." }, needsReview: false },
     ],
     hero: { asset: "image-9ab09b35633ce1d0aafb1837f6c56786d370ddf7-3000x2000-jpg", alt: {"en": "Wind-carved chalk rock formations rising from golden dunes in Egypt's White Desert.", "es": "Formaciones de roca caliza talladas por el viento sobre dunas doradas en el Desierto Blanco de Egipto.", "ja": "エジプトの白砂漠で、黄金の砂丘から立ち上がる風に削られた白亜の岩。"}, needsReview: false },
     subheadings: [
