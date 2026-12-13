@@ -28,6 +28,7 @@ const COPY = {
     concierge: 'Not sure yet? Get advice from our Egypt travel specialists →',
     guide: '',
     onRequest: 'Price on request',
+    perCar: 'per car',
   },
   es: {
     private: 'Tour privado de un día', group: 'Tour de un día en grupo reducido', multi: 'Viaje de varios días',
@@ -37,6 +38,7 @@ const COPY = {
     concierge: '¿Aún no lo tienes claro? Pide consejo a nuestros especialistas en Egipto →',
     guide: 'con guía de habla hispana',
     onRequest: 'Precio a consultar',
+    perCar: 'por coche',
   },
   ja: {
     private: 'プライベート日帰りツアー', group: '少人数グループ日帰りツアー', multi: '周遊ツアー',
@@ -48,6 +50,7 @@ const COPY = {
     whatsappText: 'こんにちは。エジプト旅行の計画について相談したいです。',
     guide: '日本語ガイド付き',
     onRequest: '料金はお問い合わせください',
+    perCar: '1台あたり',
   },
 } as const;
 
@@ -108,7 +111,7 @@ export function RelatedToursBlock({
                   </span>
                   <SaleBadge slug={p.slug} eur={p.priceFrom} />
                   <span className="rt-basis">
-                    {isDay ? t.perPerson : usableBands(p.groupBands) ? t.basisGroupOf8 : t.basis}
+                    {p.priceBasis === 'perCar' ? t.perCar : isDay ? t.perPerson : usableBands(p.groupBands) ? t.basisGroupOf8 : t.basis}
                     {p.guidePriced && t.guide ? `${locale === 'ja' ? '・' : ', '}${t.guide}` : ''}
                   </span>
                 </p>

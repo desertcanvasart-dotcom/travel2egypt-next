@@ -27,6 +27,8 @@ export interface ArticleTour {
   guidePriced?: boolean | null;
   durationDays?: number | null;
   durationHours?: number | null;
+  /** 'perCar' for transfers: the card must not say "per person". */
+  priceBasis?: string | null;
   /** Autoura price per person by group size, this language (1 Dec 2026). */
   groupBands?: Band[] | null;
   heroImage?: { asset?: unknown; alt?: string } | null;
@@ -37,7 +39,7 @@ export const articleTourProjection = (locale: string) => `{
   _id,
   "slug": coalesce(slug[_key=="${locale}"][0].value.current, slug[_key=="en"][0].value.current),
   "title": coalesce(title[_key=="${locale}"][0].value, title[_key=="en"][0].value, ""),
-  type, tourMode, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)}, "groupBands": ${groupBands(locale)}, durationDays, durationHours,
+  type, tourMode, "priceFrom": ${guidePrice(locale)}, "guidePriced": ${guidePriced(locale)}, "groupBands": ${groupBands(locale)}, durationDays, durationHours, priceBasis,
   heroImage{ ..., "alt": coalesce(alt[_key=="${locale}"][0].value, alt[_key=="en"][0].value, "") }
 }`;
 
@@ -46,7 +48,7 @@ export const articleTourProjectionParam = `{
   _id,
   "slug": coalesce(slug[_key==$locale][0].value.current, slug[_key=="en"][0].value.current),
   "title": coalesce(title[_key==$locale][0].value, title[_key=="en"][0].value, ""),
-  type, tourMode, "priceFrom": ${guidePriceParam}, "guidePriced": ${guidePricedParam}, "groupBands": ${groupBandsParam}, durationDays, durationHours,
+  type, tourMode, "priceFrom": ${guidePriceParam}, "guidePriced": ${guidePricedParam}, "groupBands": ${groupBandsParam}, durationDays, durationHours, priceBasis,
   heroImage{ ..., "alt": coalesce(alt[_key==$locale][0].value, alt[_key=="en"][0].value, "") }
 }`;
 

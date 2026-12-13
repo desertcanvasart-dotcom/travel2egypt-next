@@ -22,6 +22,8 @@ import { ArticleSidebar } from '@/components/ArticleSidebar';
 import { ConciergeCTA } from '@/components/ConciergeCTA';
 import { isChatEnabled } from '@/lib/concierge/chatEnabled';
 import { FloatingConcierge } from '@/components/FloatingConcierge';
+import { RelatedToursBlock } from '@/components/related-tours/RelatedToursBlock';
+import { curatedTours, tipToursHeading, travelTipTourSlugs } from '@/lib/curatedTours';
 import {
   ArticleRelatedWeave,
   ArticleFootBand,
@@ -101,7 +103,10 @@ export default async function TravelTipDetailPage({ params }: Props) {
     notFound();
   }
 
-  const [siblings, recentArticles] = await Promise.all([
+  // Tips carry no city and no tour field: the picks come from lib/curatedTours.
+  const tipEnSlug = tip.allSlugs?.find((s) => s._key === 'en')?.current ?? slug;
+  const [endTours, siblings, recentArticles] = await Promise.all([
+    curatedTours(travelTipTourSlugs(tipEnSlug), locale),
     tip.category?._id
       ? client.fetch<Array<{ _id: string; title: string; slug: string; summary?: string }>>(
           siblingTravelTipsQuery(locale as Locale),
@@ -259,7 +264,18 @@ export default async function TravelTipDetailPage({ params }: Props) {
 
       <ArticleRelatedWeave columns={weaveColumns} />
 
-      <ConciergeCTA chatEnabled={isChatEnabled()} variant="compact" contextLabel={t('conciergeAboutTips')} />
+      {/* Priced tours replace the concierge CTA when shown (as on blog articles). */}
+      {endTours.length >= 2 ? (
+        <RelatedToursBlock
+          variant="end"
+          heading={tipToursHeading(locale)}
+          products={endTours}
+          locale={locale}
+          articleSlug={`travel-tips/${slug}`}
+        />
+      ) : (
+        <ConciergeCTA chatEnabled={isChatEnabled()} variant="compact" contextLabel={t('conciergeAboutTips')} />
+      )}
       <ArticleFootBand
         inSeasonLabel={t('footInSeasonLabel')}
         inSeasonBody={t('footInSeasonBody')}
