@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
+import { leadTourUrl } from '@/lib/leads/tour-url';
 import { assertSameOrigin } from '@/lib/http/sameOrigin';
 import { enforceExpensive } from '@/lib/concierge/rateLimit';
 import { hashedIp } from '@/lib/concierge/ipHash';
@@ -116,7 +117,7 @@ export async function POST(req: NextRequest) {
       party: partyLabel(lead),
       budget: lead.budget ? BUDGET_LABELS[lead.budget] : null,
       tour: lead.tourTitle ?? lead.tourSlug,
-      tourUrl: lead.tourSlug ? `${SITE}/${lead.tourSlug}` : null,
+      tourUrl: leadTourUrl(SITE, lead.tourSlug, lead.locale),
       notes: lead.notes,
       pagePath: lead.pagePath,
       utm: lead.utm,

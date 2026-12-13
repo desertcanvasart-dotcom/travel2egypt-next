@@ -36,6 +36,9 @@ async function run() {
   const body = toAutouraLead('T2E-ABC234', lead, { brand: 'travel2egypt', site: 'https://travel2egypt.org', budgetLabel: null, journeyLabel: null });
   eq([body.brand, body.reference, body.email, body.adults, body.children], ['travel2egypt', 'T2E-ABC234', 'jane@example.com', 2, 1], 'body fields');
   eq([body.tour_url, body.page_url, body.estimate], ['https://travel2egypt.org/nile-8', 'https://travel2egypt.org/en/tours/nile-8', '1200 EUR'], 'body urls + estimate');
+  const siteOnly = { brand: 'travel2egypt' as const, site: 'https://travel2egypt.org', budgetLabel: null, journeyLabel: null };
+  eq(toAutouraLead('T2E-ES', { ...lead, locale: 'es', tourSlug: 'ascenso-al-amanecer-al-monte-sinai' }, siteOnly).tour_url, 'https://travel2egypt.org/es/ascenso-al-amanecer-al-monte-sinai', 'Spanish lead keeps /es on the tour link');
+  eq(toAutouraLead('T2E-JA', { ...lead, locale: 'ja', tourSlug: 'shinai-san' }, siteOnly).tour_url, 'https://travel2egypt.org/ja/shinai-san', 'Japanese lead keeps /ja');
   eq([body.landing_page, body.referrer_domain], ['/guide', 'chatgpt.com'], 'first page + referrer');
 
   // A planner route leads the notes, with or without the traveller's own.

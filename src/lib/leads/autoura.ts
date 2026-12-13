@@ -17,6 +17,7 @@
  *
  * Every external dependency is injectable so the test runs offline.
  */
+import { leadTourUrl } from './tour-url';
 import { randomUUID } from 'node:crypto';
 
 import { buildSignedHeaders } from '@/lib/concierge/autoura/sign';
@@ -57,7 +58,7 @@ export function toAutouraLead(
     child_ages: lead.childAges,
     budget: extra.budgetLabel,
     tour_title: lead.tourTitle ?? lead.tourSlug,
-    tour_url: lead.tourSlug ? `${extra.site}/${lead.tourSlug}` : null,
+    tour_url: leadTourUrl(extra.site, lead.tourSlug, lead.locale),
     // Autoura has no route field: it goes first in the notes, which the CRM shows as the message.
     notes: extra.route
       ? [`Route: ${extra.route.text}${extra.route.tours ? `\nTours picked: ${extra.route.tours}` : ''}\n${extra.route.url}`, lead.notes].filter(Boolean).join('\n\n')
