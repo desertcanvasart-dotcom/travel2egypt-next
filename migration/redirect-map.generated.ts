@@ -13,6 +13,21 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/mount-sinai-sunrise-trek-group-day-tour",
+    "destination": "/mount-sinai-and-st-catherine-full-day-tour-from-sharm",
+    "permanent": true
+  },
+  {
+    "source": "/es/ascenso-al-amanecer-al-monte-sinai-y-monasterio-de-santa-catalina",
+    "destination": "/es/de-sharm-el-sheij-al-monte-sinai-y-santa-catalina-dia-completo",
+    "permanent": true
+  },
+  {
+    "source": "/ja/shinai-san-sanraizutorekkingu-sen-go-hyaku-nen-tsuzuku",
+    "destination": "/ja/shinai-no-yoru-to-asa-chojo-no-hinode-to-sono-shita-de-1-500",
+    "permanent": true
+  },
+  {
     "source": "/7-days-luxor-to-aswan-dahabiya-cruise",
     "destination": "/dahabiya-nile-cruise-luxor-to-aswan",
     "permanent": true
@@ -1299,17 +1314,17 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/mount-sinai-sunrise-trek",
-    "destination": "/mount-sinai-sunrise-trek-group-day-tour",
+    "destination": "/mount-sinai-and-st-catherine-full-day-tour-from-sharm",
     "permanent": true
   },
   {
     "source": "/es/ascenso-al-amanecer-del-monte-sinai",
-    "destination": "/es/ascenso-al-amanecer-al-monte-sinai-y-monasterio-de-santa-catalina",
+    "destination": "/es/de-sharm-el-sheij-al-monte-sinai-y-santa-catalina-dia-completo",
     "permanent": true
   },
   {
     "source": "/ja/shinai-san-sanraizutorekku",
-    "destination": "/ja/shinai-san-sanraizutorekkingu-sen-go-hyaku-nen-tsuzuku",
+    "destination": "/ja/shinai-no-yoru-to-asa-chojo-no-hinode-to-sono-shita-de-1-500",
     "permanent": true
   },
   {
@@ -1994,7 +2009,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/mount-sinai-sunrise-trek-group-day-tour",
-    "destination": "/ja/shinai-san-sanraizutorekkingu-sen-go-hyaku-nen-tsuzuku",
+    "destination": "/ja/shinai-no-yoru-to-asa-chojo-no-hinode-to-sono-shita-de-1-500",
     "permanent": true
   },
   {
@@ -6899,7 +6914,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/mount-sinai-sunrise-trek-group-day-tour",
-    "destination": "/es/ascenso-al-amanecer-al-monte-sinai-y-monasterio-de-santa-catalina",
+    "destination": "/es/de-sharm-el-sheij-al-monte-sinai-y-santa-catalina-dia-completo",
     "permanent": true
   },
   {
