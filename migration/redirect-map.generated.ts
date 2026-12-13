@@ -13,6 +13,406 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/arrival-in-kom-ombo",
+    "destination": "/guide/kom-ombo/arrival-in-kom-ombo",
+    "permanent": true
+  },
+  {
+    "source": "/kom-ombo-travel-guide/arrival-in-kom-ombo",
+    "destination": "/guide/kom-ombo/arrival-in-kom-ombo",
+    "permanent": true
+  },
+  {
+    "source": "/kom-ombo-travel-guide/annual-events-in-kom-ombo",
+    "destination": "/guide/kom-ombo/annual-events-in-kom-ombo",
+    "permanent": true
+  },
+  {
+    "source": "/al-fayoum-travel-guide/biahmu",
+    "destination": "/guide/al-fayoum/biahmu",
+    "permanent": true
+  },
+  {
+    "source": "/al-fayoum",
+    "destination": "/guide/al-fayoum",
+    "permanent": true
+  },
+  {
+    "source": "/cairo-travel-guide/mosque-of-al-muayyad-shaykh",
+    "destination": "/wiki/monuments/mosque-of-al-muayyad-shaykh",
+    "permanent": true
+  },
+  {
+    "source": "/cairo-travel-guide/the-hanging-church",
+    "destination": "/wiki/monuments/the-hanging-church",
+    "permanent": true
+  },
+  {
+    "source": "/cairo-travel-guide/mosque-madrassa-of-al-ghouri",
+    "destination": "/wiki/monuments/mosque-madrassa-of-al-ghouri",
+    "permanent": true
+  },
+  {
+    "source": "/cairo-travel-guide/northern-enclosure",
+    "destination": "/guide/cairo/northern-enclosure-of-the-citadel",
+    "permanent": true
+  },
+  {
+    "source": "/history-of-al-quseir",
+    "destination": "/guide/al-quseir/history-of-al-quseir",
+    "permanent": true
+  },
+  {
+    "source": "/qena-travel-guide/the-temple-of-hathor",
+    "destination": "/wiki/monuments/the-temple-of-hathor",
+    "permanent": true
+  },
+  {
+    "source": "/qena-travel-guide/navigating-qena",
+    "destination": "/guide/qena/navigating-qena",
+    "permanent": true
+  },
+  {
+    "source": "/akhmim-travel-guide/only-in-akhmim",
+    "destination": "/guide/akhmim/only-in-akhmim",
+    "permanent": true
+  },
+  {
+    "source": "/beni-suef-guided-tours",
+    "destination": "/guide/beni-suef/beni-suef-guided-tours",
+    "permanent": true
+  },
+  {
+    "source": "/beni-suef-travel-guide/pyramid-of-meidum",
+    "destination": "/guide/beni-suef/pyramid-of-meidum",
+    "permanent": true
+  },
+  {
+    "source": "/best-marsa-alam-tours",
+    "destination": "/guide/marsa-alam/best-marsa-alam-tours",
+    "permanent": true
+  },
+  {
+    "source": "/siwa-oasis-travel-guide/siwa-house-museum",
+    "destination": "/guide/siwa-oasis/siwa-house-museum",
+    "permanent": true
+  },
+  {
+    "source": "/siwa-oasis-travel-guide/temple-of-the-oracle",
+    "destination": "/guide/siwa-oasis/temple-of-the-oracle",
+    "permanent": true
+  },
+  {
+    "source": "/siwa-oasis-travel-guide/siwa-hotel-guide",
+    "destination": "/guide/siwa-oasis/top-hotels-in-siwa-oasis",
+    "permanent": true
+  },
+  {
+    "source": "/giza-travel-guide/tomb-of-general-horemheb",
+    "destination": "/wiki/monuments/tomb-of-general-horemheb",
+    "permanent": true
+  },
+  {
+    "source": "/giza-travel-guide/transport-to-giza",
+    "destination": "/guide/giza/how-to-get-to-giza",
+    "permanent": true
+  },
+  {
+    "source": "/giza-travel-guide/accommodations-shadow",
+    "destination": "/guide/giza/top-hotels-in-giza",
+    "permanent": true
+  },
+  {
+    "source": "/giza-travel-guide/history-pyramids",
+    "destination": "/guide/giza/giza-historical-overview",
+    "permanent": true
+  },
+  {
+    "source": "/tuna-el-gabal",
+    "destination": "/guide/al-minya/tuna-el-gebel",
+    "permanent": true
+  },
+  {
+    "source": "/ismailia-travel-guide/ismailia-flavors",
+    "destination": "/guide/ismailia/ismailia-flavors",
+    "permanent": true
+  },
+  {
+    "source": "/ismailia-travel-guide/taste-of-ismailia",
+    "destination": "/guide/ismailia/ismailia-flavors",
+    "permanent": true
+  },
+  {
+    "source": "/sohag-travel-guide/sohag-hotel-guide",
+    "destination": "/guide/sohag/sohag-hotel-guide",
+    "permanent": true
+  },
+  {
+    "source": "/sohag-travel-guide/accommodation-tradition",
+    "destination": "/guide/sohag/sohag-hotel-guide",
+    "permanent": true
+  },
+  {
+    "source": "/past-narratives-in-dakhla-oasis",
+    "destination": "/guide/dakhla-oasis/history-of-dakhla-oasis",
+    "permanent": true
+  },
+  {
+    "source": "/egypt-travel-guide/edfu/introducing-edfu/history",
+    "destination": "/guide/edfu/edfu-historical-guide",
+    "permanent": true
+  },
+  {
+    "source": "/steigenberger-nile-palace-luxor-hotel",
+    "destination": "/hotels/steigenberger-nile-palace-luxor-hotel",
+    "permanent": true
+  },
+  {
+    "source": "/double-tree-sharks-bay-resort",
+    "destination": "/hotels/double-tree-sharks-bay-resort",
+    "permanent": true
+  },
+  {
+    "source": "/maritim-jolie-ville-kings-island-luxor",
+    "destination": "/hotels/maritim-jolie-ville-kings-island-luxor",
+    "permanent": true
+  },
+  {
+    "source": "/dream-lodge-hotel-siwa-oasis",
+    "destination": "/hotels/dream-lodge-hotel-siwa-oasis",
+    "permanent": true
+  },
+  {
+    "source": "/05-day-river-cruise-from-luxor",
+    "destination": "/5-day-river-cruise-from-luxor",
+    "permanent": true
+  },
+  {
+    "source": "/tours/private-tour-2-day-trip-to-alexandria/private-tour-2-day-trip-to-alexandria-from-cairo",
+    "destination": "/private-tour-2-day-trip-to-alexandria-from-cairo",
+    "permanent": true
+  },
+  {
+    "source": "/a-journey-aboard-the-adelaide-dahabiya",
+    "destination": "/nile-cruises/adelaide-dahabiya",
+    "permanent": true
+  },
+  {
+    "source": "/14-day-egypt-tour-package-from-canada-for-families",
+    "destination": "/14-day-egypt-luxury-family-holiday",
+    "permanent": true
+  },
+  {
+    "source": "/14-day-egypt-tour-package-from-germany-for-families",
+    "destination": "/14-day-egypt-luxury-family-holiday",
+    "permanent": true
+  },
+  {
+    "source": "/10-days-the-eternal-egypt-tour",
+    "destination": "/10-days-egypt-tours",
+    "permanent": true
+  },
+  {
+    "source": "/tours-list-top-search",
+    "destination": "/egypt-travel-packages",
+    "permanent": true
+  },
+  {
+    "source": "/es/convento-de-la-santa-virgen-en-dorunka",
+    "destination": "/es/guide/asyut/el-convento-de-la-santisima-virgen-en-durunka",
+    "permanent": true
+  },
+  {
+    "source": "/es/mejores-tours-en-marsa-alam",
+    "destination": "/es/guide/marsa-alam/mejores-tours-en-marsa-alam",
+    "permanent": true
+  },
+  {
+    "source": "/es/mejores-tours-en-al-fayoum",
+    "destination": "/es/guide/al-fayoum/tours-y-excursiones-en-al-fayoum",
+    "permanent": true
+  },
+  {
+    "source": "/es/abu-simble-en-avion-desde-asuan",
+    "destination": "/es/abu-simbel-en-avion-desde-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/es/todoterreno-de-farafra-a-dakhla",
+    "destination": "/es/guide/farafra/fuera-de-pista-de-farafra-a-dakhla",
+    "permanent": true
+  },
+  {
+    "source": "/es/norias-de-al-fayoum",
+    "destination": "/es/guide/al-fayoum/las-norias-de-al-fayoum",
+    "permanent": true
+  },
+  {
+    "source": "/es/cosas-que-hacer-en-asuan",
+    "destination": "/es/guide/asuan/que-hacer-en-asuan",
+    "permanent": true
+  },
+  {
+    "source": "/es/maritim-jolie-ville-kings-island-luxor",
+    "destination": "/es/hotels/maritim-jolie-ville-kings-island-luxor",
+    "permanent": true
+  },
+  {
+    "source": "/es/waldorf-astoria-el-cairo-heliopolis",
+    "destination": "/es/hotels/the-waldorf-astoria-cairo",
+    "permanent": true
+  },
+  {
+    "source": "/es/historia-de-hurghada",
+    "destination": "/es/guide/hurghada/historia-de-hurghada",
+    "permanent": true
+  },
+  {
+    "source": "/es/qasr-al-farafra",
+    "destination": "/es/guide/farafra/qasr-al-farafra",
+    "permanent": true
+  },
+  {
+    "source": "/es/arrecife-sataya",
+    "destination": "/es/guide/marsa-alam/arrecife-sataya",
+    "permanent": true
+  },
+  {
+    "source": "/es/playa-de-zeytouna",
+    "destination": "/es/guide/el-gouna/zeytuna-beach",
+    "permanent": true
+  },
+  {
+    "source": "/es/guia-de-viaje-de-el-cairo/mezquita-madrasa-de-al-ghouri",
+    "destination": "/es/wiki/monuments/mezquita-madrasa-de-al-ghouri",
+    "permanent": true
+  },
+  {
+    "source": "/es/el-pasado-de-rosetta-rasheed",
+    "destination": "/es/guide/rosetta-rasheed/rosetta-rashid-historia",
+    "permanent": true
+  },
+  {
+    "source": "/es/guia-de-viaje-de-al-minya",
+    "destination": "/es/guide/al-minya",
+    "permanent": true
+  },
+  {
+    "source": "/es/guia-de-viaje-de-ismailia",
+    "destination": "/es/guide/ismailia",
+    "permanent": true
+  },
+  {
+    "source": "/es/5-dias-a-el-cairo-y-alejandria",
+    "destination": "/es/blog/escapada-a-el-cairo-y-alejandria-un-viaje-de-5-dias-a-traves-de-los-tesoros-de-egipto",
+    "permanent": true
+  },
+  {
+    "source": "/es/el-desierto-blanco-y-wadi-al-hittan",
+    "destination": "/es/desierto-blanco-y-wadi-al-hitan-en-cuatro-dias-del-fayum-a-bahariya",
+    "permanent": true
+  },
+  {
+    "source": "/es/como-moverse-por-safaga",
+    "destination": "/es/guide/safaga/como-moverse-por-safaga",
+    "permanent": true
+  },
+  {
+    "source": "/ja/マルサ・アラムのおすすめツアー",
+    "destination": "/ja/guide/marusa-aramu/marusaaramu-no-osusume-tsua",
+    "permanent": true
+  },
+  {
+    "source": "/ja/マルサ・アラムの町",
+    "destination": "/ja/guide/marusa-aramu/marusaaramu-no-machi",
+    "permanent": true
+  },
+  {
+    "source": "/ja/カラードキャニオン",
+    "destination": "/ja/guide/dahabu/karado-kyanion",
+    "permanent": true
+  },
+  {
+    "source": "/ja/サタイア・リーフ",
+    "destination": "/ja/guide/marusa-aramu/satayarifu",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ザイトゥーナ・ビーチ",
+    "destination": "/ja/guide/eru-gu-na/zeitunabichi",
+    "permanent": true
+  },
+  {
+    "source": "/ja/カイロへの行き方",
+    "destination": "/ja/guide/kairo/kairo-e-no-iki-kata",
+    "permanent": true
+  },
+  {
+    "source": "/ja/アル・ハキム・モスク",
+    "destination": "/ja/wiki/monuments/アル・ハキム・モスク",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ナブク国立公園",
+    "destination": "/ja/guide/sharumu-eru-sheiku/nabuku-hogo-ku",
+    "permanent": true
+  },
+  {
+    "source": "/ja/モーセ山",
+    "destination": "/ja/guide/sei-katarina/sei-katarina-san",
+    "permanent": true
+  },
+  {
+    "source": "/ja/guide/kairo/hanginguchachi",
+    "destination": "/ja/guide/kairo/hanginguchachi-aru-muarraka-kyokai",
+    "permanent": true
+  },
+  {
+    "source": "/ja/シャルム・エル・シェイク旅行ガイド",
+    "destination": "/ja/guide/sharumu-eru-sheiku",
+    "permanent": true
+  },
+  {
+    "source": "/ja/イズマイリア旅行ガイド",
+    "destination": "/ja/guide/izumairia",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ロゼッタ・ラシードの観光名所",
+    "destination": "/ja/guide/rashido",
+    "permanent": true
+  },
+  {
+    "source": "/ja/スエズ旅行ガイド/スエズでのツアー",
+    "destination": "/ja/guide/suezu/suezu-no-tsua-to-moderu-kosu",
+    "permanent": true
+  },
+  {
+    "source": "/ja/アル・ファイユームのおすすめツアー",
+    "destination": "/ja/guide/aru-faiyumu/faiyumu-no-tsua-to-sho-ryoko",
+    "permanent": true
+  },
+  {
+    "source": "/ja/ベスト12日間エジプト旅行プラン",
+    "destination": "/ja/blog/12-nichikan-no-ejiputo-ryotei",
+    "permanent": true
+  },
+  {
+    "source": "/ja/忘れられないエジプトの旅：10日間ツアー",
+    "destination": "/ja/ejiputo-10-nichikan-no-tsua",
+    "permanent": true
+  },
+  {
+    "source": "/ja/10日間のエジプトツアー",
+    "destination": "/ja/ejiputo-10-nichikan-no-tsua",
+    "permanent": true
+  },
+  {
+    "source": "/ja/トルコ発-エジプトツアー",
+    "destination": "/ja/ejiputo-ryoko-pakkeeji",
+    "permanent": true
+  },
+  {
     "source": "/ja/なぜ私たちを選ぶのか？",
     "destination": "/ja/about",
     "permanent": true
