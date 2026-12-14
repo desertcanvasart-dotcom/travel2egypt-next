@@ -32,6 +32,8 @@ import { extractHeadings, readingTimeMinutes } from '@/lib/portable-text';
 import { fetchTranslationSlugs } from '@/sanity/lib/translations';
 import { buildMetadata } from '@/lib/seo';
 import { JsonLd } from '@/components/JsonLd';
+import { PageVideo } from '@/components/video/PageVideo';
+import type { PageVideoData } from '@/lib/video';
 import {
   buildArticleSchema,
   buildBreadcrumbList,
@@ -115,6 +117,7 @@ interface ArticleDoc {
   inlineHeading?: string;
   endHeading?: string;
   relatedCityIds?: string[];
+  video?: PageVideoData;
   publishedAt?: string;
   updatedAt?: string;
   /** Structured FAQ (per-language doc → plain question, Portable Text answer). */
@@ -441,6 +444,9 @@ export default async function ArticlePage({ params }: Props) {
           />
 
           <div className="min-w-0">
+            <div className="max-w-[680px]">
+              <PageVideo video={article.video} pageTitle={article.title} description={article.deck} image={article.heroImage} />
+            </div>
             {article.body ? (
               <div
                 className={`prose-editorial max-w-[680px] ${dropCap ? 'article-dropcap' : ''}`}

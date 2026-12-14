@@ -1479,6 +1479,8 @@ export const articleBySlugQuery = groq`
     inlineAfterHeading,
     inlineHeading,
     endHeading,
+    // Per-language doc: the link and title are plain text.
+    video{ url, title, uploadDate, durationSeconds },
     "relatedCityIds": relatedCities[]._ref,
     "body": body[]{
       ...,
