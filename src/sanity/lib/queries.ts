@@ -345,6 +345,12 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     "themeLanding": *[_type == "tourLanding" && themeRef._ref == ^.theme._ref][0]{
       "slug": ${localizedSlug('slug', locale)}
     },
+    // The duration page that lists this tour (4-day, 7-day, 10-day, 2-week).
+    // Locale-strict: none when the page has no version in this language.
+    "durationLanding": *[_type == "tourLanding" && _id in ["tourLanding.4-days-egypt-tours", "tourLanding.7-days-egypt-tours", "tourLanding.10-days-egypt-tours", "tourLanding.14-days-egypt-tours"] && references(^._id) && defined(slug[_key == "${locale}"][0].value.current)][0]{
+      "slug": slug[_key == "${locale}"][0].value.current,
+      "title": title[_key == "${locale}"][0].value
+    },
     "highlights": coalesce(
       highlights[_key == "${locale}"][0].value,
       highlights[_key == "en"][0].value
