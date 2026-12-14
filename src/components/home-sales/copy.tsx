@@ -229,7 +229,7 @@ const EN: HomeCopy = {
     intro: 'Five-star cruise ships or small sailing dahabiyas. We only sell the boats we would put our own families on.',
     rows: { what: 'What it is', nights: 'Nights', bestFor: 'Best for', from: 'Starting at' },
     ship: { name: 'Nile cruise', what: 'A five-star ship with a pool', nights: '3 or 4', bestFor: 'A first visit, families, value', compare: 'Compare cruise ships →' },
-    dahabiya: { name: 'Dahabiya', what: 'A small sailing boat with only a few cabins', nights: '4 to 7', bestFor: 'Quiet, slow travel, couples', compare: 'Compare dahabiyas →' },
+    dahabiya: { name: 'Dahabiya', what: 'A small sailing boat with only a few cabins', nights: '5 or 6', bestFor: 'Quiet, slow travel, couples', compare: 'Compare dahabiyas →' },
     shipFrom: (p, d) => (
       <>
         <strong>from {p}</strong>
@@ -399,7 +399,7 @@ const ES: HomeCopy = {
     dahabiya: {
       name: 'Dahabiya',
       what: 'Un pequeño velero con pocas cabinas',
-      nights: 'De 4 a 7',
+      nights: '5 o 6',
       bestFor: 'Viajar despacio y en calma, parejas',
       compare: 'Comparar dahabiyas →',
     },
@@ -588,7 +588,7 @@ const JA: HomeCopy = {
     dahabiya: {
       name: 'ダハビーヤ',
       what: '客室数の少ない小さな帆船',
-      nights: '4〜7泊',
+      nights: '5泊または6泊',
       bestFor: '静かにゆっくり旅したい方、カップル',
       compare: 'ダハビーヤを比較する →',
     },
