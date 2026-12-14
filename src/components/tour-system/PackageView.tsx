@@ -1,3 +1,5 @@
+import { PageVideo } from '@/components/video/PageVideo';
+import type { PageVideoData } from '@/lib/video';
 import { getTranslations } from 'next-intl/server';
 import { StickyBarProduct } from '@/components/leads/LeadProvider';
 import { getAccreditations, iataItem, licenceShort } from '@/lib/accreditations';
@@ -537,6 +539,7 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
           </div>
 
           <div className="pdp-main">
+            <PageVideo video={(tour as { video?: PageVideoData }).video} pageTitle={tour.title} description={tour.summary} image={tour.heroImage} />
             {!itinFormat && (
               <ProductFactsBlock locale={locale} included={included} excluded={notIncluded} />
             )}

@@ -1913,5 +1913,9 @@
     "couponPeak": "This code doesn't apply on peak-season dates.",
     "couponUnavailable": "We couldn't check the code just now. Send your enquiry anyway: we'll check it for you.",
     "couponTooMany": "Too many tries. Please try again later."
+  },
+  "video": {
+      "play": "Play video: {title}",
+      "note": "Plays from YouTube when you press play."
   }
 }

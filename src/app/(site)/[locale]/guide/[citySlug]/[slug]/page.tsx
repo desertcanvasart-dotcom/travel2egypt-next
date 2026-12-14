@@ -11,6 +11,8 @@ import '@/styles/price-manifest.css';
 import { buildMetadata, pathByLocaleFromParentAndSlug } from '@/lib/seo';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { JsonLd } from '@/components/JsonLd';
+import { PageVideo } from '@/components/video/PageVideo';
+import type { PageVideoData } from '@/lib/video';
 import ClimateSignature from '@/components/climate/ClimateSignature';
 import { splitClimateRegion } from '@/components/climate/splitClimateRegion';
 import { climateData } from '@/data/climate';
@@ -328,6 +330,7 @@ export default async function GuideArticlePage({ params }: Props) {
                 hero (it opens the page with its own visual); otherwise it sits above
                 the photo (design review #7, 19 Nov 2026). */}
             {climateHero && articleHead}
+            <PageVideo video={(article as { video?: PageVideoData }).video} pageTitle={article.title} description={article.summary} image={article.heroImage} />
             {(() => {
               // Rewritten weather page: inject the ruled inline climate
               // signature at the marker's position, dropping the marker block.

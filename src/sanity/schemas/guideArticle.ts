@@ -1,5 +1,6 @@
 import { defineField, defineType } from 'sanity';
 import { relatedToursFields } from './_relatedTours';
+import { videoField } from './_video';
 import { DocumentTextIcon } from '@sanity/icons';
 
 import {
@@ -226,6 +227,7 @@ export const guideArticleSchema = defineType({
       group: 'content',
       description: 'The one-line intro under the H1. Falls back to the summary when empty.',
     }),
+    videoField({ group: 'media' }),
     ...relatedToursFields({ localized: true, group: 'tours' }),
     migrationField(),
   ],
