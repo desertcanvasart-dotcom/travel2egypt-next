@@ -13,6 +13,11 @@ export interface LeadRow {
   referrer_domain?: string | null;
   page_path?: string | null;
   is_test?: boolean | null;
+  utm_source?: string | null;
+  utm_medium?: string | null;
+  utm_campaign?: string | null;
+  /** Raw tags as sent by the form; holds `gclid` (Google Ads click ID) when present. */
+  utm?: Record<string, string> | null;
 }
 
 export type Section = 'home' | 'product' | 'hub' | 'journey' | 'guide' | 'blog' | 'plan' | 'other';
@@ -151,4 +156,76 @@ export function toCsv(blocks: Array<{ dimension: string; header: string[]; rows:
     lines.push('');
   }
   return lines.join('\n');
+}
+
+// ── Enquiries by source (measurement check, 14 Dec 2026) ───────────────────
+// Google Analytics only reports visitors who accept cookies (about 1 in 6
+// enquiries), so the channel view is built from the site's own records.
+
+export const CHANNEL_DIRECT = 'Direct or not recorded';
+
+const AI = /(^|\.)(chatgpt\.com|openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com)$/;
+const SOCIAL = /(^|\.)(facebook\.com|instagram\.com|t\.co|x\.com|twitter\.com|youtube\.com|tiktok\.com|pinterest\.[a-z.]+|linkedin\.com|reddit\.com)$/;
+const OTHER_SEARCH = /(^|\.)(duckduckgo\.com|search\.brave\.com|ecosia\.org|yandex\.[a-z.]+|baidu\.com|naver\.com|docomo\.ne\.jp|startpage\.com|qwant\.com)$/;
+
+/** A referrer domain → its channel. Pure. */
+export function channelOfDomain(domain: string | null | undefined): string {
+  const d = (domain ?? '').trim().toLowerCase();
+  if (!d || d.startsWith('(')) return CHANNEL_DIRECT;
+  if (AI.test(d) || d === 'openai') return 'AI assistants';
+  if (/(^|\.)google\.[a-z.]+$/.test(d) || d.startsWith('com.google.')) return 'Google search';
+  if (/(^|\.)bing\.com$/.test(d)) return 'Bing';
+  if (/yahoo\./.test(d)) return 'Yahoo';
+  if (OTHER_SEARCH.test(d)) return 'Other search';
+  if (SOCIAL.test(d)) return 'Social';
+  return 'Other sites';
+}
+
+/** True when the enquiry came from a paid click (Google Ads click ID, or a paid medium tag). */
+export function isPaidLead(l: LeadRow): boolean {
+  if (l.utm?.gclid) return true;
+  return /^(cpc|ppc|paid|paidsearch|paid_search|display|paid_social)$/i.test((l.utm_medium ?? l.utm?.utm_medium ?? '').trim());
+}
+
+/** An enquiry → its channel: paid first, then a campaign tag's source, then the referrer. */
+export function channelOfLead(l: LeadRow): string {
+  const src = (l.utm_source ?? l.utm?.utm_source ?? '').trim().toLowerCase();
+  if (isPaidLead(l)) return l.utm?.gclid || src === 'google' || !src ? 'Google Ads' : `Paid: ${src}`;
+  if (src) {
+    const viaTag = channelOfDomain(src.includes('.') ? src : `${src}.com`);
+    if (viaTag !== 'Other sites') return viaTag;
+  }
+  return channelOfDomain(l.referrer_domain);
+}
+
+/**
+ * Arrivals and enquiries per channel. Arrivals are first page views that
+ * carried an outside referrer; direct visits cannot be told from moves inside
+ * the site, so that row shows no arrivals and no rate. Paid clicks arrive
+ * with a search referrer, so their arrivals sit in that search row.
+ */
+export function ratesByChannel(viewsByReferrer: Count[], leads: LeadRow[]): PageRate[] {
+  const arrivals = new Map<string, number>();
+  for (const v of viewsByReferrer) {
+    const c = channelOfDomain(v.key);
+    if (c === CHANNEL_DIRECT) continue;
+    arrivals.set(c, (arrivals.get(c) ?? 0) + v.count);
+  }
+  const enquiries = new Map(countBy(leads, channelOfLead).map((c) => [c.key, c.count]));
+  const keys = new Set([...arrivals.keys(), ...enquiries.keys()]);
+  return [...keys]
+    .map((key) => {
+      const views = arrivals.get(key) ?? 0;
+      const n = enquiries.get(key) ?? 0;
+      return { key, views, leads: n, rate: views ? Math.round((n / views) * 10000) / 100 : 0 };
+    })
+    .sort((a, b) => b.leads - a.leads || b.views - a.views);
+}
+
+/** Enquiries that carried a campaign tag, as "source / medium / campaign". */
+export function leadsByCampaign(leads: LeadRow[]): Count[] {
+  const tagged = leads.filter((l) => (l.utm_source ?? l.utm?.utm_source) || l.utm?.gclid);
+  return countBy(tagged, (l) =>
+    [l.utm_source ?? l.utm?.utm_source ?? (l.utm?.gclid ? 'google' : ''), l.utm_medium ?? l.utm?.utm_medium ?? (l.utm?.gclid ? 'cpc' : '(no medium)'), l.utm_campaign ?? l.utm?.utm_campaign ?? '(no campaign)'].join(' / '),
+  );
 }

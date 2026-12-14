@@ -35,6 +35,8 @@ export async function GET(req: NextRequest) {
     counts('leads_by_journey', r.byJourney),
     counts('leads_by_locale', r.byLocale),
     counts('leads_by_referrer_domain', r.byReferrer),
+    { dimension: 'enquiries_by_channel', header: ['key', 'arrivals', 'enquiries', 'enquiries_per_100_arrivals'], rows: r.byChannel.map((x) => [x.key, x.views, x.leads, x.rate]) },
+    counts('enquiries_by_campaign', r.byCampaign),
     counts('views_per_week', r.views.perWeek),
     counts('views_by_page', r.views.topPages.map((p) => ({ key: p.path, count: p.views }))),
     counts('views_by_referrer_domain', r.views.byReferrer),
