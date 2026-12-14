@@ -8,6 +8,9 @@ import { productsBySlugs } from '@/lib/curatedTours';
 import { TRANSFER_GROUPS, TRANSFERS_HUB_PATH, type Kind } from '@/lib/transfersHub';
 import { buildBreadcrumbList, buildItemListSchema } from '@/lib/structured-data';
 import { JsonLd } from '@/components/JsonLd';
+import { PageVideo } from '@/components/video/PageVideo';
+import { videoProjection, type PageVideoData } from '@/lib/video';
+import { client } from '@/sanity/lib/client';
 import { Price } from '@/components/Price';
 import { LeadButton } from '@/components/leads/LeadProvider';
 
@@ -43,6 +46,11 @@ export default async function EgyptPrivateTransfersPage({ params }: { params: Pr
 
   const products = await productsBySlugs(GROUPS.flatMap((g) => g.rows.map((r) => r.slug)), locale);
   const bySlug = new Map(products.map((p) => [p.enSlug, p]));
+  // Optional page video: set in Site settings; the cover is the first transfer's photo.
+  const hubVideo: { video?: PageVideoData; poster?: unknown } | null = await client.fetch(
+    `*[_type == "siteSettings"][0]{ ${videoProjection(locale, 'transfersVideo')}, "poster": *[_type == "tour" && slug[_key == "en"][0].value.current == $first][0].heroImage }`,
+    { first: GROUPS[0].rows[0].slug },
+  );
   const [fromBefore, fromAfter] = (t.raw('from') as string).split('{price}') as [string, string];
 
   const time = (hours?: number | null, kind?: Kind) => {
@@ -97,6 +105,8 @@ export default async function EgyptPrivateTransfersPage({ params }: { params: Pr
           </div>
         </header>
       </div>
+
+      <PageVideo video={hubVideo?.video} pageTitle={t('title')} description={t('metaDescription')} image={hubVideo?.poster} wrapClassName="t2e-wrap video-slot-wrap" />
 
       {groups.map((g, gi) => (
         <section className="tf-sec" key={g.key} aria-labelledby={`h-tf-${g.key}`}>

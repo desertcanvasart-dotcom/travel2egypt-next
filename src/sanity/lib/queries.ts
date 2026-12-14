@@ -2310,6 +2310,7 @@ export const tourLandingBySlugQuery = (locale: Locale) => groq`
     "title": ${localizedField('title', locale)},
     "slug": ${localizedSlug('slug', locale)},
     "summary": ${localizedField('summary', locale)},
+    ${videoProjection(locale)},
     "intro": ${portableTextBodyProjection('intro', locale)},
     "faq": faq[]{
       _key,

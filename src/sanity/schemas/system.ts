@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity';
+import { videoField } from './_video';
 import {
   StarIcon,
   CogIcon,
@@ -176,6 +177,12 @@ export const siteSettingsSchema = defineType({
       description: 'The "Final Word" paragraphs. Separate paragraphs with a blank line; the last renders italic/gold. Localized; es/ja fall back to EN.',
       type: 'internationalizedArrayText',
       group: 'guide',
+    }),
+    videoField({
+      name: 'transfersVideo',
+      title: 'Private transfers page: video',
+      group: 'identity',
+      description: 'Optional. Shown on /egypt-private-transfers, above the tables. Nothing loads from YouTube until the visitor presses play.',
     }),
     defineField({
       name: 'siteName',
