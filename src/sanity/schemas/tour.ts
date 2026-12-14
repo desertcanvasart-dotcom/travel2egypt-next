@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity';
+import { videoField } from './_video';
 import { CalendarIcon, EarthGlobeIcon } from '@sanity/icons';
 
 import {
@@ -721,6 +722,7 @@ export const tourSchema = defineType({
       type: 'localizedImage',
       group: 'media',
     }),
+    videoField({ group: 'media' }),
     defineField({
       name: 'gallery',
       title: 'Gallery',

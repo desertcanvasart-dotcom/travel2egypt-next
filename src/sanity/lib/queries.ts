@@ -10,6 +10,7 @@
  */
 
 import { groq } from 'next-sanity';
+import { videoProjection } from '@/lib/video';
 import { pickedToursProjection, pickedToursProjectionParam } from '@/lib/articleTours';
 
 import type { Locale } from '@/i18n/routing';
@@ -176,6 +177,7 @@ export const guideArticleBySlugQuery = (locale: Locale) => groq`
     "inlineAfterHeading": ${localizedField('inlineAfterHeading', locale)},
     "inlineHeading": ${localizedField('inlineHeading', locale)},
     "endHeading": ${localizedField('endHeading', locale)},
+    ${videoProjection(locale)},
     "body": ${portableTextBodyProjection('body', locale)},
     heroImage{
       ...,
@@ -338,6 +340,7 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     "sawaUrl": select(tourMode == "group" => sawaUrl),
     // Live prices from Autoura (price calculator; read only when PRICE_FORM_ENABLED).
     autouraSlug,
+    ${videoProjection(locale)},
     "body": ${portableTextBodyProjection('body', locale)},
     // Locale-strict: no English fallback, so a language without its own
     // practical information shows none rather than English text.

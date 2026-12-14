@@ -1913,5 +1913,9 @@
     "couponPeak": "Este código no se aplica en fechas de temporada alta.",
     "couponUnavailable": "No hemos podido comprobar el código ahora. Envía tu consulta de todos modos: lo comprobaremos nosotros.",
     "couponTooMany": "Demasiados intentos. Inténtalo más tarde."
+  },
+  "video": {
+      "play": "Reproducir vídeo: {title}",
+      "note": "Se carga desde YouTube al pulsar reproducir."
   }
 }

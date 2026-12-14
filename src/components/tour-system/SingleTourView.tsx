@@ -1,3 +1,5 @@
+import { PageVideo } from '@/components/video/PageVideo';
+import type { PageVideoData } from '@/lib/video';
 import { getTranslations } from 'next-intl/server';
 import { isTransferHubProduct, TRANSFERS_HUB_PATH } from '@/lib/transfersHub';
 import { StickyBarProduct } from '@/components/leads/LeadProvider';
@@ -374,6 +376,7 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
           </div>
 
           <div className="pdp-main">
+            <PageVideo video={(tour as { video?: PageVideoData }).video} pageTitle={tour.title} description={tour.summary} image={tour.heroImage} />
             {!dayFormat && <ProductFactsBlock locale={locale} included={included} excluded={notIncluded} />}
 
             <article className="body">
