@@ -117,3 +117,14 @@ export async function curatedTours(slugs: string[], locale: string): Promise<Art
   const out = slugs.map((s) => bySlug.get(s)).filter((p): p is ArticleTour => Boolean(p && p.slug));
   return out.length >= 2 ? out.slice(0, 3) : [];
 }
+
+/** Every product for these EN slugs, in the given order (no minimum, no cap). */
+export async function productsBySlugs(slugs: string[], locale: string): Promise<Array<ArticleTour & { enSlug: string }>> {
+  if (!slugs.length) return [];
+  const rows = await sharedFetch<Array<{ enSlug?: string; p: ArticleTour }>>(curatedToursQuery, { slugs, locale });
+  const bySlug = new Map((rows ?? []).map((r) => [r.enSlug, r.p]));
+  return slugs.flatMap((s) => {
+    const p = bySlug.get(s);
+    return p && p.slug ? [{ ...p, enSlug: s }] : [];
+  });
+}

@@ -103,3 +103,20 @@
 .lvl-sales .btn-outline.btn-solid:hover { background: var(--black); border-color: var(--black); }
 .lvl-sg .sg-facts { margin-top: 10px; display: grid; gap: 2px; font-family: var(--ui); font-size: 13.5px; line-height: 1.45; color: var(--navy); }
 .lvl-sg .sg-size { color: var(--navy-mute); }
+
+/* Private transfers comparison page: one plain table per kind of transfer. */
+.lvl-hub .tf-sec { padding: 48px 0 24px; }
+.lvl-hub .tf-sec:last-of-type { padding-bottom: 88px; }
+.lvl-hub .tf-table { width: 100%; border-collapse: collapse; border-top: 1px solid var(--rule); }
+.lvl-hub .tf-table th { text-align: left; font-family: var(--ui); font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft, #6b6257); padding: 14px 16px 12px 0; border-bottom: 1px solid var(--rule); }
+.lvl-hub .tf-table td { padding: 18px 16px 18px 0; border-bottom: 1px solid var(--rule); vertical-align: top; font-size: 15px; line-height: 1.45; }
+.lvl-hub .tf-table td:first-child a { font-family: var(--display, inherit); font-size: 19px; line-height: 1.25; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.lvl-hub .tf-table .tf-price { white-space: nowrap; font-weight: 500; }
+.lvl-hub .tf-table .tf-price small { display: block; font-weight: 400; font-size: 12px; opacity: .75; }
+.lvl-hub .tf-note { max-width: 62ch; margin: 18px 0 0; font-size: 14px; line-height: 1.55; opacity: .85; }
+@media (max-width: 720px) {
+  .lvl-hub .tf-table thead { display: none; }
+  .lvl-hub .tf-table tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .lvl-hub .tf-table td { display: block; padding: 2px 0; border: 0; }
+  .lvl-hub .tf-table td[data-label]::before { content: attr(data-label) ": "; font-size: 12px; opacity: .7; }
+}

@@ -79,6 +79,8 @@ export const routing = defineRouting({
     '/wiki': '/wiki',
     '/your-name-in-hieroglyphs': '/your-name-in-hieroglyphs',
     '/distance-between-egyptian-cities': '/distance-between-egyptian-cities',
+    // Private transfers comparison page (audit, 14 Dec 2026).
+    '/egypt-private-transfers': '/egypt-private-transfers',
     '/hotel-grade-concept': '/hotel-grade-concept',
     '/responsible-travel': '/responsible-travel',
     // Journey (traveller-type) pages — the ONE deliberate exception to the

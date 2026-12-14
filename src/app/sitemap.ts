@@ -79,6 +79,7 @@ const STATIC_PATHS: Array<{ path: string; priority?: number; /** Default: every 
   { path: '/group-departures', priority: 0.8 },
   { path: '/private-day-tours', priority: 0.9 },
   { path: '/group-day-tours', priority: 0.9 },
+  { path: '/egypt-private-transfers', priority: 0.8 },
   { path: '/guide', priority: 0.9 },
   // /wiki redirects to /wiki/monuments in v1 (session 31 surgical defer);
   // surface the live landing directly so search engines index that URL.
