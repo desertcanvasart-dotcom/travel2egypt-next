@@ -22,8 +22,11 @@ import { lintText } from './content-lint/index.mjs';
 import { figures } from './content-lint/numeric-gate.mjs';
 
 const APPLY = process.argv.includes('--apply');
-const COPY = 'docs/pain-point-corrections-copy-2026-12-15.md';
-const DELETE_DRAFTS = ['drafts.wp-page-60931'];
+// --copy <file> picks another locked file in the same format (e.g. docs/pain-point-health-fix-copy-2026-12-15.md).
+const ci = process.argv.indexOf('--copy');
+const COPY = ci > -1 ? process.argv[ci + 1] : 'docs/pain-point-corrections-copy-2026-12-15.md';
+// The stale-draft deletion belongs to the first locked file only.
+const DELETE_DRAFTS = COPY === 'docs/pain-point-corrections-copy-2026-12-15.md' ? ['drafts.wp-page-60931'] : [];
 const LANG = { English: 'en', Spanish: 'es', Japanese: 'ja' };
 
 const locked = fs.readFileSync(COPY, 'utf8');
@@ -161,7 +164,7 @@ if (!APPLY) { console.log('DRY RUN — nothing written. Re-run with --apply afte
 
 // ---------- 5. Rollback first (Gate D), then one transaction ----------
 const ts = new Date().toISOString().replace(/[:.]/g, '-');
-const rb = `migration/rollback/pain-point-corrections.before.${ts}.json`;
+const rb = `migration/rollback/${COPY.split('/').pop().replace(/-copy-.*$/, '')}.before.${ts}.json`;
 fs.writeFileSync(rb, JSON.stringify(Object.fromEntries([...touched, ...toDelete].map((id) => [id, docs[id]])), null, 1));
 console.log(`rollback written: ${rb}`);
 
