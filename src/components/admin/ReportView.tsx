@@ -32,6 +32,7 @@ export function ReportView({ report: r, csvHref }: { report: Report; csvHref: st
         </label>
         <button type="submit" className="rounded bg-night px-4 py-1.5 text-white">Apply</button>
         <a href={csvHref} className="ml-auto underline">Download CSV</a>
+        <a href="/api/admin/ads-conversions" className="underline" title="Enquiries from Google Ads clicks, last 90 days, in the format Google Ads imports">Google Ads upload file</a>
       </form>
 
       {r.notes.length > 0 && (
