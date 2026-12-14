@@ -1,5 +1,6 @@
 import { defineField, defineType } from 'sanity';
 import { relatedToursFields } from './_relatedTours';
+import { videoField } from './_video';
 import { ComposeIcon } from '@sanity/icons';
 
 import { MIGRATION_GROUP, migrationField } from './_helpers';
@@ -264,6 +265,7 @@ export const articleSchema = defineType({
         }),
       ],
     }),
+    videoField({ group: 'media', localized: false }),
     ...relatedToursFields({ localized: false, group: 'tours' }),
     migrationField(),
   ],

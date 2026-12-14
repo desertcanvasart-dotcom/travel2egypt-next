@@ -3,10 +3,13 @@ import { youtubeIdOf } from '../../lib/youtubeId';
 
 /**
  * Optional page video (traffic audit step 5, 14 Dec 2026). One YouTube link
- * per language; a language without its own link shows the English one. The
+ * per language; a language without its own link shows the English one.
+ * `localized: false` is for blog articles, which are one document per
+ * language, so the link and title are plain text. The
  * page loads nothing from YouTube until the visitor presses play.
  */
-export function videoField({ group }: { group?: string } = {}) {
+export function videoField({ group, localized = true }: { group?: string; localized?: boolean } = {}) {
+  const str = localized ? 'internationalizedArrayString' : 'string';
   return defineField({
     name: 'video',
     title: 'Video',
@@ -19,19 +22,21 @@ export function videoField({ group }: { group?: string } = {}) {
       defineField({
         name: 'url',
         title: 'YouTube link',
-        type: 'internationalizedArrayString',
-        description:
-          'Paste the YouTube link. English is used for every language that has no link of its own.',
+        type: str,
+        description: localized
+          ? 'Paste the YouTube link. English is used for every language that has no link of its own.'
+          : 'Paste the YouTube link. It shows on this article only; set it on each language version that should carry it.',
         validation: (r) =>
-          r.custom((rows: Array<{ value?: string }> | undefined) => {
-            const bad = (rows ?? []).find((x) => x?.value && !youtubeIdOf(x.value));
+          r.custom((v: Array<{ value?: string }> | string | undefined) => {
+            const rows = typeof v === 'string' ? [{ value: v }] : (v ?? []);
+            const bad = rows.find((x) => x?.value && !youtubeIdOf(x.value));
             return bad ? 'Not a YouTube video link' : true;
           }),
       }),
       defineField({
         name: 'title',
         title: 'Video title',
-        type: 'internationalizedArrayString',
+        type: str,
         description: 'Optional. Empty = the page title.',
       }),
       defineField({
