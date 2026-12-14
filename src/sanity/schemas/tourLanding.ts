@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity';
+import { videoField } from './_video';
 import { FolderIcon } from '@sanity/icons';
 
 import {
@@ -161,6 +162,7 @@ export const tourLandingSchema = defineType({
     landingJournalField,
 
     // ── Media ────────────────────────────────────────────────────
+    videoField({ group: 'media' }),
     defineField({
       name: 'heroImage',
       title: 'Hero image',

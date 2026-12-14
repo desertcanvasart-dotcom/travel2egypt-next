@@ -8,15 +8,20 @@ import { youtubeIdOf } from '../../lib/youtubeId';
  * language, so the link and title are plain text. The
  * page loads nothing from YouTube until the visitor presses play.
  */
-export function videoField({ group, localized = true }: { group?: string; localized?: boolean } = {}) {
+export function videoField({
+  group,
+  localized = true,
+  name = 'video',
+  title = 'Video',
+  description = 'Optional. Shown near the top of the page, under the photo. Nothing loads from YouTube until the visitor presses play.',
+}: { group?: string; localized?: boolean; name?: string; title?: string; description?: string } = {}) {
   const str = localized ? 'internationalizedArrayString' : 'string';
   return defineField({
-    name: 'video',
-    title: 'Video',
+    name,
+    title,
     type: 'object',
     group,
-    description:
-      'Optional. Shown near the top of the page, under the photo. Nothing loads from YouTube until the visitor presses play.',
+    description,
     options: { collapsible: true, collapsed: true },
     fields: [
       defineField({

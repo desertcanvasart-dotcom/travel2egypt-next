@@ -1,3 +1,5 @@
+import { PageVideo } from '@/components/video/PageVideo';
+import type { PageVideoData } from '@/lib/video';
 import { getTranslations } from 'next-intl/server';
 
 import { Link } from '@/i18n/navigation';
@@ -233,6 +235,7 @@ export async function SubcategoryView({ doc, locale }: { doc: SubcategoryDoc; lo
           </div>
         </div>
       </header>
+      <PageVideo video={(doc as { video?: PageVideoData }).video} pageTitle={doc.title} description={doc.summary} image={heroImage} wrapClassName="t2e-wrap video-slot-wrap" />
       <div className="theme-band">
         <div className="t2e-wrap">
           {!dekInHero && dek && <p className="theme-dek-below">{dek}</p>}

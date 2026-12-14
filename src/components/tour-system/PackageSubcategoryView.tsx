@@ -1,3 +1,5 @@
+import { PageVideo } from '@/components/video/PageVideo';
+import type { PageVideoData } from '@/lib/video';
 import { getTranslations } from 'next-intl/server';
 
 import { Link } from '@/i18n/navigation';
@@ -239,6 +241,7 @@ export async function PackageSubcategoryView({
       </div>
 
       <main>
+        <PageVideo video={(doc as { video?: PageVideoData }).video} pageTitle={doc.title} description={(doc as { summary?: string }).summary} image={heroImage?.asset ? heroImage : packages.find((x) => x.heroImage?.asset)?.heroImage} wrapClassName="t2e-wrap video-slot-wrap" />
         {(doc.intro || doc.editorByline?.heading) && (
           <section className="editorial">
             <div className="t2e-wrap intro-grid">

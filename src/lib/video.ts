@@ -8,7 +8,7 @@ export type PageVideoData = {
 } | null | undefined;
 
 /** GROQ projection: own-language link, else the English one; title is own-language only. */
-export const videoProjection = (locale: string) => `"video": video{
+export const videoProjection = (locale: string, field = 'video') => `"video": ${field}{
       "url": coalesce(url[_key=="${locale}"][0].value, url[_key=="en"][0].value),
       "title": title[_key=="${locale}"][0].value,
       uploadDate,
