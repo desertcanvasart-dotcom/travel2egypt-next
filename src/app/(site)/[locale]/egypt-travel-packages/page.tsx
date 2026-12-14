@@ -64,6 +64,7 @@ const DURATION_LANDINGS = [
 const COUNTRY_LANDINGS = [
   'tourLanding.egypt-tours-from-usa',
   'tourLanding.egypt-tours-from-canada',
+  'tourLanding.egypt-tours-from-uk',
   'tourLanding.country-australia',
   'tourLanding.country-india',
   'tourLanding.country-spain',
