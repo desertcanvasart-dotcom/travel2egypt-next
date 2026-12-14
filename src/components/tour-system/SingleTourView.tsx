@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import { isTransferHubProduct, TRANSFERS_HUB_PATH } from '@/lib/transfersHub';
 import { StickyBarProduct } from '@/components/leads/LeadProvider';
 import { getAccreditations, iataItem, licenceShort } from '@/lib/accreditations';
 
@@ -161,6 +162,8 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
   const guideItems = [...(tour.relatedGuides ?? []), ...(tour.relatedGuideArticles ?? [])].filter((g) => g.title);
   const journal = (tour.journalRefs ?? []).filter((j) => j.title);
   const moreDays = (tour.relatedTours ?? []).filter((r) => r.slug);
+  const onTransfersHub = isTransferHubProduct(tour.enSlug);
+  const tHub = await getTranslations('transfersHub');
 
   const guideHref = (g: { _type?: string; slug?: string; parentCity?: { slug?: string } | null }) =>
     g._type === 'guideArticle' && g.parentCity?.slug ? `/guide/${g.parentCity.slug}/${g.slug}` : `/guide/${g.slug}`;
@@ -477,6 +480,12 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
                       )}
                     </Link>
                   ))}
+                  {onTransfersHub && (
+                    <Link className="ritem" href={TRANSFERS_HUB_PATH}>
+                      <span className="rk">{tHub('kicker')}</span>
+                      <span className="rt">{tHub('allTransfers')}</span>
+                    </Link>
+                  )}
                 </div>
               )}
               {guideItems.length > 0 && (
@@ -518,6 +527,9 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
             <h4>{tSub('aroundCity', { city: cityName })}</h4>
             <ul>
               <li><Link href={city?.slug ? `/guide/${city.slug}` : '/guide'}>{tSub('crosslinkCityGuide', { city: cityName })}<small>{tSub('crosslinkGuideKicker')}</small></Link></li>
+              {onTransfersHub && (
+                <li><Link href={TRANSFERS_HUB_PATH}>{tHub('allTransfers')}<small>{tHub('kicker')}</small></Link></li>
+              )}
               <li><Link href="/hotels">{tSub('crosslinkHotels', { city: cityName })}<small>{tSub('crosslinkHotelsKicker')}</small></Link></li>
               {otherLanding?.slug && (
                 <li>
