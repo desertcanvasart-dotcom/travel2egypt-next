@@ -1,6 +1,6 @@
 'use client';
 
-import { useId, useMemo, useState, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useId, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 
 import { track } from '@/lib/analytics';
 import { convertPrice, convertPriceExact, formatConverted } from '@/lib/currency';
@@ -10,7 +10,7 @@ import { BUDGET_BANDS, DAY_BANDS, dayBandFor, type EnquiryType, type LeadSource 
 import { journeyLabel, type JourneyKey } from '@/lib/journeys/registry';
 import { STYLE_QUESTIONS } from '@/lib/journeys/styleQuestions';
 
-import { readUtm } from './utm';
+import { captureUtm, readUtm } from './utm';
 import { sessionAttribution } from '@/lib/measure/session';
 import { useLead } from './LeadProvider';
 import { LEAD_COPY, leadLocale, type LeadCopy } from './copy';
@@ -168,6 +168,16 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
   const [fieldError, setFieldError] = useState<string | null>(null);
   // "Have a code?" (tour sales stage 4): sent as typed; the server checks it again.
   const [coupon, setCoupon] = useState('');
+  // Consent box for Google Ads measurement: only for a visitor who arrived from a Google ad
+  // (a click code in this tab's campaign tags). Read after mount: sessionStorage is client-only.
+  const [fromAd, setFromAd] = useState(false);
+  useEffect(() => {
+    // The provider saves the tags in its own effect, which runs after this one on the landing
+    // page: save them here first (same tags, idempotent) so the box shows on that first page too.
+    captureUtm();
+    const u = readUtm();
+    setFromAd(Boolean(u.gclid || u.gbraid || u.wbraid));
+  }, []);
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -229,6 +239,7 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           company: get('company'),
           pagePath: window.location.pathname,
           utm: readUtm(),
+          adsConsent: fromAd ? get('adsConsent') === 'yes' : undefined,
         }),
       });
       const data = (await res.json().catch(() => ({}))) as { reference?: string; error?: string; field?: string; test?: boolean };
@@ -570,6 +581,19 @@ export function LeadForm({ source, prefill, locale = 'en', tone = 'light', headi
           placeholder={isDay ? c.notesPlaceholderDay : c.notesPlaceholderTrip}
         />
       </div>
+
+      {fromAd && (
+        <div className="lead-field lead-check">
+          <label htmlFor={id('adsConsent')} style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start', fontWeight: 400, textTransform: 'none', letterSpacing: 'normal', fontSize: '0.875rem', lineHeight: 1.5 }}>
+            <input id={id('adsConsent')} name="adsConsent" type="checkbox" value="yes" style={{ marginTop: '0.3rem', flex: 'none', width: 'auto' }} />
+            <span>
+              {c.adsConsent}
+              {L === 'ja' ? '' : ' '}
+              <span className="lead-optional">{c.optional}</span>
+            </span>
+          </label>
+        </div>
+      )}
 
       {/* Honeypot — hidden from people and screen readers. */}
       <div

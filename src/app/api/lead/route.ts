@@ -176,7 +176,11 @@ export async function POST(req: NextRequest) {
     const m0012 = { enquiry_type: lead.enquiryType };
     // 0014: the planner route. Only planner enquiries try it, so no other lead depends on it.
     const m0014 = route ? { route: { text: route.text, days: route.days, cruise: route.cruise, stops: route.stops } } : null;
+    // 0016: the Google Ads consent box, only for enquiries that showed it. Fail-soft: without the
+    // column the answer is dropped, and the enquiry never goes into the Ads upload file.
+    const m0016 = lead.adsConsent === null ? null : { ads_consent: lead.adsConsent };
     const tiers = [
+      ...(m0016 ? [{ label: '0016', row: { ...base, ...m0010, ...m0011, ...m0012, ...(m0014 ?? {}), ...m0016 } }] : []),
       ...(m0014 ? [{ label: '0014', row: { ...base, ...m0010, ...m0011, ...m0012, ...m0014 } }] : []),
       { label: '0012', row: { ...base, ...m0010, ...m0011, ...m0012 } },
       { label: '0011', row: { ...base, ...m0010, ...m0011 } },

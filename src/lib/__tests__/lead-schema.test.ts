@@ -94,3 +94,17 @@ assert.equal(dayBandFor(null), '');
 }
 
 console.log('lead-schema: all assertions passed');
+
+// Google Ads consent box (2026-12-14): kept only when a click code came with the enquiry.
+{
+  const base = { source: 'home_footer', kind: 'trip', email: 'a@example.com', travelMonth: '2027-02' };
+  const withClick = normalizeLead({ ...base, utm: { gclid: 'Cj0KCQiA_abc' }, adsConsent: true });
+  assert.ok(withClick.ok === true && withClick.lead.adsConsent === true);
+  const unticked = normalizeLead({ ...base, utm: { gclid: 'Cj0KCQiA_abc' }, adsConsent: false });
+  assert.ok(unticked.ok === true && unticked.lead.adsConsent === false);
+  const noClick = normalizeLead({ ...base, utm: { utm_source: 'chatgpt.com' }, adsConsent: true });
+  assert.ok(noClick.ok === true && noClick.lead.adsConsent === null);
+  const notBool = normalizeLead({ ...base, utm: { wbraid: 'abc123' }, adsConsent: 'yes' });
+  assert.ok(notBool.ok === true && notBool.lead.adsConsent === null);
+  console.log('lead-schema: ads consent ok');
+}

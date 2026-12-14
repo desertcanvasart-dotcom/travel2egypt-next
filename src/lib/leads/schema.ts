@@ -124,6 +124,8 @@ export interface LeadInput {
   /** Planner link query ("?route=cairo,luxor-2"). Shape only: the server reads it with routeSummary(), which keeps
    *  known places. Not resolved here, so the planner's tables stay out of every page that has the form. */
   route: string | null;
+  /** Google Ads measurement box: true/false when it was shown (visitor came from an ad), null otherwise. */
+  adsConsent: boolean | null;
 }
 
 export type LeadValidation =
@@ -264,6 +266,8 @@ export function normalizeLead(body: unknown): LeadValidation {
         kind === 'trip' && b.enquiryType === 'custom_route' && typeof b.route === 'string' && ROUTE_RE.test(b.route)
           ? b.route
           : null,
+      // Only meaningful with a Google click code: without one the box was never shown.
+      adsConsent: utm.gclid || utm.gbraid || utm.wbraid ? (typeof b.adsConsent === 'boolean' ? b.adsConsent : null) : null,
     },
   };
 }
