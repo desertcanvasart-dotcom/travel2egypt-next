@@ -73,6 +73,7 @@ function asLead(r: Row): LeadInput {
     enquiryType: (r.enquiry_type as LeadInput['enquiryType']) ?? null,
     departure: null,
     route: null,
+    adsConsent: null,
   };
 }
 

@@ -73,6 +73,8 @@ export interface LeadCopy {
   childPriceTrip: (price: string) => string;
   sending: string;
   fine: (full: string) => string;
+  /** Optional box, shown only to visitors who arrived from a Google ad (2026-12-14). */
+  adsConsent: string;
   monthLabel: (d: Date) => string;
   errEmail: string;
   errWhatsapp: string;
@@ -148,6 +150,8 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     childPriceTrip: (p) => `Children aged 2 to 11: ${p} each.`,
     sending: 'Sending…',
     fine: (full) => `Free, no obligation. ${full} We use your details only to answer this request.`,
+    adsConsent:
+      'You came from a Google ad: you may let us tell Google that this enquiry followed it, so we can measure our advertising. Only the ad’s click code is shared, never your name or contact details.',
     monthLabel: (d) => d.toLocaleString('en-GB', { month: 'long', year: 'numeric' }),
     errEmail: 'Please check your email address.',
     errWhatsapp: 'Please check the WhatsApp number (digits, spaces and + only).',
@@ -221,6 +225,8 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     childPriceTrip: (p) => `Niños de 2 a 11 años: ${p} cada uno.`,
     sending: 'Enviando…',
     fine: (full) => `Gratis y sin compromiso. ${full} Solo usamos tus datos para responder a esta solicitud.`,
+    adsConsent:
+      'Llegaste desde un anuncio de Google: puedes permitir que le digamos a Google que esta consulta vino de ese anuncio, para medir nuestra publicidad. Solo se comparte el código del clic, nunca tu nombre ni tus datos de contacto.',
     monthLabel: (d) => {
       const s = new Intl.DateTimeFormat('es', { month: 'long', year: 'numeric' }).format(d);
       return s.charAt(0).toUpperCase() + s.slice(1);
@@ -296,6 +302,8 @@ export const LEAD_COPY: Record<LeadLocale, LeadCopy> = {
     childPriceTrip: (p) => `2〜11歳のお子さまはお一人様${p}です。`,
     sending: '送信中…',
     fine: (full) => `無料・義務なし。${full}いただいた情報は、このお問い合わせへの回答にのみ使用します。`,
+    adsConsent:
+      'Google広告からお越しいただきました。このお問い合わせがその広告経由であることをGoogleに伝えることに同意いただけます（広告効果の測定のため）。共有するのは広告のクリックコードのみで、お名前や連絡先は共有しません。',
     monthLabel: (d) => new Intl.DateTimeFormat('ja', { year: 'numeric', month: 'long' }).format(d),
     errEmail: 'メールアドレスをご確認ください。',
     errWhatsapp: 'WhatsAppの番号をご確認ください（数字、スペース、+のみ）。',

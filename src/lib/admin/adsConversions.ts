@@ -5,9 +5,10 @@ import { realLeads, type LeadRow } from './reportAgg';
  * Enquiries that arrived from a Google Ads click carry the click ID (`gclid`)
  * in `utm`; this turns them into the CSV that Google Ads Data Manager imports.
  * No personal data: click ID, conversion name, time and our enquiry reference
- * (used by Google to drop duplicates) only.
+ * (used by Google to drop duplicates) only. Only enquiries whose visitor ticked
+ * the form's consent box (`ads_consent`, 2026-12-14) are included.
  */
-export type AdsLeadRow = LeadRow & { reference?: string | null };
+export type AdsLeadRow = LeadRow & { reference?: string | null; ads_consent?: boolean | null };
 
 export const ADS_HEADER = ['Google Click ID', 'Conversion Name', 'Conversion Time', 'Order ID'] as const;
 /** Google imports conversions up to 90 days after the click. */
@@ -27,6 +28,7 @@ export function adsRows(leads: AdsLeadRow[], conversionName: string, now = new D
   const seen = new Set<string>();
   const rows: string[][] = [];
   for (const l of realLeads(leads)) {
+    if (l.ads_consent !== true) continue;
     const gclid = l.utm?.gclid?.trim();
     if (!gclid || !GCLID.test(gclid)) continue;
     const t = new Date(l.created_at).getTime();

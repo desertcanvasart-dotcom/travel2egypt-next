@@ -40,7 +40,8 @@ export async function GET(req: NextRequest) {
   const since = new Date(Date.now() - ADS_WINDOW_DAYS * 86_400_000).toISOString();
   const { data, error } = await conciergeDb()
     .from('leads')
-    .select('reference, created_at, utm, is_test, source, locale')
+    // '*' so the file still builds before migration 0016 (no ads_consent column = nobody included).
+    .select('*')
     .gte('created_at', since)
     .not('utm->>gclid', 'is', null)
     .limit(5000);
