@@ -31,6 +31,7 @@ interface RawPackage {
   durationDays?: number;
   durationHours?: number;
   durationLabel?: string;
+  tourMode?: string | null;
   heroImage?: { asset?: unknown; alt?: string } | null;
 }
 
@@ -91,6 +92,7 @@ export async function PackageSubcategoryView({
   const tArchive = await getTranslations('archive');
 
   const isGroup = mode === 'group';
+  const tp = await getTranslations('productPanel');
   const hub = isGroup ? '/small-group-travel-packages' : '/egypt-travel-packages';
   // Axis label: region for group (short, from originRegion), theme for private.
   const axisName = isGroup
@@ -129,9 +131,16 @@ export async function PackageSubcategoryView({
     p.durationLabel ||
     (typeof p.durationDays === 'number' ? ts('pkgCatDayCount', { count: p.durationDays }) : '');
 
+  // A curated page (duration, country) can list both kinds: each trip carries
+  // its own label, so a small-group trip never reads "Private journey".
+  const offMode = (p: RawPackage) =>
+    (p.tourMode === 'group' || p.tourMode === 'private') && p.tourMode !== mode;
+  const trackFor = (p: RawPackage) =>
+    offMode(p) ? (p.tourMode === 'group' ? tp('typeSmallGroup') : tp('typePrivate')) : trackLabel;
+
   const tourCard = (p: RawPackage, isFeatured: boolean) => {
     const pres = presById.get(p._id);
-    const meta = [dayLabel(p), trackLabel].filter(Boolean).join(' · ');
+    const meta = [dayLabel(p), trackFor(p)].filter(Boolean).join(' · ');
     return (
       <Link key={p._id} className={isFeatured ? 'tour-card featured' : 'tour-card'} href={`/${p.slug}`}>
         <JourneyImage
@@ -166,7 +175,7 @@ export async function PackageSubcategoryView({
       id: p._id,
       name: p.title,
       durKey: packageBucketKey(p.durationDays),
-      durLabel: dayLabel(p),
+      durLabel: [dayLabel(p), offMode(p) ? trackFor(p) : ''].filter(Boolean).join(' · '),
       cityName: '',
       citySlug: '',
       href: `/${p.slug}`,
