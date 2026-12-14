@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 
 import { cleanPath, isBot, referrerDomain } from '../measure/shared';
-import { countBy, perWeek, ratesByPage, ratesBySection, realLeads, sectionOf, stripLocale, toCsv, weekOf, type LeadRow } from '../admin/reportAgg';
+import { channelOfDomain, channelOfLead, isPaidLead, leadsByCampaign, ratesByChannel, countBy, perWeek, ratesByPage, ratesBySection, realLeads, sectionOf, stripLocale, toCsv, weekOf, type LeadRow } from '../admin/reportAgg';
 import { isTestEmail, normalizeLead } from '../leads/schema';
 
 // Referrer → domain only; internal and junk dropped.
@@ -75,5 +75,36 @@ assert.deepEqual(
 );
 
 assert.equal(toCsv([{ dimension: 'd', header: ['key', 'count'], rows: [['a,b', 1]] }]).split('\n')[1], 'd,"a,b",1');
+
+// Enquiries by source (14 Dec 2026)
+assert.equal(channelOfDomain('google.com'), 'Google search');
+assert.equal(channelOfDomain('google.co.jp'), 'Google search');
+assert.equal(channelOfDomain('com.google.android.googlequicksearchbox'), 'Google search');
+assert.equal(channelOfDomain('search.yahoo.co.jp'), 'Yahoo');
+assert.equal(channelOfDomain('chatgpt.com'), 'AI assistants');
+assert.equal(channelOfDomain('m.facebook.com'), 'Social');
+assert.equal(channelOfDomain(''), 'Direct or not recorded');
+assert.equal(channelOfDomain('some-blog.example'), 'Other sites');
+assert.equal(channelOfLead(L({ referrer_domain: 'google.com', utm: { gclid: 'abc' } })), 'Google Ads', 'ad click wins over the search referrer');
+assert.equal(channelOfLead(L({ referrer_domain: 'google.com', utm_medium: 'cpc', utm_source: 'bing' })), 'Paid: bing');
+assert.equal(channelOfLead(L({ utm_source: 'openai' })), 'AI assistants', 'campaign tag source with no referrer');
+assert.equal(channelOfLead(L({ referrer_domain: 'google.com' })), 'Google search');
+assert.equal(isPaidLead(L({ referrer_domain: 'google.com' })), false);
+assert.deepEqual(
+  ratesByChannel(
+    [{ key: 'google.com', count: 400 }, { key: 'google.co.jp', count: 100 }, { key: '', count: 9000 }, { key: 'chatgpt.com', count: 20 }],
+    [L({ referrer_domain: 'google.com' }), L({ referrer_domain: 'chatgpt.com' }), L({ referrer_domain: 'chatgpt.com' }), L({})],
+  ),
+  [
+    { key: 'AI assistants', views: 20, leads: 2, rate: 10 },
+    { key: 'Google search', views: 500, leads: 1, rate: 0.2 },
+    { key: 'Direct or not recorded', views: 0, leads: 1, rate: 0 },
+  ],
+  'direct has no arrivals and no rate',
+);
+assert.deepEqual(leadsByCampaign([L({}), L({ utm_source: 'google', utm_medium: 'cpc', utm_campaign: 'transfers' }), L({ utm: { gclid: 'x' } })]), [
+  { key: 'google / cpc / (no campaign)', count: 1 },
+  { key: 'google / cpc / transfers', count: 1 },
+]);
 
 console.log('measurement: all assertions passed');

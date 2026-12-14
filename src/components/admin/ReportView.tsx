@@ -66,6 +66,21 @@ export function ReportView({ report: r, csvHref }: { report: Report; csvHref: st
         <DayStrip data={r.perDay} />
       </section>
 
+      <section>
+        <h2 className="mb-1 font-serif text-xl">Enquiries by where visitors came from</h2>
+        <p className="mb-3 max-w-3xl text-sm text-night-soft">
+          Built from the site&apos;s own records, so it counts every visitor, not only those who accept cookies.
+          Arrivals are first page views that came from another site. Direct visits cannot be told apart from moves
+          inside the site, so that row has no arrivals. Paid clicks arrive through a search engine, so their arrivals
+          sit in that search row. AI assistants often send no referrer and only tag the link, so their arrivals are
+          undercounted and their rate reads too high. Enquiries from paid clicks in this period: {r.paidLeads}.
+        </p>
+        <div className="grid gap-8 md:grid-cols-2">
+          <RateTable title="By channel" rows={r.byChannel} firstCol="Channel" viewsCol="Arrivals" leadsCol="Enquiries" empty="No enquiries or arrivals in this period." />
+          <Table title="Enquiries with a campaign tag (source / medium / campaign)" rows={r.byCampaign} />
+        </div>
+      </section>
+
       <section className="grid gap-8 md:grid-cols-2">
         <Table title="Leads by source" rows={r.bySource} />
         <Table title="Leads by landing page" rows={r.byLandingPage} />
@@ -165,19 +180,33 @@ function Table({ title, rows, unit = 'leads' }: { title: string; rows: Count[]; 
   );
 }
 
-function RateTable({ title, rows }: { title: string; rows: PageRate[] }) {
+function RateTable({
+  title,
+  rows,
+  firstCol = 'Page / section',
+  viewsCol = 'Views',
+  leadsCol = 'Leads',
+  empty = 'Not enough views yet.',
+}: {
+  title: string;
+  rows: PageRate[];
+  firstCol?: string;
+  viewsCol?: string;
+  leadsCol?: string;
+  empty?: string;
+}) {
   return (
     <div>
       <h3 className="mb-2 text-sm font-semibold">{title}</h3>
       {rows.length === 0 ? (
-        <p className="text-sm text-night-soft">Not enough views yet.</p>
+        <p className="text-sm text-night-soft">{empty}</p>
       ) : (
         <table className="w-full text-sm">
           <thead>
             <tr className="text-left text-xs text-night-soft">
-              <th className="py-1 font-normal">Page / section</th>
-              <th className="py-1 text-right font-normal">Views</th>
-              <th className="py-1 text-right font-normal">Leads</th>
+              <th className="py-1 font-normal">{firstCol}</th>
+              <th className="py-1 text-right font-normal">{viewsCol}</th>
+              <th className="py-1 text-right font-normal">{leadsCol}</th>
               <th className="py-1 text-right font-normal">per 100</th>
             </tr>
           </thead>
@@ -185,9 +214,9 @@ function RateTable({ title, rows }: { title: string; rows: PageRate[] }) {
             {rows.slice(0, 25).map((r) => (
               <tr key={r.key} className="border-t border-night/10">
                 <td className="max-w-[16rem] truncate py-1 pr-2" title={r.key}>{r.key}</td>
-                <td className="py-1 text-right tabular-nums">{r.views}</td>
+                <td className="py-1 text-right tabular-nums">{r.views || '–'}</td>
                 <td className="py-1 text-right tabular-nums">{r.leads}</td>
-                <td className="py-1 text-right tabular-nums">{r.rate.toFixed(2)}</td>
+                <td className="py-1 text-right tabular-nums">{r.views ? r.rate.toFixed(2) : '–'}</td>
               </tr>
             ))}
           </tbody>

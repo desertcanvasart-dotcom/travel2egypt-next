@@ -11,6 +11,9 @@ import {
   perWeek,
   ratesByPage,
   ratesBySection,
+  ratesByChannel,
+  leadsByCampaign,
+  isPaidLead,
   realLeads,
   type Count,
   type LeadRow,
@@ -48,6 +51,12 @@ export interface Report {
   byJourney: Count[];
   byLocale: Count[];
   byReferrer: Count[];
+  /** Arrivals and enquiries per channel, from the site's own records. */
+  byChannel: PageRate[];
+  /** Enquiries that carried a campaign tag. */
+  byCampaign: Count[];
+  /** Enquiries that came from a paid click. */
+  paidLeads: number;
   views: {
     available: boolean;
     total: number;
@@ -132,9 +141,14 @@ export async function getReport(filters: ReportFilters): Promise<Report> {
   const ch = await db.from('site_changes').select('id, day, description').order('day', { ascending: true });
   if (ch.error) notes.push('Change markers unavailable: apply migration 0011 (site_changes).');
 
+  const viewsByReferrer = ((byRef.data ?? []) as Array<{ referrer_domain: string; views: number }>).map((r) => ({ key: r.referrer_domain || '', count: Number(r.views) }));
+
   return {
     filters,
     totalLeads: leads.length,
+    byChannel: ratesByChannel(viewsByReferrer, leads),
+    byCampaign: leadsByCampaign(leads),
+    paidLeads: leads.filter(isPaidLead).length,
     testLeadsExcluded: all.length - leads.length,
     perDay: perDay(leads, from, to),
     perWeek: perWeek(leads, from, to),
