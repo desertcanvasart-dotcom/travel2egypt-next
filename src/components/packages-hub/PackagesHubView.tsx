@@ -59,6 +59,14 @@ export interface HubArchive {
   essay?: unknown;
 }
 
+/** A permanent landing page linked from the hub (duration, departure country). */
+export interface HubLandingLink {
+  _id: string;
+  slug: string;
+  title: string;
+  count?: number | null;
+}
+
 const minEur = (xs: Array<number | null | undefined>) => {
   const v = xs.filter((n): n is number => typeof n === 'number' && n > 0);
   return v.length ? Math.min(...v) : null;
@@ -69,6 +77,8 @@ export async function PackagesHubView({
   packages,
   themes,
   featured,
+  byLength = [],
+  byCountry = [],
   responseTimeFull,
   budgetRate,
   locale,
@@ -78,6 +88,10 @@ export async function PackagesHubView({
   themes: HubThemeLanding[];
   /** The homepage "Egypt tours" products, in the homepage's order. */
   featured: Array<{ slug: string; p: SalesProduct }>;
+  /** The four duration pages, shortest first. */
+  byLength?: HubLandingLink[];
+  /** Departure-country pages that exist in this language. */
+  byCountry?: HubLandingLink[];
   responseTimeFull?: string | null;
   /** EUR → the budget labels' currency (USD en, EUR es, JPY ja), today's rate. */
   budgetRate: number;
@@ -260,6 +274,36 @@ export async function PackagesHubView({
           </div>
         </section>
       )}
+
+      {/* 3b. BY LENGTH / BY DEPARTURE COUNTRY: the permanent landing pages */}
+      {[
+        { key: 'length', items: byLength, kicker: t('lengthKicker'), title: t('lengthTitle'), intro: t('lengthIntro') },
+        { key: 'country', items: byCountry, kicker: t('countryKicker'), title: t('countryTitle'), intro: t('countryIntro') },
+      ]
+        .filter((g) => g.items.length > 0)
+        .map((g) => (
+          <section className="navigator" key={g.key}>
+            <div className="t2e-wrap">
+              <div className="t2e-section-head">
+                <div>
+                  <span className="t2e-kicker">{g.kicker}</span>
+                  <h2>{g.title}</h2>
+                </div>
+                <p>{g.intro}</p>
+              </div>
+              <div className="city-grid city-grid--links" style={{ ['--cols' as string]: g.items.length <= 5 ? g.items.length : 3 }}>
+                {g.items.map((l) => (
+                  <Link key={l._id} className="city" href={`/${l.slug}`}>
+                    <span>
+                      <span className="c-name">{l.title}</span>
+                    </span>
+                    {l.count ? <span className="c-count">{ts('pkgCatThemeCount', { count: l.count })}</span> : null}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        ))}
 
       {/* 4. EVERY JOURNEY */}
       <section className="index" id="every-journey" style={{ scrollMarginTop: 80 }}>
