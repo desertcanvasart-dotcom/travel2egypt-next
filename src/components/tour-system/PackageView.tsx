@@ -89,6 +89,8 @@ export interface PackageDoc {
   shapeOfDay?: { where?: string; duration?: string; character?: string } | null;
   theme?: { name?: string; slug?: string } | null;
   themeLanding?: { slug?: string } | null;
+  /** The duration page that lists this tour, in this language. */
+  durationLanding?: { slug?: string; title?: string } | null;
   relatedTours?: Array<{ _id: string; title: string; slug: string; durationLabel?: string; priceFrom?: number | null }> | null;
   approvedInclusions?: string[] | null;
   approvedExclusions?: string[] | null;
@@ -243,6 +245,10 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
   const guideItems = [...(tour.relatedGuides ?? []), ...(tour.relatedGuideArticles ?? [])].filter((g) => g.title);
   const journal = (tour.journalRefs ?? []).filter((j) => j.title);
   const moreJourneys = (tour.relatedTours ?? []).filter((r) => r.slug);
+  const lengthPage =
+    tour.durationLanding?.slug && tour.durationLanding.title
+      ? { slug: tour.durationLanding.slug, title: tour.durationLanding.title }
+      : null;
   const guideHref = (g: { _type?: string; slug?: string; parentCity?: { slug?: string } | null }) =>
     g._type === 'guideArticle' && g.parentCity?.slug ? `/guide/${g.parentCity.slug}/${g.slug}` : `/guide/${g.slug}`;
 
@@ -654,6 +660,12 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
                       )}
                     </Link>
                   ))}
+                  {lengthPage && (
+                    <Link className="ritem" href={`/${lengthPage.slug}`}>
+                      <span className="rk">{ts('pkgByLength')}</span>
+                      <span className="rt">{lengthPage.title}</span>
+                    </Link>
+                  )}
                 </div>
               )}
               {guideItems.length > 0 && (
@@ -690,6 +702,9 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
             <ul>
               {tour.themeLanding?.slug && (
                 <li><Link href={`/${tour.themeLanding.slug}`}>{ts('pkgAroundTheme', { theme: tour.theme?.name ?? '' })}<small>{ts('pkgAroundThemeSub')}</small></Link></li>
+              )}
+              {lengthPage && (
+                <li><Link href={`/${lengthPage.slug}`}>{lengthPage.title}<small>{ts('pkgAroundLengthSub')}</small></Link></li>
               )}
               <li><Link href="/nile-cruises">{ts('pkgAroundCruises')}<small>{ts('pkgAroundCruisesSub')}</small></Link></li>
               <li><Link href="/guide">{ts('pkgAroundGuide')}<small>{ts('pkgAroundGuideSub')}</small></Link></li>
