@@ -1,0 +1,399 @@
+{
+  "created": [
+    "travelTipCategory-what-goes-wrong",
+    "travelTip.when-something-goes-wrong-in-egypt"
+  ],
+  "before": {
+    "travelTipsArchive": {
+      "_createdAt": "2026-06-01T18:34:13Z",
+      "_id": "travelTipsArchive",
+      "_rev": "9lleLOkmsNkFrxGWOBFJw6",
+      "_type": "travelTipsArchive",
+      "_updatedAt": "2026-08-19T09:15:18Z",
+      "cornerstone": {
+        "dek": [
+          {
+            "_key": "en",
+            "_type": "object",
+            "value": "What the country is actually like — geography, history, language, and the rhythms of daily life — before you arrive."
+          },
+          {
+            "_key": "es",
+            "value": "Cómo es realmente el país — geografía, historia, idioma y los ritmos de la vida cotidiana — antes de llegar."
+          },
+          {
+            "_key": "ja",
+            "value": "地理、歴史、言語、日々の暮らしのリズム——到着する前に知っておきたい、この国の実際の姿。"
+          }
+        ],
+        "tip": {
+          "_ref": "travelTip.about-egypt",
+          "_type": "reference"
+        }
+      },
+      "departments": [
+        {
+          "_key": "d1",
+          "_type": "department",
+          "category": {
+            "_ref": "travelTipCategory-practical-essentials",
+            "_type": "reference"
+          },
+          "intro": [
+            {
+              "_key": "en",
+              "_type": "object",
+              "value": "Visas, money, connectivity, health — the handful of things to settle before you go."
+            },
+            {
+              "_key": "es",
+              "value": "Visados, dinero, conectividad, salud: el puñado de cosas que conviene dejar resueltas antes de salir."
+            },
+            {
+              "_key": "ja",
+              "value": "ビザ、お金、通信、健康——出発前に整えておきたいいくつかのこと。"
+            }
+          ]
+        },
+        {
+          "_key": "d2",
+          "_type": "department",
+          "category": {
+            "_ref": "travelTipCategory-getting-around",
+            "_type": "reference"
+          },
+          "intro": [
+            {
+              "_key": "en",
+              "_type": "object",
+              "value": "Trains, domestic flights, taxis and apps — moving between the cities without friction."
+            },
+            {
+              "_key": "es",
+              "value": "Trenes, vuelos internos, taxis y aplicaciones: moverse entre ciudades sin fricciones."
+            },
+            {
+              "_key": "ja",
+              "value": "鉄道、国内線、タクシーとアプリ——都市間の移動を滞りなく。"
+            }
+          ]
+        },
+        {
+          "_key": "d3",
+          "_type": "department",
+          "category": {
+            "_ref": "travelTipCategory-culture-and-money",
+            "_type": "reference"
+          },
+          "intro": [
+            {
+              "_key": "en",
+              "_type": "object",
+              "value": "Dress, tipping, Ramadan, and the small courtesies that make the days smoother."
+            },
+            {
+              "_key": "es",
+              "value": "Vestimenta, propinas, Ramadán y las pequeñas cortesías que hacen los días más llevaderos."
+            },
+            {
+              "_key": "ja",
+              "value": "服装、チップ、ラマダン、そして日々を円滑にする小さな心遣い。"
+            }
+          ]
+        },
+        {
+          "_key": "d4",
+          "_type": "department",
+          "category": {
+            "_ref": "travelTipCategory-when-to-go",
+            "_type": "reference"
+          },
+          "intro": [
+            {
+              "_key": "en",
+              "_type": "object",
+              "value": "Season by season — heat, crowds, and the windows worth planning around."
+            },
+            {
+              "_key": "es",
+              "value": "Estación por estación: calor, afluencia y las ventanas que merece la pena planificar."
+            },
+            {
+              "_key": "ja",
+              "value": "季節ごとの暑さと混雑、そして計画する価値のある時期。"
+            }
+          ]
+        },
+        {
+          "_key": "d5",
+          "_type": "department",
+          "category": {
+            "_ref": "travelTipCategory-food",
+            "_type": "reference"
+          },
+          "intro": [
+            {
+              "_key": "en",
+              "_type": "object",
+              "value": "What to eat, what to drink, and how to do both well."
+            },
+            {
+              "_key": "es",
+              "value": "Qué comer, qué beber y cómo hacer bien ambas cosas."
+            },
+            {
+              "_key": "ja",
+              "value": "何を食べ、何を飲み、その両方をどう楽しむか。"
+            }
+          ]
+        },
+        {
+          "_key": "d6",
+          "_type": "department",
+          "category": {
+            "_ref": "travelTipCategory-traveler-segments",
+            "_type": "reference"
+          },
+          "intro": [
+            {
+              "_key": "en",
+              "_type": "object",
+              "value": "Families, solo travellers, accessibility — tips for the way you actually travel."
+            },
+            {
+              "_key": "es",
+              "value": "Familias, quienes viajan solos, accesibilidad: consejos para la manera real de viajar de cada uno."
+            },
+            {
+              "_key": "ja",
+              "value": "ご家族、おひとりでの旅、アクセシビリティ——実際の旅のかたちに合わせたヒント。"
+            }
+          ]
+        }
+      ],
+      "essay": [
+        {
+          "_key": "en",
+          "_type": "object",
+          "value": [
+            {
+              "_key": "e1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e1s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "These are the answers we give most often before a first trip — the practical scaffolding that lets the rest of the trip be about Egypt rather than logistics. Visas, money, dress, getting around: settled once, then forgotten."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e2s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Start with About Egypt if the country is new to you. Otherwise, jump to the department you need — the full index of every tip sits at the bottom."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e3",
+              "_type": "conciergeNote",
+              "body": [
+                {
+                  "_key": "e3b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "e3bs",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "If your question isn't here, just ask. The practical details are the easy part to get right with a little local knowledge."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_key": "es",
+          "value": [
+            {
+              "_key": "ttaes1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ttaes1s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Estas son las respuestas que más damos antes de un primer viaje: el andamiaje práctico que permite que el resto del viaje trate de Egipto y no de la logística. Visados, dinero, vestimenta, desplazamientos: se resuelven una vez y se olvidan."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ttaes2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ttaes2s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Para un primer contacto con el país, el punto de partida es «About Egypt». En caso contrario, basta con ir directamente al departamento que haga falta: el índice completo de todos los consejos está al final."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ttaes3",
+              "_type": "conciergeNote",
+              "body": [
+                {
+                  "_key": "ttaes3b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "ttaes3bs",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Si la pregunta no aparece aquí, basta con preguntarnos. Los detalles prácticos son la parte fácil de acertar con un poco de conocimiento local."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_key": "ja",
+          "value": [
+            {
+              "_key": "ttaja1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ttaja1s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "これらは、初めてのご旅行の前に私たちが最もよくお伝えしている答えです——旅の残りの時間をロジスティクスではなくエジプトそのものに使うための、実務的な土台です。ビザ、お金、服装、移動手段。一度整理してしまえば、あとは忘れてかまいません。"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ttaja2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ttaja2s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "エジプトが初めての方は、まず「About Egypt」からどうぞ。そうでない方は、必要なセクションに直接お進みください——すべてのヒントの索引はページの最後にあります。"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ttaja3",
+              "_type": "conciergeNote",
+              "body": [
+                {
+                  "_key": "ttaja3b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "ttaja3bs",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "お探しの質問が見つからない場合は、遠慮なくお尋ねください。実務的な細部は、少しの現地知識があれば簡単に解決できる部分です。"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "essayHeading": [
+        {
+          "_key": "en",
+          "_type": "object",
+          "value": "How to use this page."
+        },
+        {
+          "_key": "es",
+          "value": "Cómo usar esta página."
+        },
+        {
+          "_key": "ja",
+          "value": "このページの使い方"
+        }
+      ],
+      "kicker": [
+        {
+          "_key": "en",
+          "_type": "object",
+          "value": "Before you go · Edition №7"
+        },
+        {
+          "_key": "es",
+          "value": "Antes del viaje · Edición №7"
+        },
+        {
+          "_key": "ja",
+          "value": "ご出発の前に · 第7版"
+        }
+      ],
+      "mastTitle": [
+        {
+          "_key": "en",
+          "_type": "object",
+          "value": "Travel Tips"
+        },
+        {
+          "_key": "es",
+          "value": "Consejos de viaje"
+        },
+        {
+          "_key": "ja",
+          "value": "旅のヒント"
+        }
+      ],
+      "tagline": [
+        {
+          "_key": "en",
+          "_type": "object",
+          "value": "The questions that come up before every first trip to Egypt — answered simply, and as we'd answer them privately."
+        },
+        {
+          "_key": "es",
+          "value": "Las preguntas que surgen antes de cada primer viaje a Egipto — respondidas con sencillez, tal como las responderíamos en privado."
+        },
+        {
+          "_key": "ja",
+          "value": "初めてのエジプト旅行の前に必ず出てくる疑問——シンプルに、私たちが個別にお答えするのと同じようにお答えします。"
+        }
+      ]
+    }
+  },
+  "undo": "remove departments d7 from travelTipsArchive, then delete travelTip.when-something-goes-wrong-in-egypt, then travelTipCategory-what-goes-wrong"
+}
