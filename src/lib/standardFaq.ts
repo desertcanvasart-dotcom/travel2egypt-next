@@ -103,6 +103,7 @@ const JA = locFaq(
 /**
  * "What's included" for day tours and day-tour hubs (owner rule 14 Dec 2026;
  * locked copy docs/pain-point-faq-included-copy-2026-12-15.md, approved 15 Dec).
+ * Day-tour hubs get B (owner, 15 Dec: hubs list mixed products).
  * A = guided sightseeing day (private or group), H = half-day sightseeing (no lunch),
  * C = car-and-guide day (no entrance fees, no lunch), B = every other day
  * experience (transfers, shows, flights, sea and desert trips). Packages keep the
@@ -194,7 +195,8 @@ export type FaqContext = { kind: 'package' } | { kind: 'dayTour'; docId: string 
 /** The day-tour answer for a context, or null for packages. */
 export function dayTourAnswer(ctx: FaqContext): DayAnswer | null {
   if (ctx.kind === 'package') return null;
-  if (ctx.kind === 'dayTourHub') return 'A';
+  // Hubs list mixed products (half days, shows, balloon), so they get the neutral answer (owner, 15 Dec).
+  if (ctx.kind === 'dayTourHub') return 'B';
   return DAY_TOUR_ANSWER[ctx.docId.replace(/^drafts\./, '')] ?? 'B';
 }
 

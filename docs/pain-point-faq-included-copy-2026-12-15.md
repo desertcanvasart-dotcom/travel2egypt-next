@@ -18,13 +18,13 @@
 
 ## Which answer goes where
 
-There are four answers. Of the 115 published day tours, about 50 are not guided sightseeing days (transfers, shows, balloon and helicopter flights, sea and desert trips, a water park). On those pages "an Egyptologist and lunch" would be wrong, so they get Answer B. The day-tour hubs get Answer A. **Packages keep today's answer, unchanged**, because they have their own inclusions rule.
+There are four answers. Of the 115 published day tours, about 50 are not guided sightseeing days (transfers, shows, balloon and helicopter flights, sea and desert trips, a water park). On those pages "an Egyptologist and lunch" would be wrong, so they get Answer B. The day-tour hubs also get Answer B (owner, 15 Dec: hubs list half-day tours, shows and the balloon alongside full days). **Packages keep today's answer, unchanged**, because they have their own inclusions rule.
 
 The question stays the same in all three languages, so a page's own "What's included" question still replaces the standard one.
 
 ---
 
-## A. Guided sightseeing day tours, private and group (and the day-tour hubs)
+## A. Guided sightseeing day tours, private and group
 
 **English**
 
@@ -75,7 +75,7 @@ The question stays the same in all three languages, so a page's own "What's incl
 
 ---
 
-## B. Other day experiences (transfers, shows, balloon and helicopter flights, sea and desert trips, water park)
+## B. Other day experiences (transfers, shows, balloon and helicopter flights, sea and desert trips, water park) and the day-tour hubs
 
 **English**
 

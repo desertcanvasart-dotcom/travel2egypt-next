@@ -20,7 +20,7 @@ assert.equal(dayTourAnswer({ kind: 'dayTour', docId: 'drafts.wp-page-88397' }), 
 assert.equal(dayTourAnswer({ kind: 'dayTour', docId: 'wp-page-87764' }), 'C'); // Cairo car & guide
 assert.equal(dayTourAnswer({ kind: 'dayTour', docId: 'tour.private-tour-transfer-from-luxor-to-aswan-by-bus' }), 'B');
 assert.equal(dayTourAnswer({ kind: 'dayTour', docId: 'some-new-tour' }), 'B');
-assert.equal(dayTourAnswer({ kind: 'dayTourHub' }), 'A');
+assert.equal(dayTourAnswer({ kind: 'dayTourHub' }), 'B'); // owner, 15 Dec
 assert.equal(dayTourAnswer({ kind: 'package' }), null);
 
 // Packages keep the November answer.
