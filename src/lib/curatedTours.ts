@@ -16,8 +16,8 @@ import { sharedFetch } from '@/sanity/lib/sharedFetch';
 
 // ── Travel tips ─────────────────────────────────────────────────────────────
 
-/** Country-wide tips: the three first-visit itineraries. */
-const TIP_DEFAULT = [
+/** The three first-visit itineraries, for tips that help plan a whole trip. */
+const FIRST_VISIT = [
   'epic-egyptian-escape-a-7-day-adventure-from-pyramids-to-pharaohs',
   'cairo-and-nile-cruise-tour',
   '10-day-egypt-cairo-alexandria-luxor-aswan',
@@ -34,31 +34,133 @@ const AIRPORT_TRANSFERS = [
   'hurghada-airport-transfer',
 ];
 
-/** Tips whose subject has matching products, by the tip's EN slug. */
-const TIP_TOURS: Record<string, string[]> = {
+/**
+ * Picks by the tip's EN slug (list approved by the owner, 15 Dec 2026).
+ *
+ * A tip that is not listed shows no tours: it ends with the "ask our
+ * specialists" band. Until 15 Dec 2026 such tips fell back to FIRST_VISIT, so
+ * every new tip repeated the same three packages, even the one for travellers
+ * in trouble. Left out on purpose: when-something-goes-wrong-in-egypt,
+ * toilets-in-egypt, electricity-in-egypt, travel-insurance.
+ */
+export const TIP_TOURS: Record<string, string[]> = {
+  'about-egypt': FIRST_VISIT,
+  'choosing-a-guide-or-tour-operator-in-egypt': FIRST_VISIT,
+  'vegetarian-travelers-to-egypt': FIRST_VISIT,
+  'airports-in-egypt': AIRPORT_TRANSFERS,
+  'getting-there': AIRPORT_TRANSFERS,
+  'bargaining-in-egypt': CAIRO_ON_FOOT,
+  'touts-in-egypt': CAIRO_ON_FOOT,
   'transportation-in-egypt': [
     'cairo-private-car-and-guide',
     'private-tour-transfer-from-luxor-to-aswan-by-bus',
     'private-tour-transfer-from-luxor-to-hurghada-by-bus',
   ],
-  'airports-in-egypt': AIRPORT_TRANSFERS,
-  'getting-there': AIRPORT_TRANSFERS,
   'traveling-with-kids': [
     'cairo-and-alexandria-4-days-family-package',
     'cairo-and-nile-cruise-8-day-family-package',
     '14-day-egypt-luxury-family-holiday',
   ],
-  'bargaining-in-egypt': CAIRO_ON_FOOT,
-  'touts-in-egypt': CAIRO_ON_FOOT,
   'visiting-a-religious-site': [
     'private-tour-the-grand-old-cairo-tour',
     'egyptian-museum-coptic-cairo-al-muizz-and-khan-el-khalili',
     'nmec-royal-mummies-old-cairo',
   ],
+  'attractions-entrance-fees': [
+    'pyramids-of-giza-and-grand-egyptian-museum',
+    'private-tour-full-day-to-grand-west-bank',
+    'abu-simbel-by-car-from-aswan',
+  ],
+  'culinary-journey-in-egypt': [
+    'egyptian-museum-coptic-cairo-al-muizz-and-khan-el-khalili',
+    'private-tour-day-tour-to-alexandria-from-cairo',
+    'nubian-life-private-nubian-village-and-nile-tour-with-motor-boat',
+  ],
+  'cultural-etiquette-in-egypt': [
+    'the-grand-islamic-day-tour',
+    'egyptian-museum-coptic-cairo-al-muizz-and-khan-el-khalili',
+    'nubian-life-private-nubian-village-and-nile-tour-with-motor-boat',
+  ],
+  'currency-in-egypt': [
+    'egyptian-museum-citadel-and-khan-el-khalili-bazaar',
+    'private-tour-local-market-with-horse-carriage',
+    'nubian-museum-local-market-tour-in-aswan',
+  ],
+  'egypt-weather-guide': [
+    'cairo-and-nile-cruise-tour',
+    '11-day-the-splendor-of-egypt-tour',
+    'the-pearl-of-red-sea-hurghada',
+  ],
+  'health-and-safety': [
+    'transfer-from-cairo-airport-to-hotel',
+    'cairo-private-car-and-guide',
+    'luxor-private-car-and-guide',
+  ],
+  'language-in-egypt': [
+    'private-tour-memphis-saqqara-and-dahshur',
+    'egyptian-museum-coptic-cairo-al-muizz-and-khan-el-khalili',
+    'nubian-life-private-nubian-village-and-nile-tour-with-motor-boat',
+  ],
+  'opening-hours-and-public-holidays': [
+    'pyramids-of-giza-and-grand-egyptian-museum',
+    'private-tour-karnak-temple-luxor-temple',
+    'abu-simbel-by-car-from-aswan',
+  ],
+  // Hassle-Free packages: the visa is included.
+  'passport-and-visa': [
+    '4-day-history-culture-escape',
+    'cairo-and-nile-cruise-tour',
+    '11-day-cairo-and-nile-cruise-round-trip',
+  ],
+  'ramadan-in-egypt': [
+    'the-grand-islamic-day-tour',
+    'giza-pyramids-sultan-hassan-and-khan-el-khalili',
+    'egyptian-museum-citadel-and-khan-el-khalili-bazaar',
+  ],
+  'solo-woman-traveler-in-egypt': [
+    '9-day-egypt-group-tour-cairo-abu-simbel-nile',
+    'cairo-and-nile-cruise-tour',
+    'cairo-private-car-and-guide',
+  ],
+  'staying-connected-in-egypt': [
+    'transfer-from-cairo-airport-to-hotel',
+    'aswan-airport-transfer',
+    'hurghada-airport-transfer',
+  ],
+  // Car and guide leaves tickets out, so students buy theirs at the student rate.
+  'student-travelers': [
+    'pyramids-of-giza-and-sphinx-group-day-tour',
+    'luxor-private-car-and-guide',
+    'aswan-felucca-adventure',
+  ],
+  'time-in-egypt': [
+    'the-grand-islamic-day-tour',
+    'private-tour-the-grand-old-cairo-tour',
+    'private-tour-karnak-temple-luxor-temple',
+  ],
+  'tipping-in-egypt': [
+    'cairo-private-car-and-guide',
+    '5-day-river-cruise-from-luxor',
+    'cairo-and-nile-cruise-tour',
+  ],
+  'tips-on-accommodations': [
+    'marriott-mena-house-4-days-stay',
+    'dahabiya-nile-cruise-luxor-to-aswan',
+    'the-pearl-of-red-sea-hurghada',
+  ],
+  'travel-with-disabilities': [
+    'pyramids-of-giza-and-grand-egyptian-museum',
+    'marriott-mena-house-4-days-stay',
+  ],
+  'water-safety-in-egypt-advice-for-travelers': [
+    'giftun-island-snorkeling-day-trip-from-hurghada',
+    '11-day-the-splendor-of-egypt-tour',
+    '14-night-nile-cruise-and-hurghada-stay',
+  ],
 };
 
 export function travelTipTourSlugs(tipEnSlug: string | null | undefined): string[] {
-  return (tipEnSlug && TIP_TOURS[tipEnSlug]) || TIP_DEFAULT;
+  return (tipEnSlug && TIP_TOURS[tipEnSlug]) || [];
 }
 
 // ── Vessels ─────────────────────────────────────────────────────────────────
