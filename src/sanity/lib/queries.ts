@@ -130,7 +130,8 @@ export const cityBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -223,7 +224,8 @@ export const guideArticleBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -333,9 +335,6 @@ export const tourBySlugQuery = (locale: Locale) => groq`
      slug[_key == "en"][0].value.current == $slug)
   )][0]{
     ${tourCardProjection(locale)},
-    // 23 Nov 2026: only the noIndex flag, so a tour page held back for review carries the robots meta
-    // (meta title/description stay the tour's own title and summary, as for every tour).
-    "seo": { "noIndex": seo.noIndex },
     // Group tours booked on Sawa (27 Nov 2026): only a group tour links out.
     "sawaUrl": select(tourMode == "group" => sawaUrl),
     // Live prices from Autoura (price calculator; read only when PRICE_FORM_ENABLED).
@@ -596,7 +595,8 @@ export const tourBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -850,7 +850,8 @@ export const hotelBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -889,7 +890,8 @@ export const hotelsArchiveQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -941,7 +943,8 @@ export const dayToursArchiveQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1003,7 +1006,8 @@ export const nileCruisesArchiveQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1057,7 +1061,8 @@ export const cruiseBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1167,7 +1172,8 @@ export const dynastyBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1239,7 +1245,8 @@ export const personBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1307,7 +1314,8 @@ export const monumentBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1359,7 +1367,8 @@ export const deityBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1746,7 +1755,8 @@ export const categoryBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1863,7 +1873,8 @@ export const travelTipBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -1904,7 +1915,8 @@ export const travelTipsArchiveQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -2292,7 +2304,8 @@ export const tourCategoryBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -2462,7 +2475,8 @@ export const tourLandingBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;
@@ -2540,7 +2554,8 @@ export const fieldGuideBySlugQuery = (locale: Locale) => groq`
     seo{
       "metaTitle": ${localizedFieldStrict('metaTitle', locale)},
       "metaDescription": ${localizedFieldStrict('metaDescription', locale)},
-      ogImage
+      ogImage,
+      noIndex
     }
   }
 `;

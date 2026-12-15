@@ -32,7 +32,7 @@
     "test:standard-faq": "tsx src/lib/__tests__/standard-faq.test.ts",
     "test:content-lint": "node scripts/content-lint/__tests__/lint.test.mjs",
     "content-lint": "node scripts/content-lint/index.mjs",
-    "test:retired-content": "tsx src/lib/__tests__/retired-content.test.ts && tsx src/lib/__tests__/retired-tours-hidden.test.ts",
+    "test:retired-content": "tsx src/lib/__tests__/retired-content.test.ts && tsx src/lib/__tests__/retired-tours-hidden.test.ts && tsx src/lib/__tests__/seo-noindex.test.ts && tsx src/lib/__tests__/tip-tours.test.ts",
     "test:redirect-map-integrity": "tsx src/lib/__tests__/redirect-map-integrity.test.ts",
     "test:migration-routing": "tsx src/lib/__tests__/migration-routing.test.ts && tsx src/lib/__tests__/sitemap-policy.test.ts && tsx src/lib/__tests__/monument-locale.test.ts && tsx src/lib/__tests__/canonical-content-href.test.ts && tsx src/lib/__tests__/foreign-slug.test.ts && tsx src/lib/__tests__/header-safe-href.test.ts && tsx src/lib/__tests__/single-location-header.test.ts",
     "verify:migration-destinations": "tsx scripts/verify-migration-destinations.ts",
