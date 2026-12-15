@@ -602,11 +602,13 @@ export const tourBySlugQuery = (locale: Locale) => groq`
 `;
 
 /**
- * All day tours, ordered for listing pages. Optionally filtered by mode
+ * All day tours, ordered for listing pages. Every tour listing excludes
+ * `hidden` products: those were merged into another trip, so the card would
+ * show the retired trip and then open a different one (15 Dec 2026). Optionally filtered by mode
  * (private/group). Pass `mode` as null to get all modes.
  */
 export const allDayToursQuery = (locale: Locale) => groq`
-  *[_type == "tour" && type == "dayTour"] | order(_createdAt desc){
+  *[_type == "tour" && type == "dayTour" && hidden != true] | order(_createdAt desc){
     ${tourCardProjection(locale)}
   }
 `;
@@ -617,7 +619,7 @@ export const allDayToursQuery = (locale: Locale) => groq`
  * leak onto the private page (an unset mode is excluded by the equality).
  */
 export const privateDayToursQuery = (locale: Locale) => groq`
-  *[_type == "tour" && type == "dayTour" && tourMode == "private"] | order(_createdAt desc){
+  *[_type == "tour" && type == "dayTour" && tourMode == "private" && hidden != true] | order(_createdAt desc){
     ${tourCardProjection(locale)}
   }
 `;
@@ -629,7 +631,7 @@ export const privateDayToursQuery = (locale: Locale) => groq`
  * privateDayToursQuery for the {dayTour × group} bucket.
  */
 export const groupDayToursQuery = (locale: Locale) => groq`
-  *[_type == "tour" && type == "dayTour" && tourMode == "group"] | order(_createdAt desc){
+  *[_type == "tour" && type == "dayTour" && tourMode == "group" && hidden != true] | order(_createdAt desc){
     ${tourCardProjection(locale)}
   }
 `;
@@ -740,7 +742,7 @@ export const packageRegionLandingsQuery = (locale: Locale) => groq`
  * landing's mode filter when a mode is selected via search params.
  */
 export const dayToursByModeQuery = (locale: Locale) => groq`
-  *[_type == "tour" && type == "dayTour" && tourMode == $mode] | order(_createdAt desc){
+  *[_type == "tour" && type == "dayTour" && tourMode == $mode && hidden != true] | order(_createdAt desc){
     ${tourCardProjection(locale)}
   }
 `;
@@ -751,7 +753,7 @@ export const dayToursByModeQuery = (locale: Locale) => groq`
  */
 export const siblingDayToursQuery = (locale: Locale) => groq`
   *[_type == "tour" && type == "dayTour" && tourMode == $mode
-    && $cityId in cities[]._ref && _id != $excludeId]
+    && $cityId in cities[]._ref && _id != $excludeId && hidden != true]
     | order(_createdAt desc)[0...6]{
     _id,
     "title": ${localizedField('title', locale)},
@@ -1570,7 +1572,7 @@ export const articleRelatedWeaveQuery = groq`{
     && _id != $excludeId
   ] | order(publishedAt desc)[0...3]{ ${articleCardProjection} },
   "tours": *[
-    _type == "tour" && !(_id in path("drafts.**")) && $cityId in cities[]._ref
+    _type == "tour" && !(_id in path("drafts.**")) && hidden != true && $cityId in cities[]._ref
   ] | order(_createdAt desc)[0...3]{
     _id, type,
     "title": coalesce(title[_key==$locale][0].value, title[_key=="en"][0].value),
