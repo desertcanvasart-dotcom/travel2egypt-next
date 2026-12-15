@@ -1,0 +1,4546 @@
+{
+ "legal-terms": {
+  "_createdAt": "2026-05-16T13:00:46Z",
+  "_id": "legal-terms",
+  "_rev": "YgUtN3ye2wAN3dkUqqc7jl",
+  "_type": "legalPage",
+  "_updatedAt": "2026-11-08T18:41:52Z",
+  "body": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": [
+     {
+      "_key": "aa6b8b790ffb",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cd6c1a46e352",
+        "_type": "span",
+        "marks": [],
+        "text": "Our contract"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "83c5f30ff64d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "68ba37ea512d",
+        "_type": "span",
+        "marks": [],
+        "text": "Capital Travel Service, licensed by the Egyptian Ministry of Tourism (licence no. {ministryLicenceNumber}) and a member of the ETAA (\"Travel2Egypt,\" \"we,\" \"us\"), owns and operates the website at https://travel2egypt.org and is the company that books all flights, hotels, and other accommodation referred to in your booking. By booking your trip with Travel2Egypt, you confirm that you have read and agreed to this Booking Agreement in full. The services we provide are those listed in your booking confirmation invoice."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "7198484d3589",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3f6dbcfe4839",
+        "_type": "span",
+        "marks": [],
+        "text": "Validity"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cbd416217735",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "197e8b83b185",
+        "_type": "span",
+        "marks": [],
+        "text": "Dates, itineraries, and prices are valid from "
+       },
+       {
+        "_key": "cde1845719da",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "1 January 2026 through 31 December 2028"
+       },
+       {
+        "_key": "6c82416d64ff",
+        "_type": "span",
+        "marks": [],
+        "text": ", unless otherwise stated."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3b26911ca5ba",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "31fd4f750733",
+        "_type": "span",
+        "marks": [],
+        "text": "Deposit"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "1db23e6f280e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "71a92ba2179b",
+        "_type": "span",
+        "marks": [],
+        "text": "A non-refundable deposit of "
+       },
+       {
+        "_key": "ec92a95a58da",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "20% per person, per trip"
+       },
+       {
+        "_key": "13c48609ea52",
+        "_type": "span",
+        "marks": [],
+        "text": " is required to confirm your booking. If your booking is made within 30 days of the departure date, the full amount is payable at the time of booking. A higher deposit may be required depending on the components of your booking (for example, where suppliers require non-refundable upfront payment)."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "02b0fa908757",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "dec43d15460f",
+        "_type": "span",
+        "marks": [],
+        "text": "Acceptance of booking and final payment"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "2ab2c6b04c83",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9c5176509766",
+        "_type": "span",
+        "marks": [],
+        "text": "Once your booking is accepted, Travel2Egypt will issue an invoice to confirm. Issuance of the invoice forms a contract between us, effective from the date the deposit is accepted."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "561bccb2916f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "de29550668ce",
+        "_type": "span",
+        "marks": [],
+        "text": "The balance of your trip is due "
+       },
+       {
+        "_key": "b323bec09d3b",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "31 days before your departure date"
+       },
+       {
+        "_key": "85928717373b",
+        "_type": "span",
+        "marks": [],
+        "text": ", unless your invoice specifies otherwise. If the balance is not paid by the due date, we reserve the right to cancel the booking and retain the deposit."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "e14782f14389",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4891a6426c6c",
+        "_type": "span",
+        "marks": [],
+        "text": "Your details"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "49d787e515f2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "df484ff5eb5f",
+        "_type": "span",
+        "marks": [],
+        "text": "To confirm your travel arrangements, you must provide the following when you pay the balance:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3d6728360359",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "54fd6185b092",
+        "_type": "span",
+        "marks": [],
+        "text": "Full name as shown on your passport"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "14e874f30846",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "b0058209332e",
+        "_type": "span",
+        "marks": [],
+        "text": "Nationality"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6db4c40792ea",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "68bc5f936bf1",
+        "_type": "span",
+        "marks": [],
+        "text": "Passport number, issue date, and expiry date"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "66f0699fe341",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "46b2dc6aba23",
+        "_type": "span",
+        "marks": [],
+        "text": "Date of birth"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ed564cd0e588",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9eaf9cd6020c",
+        "_type": "span",
+        "marks": [],
+        "text": "Any pre-existing medical conditions that may affect your ability to complete the planned arrangements"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "41d9ff6e67a5",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "750b187412b6",
+        "_type": "span",
+        "marks": [],
+        "text": "Incomplete or inaccurate information may result in delays, denied boarding, or additional charges, for which we are not responsible."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3a229d7c0757",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6eb7804c117a",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancellation by the traveller"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "afef57aa74d3",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "bc5ad1779c8d",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancellations must be made in writing and are only effective once received by us. If you cancel a confirmed booking, the following fees apply:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "38243b0110c2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "efc3e503545d",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "46 days or more before departure:"
+       },
+       {
+        "_key": "30188a70deda",
+        "_type": "span",
+        "marks": [],
+        "text": " we retain the deposit."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "8229b66bf045",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c20f860e78d9",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "Between 30 and 45 days before departure:"
+       },
+       {
+        "_key": "e6cd5275bcb4",
+        "_type": "span",
+        "marks": [],
+        "text": " we retain the deposit or 50% of the total booking cost, whichever is greater."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2d55b5046c93",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ec83b08dec41",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "Less than 30 days before departure:"
+       },
+       {
+        "_key": "26b35d1f3f70",
+        "_type": "span",
+        "marks": [],
+        "text": " we retain 100% of all amounts paid."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "a619f9cce4e7",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9001cea84414",
+        "_type": "span",
+        "marks": [],
+        "text": "In certain cases — for example, where flight tickets or cruise cabins are non-refundable from the moment of issue — a 100% cancellation fee may apply as soon as the booking is made. Please ask for full details of any non-refundable components at the time of booking."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f78ce57e8bc0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "7c51e2816d4d",
+        "_type": "span",
+        "marks": [],
+        "text": "If you leave or curtail a trip after it has commenced, for any reason, we are not obliged to refund any unused services."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ad632d1ac5ca",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4c937499953a",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancellation by Travel2Egypt"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "2fbb31df3c8a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "de095bf50078",
+        "_type": "span",
+        "marks": [],
+        "text": "We may cancel a trip at any time up to 28 days before departure if, due to terrorism, natural disasters, political instability, or other external events, it is not viable for us to operate the planned itinerary."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05970686cc5e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "95e15749aba5",
+        "_type": "span",
+        "marks": [],
+        "text": "If we cancel your trip, you may either transfer amounts paid to an alternative departure date or receive a full refund of amounts paid to Travel2Egypt. Where the cancellation results from external events beyond our control, refunds will be made less any unrecoverable costs. We are not responsible for incidental costs you may have incurred — including visas, vaccinations, travel insurance, or non-refundable flights."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "610ca6f70163",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6d9031a25cf5",
+        "_type": "span",
+        "marks": [],
+        "text": "Booking amendments"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "c09fec9f4a7a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "33afa9b286a7",
+        "_type": "span",
+        "marks": [],
+        "text": "To transfer from one trip to another, or to transfer your booking to a third party, you must notify us at least "
+       },
+       {
+        "_key": "69f1afb2a0c7",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "31 days before"
+       },
+       {
+        "_key": "74240a617425",
+        "_type": "span",
+        "marks": [],
+        "text": " the proposed departure date. A fee of "
+       },
+       {
+        "_key": "a4f6ae9b370a",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "USD 50 per person, per change"
+       },
+       {
+        "_key": "4c50e8572f79",
+        "_type": "span",
+        "marks": [],
+        "text": " applies, in addition to any charges imposed by hotels, ground operators, or airlines."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05619ca648a8",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ede40ad535c8",
+        "_type": "span",
+        "marks": [],
+        "text": "If we are notified less than 30 days before departure, the cancellation policy above applies. Transfers to a third party are permitted only where the transferee meets all requirements of the trip; transfers to a different departure date can only be made within the current validity period."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3b69675db00a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8eea61d24de0",
+        "_type": "span",
+        "marks": [],
+        "text": "Other amendments to your booking (such as room type, hotel category, or routing changes) incur a "
+       },
+       {
+        "_key": "c22d006670ba",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "USD 25 administration fee per booking, per change"
+       },
+       {
+        "_key": "c427d389b8a4",
+        "_type": "span",
+        "marks": [],
+        "text": ", in addition to supplier charges. No amendments are permitted within 7 days of departure."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "89a8db080b04",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2283a79b28b7",
+        "_type": "span",
+        "marks": [],
+        "text": "Inclusions and exclusions"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "c75946ae3f7f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8fda8cbf1f88",
+        "_type": "span",
+        "marks": [],
+        "text": "As described in each tour's published itinerary and your booking invoice."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2c2a1c32d455",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5f57ed2e4e33",
+        "_type": "span",
+        "marks": [],
+        "text": "Prices and surcharges"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "596dc876b63e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8b074bf71511",
+        "_type": "span",
+        "marks": [],
+        "text": "Trip prices are based on currency exchange rates as of "
+       },
+       {
+        "_key": "d799d7e9e521",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "May 2026"
+       },
+       {
+        "_key": "133848a9279a",
+        "_type": "span",
+        "marks": [],
+        "text": ". We reserve the right to impose surcharges up to 31 days before departure due to:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "d2e7108f0f82",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "7e5f3469654b",
+        "_type": "span",
+        "marks": [],
+        "text": "Changes in exchange rates;"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "fffff98373fa",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3698122b6f90",
+        "_type": "span",
+        "marks": [],
+        "text": "Increases in airfares or other transportation costs;"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "55c1991b0b83",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6e5953c7cd91",
+        "_type": "span",
+        "marks": [],
+        "text": "Increases in local operator costs;"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "8873d0fa8dc0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "94c03ff269c8",
+        "_type": "span",
+        "marks": [],
+        "text": "Taxes; or"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0d92e424c710",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "11ab6a39022f",
+        "_type": "span",
+        "marks": [],
+        "text": "Government action requiring price adjustment."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "799baa4bf209",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a6343bffd3f0",
+        "_type": "span",
+        "marks": [],
+        "text": "Where a surcharge is necessary, Travel2Egypt will absorb the first 2% of the increase; you will be responsible for the balance."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3155792009db",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "b099d66a1ffe",
+        "_type": "span",
+        "marks": [],
+        "text": "Age and health requirements"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a68570bbde7c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4b4d5eb734eb",
+        "_type": "span",
+        "marks": [],
+        "text": "For most of our trips, the minimum age for children is "
+       },
+       {
+        "_key": "8e57996ffbb6",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "14"
+       },
+       {
+        "_key": "2be179b25611",
+        "_type": "span",
+        "marks": [],
+        "text": ". All travellers under 14 must be accompanied by an adult responsible for the child's day-to-day care. There is generally no upper age limit, but some itineraries are physically demanding (for example, Nile cruises with multiple temple visits, or Western Desert / Siwa expeditions). We can provide details of mandatory health and physical requirements on request, but we are not medical professionals, and travellers are responsible for assessing their own fitness for the planned activities."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "02507cd7db87",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "d617cc5a734c",
+        "_type": "span",
+        "marks": [],
+        "text": "Passport and visas"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cd3c9953af6e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "259c74a600f1",
+        "_type": "span",
+        "marks": [],
+        "text": "You must carry a valid passport and any other required travel documents with you at all times during your trip. "
+       },
+       {
+        "_key": "552576faea00",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "Your passport must be valid for at least six months beyond the end of your trip."
+       },
+       {
+        "_key": "65cac167e7cb",
+        "_type": "span",
+        "marks": [],
+        "text": " It is your responsibility to obtain all required visas before travel; we can advise on requirements but cannot guarantee visa issuance."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0008274e5eb1",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8decf6c17750",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel insurance"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "f50a55b90392",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4fddb2aa65e2",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel insurance is "
+       },
+       {
+        "_key": "bca3f77700dc",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "mandatory"
+       },
+       {
+        "_key": "782b0d0916f3",
+        "_type": "span",
+        "marks": [],
+        "text": " for all Travel2Egypt travellers and must be arranged at the time of booking. Your policy must cover, at a minimum, personal accident, death, medical expenses, and emergency repatriation, with a recommended minimum coverage of "
+       },
+       {
+        "_key": "4b2dfd52df1b",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "USD 100,000 per category"
+       },
+       {
+        "_key": "9ff76d387c3f",
+        "_type": "span",
+        "marks": [],
+        "text": ". We also strongly recommend coverage for cancellation, curtailment, personal liability, and loss of luggage and personal effects. You must provide proof of insurance on request, and we may refuse to commence services where insurance cannot be evidenced."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "dc7b8578a089",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c417fb3f960b",
+        "_type": "span",
+        "marks": [],
+        "text": "Flexibility"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "38a8f507e5d0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "55176a61ba25",
+        "_type": "span",
+        "marks": [],
+        "text": "You acknowledge that this type of travel requires considerable flexibility. The published itinerary is representative of the planned activities, but routes, schedules, amenities, and transportation may be subject to change without prior notice due to local circumstances or events."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "4ad99218cd15",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a3cc6e070ae0",
+        "_type": "span",
+        "marks": [],
+        "text": "Change of itinerary"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cbcd365ddf4c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6f54ef5b946b",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt endeavours to operate all trips as planned, but reserves the right to change the itinerary where necessary. Please check https://travel2egypt.org before departure for the most recent updates."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6954701114af",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fca505fccffd",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "Before departure:"
+       },
+       {
+        "_key": "d7d04516d968",
+        "_type": "span",
+        "marks": [],
+        "text": " If a change to the itinerary is needed, we will notify you as soon as reasonably possible. A \"major change\" is one affecting at least one day of the itinerary. Where a major change occurs, you may choose between accepting the change, receiving a refund of the land portion of the trip, or accepting an alternative trip we offer."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05021f3c058f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "80df6295c7fe",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "After departure:"
+       },
+       {
+        "_key": "669c0629f8c6",
+        "_type": "span",
+        "marks": [],
+        "text": " We reserve the right to change the itinerary after departure due to local circumstances or events outside our control. In such cases, any additional cost arising from necessary itinerary changes is your responsibility. Please refer to the itinerary notes for emergency funds you should carry."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "51687a8a2e45",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "078b02fcf6e5",
+        "_type": "span",
+        "marks": [],
+        "text": "We are not responsible for incidental expenses incurred as a result of itinerary changes, including non-refundable flights."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6bcd1a4b02e3",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "80dd9022fe2c",
+        "_type": "span",
+        "marks": [],
+        "text": "Limitation of liability"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "6e31ad849446",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "dc9719d324b5",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt contracts with a network of companies, individuals, and government agencies to plan and operate trips. Acting as an agent for these third parties, we are not responsible for their acts or omissions."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1494e581e6f9",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "353b3c485eb3",
+        "_type": "span",
+        "marks": [],
+        "text": "To the fullest extent permitted by law, liability for any loss, death, injury, or damage you may suffer — directly or indirectly — in connection with or arising out of your participation in a trip, or any breach of these Booking Conditions, is excluded. You release Travel2Egypt and its officers, employees, agents, and representatives from any such liability and expressly waive any related claims."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "322b5bc0b4ee",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "701f1991918c",
+        "_type": "span",
+        "marks": [],
+        "text": "Any condition or warranty that would otherwise be implied by law under these Booking Conditions is excluded. To the extent that an implied warranty cannot be excluded, our liability in respect of that implied warranty is limited, at our discretion, to:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "506aa81ef772",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c157b6818091",
+        "_type": "span",
+        "marks": [],
+        "text": "Providing a similar trip of equivalent value, or"
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "645699b499db",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f44effbe8c4b",
+        "_type": "span",
+        "marks": [],
+        "text": "Refunding the total amount received by us from you in connection with the booking."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "95f196a08843",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e47229ac305e",
+        "_type": "span",
+        "marks": [],
+        "text": "Any claim by you is excluded to the extent it is for indirect or consequential loss, loss of profits, economic loss, or for indirect, special, punitive, or exemplary damages."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "42be3edb937c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4691f4a0563a",
+        "_type": "span",
+        "marks": [],
+        "text": "Optional activities"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "5375d419dd34",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "7ff3503c3757",
+        "_type": "span",
+        "marks": [],
+        "text": "Any optional activities not included in the trip price do not form part of the trip or this contract."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1028ae3b9eb6",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "b97d419f2b0d",
+        "_type": "span",
+        "marks": [],
+        "text": "Claims and complaints"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "5805ae091462",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2d507cfbc7ae",
+        "_type": "span",
+        "marks": [],
+        "text": "If you have a complaint or concern during your trip, please inform your tour guide or our local representative immediately, so we can attempt to resolve it on the spot. If a satisfactory resolution cannot be reached, further complaints must be submitted in writing within "
+       },
+       {
+        "_key": "5bb817f108c7",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "30 days of the end of your tour"
+       },
+       {
+        "_key": "36e6c3dc284c",
+        "_type": "span",
+        "marks": [],
+        "text": "."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "60c6b0d45ba5",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "336b0bd9b61c",
+        "_type": "span",
+        "marks": [],
+        "text": "Photos and marketing"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "4701385871cf",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "15e4feaa5d11",
+        "_type": "span",
+        "marks": [],
+        "text": "You consent that Travel2Egypt may use images and video of you taken during your trip for advertising and promotional purposes in any medium of our choice. You grant us a perpetual, royalty-free, worldwide, irrevocable licence to use such images for publicity and promotional purposes. If you wish to opt out, you must notify your tour guide or our office in writing during your trip."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ec9559365e03",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6890f524a439",
+        "_type": "span",
+        "marks": [],
+        "text": "Privacy"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "f306f1d7d89c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1c87e7ca813c",
+        "_type": "span",
+        "marks": [],
+        "text": "Personal information collected about you may be used for any purpose associated with the operation of your trip or to send you marketing material about our events and offers (where you have consented to marketing). Information may be disclosed to our agents, service providers, and other suppliers as needed to operate your trip. All other handling of your personal data is governed by our Privacy Policy."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "41c2e1900264",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "07ec8b1c5f54",
+        "_type": "span",
+        "marks": [],
+        "text": "Applicable law"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a31eeca4615c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5266c674efb3",
+        "_type": "span",
+        "marks": [],
+        "text": "These Booking Conditions are governed by the laws of Egypt to the fullest extent permitted by law. Any disputes in connection with a trip or these Booking Conditions must be brought in the courts of Egypt."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "062df1fa6cea",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "66738ee8b5e5",
+        "_type": "span",
+        "marks": [],
+        "text": "Operational address"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "e44bf3e12642",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "7o1B0p2k",
+        "_type": "span",
+        "marks": [],
+        "text": "International San Tours, 92 Ahmed Orabe St., Mohandeseen, Giza, Egypt"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "_key": "es",
+    "value": [
+     {
+      "_key": "aa6b8b790ffb",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "aa6b8b790ffb0",
+        "_type": "span",
+        "marks": [],
+        "text": "Nuestro contrato"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "83c5f30ff64d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "83c5f30ff64d0",
+        "_type": "span",
+        "marks": [],
+        "text": "Capital Travel Service, con licencia del Ministerio de Turismo de Egipto (licencia n.º {ministryLicenceNumber}) y miembro de la ETAA («Travel2Egypt», «nosotros»), es propietaria y operadora del sitio web https://travel2egypt.org y es la empresa que reserva todos los vuelos, hoteles y demás alojamientos mencionados en su reserva. Al reservar su viaje con Travel2Egypt, usted confirma que ha leído y aceptado íntegramente el presente Contrato de Reserva. Los servicios que prestamos son los indicados en la factura de confirmación de su reserva."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "7198484d3589",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "7198484d35890",
+        "_type": "span",
+        "marks": [],
+        "text": "Validez"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cbd416217735",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cbd4162177350",
+        "_type": "span",
+        "marks": [],
+        "text": "Las fechas, los itinerarios y los precios son válidos desde el 1 de enero de 2026 hasta el 31 de diciembre de 2028, salvo que se indique lo contrario."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3b26911ca5ba",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3b26911ca5ba0",
+        "_type": "span",
+        "marks": [],
+        "text": "Depósito"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "1db23e6f280e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1db23e6f280e0",
+        "_type": "span",
+        "marks": [],
+        "text": "Para confirmar su reserva se exige un depósito no reembolsable del 20 % por persona y viaje. Si la reserva se realiza dentro de los 30 días anteriores a la fecha de salida, el importe total deberá abonarse en el momento de la reserva. Podrá exigirse un depósito mayor en función de los componentes de su reserva (por ejemplo, cuando los proveedores requieran un pago por adelantado no reembolsable)."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "02b0fa908757",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "02b0fa9087570",
+        "_type": "span",
+        "marks": [],
+        "text": "Aceptación de la reserva y pago final"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "2ab2c6b04c83",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2ab2c6b04c830",
+        "_type": "span",
+        "marks": [],
+        "text": "Una vez aceptada su reserva, Travel2Egypt emitirá una factura como confirmación. La emisión de la factura constituye un contrato entre las partes, con efecto desde la fecha en que se acepta el depósito."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "561bccb2916f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "561bccb2916f0",
+        "_type": "span",
+        "marks": [],
+        "text": "El saldo de su viaje debe abonarse 31 días antes de la fecha de salida, salvo que su factura indique lo contrario. Si el saldo no se abona en la fecha de vencimiento, nos reservamos el derecho de cancelar la reserva y retener el depósito."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "e14782f14389",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e14782f143890",
+        "_type": "span",
+        "marks": [],
+        "text": "Sus datos"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "49d787e515f2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "49d787e515f20",
+        "_type": "span",
+        "marks": [],
+        "text": "Para confirmar sus disposiciones de viaje, deberá facilitar la siguiente información al abonar el saldo:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3d6728360359",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3d67283603590",
+        "_type": "span",
+        "marks": [],
+        "text": "Nombre completo tal como figura en su pasaporte"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "14e874f30846",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "14e874f308460",
+        "_type": "span",
+        "marks": [],
+        "text": "Nacionalidad"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6db4c40792ea",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6db4c40792ea0",
+        "_type": "span",
+        "marks": [],
+        "text": "Número de pasaporte, fecha de expedición y fecha de caducidad"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "66f0699fe341",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "66f0699fe3410",
+        "_type": "span",
+        "marks": [],
+        "text": "Fecha de nacimiento"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ed564cd0e588",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ed564cd0e5880",
+        "_type": "span",
+        "marks": [],
+        "text": "Cualquier afección médica preexistente que pueda afectar a su capacidad para completar las disposiciones previstas"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "41d9ff6e67a5",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "41d9ff6e67a50",
+        "_type": "span",
+        "marks": [],
+        "text": "La información incompleta o inexacta podrá ocasionar retrasos, la denegación del embarque o cargos adicionales, de los que no nos hacemos responsables."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3a229d7c0757",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3a229d7c07570",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancelación por parte del viajero"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "afef57aa74d3",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "afef57aa74d30",
+        "_type": "span",
+        "marks": [],
+        "text": "Las cancelaciones deberán realizarse por escrito y solo surtirán efecto una vez que las hayamos recibido. Si usted cancela una reserva confirmada, se aplicarán los siguientes cargos:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "38243b0110c2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "38243b0110c20",
+        "_type": "span",
+        "marks": [],
+        "text": "46 días o más antes de la salida: retenemos el depósito."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "8229b66bf045",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8229b66bf0450",
+        "_type": "span",
+        "marks": [],
+        "text": "Entre 30 y 45 días antes de la salida: retenemos el depósito o el 50 % del coste total de la reserva, lo que sea mayor."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2d55b5046c93",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2d55b5046c930",
+        "_type": "span",
+        "marks": [],
+        "text": "Menos de 30 días antes de la salida: retenemos el 100 % de todos los importes abonados."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "a619f9cce4e7",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a619f9cce4e70",
+        "_type": "span",
+        "marks": [],
+        "text": "En determinados casos —por ejemplo, cuando los billetes de avión o los camarotes de crucero no sean reembolsables desde el momento de su emisión— podrá aplicarse un cargo por cancelación del 100 % desde el mismo momento en que se realice la reserva. Le rogamos que solicite información completa sobre cualquier componente no reembolsable en el momento de la reserva."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f78ce57e8bc0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f78ce57e8bc00",
+        "_type": "span",
+        "marks": [],
+        "text": "Si usted abandona o acorta un viaje una vez iniciado, por cualquier motivo, no estaremos obligados a reembolsar ningún servicio no utilizado."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ad632d1ac5ca",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ad632d1ac5ca0",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancelación por parte de Travel2Egypt"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "2fbb31df3c8a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2fbb31df3c8a0",
+        "_type": "span",
+        "marks": [],
+        "text": "Podremos cancelar un viaje en cualquier momento hasta 28 días antes de la salida si, debido a actos de terrorismo, catástrofes naturales, inestabilidad política u otros acontecimientos externos, no resulta viable para nosotros operar el itinerario previsto."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05970686cc5e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "05970686cc5e0",
+        "_type": "span",
+        "marks": [],
+        "text": "Si cancelamos su viaje, usted podrá transferir los importes abonados a una fecha de salida alternativa o recibir el reembolso íntegro de los importes abonados a Travel2Egypt. Cuando la cancelación se deba a acontecimientos externos ajenos a nuestro control, los reembolsos se efectuarán con deducción de cualquier coste no recuperable. No nos hacemos responsables de los gastos incidentales en que pueda haber incurrido, incluidos visados, vacunas, seguros de viaje o vuelos no reembolsables."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "610ca6f70163",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "610ca6f701630",
+        "_type": "span",
+        "marks": [],
+        "text": "Modificaciones de la reserva"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "c09fec9f4a7a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c09fec9f4a7a0",
+        "_type": "span",
+        "marks": [],
+        "text": "Para cambiar de un viaje a otro, o para transferir su reserva a un tercero, deberá notificárnoslo al menos 31 días antes de la fecha de salida prevista. Se aplicará un cargo de 50 USD por persona y por cambio, además de cualquier cargo impuesto por hoteles, operadores terrestres o aerolíneas."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05619ca648a8",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "05619ca648a80",
+        "_type": "span",
+        "marks": [],
+        "text": "Si se nos notifica con menos de 30 días de antelación a la salida, se aplicará la política de cancelación anterior. Las transferencias a un tercero solo se permitirán cuando el cesionario cumpla todos los requisitos del viaje; las transferencias a una fecha de salida distinta solo podrán realizarse dentro del período de validez vigente."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3b69675db00a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3b69675db00a0",
+        "_type": "span",
+        "marks": [],
+        "text": "Otras modificaciones de su reserva (como el tipo de habitación, la categoría del hotel o cambios de ruta) conllevarán un cargo administrativo de 25 USD por reserva y por cambio, además de los cargos del proveedor. No se permiten modificaciones dentro de los 7 días previos a la salida."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "89a8db080b04",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "89a8db080b040",
+        "_type": "span",
+        "marks": [],
+        "text": "Inclusiones y exclusiones"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "c75946ae3f7f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c75946ae3f7f0",
+        "_type": "span",
+        "marks": [],
+        "text": "Según se describe en el itinerario publicado de cada circuito y en la factura de su reserva."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2c2a1c32d455",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2c2a1c32d4550",
+        "_type": "span",
+        "marks": [],
+        "text": "Precios y recargos"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "596dc876b63e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "596dc876b63e0",
+        "_type": "span",
+        "marks": [],
+        "text": "Los precios de los viajes se basan en los tipos de cambio vigentes a fecha de mayo de 2026. Nos reservamos el derecho de aplicar recargos hasta 31 días antes de la salida debido a:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "d2e7108f0f82",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "d2e7108f0f820",
+        "_type": "span",
+        "marks": [],
+        "text": "Variaciones en los tipos de cambio;"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "fffff98373fa",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fffff98373fa0",
+        "_type": "span",
+        "marks": [],
+        "text": "Aumentos en las tarifas aéreas u otros costes de transporte;"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "55c1991b0b83",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "55c1991b0b830",
+        "_type": "span",
+        "marks": [],
+        "text": "Aumentos en los costes de los operadores locales;"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "8873d0fa8dc0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8873d0fa8dc00",
+        "_type": "span",
+        "marks": [],
+        "text": "Impuestos; o"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0d92e424c710",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "0d92e424c7100",
+        "_type": "span",
+        "marks": [],
+        "text": "Medidas gubernamentales que requieran un ajuste de precios."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "799baa4bf209",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "799baa4bf2090",
+        "_type": "span",
+        "marks": [],
+        "text": "Cuando sea necesario aplicar un recargo, Travel2Egypt asumirá el primer 2 % del incremento; usted será responsable del resto."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3155792009db",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3155792009db0",
+        "_type": "span",
+        "marks": [],
+        "text": "Requisitos de edad y salud"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a68570bbde7c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a68570bbde7c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Para la mayoría de nuestros viajes, la edad mínima para los niños es de 14 años. Todos los viajeros menores de 14 años deberán ir acompañados de un adulto responsable de su cuidado diario. Por lo general no existe un límite máximo de edad, pero algunos itinerarios son físicamente exigentes (por ejemplo, los cruceros por el Nilo con múltiples visitas a templos, o las expediciones al Desierto Occidental / Siwa). Podemos facilitar información sobre los requisitos sanitarios y físicos obligatorios previa solicitud, pero no somos profesionales médicos, y los viajeros son responsables de evaluar su propia aptitud para las actividades previstas."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "02507cd7db87",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "02507cd7db870",
+        "_type": "span",
+        "marks": [],
+        "text": "Pasaporte y visados"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cd3c9953af6e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cd3c9953af6e0",
+        "_type": "span",
+        "marks": [],
+        "text": "Deberá llevar consigo en todo momento durante su viaje un pasaporte válido y cualquier otro documento de viaje exigido. Su pasaporte deberá tener una validez de al menos seis meses a partir de la finalización de su viaje. Es responsabilidad suya obtener todos los visados necesarios antes de viajar; podemos asesorarle sobre los requisitos, pero no podemos garantizar la expedición de los visados."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0008274e5eb1",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "0008274e5eb10",
+        "_type": "span",
+        "marks": [],
+        "text": "Seguro de viaje"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "f50a55b90392",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f50a55b903920",
+        "_type": "span",
+        "marks": [],
+        "text": "El seguro de viaje es obligatorio para todos los viajeros de Travel2Egypt y deberá contratarse en el momento de la reserva. Su póliza deberá cubrir, como mínimo, accidentes personales, fallecimiento, gastos médicos y repatriación de urgencia, con una cobertura mínima recomendada de 100 000 USD por categoría. Asimismo, recomendamos encarecidamente que cubra la cancelación, el acortamiento del viaje, la responsabilidad civil y la pérdida de equipaje y efectos personales. Deberá presentar prueba del seguro cuando así se le solicite, y podremos negarnos a iniciar los servicios cuando no pueda acreditarse dicho seguro."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "dc7b8578a089",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "dc7b8578a0890",
+        "_type": "span",
+        "marks": [],
+        "text": "Flexibilidad"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "38a8f507e5d0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "38a8f507e5d00",
+        "_type": "span",
+        "marks": [],
+        "text": "Usted reconoce que este tipo de viaje requiere una considerable flexibilidad. El itinerario publicado es representativo de las actividades previstas, pero las rutas, los horarios, los servicios y el transporte podrán estar sujetos a cambios sin previo aviso debido a circunstancias o acontecimientos locales."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "4ad99218cd15",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4ad99218cd150",
+        "_type": "span",
+        "marks": [],
+        "text": "Cambios en el itinerario"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cbcd365ddf4c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cbcd365ddf4c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt procura operar todos los viajes según lo previsto, pero se reserva el derecho de modificar el itinerario cuando sea necesario. Le rogamos que consulte https://travel2egypt.org antes de la salida para conocer las actualizaciones más recientes."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6954701114af",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6954701114af0",
+        "_type": "span",
+        "marks": [],
+        "text": "Antes de la salida: Si fuera necesario realizar un cambio en el itinerario, se lo notificaremos tan pronto como resulte razonablemente posible. Se entiende por «cambio importante» aquel que afecta al menos a un día del itinerario. Cuando se produzca un cambio importante, usted podrá optar entre aceptar el cambio, recibir el reembolso de la parte terrestre del viaje o aceptar un viaje alternativo que le ofrezcamos."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05021f3c058f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "05021f3c058f0",
+        "_type": "span",
+        "marks": [],
+        "text": "Después de la salida: Nos reservamos el derecho de modificar el itinerario una vez iniciado el viaje debido a circunstancias locales o acontecimientos ajenos a nuestro control. En tales casos, cualquier coste adicional derivado de los cambios necesarios en el itinerario correrá por su cuenta. Le rogamos que consulte las notas del itinerario relativas a los fondos de emergencia que debe llevar consigo."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "51687a8a2e45",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "51687a8a2e450",
+        "_type": "span",
+        "marks": [],
+        "text": "No nos hacemos responsables de los gastos incidentales en que se incurra como consecuencia de los cambios en el itinerario, incluidos los vuelos no reembolsables."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6bcd1a4b02e3",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6bcd1a4b02e30",
+        "_type": "span",
+        "marks": [],
+        "text": "Limitación de responsabilidad"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "6e31ad849446",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6e31ad8494460",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt contrata con una red de empresas, particulares y organismos gubernamentales para planificar y operar los viajes. Al actuar como agente de estos terceros, no nos hacemos responsables de sus actos u omisiones."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1494e581e6f9",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1494e581e6f90",
+        "_type": "span",
+        "marks": [],
+        "text": "En la máxima medida permitida por la ley, queda excluida toda responsabilidad por cualquier pérdida, fallecimiento, lesión o daño que usted pueda sufrir —directa o indirectamente— en relación con su participación en un viaje o derivado de la misma, o por cualquier incumplimiento de las presentes Condiciones de Reserva. Usted exime a Travel2Egypt y a sus directivos, empleados, agentes y representantes de cualquier responsabilidad de esta índole y renuncia expresamente a cualquier reclamación relacionada."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "322b5bc0b4ee",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "322b5bc0b4ee0",
+        "_type": "span",
+        "marks": [],
+        "text": "Queda excluida cualquier condición o garantía que de otro modo se considerara implícita por ley en virtud de las presentes Condiciones de Reserva. En la medida en que una garantía implícita no pueda excluirse, nuestra responsabilidad respecto de dicha garantía implícita se limitará, a nuestra discreción, a:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "506aa81ef772",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "506aa81ef7720",
+        "_type": "span",
+        "marks": [],
+        "text": "Proporcionar un viaje similar de valor equivalente, o"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "645699b499db",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "645699b499db0",
+        "_type": "span",
+        "marks": [],
+        "text": "Reembolsar el importe total recibido por nosotros de su parte en relación con la reserva."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "95f196a08843",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "95f196a088430",
+        "_type": "span",
+        "marks": [],
+        "text": "Queda excluida cualquier reclamación por su parte en la medida en que se refiera a pérdidas indirectas o consecuentes, lucro cesante, pérdidas económicas, o a daños indirectos, especiales, punitivos o ejemplares."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "42be3edb937c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "42be3edb937c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Actividades opcionales"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "5375d419dd34",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5375d419dd340",
+        "_type": "span",
+        "marks": [],
+        "text": "Cualquier actividad opcional no incluida en el precio del viaje no forma parte del viaje ni del presente contrato."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1028ae3b9eb6",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1028ae3b9eb60",
+        "_type": "span",
+        "marks": [],
+        "text": "Reclamaciones y quejas"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "5805ae091462",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5805ae0914620",
+        "_type": "span",
+        "marks": [],
+        "text": "Si tiene una queja o inquietud durante su viaje, le rogamos que informe de inmediato a su guía turístico o a nuestro representante local, para que podamos intentar resolverla en el momento. Si no se alcanza una solución satisfactoria, las quejas posteriores deberán presentarse por escrito dentro de los 30 días siguientes a la finalización de su circuito."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "60c6b0d45ba5",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "60c6b0d45ba50",
+        "_type": "span",
+        "marks": [],
+        "text": "Fotografías y marketing"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "4701385871cf",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4701385871cf0",
+        "_type": "span",
+        "marks": [],
+        "text": "Usted consiente que Travel2Egypt pueda utilizar imágenes y vídeos suyos captados durante su viaje con fines publicitarios y promocionales en cualquier medio de nuestra elección. Usted nos concede una licencia perpetua, gratuita, mundial e irrevocable para utilizar dichas imágenes con fines publicitarios y promocionales. Si desea excluirse, deberá notificarlo por escrito a su guía turístico o a nuestra oficina durante su viaje."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ec9559365e03",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ec9559365e030",
+        "_type": "span",
+        "marks": [],
+        "text": "Privacidad"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "f306f1d7d89c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f306f1d7d89c0",
+        "_type": "span",
+        "marks": [],
+        "text": "La información personal que recopilemos sobre usted podrá utilizarse para cualquier finalidad asociada a la operación de su viaje o para enviarle material de marketing sobre nuestros eventos y ofertas (cuando usted haya consentido recibir comunicaciones comerciales). La información podrá comunicarse a nuestros agentes, prestadores de servicios y demás proveedores en la medida necesaria para operar su viaje. Cualquier otro tratamiento de sus datos personales se rige por nuestra Política de Privacidad."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "41c2e1900264",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "41c2e19002640",
+        "_type": "span",
+        "marks": [],
+        "text": "Legislación aplicable"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a31eeca4615c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a31eeca4615c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Las presentes Condiciones de Reserva se rigen por las leyes de Egipto en la máxima medida permitida por la ley. Cualquier disputa relacionada con un viaje o con las presentes Condiciones de Reserva deberá someterse a los tribunales de Egipto."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "062df1fa6cea",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "062df1fa6cea0",
+        "_type": "span",
+        "marks": [],
+        "text": "Dirección operativa"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "e44bf3e12642",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e44bf3e126420",
+        "_type": "span",
+        "marks": [],
+        "text": "International San Tours, 92 Ahmed Orabe St., Mohandeseen, Giza, Egipto"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "_key": "ja",
+    "value": [
+     {
+      "_key": "aa6b8b790ffb",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "aa6b8b790ffb0",
+        "_type": "span",
+        "marks": [],
+        "text": "当社との契約"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "83c5f30ff64d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "83c5f30ff64d0",
+        "_type": "span",
+        "marks": [],
+        "text": "Capital Travel Service（エジプト観光省認可、ライセンス番号 {ministryLicenceNumber}、ETAA 会員。以下「Travel2Egypt」「当社」といいます）は、https://travel2egypt.org に所在するウェブサイトを所有・運営しており、お客様のご予約に記載されたすべての航空券、ホテル、その他の宿泊施設を手配する会社です。Travel2Egypt にご旅行をご予約いただくことにより、お客様は本予約契約のすべてをお読みになり、これに同意されたことを確認したものとみなされます。当社が提供するサービスは、お客様の予約確認請求書に記載されているものとします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "7198484d3589",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "7198484d35890",
+        "_type": "span",
+        "marks": [],
+        "text": "有効期間"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cbd416217735",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cbd4162177350",
+        "_type": "span",
+        "marks": [],
+        "text": "日程、旅程、および料金は、別段の記載がない限り、2026年1月1日から2028年12月31日まで有効です。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3b26911ca5ba",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3b26911ca5ba0",
+        "_type": "span",
+        "marks": [],
+        "text": "申込金"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "1db23e6f280e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1db23e6f280e0",
+        "_type": "span",
+        "marks": [],
+        "text": "ご予約を確定するには、お一人様あたり、ご旅行ごとに、料金の20％の返金不可の申込金が必要です。出発日の30日以内にご予約される場合は、ご予約時に全額をお支払いいただきます。ご予約の構成内容によっては（例えば、仕入先が返金不可の前払いを求める場合など）、より高額な申込金が必要となる場合があります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "02b0fa908757",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "02b0fa9087570",
+        "_type": "span",
+        "marks": [],
+        "text": "予約の承諾および最終支払い"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "2ab2c6b04c83",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2ab2c6b04c830",
+        "_type": "span",
+        "marks": [],
+        "text": "ご予約が承諾されると、Travel2Egypt は確認のため請求書を発行します。請求書の発行をもって、当社とお客様との間に契約が成立し、申込金が受領された日から効力を生じます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "561bccb2916f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "561bccb2916f0",
+        "_type": "span",
+        "marks": [],
+        "text": "ご旅行の残金は、請求書に別段の定めがない限り、出発日の31日前までにお支払いいただきます。残金が支払期日までに支払われない場合、当社はご予約を取り消し、申込金を留保する権利を留保します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "e14782f14389",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e14782f143890",
+        "_type": "span",
+        "marks": [],
+        "text": "お客様の情報"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "49d787e515f2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "49d787e515f20",
+        "_type": "span",
+        "marks": [],
+        "text": "ご旅行の手配を確定するために、残金のお支払い時に以下の情報をご提供いただく必要があります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3d6728360359",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3d67283603590",
+        "_type": "span",
+        "marks": [],
+        "text": "パスポートに記載されているとおりの氏名"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "14e874f30846",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "14e874f308460",
+        "_type": "span",
+        "marks": [],
+        "text": "国籍"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6db4c40792ea",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6db4c40792ea0",
+        "_type": "span",
+        "marks": [],
+        "text": "パスポート番号、発行日、および有効期限"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "66f0699fe341",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "66f0699fe3410",
+        "_type": "span",
+        "marks": [],
+        "text": "生年月日"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ed564cd0e588",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ed564cd0e5880",
+        "_type": "span",
+        "marks": [],
+        "text": "予定された手配を完了する能力に影響を及ぼす可能性のある既往症"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "41d9ff6e67a5",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "41d9ff6e67a50",
+        "_type": "span",
+        "marks": [],
+        "text": "情報が不完全または不正確である場合、遅延、搭乗拒否、または追加料金が生じる可能性があり、これらについて当社は責任を負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3a229d7c0757",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3a229d7c07570",
+        "_type": "span",
+        "marks": [],
+        "text": "旅行者によるキャンセル"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "afef57aa74d3",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "afef57aa74d30",
+        "_type": "span",
+        "marks": [],
+        "text": "キャンセルは書面によって行われなければならず、当社が受領した時点でのみ効力を生じます。確定済みのご予約をキャンセルされる場合、以下の手数料が適用されます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "38243b0110c2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "38243b0110c20",
+        "_type": "span",
+        "marks": [],
+        "text": "出発の46日以上前：当社は申込金を留保します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "8229b66bf045",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8229b66bf0450",
+        "_type": "span",
+        "marks": [],
+        "text": "出発の30日前から45日前まで：当社は申込金、または予約総額の50％のいずれか高い方を留保します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2d55b5046c93",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2d55b5046c930",
+        "_type": "span",
+        "marks": [],
+        "text": "出発の30日未満前：当社はお支払いいただいた全額を留保します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "a619f9cce4e7",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a619f9cce4e70",
+        "_type": "span",
+        "marks": [],
+        "text": "一定の場合、例えば航空券またはクルーズ船室が発行時点から返金不可である場合には、ご予約が成立した時点で直ちに100％のキャンセル料が適用されることがあります。返金不可の構成内容の詳細については、ご予約時にお問い合わせください。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f78ce57e8bc0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f78ce57e8bc00",
+        "_type": "span",
+        "marks": [],
+        "text": "理由のいかんを問わず、ご旅行の開始後にご旅行を中断または短縮された場合、当社は未利用のサービスについて返金する義務を負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ad632d1ac5ca",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ad632d1ac5ca0",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt によるキャンセル"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "2fbb31df3c8a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2fbb31df3c8a0",
+        "_type": "span",
+        "marks": [],
+        "text": "テロ、自然災害、政情不安、その他の外的事象により、予定された旅程を実施することが当社にとって実行不可能となった場合、当社は出発の28日前までであればいつでもご旅行を取り消すことがあります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05970686cc5e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "05970686cc5e0",
+        "_type": "span",
+        "marks": [],
+        "text": "当社がご旅行を取り消した場合、お客様はお支払いいただいた金額を別の出発日に振り替えるか、または Travel2Egypt にお支払いいただいた金額の全額の返金を受けるか、いずれかをお選びいただけます。キャンセルが当社の管理を超える外的事象に起因する場合、返金は回収不能な費用を差し引いた金額となります。当社は、ビザ、予防接種、旅行保険、または返金不可の航空券を含め、お客様が負担された付随的費用について責任を負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "610ca6f70163",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "610ca6f701630",
+        "_type": "span",
+        "marks": [],
+        "text": "予約の変更"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "c09fec9f4a7a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c09fec9f4a7a0",
+        "_type": "span",
+        "marks": [],
+        "text": "あるご旅行から別のご旅行へ振り替える場合、またはご予約を第三者へ譲渡する場合、提案された出発日の少なくとも31日前までに当社へご通知いただく必要があります。ホテル、地上手配業者、または航空会社が課す料金に加えて、お一人様あたり、変更1件につき50米ドルの手数料が適用されます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05619ca648a8",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "05619ca648a80",
+        "_type": "span",
+        "marks": [],
+        "text": "出発の30日未満前にご通知いただいた場合は、上記のキャンセルポリシーが適用されます。第三者への譲渡は、譲受人がご旅行のすべての要件を満たす場合にのみ認められます。別の出発日への振り替えは、現在の有効期間内でのみ行うことができます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3b69675db00a",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3b69675db00a0",
+        "_type": "span",
+        "marks": [],
+        "text": "ご予約のその他の変更（部屋のタイプ、ホテルのカテゴリー、または経路の変更など）には、仕入先の料金に加えて、予約1件あたり、変更1件につき25米ドルの事務手数料が発生します。出発の7日以内はいかなる変更も認められません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "89a8db080b04",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "89a8db080b040",
+        "_type": "span",
+        "marks": [],
+        "text": "含まれるものおよび含まれないもの"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "c75946ae3f7f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c75946ae3f7f0",
+        "_type": "span",
+        "marks": [],
+        "text": "各ツアーの公表された旅程およびお客様の予約請求書に記載のとおりです。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2c2a1c32d455",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2c2a1c32d4550",
+        "_type": "span",
+        "marks": [],
+        "text": "料金および追加料金"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "596dc876b63e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "596dc876b63e0",
+        "_type": "span",
+        "marks": [],
+        "text": "ご旅行の料金は、2026年5月時点の通貨為替レートに基づいています。当社は、以下の理由により、出発の31日前までに追加料金を課す権利を留保します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "d2e7108f0f82",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "d2e7108f0f820",
+        "_type": "span",
+        "marks": [],
+        "text": "為替レートの変動"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "fffff98373fa",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fffff98373fa0",
+        "_type": "span",
+        "marks": [],
+        "text": "航空運賃またはその他の輸送費の増加"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "55c1991b0b83",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "55c1991b0b830",
+        "_type": "span",
+        "marks": [],
+        "text": "現地手配業者の費用の増加"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "8873d0fa8dc0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8873d0fa8dc00",
+        "_type": "span",
+        "marks": [],
+        "text": "税金、または"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0d92e424c710",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "0d92e424c7100",
+        "_type": "span",
+        "marks": [],
+        "text": "料金調整を要する政府の措置。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "799baa4bf209",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "799baa4bf2090",
+        "_type": "span",
+        "marks": [],
+        "text": "追加料金が必要となる場合、Travel2Egypt は増加分のうち最初の2％を負担し、残額についてはお客様の負担となります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3155792009db",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3155792009db0",
+        "_type": "span",
+        "marks": [],
+        "text": "年齢および健康に関する要件"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a68570bbde7c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a68570bbde7c0",
+        "_type": "span",
+        "marks": [],
+        "text": "当社のほとんどのご旅行において、お子様の最低年齢は14歳です。14歳未満の旅行者はすべて、お子様の日常的な世話に責任を負う成人の同伴が必要です。一般に年齢の上限はありませんが、一部の旅程は身体的に負担が大きいものがあります（例えば、複数の神殿訪問を伴うナイル川クルーズや、西方砂漠／シワへの探検など）。当社は必須の健康および身体的要件の詳細をご要望に応じて提供できますが、当社は医療の専門家ではなく、旅行者は予定された活動に対するご自身の適性を評価する責任を負います。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "02507cd7db87",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "02507cd7db870",
+        "_type": "span",
+        "marks": [],
+        "text": "パスポートおよびビザ"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cd3c9953af6e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cd3c9953af6e0",
+        "_type": "span",
+        "marks": [],
+        "text": "ご旅行中は常に、有効なパスポートおよびその他の必要な渡航書類を携帯していただく必要があります。パスポートは、ご旅行終了後少なくとも6か月間有効でなければなりません。渡航前に必要なすべてのビザを取得することはお客様の責任です。当社は要件についてご案内できますが、ビザの発行を保証することはできません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0008274e5eb1",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "0008274e5eb10",
+        "_type": "span",
+        "marks": [],
+        "text": "旅行保険"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "f50a55b90392",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f50a55b903920",
+        "_type": "span",
+        "marks": [],
+        "text": "旅行保険はすべての Travel2Egypt 旅行者にとって必須であり、ご予約時に手配しなければなりません。お客様の保険契約は、最低限、傷害、死亡、医療費、および緊急本国送還を補償するものでなければならず、各項目につき最低10万米ドルの補償額が推奨されます。また、キャンセル、旅行の短縮、個人賠償責任、ならびに手荷物および所持品の紛失に対する補償も強くお勧めします。お客様はご要望に応じて保険の証明を提供しなければならず、保険が証明できない場合、当社はサービスの開始を拒否することがあります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "dc7b8578a089",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "dc7b8578a0890",
+        "_type": "span",
+        "marks": [],
+        "text": "柔軟性"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "38a8f507e5d0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "38a8f507e5d00",
+        "_type": "span",
+        "marks": [],
+        "text": "この種の旅行には相当の柔軟性が必要であることをお客様は承認するものとします。公表された旅程は予定された活動を代表的に示すものですが、経路、スケジュール、設備、および輸送は、現地の状況または事象により、事前の通知なく変更される場合があります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "4ad99218cd15",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4ad99218cd150",
+        "_type": "span",
+        "marks": [],
+        "text": "旅程の変更"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "cbcd365ddf4c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "cbcd365ddf4c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt はすべてのご旅行を予定どおり実施するよう努めますが、必要な場合には旅程を変更する権利を留保します。最新の情報については、ご出発前に https://travel2egypt.org をご確認ください。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6954701114af",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6954701114af0",
+        "_type": "span",
+        "marks": [],
+        "text": "出発前：旅程の変更が必要となった場合、当社は合理的に可能な限り速やかにお客様へご通知します。「重大な変更」とは、旅程の少なくとも1日に影響を及ぼすものをいいます。重大な変更が生じた場合、お客様は、当該変更を受け入れるか、ご旅行の陸上部分の返金を受けるか、または当社が提供する代替のご旅行を受け入れるか、いずれかをお選びいただけます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "05021f3c058f",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "05021f3c058f0",
+        "_type": "span",
+        "marks": [],
+        "text": "出発後：当社は、現地の状況または当社の管理を超える事象により、出発後に旅程を変更する権利を留保します。かかる場合、必要な旅程変更に起因する追加費用はすべてお客様の負担となります。携帯すべき緊急用資金については、旅程の注意事項をご参照ください。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "51687a8a2e45",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "51687a8a2e450",
+        "_type": "span",
+        "marks": [],
+        "text": "当社は、返金不可の航空券を含め、旅程の変更の結果として生じた付随的費用について責任を負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "6bcd1a4b02e3",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6bcd1a4b02e30",
+        "_type": "span",
+        "marks": [],
+        "text": "責任の制限"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "6e31ad849446",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6e31ad8494460",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt は、ご旅行を計画・実施するために、企業、個人、および政府機関のネットワークと契約しています。これらの第三者の代理人として行動する当社は、それらの作為または不作為について責任を負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1494e581e6f9",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1494e581e6f90",
+        "_type": "span",
+        "marks": [],
+        "text": "法律で認められる最大限の範囲において、ご旅行への参加に関連してまたはこれに起因して、あるいは本予約条件のいかなる違反に関連して、お客様が直接的または間接的に被る可能性のある損失、死亡、傷害、または損害についての責任は除外されます。お客様は、Travel2Egypt ならびにその役員、従業員、代理人、および代表者を、かかる一切の責任から免除し、関連する一切の請求権を明示的に放棄するものとします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "322b5bc0b4ee",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "322b5bc0b4ee0",
+        "_type": "span",
+        "marks": [],
+        "text": "本予約条件のもとで法律により別途黙示されるであろう条件または保証は除外されます。黙示の保証を除外できない範囲においては、当該黙示の保証に関する当社の責任は、当社の裁量により、以下のいずれかに限定されます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "506aa81ef772",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "506aa81ef7720",
+        "_type": "span",
+        "marks": [],
+        "text": "同等の価値を有する類似のご旅行を提供すること、または"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "645699b499db",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "645699b499db0",
+        "_type": "span",
+        "marks": [],
+        "text": "当該ご予約に関連してお客様から当社が受領した総額を返金すること。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "95f196a08843",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "95f196a088430",
+        "_type": "span",
+        "marks": [],
+        "text": "お客様によるいかなる請求も、それが間接的もしくは結果的損失、逸失利益、経済的損失、または間接的、特別、懲罰的、もしくは見せしめ的損害に対するものである範囲において除外されます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "42be3edb937c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "42be3edb937c0",
+        "_type": "span",
+        "marks": [],
+        "text": "オプショナルアクティビティ"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "5375d419dd34",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5375d419dd340",
+        "_type": "span",
+        "marks": [],
+        "text": "ご旅行の料金に含まれないオプショナルアクティビティは、ご旅行または本契約の一部を構成しません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1028ae3b9eb6",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1028ae3b9eb60",
+        "_type": "span",
+        "marks": [],
+        "text": "請求および苦情"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "5805ae091462",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5805ae0914620",
+        "_type": "span",
+        "marks": [],
+        "text": "ご旅行中に苦情または懸念がある場合は、その場で解決を図ることができるよう、直ちにツアーガイドまたは当社の現地代表者にお知らせください。満足のいく解決に至らなかった場合、それ以降の苦情は、ツアー終了後30日以内に書面で提出しなければなりません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "60c6b0d45ba5",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "60c6b0d45ba50",
+        "_type": "span",
+        "marks": [],
+        "text": "写真およびマーケティング"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "4701385871cf",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4701385871cf0",
+        "_type": "span",
+        "marks": [],
+        "text": "お客様は、Travel2Egypt がご旅行中に撮影されたお客様の画像および映像を、当社が選択する任意の媒体において広告および宣伝の目的で使用することに同意するものとします。お客様は、かかる画像を広報および宣伝の目的で使用するための、永続的、無償、全世界的、かつ取消不能なライセンスを当社に付与します。これを希望されない場合は、ご旅行中にツアーガイドまたは当社の事務所へ書面でお知らせいただく必要があります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "ec9559365e03",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "ec9559365e030",
+        "_type": "span",
+        "marks": [],
+        "text": "プライバシー"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "f306f1d7d89c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f306f1d7d89c0",
+        "_type": "span",
+        "marks": [],
+        "text": "お客様について収集された個人情報は、ご旅行の運営に関連するあらゆる目的のため、または（お客様がマーケティングに同意されている場合に）当社のイベントおよびオファーに関するマーケティング資料をお送りするために使用されることがあります。情報は、ご旅行を運営するために必要な範囲で、当社の代理人、サービス提供者、およびその他の仕入先に開示されることがあります。お客様の個人データのその他一切の取扱いは、当社のプライバシーポリシーに準拠します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "41c2e1900264",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "41c2e19002640",
+        "_type": "span",
+        "marks": [],
+        "text": "準拠法"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a31eeca4615c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a31eeca4615c0",
+        "_type": "span",
+        "marks": [],
+        "text": "本予約条件は、法律で認められる最大限の範囲において、エジプトの法律に準拠します。ご旅行または本予約条件に関連するいかなる紛争も、エジプトの裁判所に提起されなければなりません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "062df1fa6cea",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "062df1fa6cea0",
+        "_type": "span",
+        "marks": [],
+        "text": "営業所所在地"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "e44bf3e12642",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e44bf3e126420",
+        "_type": "span",
+        "marks": [],
+        "text": "International San Tours, 92 Ahmed Orabe St., Mohandeseen, Giza, Egypt"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     }
+    ]
+   }
+  ],
+  "kind": "terms",
+  "lastUpdated": "2026-05-16",
+  "legalReviewStatus": {
+   "en": false,
+   "es": false,
+   "ja": false
+  },
+  "slug": [
+   {
+    "_key": "en",
+    "value": {
+     "_type": "slug",
+     "current": "terms"
+    }
+   }
+  ],
+  "title": [
+   {
+    "_key": "en",
+    "value": "Terms & Conditions"
+   },
+   {
+    "_key": "es",
+    "value": "Términos y Condiciones"
+   },
+   {
+    "_key": "ja",
+    "value": "利用規約"
+   }
+  ]
+ },
+ "legal-disclaimer": {
+  "_createdAt": "2026-05-16T13:00:46Z",
+  "_id": "legal-disclaimer",
+  "_rev": "SrWEF6KlCh2Hm5VWf8UiOa",
+  "_type": "legalPage",
+  "_updatedAt": "2026-06-01T12:02:59Z",
+  "body": [
+   {
+    "_key": "en",
+    "_type": "object",
+    "value": [
+     {
+      "_key": "6d321cbe1455",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "efbbf0596b3b",
+        "_type": "span",
+        "marks": [],
+        "text": "International San Tours (\"Travel2Egypt,\" \"we,\" \"us\") acts solely as an agent for the suppliers of travel and related services — cruise lines, tour operators, hotels, airlines, rail operators, and any owner or contractor providing accommodation, transportation, or related services (each, a \"Supplier\"). Travel2Egypt does not own, manage, control, promote, operate, or run any vehicle, vessel, hotel, restaurant, or other Supplier of services."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "acbf4ced917d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a50ffcaaec42",
+        "_type": "span",
+        "marks": [],
+        "text": "All exchange orders, vouchers, coupons, and tickets are issued subject to the terms and conditions under which the relevant Supplier provides those services."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "aa1d6b46d6ee",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "eb7cccaf0708",
+        "_type": "span",
+        "marks": [],
+        "text": "Delays, Cancellations, and Overbookings"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "6fe25d4b52b8",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "158ea5c80314",
+        "_type": "span",
+        "marks": [],
+        "text": "Delays, cancellations, and overbookings may occur on flights, cruises, and land arrangements operated by participating carriers and Suppliers. Travel2Egypt cannot and does not assume responsibility for the acts or omissions of any Supplier or any other party."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "a38547266ea0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9613dda3fa27",
+        "_type": "span",
+        "marks": [],
+        "text": "Limitation of Liability"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "38f6624c3420",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8fba9119edb1",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt is not liable for any risk, hazard, or adverse condition associated with travel — including injury, delay, substandard service, or any other negative condition that may arise."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f5fbd38af0c4",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "19128f9bd387",
+        "_type": "span",
+        "marks": [],
+        "text": "By placing a deposit or payment for travel services, you consent to all terms, conditions, and disclaimers set out here. Travel2Egypt shall not be responsible or liable for any of the following:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f94dd8d78db0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "4ac01d4fef12",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancellation of services by any Supplier, or for any liability arising from arranging transportation, accommodation, or other services."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "5fb1441b16b6",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1a0c9b5c6113",
+        "_type": "span",
+        "marks": [],
+        "text": "Personal injury, illness, death, property damage, or any other loss or expense — direct or indirect — arising out of the acts of any person or Supplier of services, programs, or accommodation."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "b1904694bb34",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a0cf64cb028d",
+        "_type": "span",
+        "marks": [],
+        "text": "Disappointment, sickness, disease, natural disaster, accident, expense, or defect arising from your travel."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "5c5beb8ea0fe",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "85160c92bb48",
+        "_type": "span",
+        "marks": [],
+        "text": "Any change or modification by a Supplier to itineraries, air carriers, routing, schedules, departure dates, or levels of accommodation."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "c80b2db74a39",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c46d091f7807",
+        "_type": "span",
+        "marks": [],
+        "text": "Fluctuations in fares, rates, exchange rates, surcharges, taxes, fees, or price differentials."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "9d71fbe5b977",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fdb3fb624ca3",
+        "_type": "span",
+        "marks": [],
+        "text": "You participate in all travel arrangements at your own risk. Travel insurance is strongly recommended to cover these exposures, and all such losses or expenses will be borne by the passenger. We recommend Travel Nomad as our insurance partner."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3d664e826f23",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "8e1d6205a00f",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt's sole responsibility is to book your travel; we are not responsible for anything beyond the booking itself. All travel remains the responsibility of the passenger."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "11fee7d7731c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "77f938508158",
+        "_type": "span",
+        "marks": [],
+        "text": "Flights and Routing Changes"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "98dacdea0d88",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9acc138ef260",
+        "_type": "span",
+        "marks": [],
+        "text": "If you wish to depart from a city other than the gateway cities offered in a cruise or tour package, or to change the air routing included in the package, Travel2Egypt will reschedule your transportation at your direction, subject to the current tariff and any applicable deviation charges."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0e1957a70626",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1a0e05c98500",
+        "_type": "span",
+        "marks": [],
+        "text": "It is the passenger's responsibility to reconfirm all flights directly with the operating airlines. Flights may be missed due to airline schedule changes, and such schedule changes may also cause downstream cancellations."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "c0694ce8be6d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "b07bce513f60",
+        "_type": "span",
+        "marks": [],
+        "text": "Cancellation Policy"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "fd90de98a47c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "068c9bd6a809",
+        "_type": "span",
+        "marks": [],
+        "text": "Every cruise line and tour operator has its own cancellation policy. It is the purchaser's responsibility to review and understand the applicable Supplier policy before booking."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "07f8fa3c375e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c08b10732e83",
+        "_type": "span",
+        "marks": [],
+        "text": "If you need to cancel, notify Travel2Egypt immediately in writing and request written confirmation of the cancellation. On receipt, Travel2Egypt will follow standard industry procedures to process a refund as outlined in the Supplier's terms, subject to the Supplier's review. "
+       },
+       {
+        "_key": "98e3c4695b99",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "Refunds are typically finalized within eight (8) weeks."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "e6adabc10ec4",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "98c2a4142d56",
+        "_type": "span",
+        "marks": [],
+        "text": "In addition to any cancellation penalties imposed by the Supplier, Travel2Egypt may assess the following:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1cdf462cd1cf",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1edca7fec105",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "100 days or more before departure:"
+       },
+       {
+        "_key": "5c7115e7faad",
+        "_type": "span",
+        "marks": [],
+        "text": " USD 75.00 per person administrative fee."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2f8e00772a31",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a0ddcfc66473",
+        "_type": "span",
+        "marks": [
+         "strong"
+        ],
+        "text": "Within 99 days of departure:"
+       },
+       {
+        "_key": "477d17ef5c19",
+        "_type": "span",
+        "marks": [],
+        "text": " Cancellation fee of up to 25% of the total package value."
+       }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "fb2fef777f24",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3c79e3b73b48",
+        "_type": "span",
+        "marks": [],
+        "text": "Trip cancellation and interruption insurance — which covers these penalties — is strongly recommended. Health and baggage insurance is also available. Insurance waiving the pre-existing-conditions exclusion may be available but must be purchased and paid for within seven (7) days of the initial deposit."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "39b58f945f3e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fdf6ed6e023e",
+        "_type": "span",
+        "marks": [],
+        "text": "Payment Authorization"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a5906f163ea2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2e28aa595b1c",
+        "_type": "span",
+        "marks": [],
+        "text": "By providing credit card information to Travel2Egypt, the passenger or client authorizes that card to be used for payment of their travel arrangements, including both deposits and final payments processed by Travel2Egypt."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "_key": "es",
+    "value": [
+     {
+      "_key": "6d321cbe1455",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6d321cbe14550",
+        "_type": "span",
+        "marks": [],
+        "text": "International San Tours (\"Travel2Egypt\", \"nosotros\") actúa únicamente como agente de los proveedores de servicios de viaje y servicios relacionados: compañías de cruceros, operadores turísticos, hoteles, aerolíneas, operadores ferroviarios y cualquier propietario o contratista que proporcione alojamiento, transporte o servicios relacionados (cada uno, un \"Proveedor\"). Travel2Egypt no posee, gestiona, controla, promociona, explota ni dirige ningún vehículo, embarcación, hotel, restaurante u otro Proveedor de servicios."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "acbf4ced917d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "acbf4ced917d0",
+        "_type": "span",
+        "marks": [],
+        "text": "Todas las órdenes de cambio, bonos, cupones y billetes se emiten con sujeción a los términos y condiciones bajo los cuales el Proveedor correspondiente presta dichos servicios."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "aa1d6b46d6ee",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "aa1d6b46d6ee0",
+        "_type": "span",
+        "marks": [],
+        "text": "Retrasos, cancelaciones y sobreventa"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "6fe25d4b52b8",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6fe25d4b52b80",
+        "_type": "span",
+        "marks": [],
+        "text": "Pueden producirse retrasos, cancelaciones y sobreventas en los vuelos, cruceros y servicios terrestres operados por los transportistas y Proveedores participantes. Travel2Egypt no puede asumir ni asume responsabilidad alguna por los actos u omisiones de ningún Proveedor o de cualquier otra parte."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "a38547266ea0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a38547266ea00",
+        "_type": "span",
+        "marks": [],
+        "text": "Limitación de responsabilidad"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "38f6624c3420",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "38f6624c34200",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egypt no se hace responsable de ningún riesgo, peligro o condición adversa asociados a los viajes, incluidos lesiones, retrasos, servicio deficiente o cualquier otra circunstancia negativa que pudiera surgir."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f5fbd38af0c4",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f5fbd38af0c40",
+        "_type": "span",
+        "marks": [],
+        "text": "Al efectuar un depósito o pago por servicios de viaje, usted acepta todos los términos, condiciones y exenciones de responsabilidad aquí establecidos. Travel2Egypt no será responsable ni asumirá responsabilidad alguna por ninguno de los siguientes supuestos:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f94dd8d78db0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f94dd8d78db00",
+        "_type": "span",
+        "marks": [],
+        "text": "La cancelación de servicios por parte de cualquier Proveedor, ni por cualquier responsabilidad derivada de la organización del transporte, el alojamiento u otros servicios."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "5fb1441b16b6",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5fb1441b16b60",
+        "_type": "span",
+        "marks": [],
+        "text": "Lesiones personales, enfermedad, fallecimiento, daños materiales o cualquier otra pérdida o gasto, directo o indirecto, derivados de los actos de cualquier persona o Proveedor de servicios, programas o alojamiento."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "b1904694bb34",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "b1904694bb340",
+        "_type": "span",
+        "marks": [],
+        "text": "Decepción, enfermedad, dolencia, desastre natural, accidente, gasto o defecto derivados de su viaje."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "5c5beb8ea0fe",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5c5beb8ea0fe0",
+        "_type": "span",
+        "marks": [],
+        "text": "Cualquier cambio o modificación por parte de un Proveedor en los itinerarios, las compañías aéreas, las rutas, los horarios, las fechas de salida o los niveles de alojamiento."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "c80b2db74a39",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c80b2db74a390",
+        "_type": "span",
+        "marks": [],
+        "text": "Fluctuaciones en las tarifas, los precios, los tipos de cambio, los recargos, los impuestos, las tasas o las diferencias de precio."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "9d71fbe5b977",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9d71fbe5b9770",
+        "_type": "span",
+        "marks": [],
+        "text": "Usted participa en todos los servicios de viaje por su propia cuenta y riesgo. Se recomienda encarecidamente contratar un seguro de viaje que cubra estas eventualidades, y todas las pérdidas o gastos correrán a cargo del pasajero. Recomendamos a Travel Nomad como nuestro socio de seguros."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3d664e826f23",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3d664e826f230",
+        "_type": "span",
+        "marks": [],
+        "text": "La única responsabilidad de Travel2Egypt consiste en reservar su viaje; no nos hacemos responsables de nada más allá de la propia reserva. Todo lo relativo al viaje sigue siendo responsabilidad del pasajero."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "11fee7d7731c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "11fee7d7731c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Vuelos y cambios de ruta"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "98dacdea0d88",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "98dacdea0d880",
+        "_type": "span",
+        "marks": [],
+        "text": "Si usted desea salir desde una ciudad distinta de las ciudades de origen ofrecidas en un paquete de crucero o circuito, o modificar la ruta aérea incluida en el paquete, Travel2Egypt reprogramará su transporte según sus indicaciones, con sujeción a la tarifa vigente y a los cargos por desviación que resulten aplicables."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0e1957a70626",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "0e1957a706260",
+        "_type": "span",
+        "marks": [],
+        "text": "Es responsabilidad del pasajero reconfirmar todos los vuelos directamente con las aerolíneas operadoras. Pueden perderse vuelos debido a cambios en los horarios de las aerolíneas, y dichos cambios de horario también pueden ocasionar cancelaciones posteriores."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "c0694ce8be6d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c0694ce8be6d0",
+        "_type": "span",
+        "marks": [],
+        "text": "Política de cancelación"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "fd90de98a47c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fd90de98a47c0",
+        "_type": "span",
+        "marks": [],
+        "text": "Cada compañía de cruceros y operador turístico tiene su propia política de cancelación. Es responsabilidad del comprador revisar y comprender la política aplicable del Proveedor antes de efectuar la reserva."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "07f8fa3c375e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "07f8fa3c375e0",
+        "_type": "span",
+        "marks": [],
+        "text": "Si necesita cancelar, notifíquelo de inmediato a Travel2Egypt por escrito y solicite una confirmación escrita de la cancelación. Una vez recibida, Travel2Egypt seguirá los procedimientos habituales del sector para tramitar el reembolso conforme a lo establecido en los términos del Proveedor, con sujeción a la revisión de este. Los reembolsos suelen finalizarse en un plazo de ocho (8) semanas."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "e6adabc10ec4",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e6adabc10ec40",
+        "_type": "span",
+        "marks": [],
+        "text": "Además de las penalizaciones por cancelación impuestas por el Proveedor, Travel2Egypt podrá aplicar las siguientes:"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1cdf462cd1cf",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1cdf462cd1cf0",
+        "_type": "span",
+        "marks": [],
+        "text": "100 días o más antes de la salida: tasa administrativa de 75,00 USD por persona."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2f8e00772a31",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2f8e00772a310",
+        "_type": "span",
+        "marks": [],
+        "text": "Dentro de los 99 días previos a la salida: penalización por cancelación de hasta el 25 % del valor total del paquete."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "fb2fef777f24",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fb2fef777f240",
+        "_type": "span",
+        "marks": [],
+        "text": "Se recomienda encarecidamente contratar un seguro de cancelación e interrupción del viaje, que cubre estas penalizaciones. También está disponible un seguro médico y de equipaje. Es posible que se ofrezca un seguro que renuncie a la exclusión por afecciones preexistentes, pero debe contratarse y abonarse en un plazo de siete (7) días desde el depósito inicial."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "39b58f945f3e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "39b58f945f3e0",
+        "_type": "span",
+        "marks": [],
+        "text": "Autorización de pago"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a5906f163ea2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a5906f163ea20",
+        "_type": "span",
+        "marks": [],
+        "text": "Al facilitar los datos de su tarjeta de crédito a Travel2Egypt, el pasajero o cliente autoriza el uso de dicha tarjeta para el pago de sus servicios de viaje, incluidos tanto los depósitos como los pagos finales tramitados por Travel2Egypt."
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     }
+    ]
+   },
+   {
+    "_key": "ja",
+    "value": [
+     {
+      "_key": "6d321cbe1455",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6d321cbe14550",
+        "_type": "span",
+        "marks": [],
+        "text": "International San Tours（以下「Travel2Egypt」「当社」といいます）は、旅行および関連サービスの提供者——クルーズ会社、ツアーオペレーター、ホテル、航空会社、鉄道事業者、ならびに宿泊、輸送または関連サービスを提供するすべての所有者または請負業者（個別に「サプライヤー」といいます）——の代理人としてのみ行動します。Travel2Egyptは、いかなる車両、船舶、ホテル、レストラン、その他のサービスのサプライヤーも所有、管理、統制、宣伝、運用、または運営しておりません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "acbf4ced917d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "acbf4ced917d0",
+        "_type": "span",
+        "marks": [],
+        "text": "すべての引換証、バウチャー、クーポンおよびチケットは、当該サプライヤーがそれらのサービスを提供する際の規約および条件に従って発行されます。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "aa1d6b46d6ee",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "aa1d6b46d6ee0",
+        "_type": "span",
+        "marks": [],
+        "text": "遅延、欠航・取消、およびオーバーブッキング"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "6fe25d4b52b8",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "6fe25d4b52b80",
+        "_type": "span",
+        "marks": [],
+        "text": "参加する運送業者およびサプライヤーが運営する航空便、クルーズおよび陸上手配において、遅延、取消、オーバーブッキングが発生する場合があります。Travel2Egyptは、いかなるサプライヤーまたはその他の第三者の作為または不作為についても、責任を負うことはできず、また負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "a38547266ea0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a38547266ea00",
+        "_type": "span",
+        "marks": [],
+        "text": "責任の制限"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "38f6624c3420",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "38f6624c34200",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egyptは、旅行に伴ういかなるリスク、危険、または不利な状況——傷害、遅延、不十分なサービス、その他生じうるあらゆる不利益を含みます——についても責任を負いません。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f5fbd38af0c4",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f5fbd38af0c40",
+        "_type": "span",
+        "marks": [],
+        "text": "旅行サービスに対する預け金またはお支払いを行うことにより、お客様は本書に定めるすべての規約、条件および免責事項に同意したものとみなされます。Travel2Egyptは、以下のいずれについても責任を負わないものとします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "f94dd8d78db0",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "f94dd8d78db00",
+        "_type": "span",
+        "marks": [],
+        "text": "いずれかのサプライヤーによるサービスの取消、または輸送、宿泊、その他のサービスの手配に起因する一切の責任。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "5fb1441b16b6",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5fb1441b16b60",
+        "_type": "span",
+        "marks": [],
+        "text": "サービス、プログラムまたは宿泊を提供する者もしくはサプライヤーの行為に起因する、人身傷害、疾病、死亡、財産損害、その他の損失または費用（直接的であるか間接的であるかを問いません）。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "b1904694bb34",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "b1904694bb340",
+        "_type": "span",
+        "marks": [],
+        "text": "お客様の旅行に起因する失望、病気、疾患、自然災害、事故、費用、または不具合。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "5c5beb8ea0fe",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "5c5beb8ea0fe0",
+        "_type": "span",
+        "marks": [],
+        "text": "サプライヤーによる旅程、航空運送業者、ルート、スケジュール、出発日、または宿泊水準のあらゆる変更または修正。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "c80b2db74a39",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c80b2db74a390",
+        "_type": "span",
+        "marks": [],
+        "text": "運賃、料金、為替レート、追加料金、税金、手数料、または価格差の変動。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "9d71fbe5b977",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "9d71fbe5b9770",
+        "_type": "span",
+        "marks": [],
+        "text": "お客様は、すべての旅行手配にご自身の責任において参加されるものとします。これらのリスクをカバーするため、旅行保険への加入を強くお勧めします。また、かかる損失または費用はすべて旅客の負担となります。当社は保険提携先としてTravel Nomadをお勧めします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "3d664e826f23",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "3d664e826f230",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egyptの唯一の責任は、お客様の旅行を予約することにあります。当社は予約自体を超えるいかなる事項についても責任を負いません。すべての旅行は旅客の責任において行われるものとします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "11fee7d7731c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "11fee7d7731c0",
+        "_type": "span",
+        "marks": [],
+        "text": "航空便およびルート変更"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "98dacdea0d88",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "98dacdea0d880",
+        "_type": "span",
+        "marks": [],
+        "text": "クルーズまたはツアーパッケージで提供されるゲートウェイ都市以外の都市から出発を希望される場合、またはパッケージに含まれる航空ルートの変更を希望される場合、Travel2Egyptはお客様のご指示に従い、現行の運賃規定および適用される変更料金に従って、お客様の輸送を再手配いたします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "0e1957a70626",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "0e1957a706260",
+        "_type": "span",
+        "marks": [],
+        "text": "すべての航空便を運航航空会社に直接再確認することは、旅客の責任となります。航空会社のスケジュール変更により航空便に乗り遅れる場合があり、また、かかるスケジュール変更が後続の取消を引き起こす場合もあります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "c0694ce8be6d",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "c0694ce8be6d0",
+        "_type": "span",
+        "marks": [],
+        "text": "取消ポリシー"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "fd90de98a47c",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fd90de98a47c0",
+        "_type": "span",
+        "marks": [],
+        "text": "クルーズ会社およびツアーオペレーターは、それぞれ独自の取消ポリシーを有しています。予約前に適用されるサプライヤーのポリシーを確認し理解することは、購入者の責任となります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "07f8fa3c375e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "07f8fa3c375e0",
+        "_type": "span",
+        "marks": [],
+        "text": "取消が必要な場合は、直ちに書面にてTravel2Egyptへご連絡いただき、取消の書面による確認をご請求ください。受領後、Travel2Egyptは、サプライヤーの規約に定められたとおり、業界標準の手続きに従い、サプライヤーの審査を条件として払戻しを処理いたします。払戻しは通常、8週間以内に確定します。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "e6adabc10ec4",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "e6adabc10ec40",
+        "_type": "span",
+        "marks": [],
+        "text": "サプライヤーが課す取消違約金に加えて、Travel2Egyptは以下を請求する場合があります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "1cdf462cd1cf",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "1cdf462cd1cf0",
+        "_type": "span",
+        "marks": [],
+        "text": "出発の100日以上前：お一人様あたり75.00米ドルの事務手数料。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "2f8e00772a31",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "2f8e00772a310",
+        "_type": "span",
+        "marks": [],
+        "text": "出発の99日以内：パッケージ総額の最大25％の取消手数料。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "fb2fef777f24",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "fb2fef777f240",
+        "_type": "span",
+        "marks": [],
+        "text": "これらの違約金をカバーする旅行取消・中断保険への加入を強くお勧めします。健康保険および手荷物保険もご利用いただけます。既往症除外を免除する保険もご利用いただける場合がありますが、初回預け金から7日以内に購入し、お支払いいただく必要があります。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     },
+     {
+      "_key": "39b58f945f3e",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "39b58f945f3e0",
+        "_type": "span",
+        "marks": [],
+        "text": "支払承認"
+       }
+      ],
+      "markDefs": [],
+      "style": "h2"
+     },
+     {
+      "_key": "a5906f163ea2",
+      "_type": "block",
+      "children": [
+       {
+        "_key": "a5906f163ea20",
+        "_type": "span",
+        "marks": [],
+        "text": "Travel2Egyptにクレジットカード情報を提供することにより、旅客またはお客様は、Travel2Egyptが処理する預け金および最終支払いの双方を含め、ご自身の旅行手配の支払いに当該カードを使用することを承認するものとします。"
+       }
+      ],
+      "markDefs": [],
+      "style": "normal"
+     }
+    ]
+   }
+  ],
+  "kind": "disclaimer",
+  "lastUpdated": "2026-05-16",
+  "legalReviewStatus": {
+   "en": false,
+   "es": false,
+   "ja": false
+  },
+  "slug": [
+   {
+    "_key": "en",
+    "value": {
+     "_type": "slug",
+     "current": "disclaimer"
+    }
+   }
+  ],
+  "title": [
+   {
+    "_key": "en",
+    "value": "Disclaimer"
+   },
+   {
+    "_key": "es",
+    "value": "Aviso legal"
+   },
+   {
+    "_key": "ja",
+    "value": "免責事項"
+   }
+  ]
+ }
+}
