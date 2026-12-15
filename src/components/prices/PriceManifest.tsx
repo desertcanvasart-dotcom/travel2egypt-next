@@ -79,6 +79,7 @@ const CHROME: Record<ChromeLocale, Chrome> = {
 // raw EN string for any future date this map hasn't been extended for.
 const CHECKED_DATE: Record<string, Partial<Record<'es' | 'ja', string>>> = {
   'July 2026': { es: 'julio de 2026', ja: '2026年7月' },
+  'December 2026': { es: 'diciembre de 2026', ja: '2026年12月' },
 };
 
 interface Props {
