@@ -34,13 +34,6 @@ export interface PricePage {
   /** The verification stamp value — owner-supplied. */
   checked: string;
   sections: Array<{ kicker: string; rows: PriceRow[] }>;
-  /**
-   * 'en' (default): manifest renders on EN only — legacy pages keep their
-   * ES/JA bullet rendering until the localized editorial batch.
-   * 'all': pages CREATED for the manifest (no legacy body in any locale) —
-   * an EN-chrome table beats a blank page; chrome localizes with the batch.
-   */
-  localeGate?: 'en' | 'all';
 }
 
 export const priceData: Record<string, PricePage> = {
@@ -215,10 +208,9 @@ export const priceData: Record<string, PricePage> = {
   },
   // ── Pages created FOR the manifest 2026-07-07 (no legacy body; owner
   //    instruction "let's add Esna, Edfu & Siwa only"). Kickers name the
-  //    sites' actual governorates. localeGate 'all' — see PricePage docs. ──
+  //    sites' actual governorates. ──
   'guideArticle.esna.ticket-prices-for-attractions-in-esna': {
     checked: 'December 2026',
-    localeGate: 'all',
     sections: [
       { kicker: 'Luxor Governorate', rows: [
         { site: 'Esna Temple', adult: '200', student: '100', hours: '07:00 – 17:00' },
@@ -227,7 +219,6 @@ export const priceData: Record<string, PricePage> = {
   },
   'guideArticle.edfu.ticket-prices-for-attractions-in-edfu': {
     checked: 'December 2026',
-    localeGate: 'all',
     sections: [
       { kicker: 'Aswan Governorate', rows: [
         { site: 'The Temple Of Horus', adult: '550', student: '275', hours: '07:00 – 17:00' },
@@ -236,7 +227,6 @@ export const priceData: Record<string, PricePage> = {
   },
   'guideArticle.siwa-oasis.ticket-prices-for-attractions-in-siwa': {
     checked: 'December 2026',
-    localeGate: 'all',
     sections: [
       { kicker: 'Matrouh Governorate', rows: [
         { site: 'Temple of Aghurmi in Siwa', adult: '120', student: '60', hours: '09:00 – 16:00' },

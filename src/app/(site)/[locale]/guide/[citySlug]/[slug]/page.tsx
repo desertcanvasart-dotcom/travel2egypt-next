@@ -361,14 +361,8 @@ export default async function GuideArticlePage({ params }: Props) {
               // legacy flattened price bullets at RENDER time and put the
               // PriceManifest in their place. No Sanity content is touched;
               // pages without a priceData entry render exactly as before.
-              // Locale gate: 'en' for legacy pages (ES/JA keep bullets until
-              // their batch); 'all' for pages created for the manifest.
-              const candidate = priceData[article._id];
-              const pricePage =
-                candidate &&
-                (candidate.localeGate === 'all' || locale === 'en')
-                  ? candidate
-                  : undefined;
+              // Same list in every language; names are translated in localized.ts.
+              const pricePage = priceData[article._id];
               const split =
                 pricePage && article.body
                   ? splitPriceRegion(article.body)

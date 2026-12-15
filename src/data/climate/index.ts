@@ -1101,7 +1101,7 @@ export const climateData: Record<string, ClimateRecord> = {
         gapText: '16° between noon and midnight',
         troughText: '8° — January nights',
         caption:
-          'Esna happens while the boats queue for the lock — a morning temple with a restored ceiling worth every waiting minute, in a climate that says go before lunch.',
+          'Esna is a short stop on the river: a morning temple with a restored ceiling, in a climate that says go before lunch.',
         seasonLabel: 'THE SEASON — OCTOBER TO APRIL',
       },
       es: {
@@ -1109,7 +1109,7 @@ export const climateData: Record<string, ClimateRecord> = {
         gapText: '16° entre el mediodía y la medianoche',
         troughText: '8° — noches de enero',
         caption:
-          'Esna sucede mientras los barcos hacen cola para la esclusa — un templo matutino con un techo restaurado que merece cada minuto de espera, en un clima que aconseja ir antes del almuerzo.',
+          'Esna es una parada breve en el río: un templo para la mañana, con un techo restaurado, en un clima que aconseja ir antes del almuerzo.',
         seasonLabel: 'LA TEMPORADA — DE OCTUBRE A ABRIL',
       },
       ja: {
@@ -1117,7 +1117,7 @@ export const climateData: Record<string, ClimateRecord> = {
         gapText: '正午から真夜中まで16℃差',
         troughText: '8℃ — 1月の夜',
         caption:
-          'エスナは船が水門の順番待ちをしている間に訪れる街だ——修復された天井を持つ朝の神殿は、待ち時間に見合う価値がある。そしてこの気候は、昼食前に行けと教えてくれる。',
+          'エスナは川旅の途中で立ち寄る小さな街。見どころは、修復された天井を持つ神殿だ。この気候なら、昼食前に訪れるのがよい。',
         seasonLabel: 'ベストシーズン — 10月〜4月',
       },
     },

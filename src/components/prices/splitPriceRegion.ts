@@ -23,17 +23,19 @@ export interface PtBlock {
   [k: string]: unknown;
 }
 
-const HEADER = /governorate\s*·/i;
-const ROW = /·\s*(EGP\s?[\d,.]+|free)\s*·/i;
+const PRICE = /EGP\s?[\d,.]+|[\d,.]+\s?(EGP|€)|free/i;
+const HEADER_WORDS = /adult|adlto|大人/i;
 
 function blockText(b: PtBlock): string {
   return (b.children ?? []).map((c) => c.text ?? '').join('').trim();
 }
 
+// A table row: a bullet cut into at least four cells by " · ", with a price in
+// one of them or the column headings (EN, ES and JA).
 function isPriceBullet(b: PtBlock): boolean {
   if (b._type !== 'block' || b.listItem !== 'bullet') return false;
-  const t = blockText(b);
-  return (HEADER.test(t) && /adult/i.test(t)) || ROW.test(t);
+  const cells = blockText(b).split('·');
+  return cells.length >= 4 && cells.slice(1).some((c) => PRICE.test(c) || HEADER_WORDS.test(c));
 }
 
 export function splitPriceRegion(blocks: PtBlock[]): {
