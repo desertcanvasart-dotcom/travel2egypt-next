@@ -1836,6 +1836,16 @@ export const featuredTravelTipsQuery = (locale: Locale) => groq`
   }
 `;
 
+/** Resolves a `tourPriceTable` block: the trip and its price bands for this language. Retired trips give null. */
+const tourPriceTableBlock = (locale: Locale) => `
+    _type == "tourPriceTable" => {
+      "tour": select(tour->hidden != true => tour->{
+        "title": ${localizedField('title', locale)},
+        "slug": ${localizedSlug('slug', locale)},
+        "groupBands": ${groupBands(locale)}
+      })
+    },`;
+
 export const travelTipBySlugQuery = (locale: Locale) => groq`
   *[_type == "travelTip" && (
     slug[_key == "${locale}"][0].value.current == $slug ||
@@ -1847,7 +1857,7 @@ export const travelTipBySlugQuery = (locale: Locale) => groq`
     "slug": ${localizedSlug('slug', locale)},
     "allSlugs": slug[]{ _key, "current": value.current },
     "summary": ${localizedField('summary', locale)},
-    "body": ${portableTextBodyProjection('body', locale)},
+    "body": ${portableTextBodyProjection('body', locale, tourPriceTableBlock(locale))},
     featured,
     category->{
       _id,

@@ -100,14 +100,15 @@ export const internalRefSlugFields = (loc: string) => `
  *
  * Usage:
  *   "body": ${portableTextBodyProjection('body', locale)}
+ * `extraBlocks` resolves page-specific blocks; each entry ends with a comma.
  *
  * Articles use document-level i18n and a top-level `body` (not localized
  * arrays); for those, use `articleBodyMarkProjection` directly inside the
  * existing `body[]{ ... }` projection.
  */
-export const portableTextBodyProjection = (field: string, locale: Locale) => `
+export const portableTextBodyProjection = (field: string, locale: Locale, extraBlocks = '') => `
   coalesce(${field}[_key=="${locale}"][0].value, ${field}[_key=="${DEFAULT_LOCALE}"][0].value, [])[]{
-    ...,
+    ...,${extraBlocks}
     markDefs[]{
       ...,
       _type == "internalLink" => {

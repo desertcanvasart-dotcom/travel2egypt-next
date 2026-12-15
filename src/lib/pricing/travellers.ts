@@ -43,6 +43,16 @@ export function bandFor(bands: Band[], adults: number): Band | null {
   return bands.find((b) => b.minPax <= adults && adults <= b.maxPax) ?? null;
 }
 
+/** The per-person price at each of these adult counts, in order; counts with no price are dropped. */
+export function priceRows(bands: unknown, adults: unknown): Array<{ adults: number; perPerson: number }> {
+  const usable = usableBands(bands as Band[] | null | undefined);
+  if (!usable || !Array.isArray(adults)) return [];
+  return [...new Set(adults as number[])].flatMap((n) => {
+    const band = bandFor(usable, n);
+    return band ? [{ adults: n, perPerson: band.perPerson }] : [];
+  });
+}
+
 /** Lowest per-person price among the bands a 1–8 adult group can book. */
 export function fromPrice(bands: Band[]): number | null {
   const prices = bands.filter((b) => b.minPax <= MAX_ADULTS && b.perPerson > 0).map((b) => b.perPerson);

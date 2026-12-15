@@ -137,3 +137,36 @@ export const COMMITMENTS_BLOCK = {
 
 /** Convenience: the standard archive-essay extra block set. */
 export const ARCHIVE_ESSAY_EXTRA_BLOCKS = [DEFINITION_LIST_BLOCK, CONCIERGE_NOTE_BLOCK];
+
+/**
+ * A trip's price per person at a few group sizes, read live from the tour so
+ * an article never carries a typed price. Rendered by components/TourPriceTable.tsx.
+ */
+export const TOUR_PRICE_TABLE_BLOCK = {
+  type: 'object',
+  name: 'tourPriceTable',
+  title: 'Trip price table',
+  description: 'Shows the current price per person for the group sizes you list. Prices come from the trip itself.',
+  fields: [
+    defineField({
+      name: 'tour',
+      title: 'Trip',
+      type: 'reference',
+      to: [{ type: 'tour' }],
+      validation: (Rule: any) => Rule.required(),
+    }),
+    defineField({
+      name: 'adults',
+      title: 'Numbers of adults to show',
+      type: 'array',
+      of: [{ type: 'number' }],
+      validation: (Rule: any) => Rule.required().min(1).unique(),
+    }),
+  ],
+  preview: {
+    select: { title: 'tour.title.0.value' },
+    prepare({ title }: { title?: string }) {
+      return { title: `Price table: ${title ?? 'choose a trip'}` };
+    },
+  },
+};

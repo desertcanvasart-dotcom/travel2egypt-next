@@ -11,6 +11,7 @@ import {
 import { createHeadingIdGenerator } from '@/lib/portable-text';
 import { canonicalContentHref } from '@/lib/canonical-content-href';
 import { commitmentsFor, COMMITMENTS_CHECKED } from '@/data/commitments';
+import { TourPriceTable } from './TourPriceTable';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -111,6 +112,7 @@ export function getBodyComponents(locale: 'en' | 'es' | 'ja'): PortableTextCompo
           </div>
         );
       },
+      tourPriceTable: ({ value }) => <TourPriceTable tour={value?.tour} adults={value?.adults} />,
       definitionList: ({ value }) => {
         const items = (Array.isArray(value?.items) ? value.items : []).filter(Boolean);
         if (items.length === 0) return null;

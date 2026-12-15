@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { bandFor, fromPrice, quote, seasonFor, sharedRoomsOnly, usableBands, type Band, type Season } from '../pricing/travellers';
+import { bandFor, fromPrice, priceRows, quote, seasonFor, sharedRoomsOnly, usableBands, type Band, type Season } from '../pricing/travellers';
 
 const bands: Band[] = [
   { minPax: 1, maxPax: 1, perPerson: 120 },
@@ -72,3 +72,9 @@ assert.equal(quote({ bands: even, adults: 3 }).total, null);
 assert.equal(quote({ bands: even, adults: 4 }).total, 4 * 160);
 
 console.log('price-form: ok');
+
+// Article price tables (tourPriceTable block): sizes in the order given, unpriced sizes dropped, bad input safe.
+const shared: Band[] = [2, 4, 6, 8].map((n) => ({ minPax: n, maxPax: n, perPerson: 100 + n }));
+assert.deepEqual(priceRows(shared, [2, 3, 8, 2, 9]), [{ adults: 2, perPerson: 102 }, { adults: 8, perPerson: 108 }]);
+assert.deepEqual(priceRows(null, [2]), []);
+assert.deepEqual(priceRows(shared, undefined), []);
