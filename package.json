@@ -25,7 +25,7 @@
     "test:sanity-requests": "tsx src/lib/__tests__/sanity-requests.test.ts",
     "test:planner": "tsx src/lib/__tests__/planner.test.ts",
     "test:nights": "tsx src/lib/__tests__/nights.test.ts",
-    "test:price-form": "tsx src/lib/__tests__/price-form.test.ts",
+    "test:price-form": "tsx src/lib/__tests__/price-form.test.ts && tsx src/lib/__tests__/price-names.test.ts",
     "test:sales": "tsx src/lib/__tests__/sales.test.ts",
     "test:monastery-hours": "tsx src/lib/__tests__/monastery-hours.test.ts",
     "test:commitments": "tsx src/lib/__tests__/commitments.test.ts",

@@ -1,4 +1,5 @@
 import type { PricePage } from '@/data/prices';
+import { localizedKicker, localizedSite, localizedText } from '@/data/prices/localized';
 
 /**
  * PriceManifest — the attraction ticket table on the price-page series.
@@ -19,8 +20,7 @@ import type { PricePage } from '@/data/prices';
  * docs/price-manifest-esja-draft-translations.json), same
  * draft-then-review pattern as the climate signature (see
  * src/data/climate/index.ts) — needs a native-speaker pass before treating
- * as final. Per-row notes and governorate kickers are separate, still-EN,
- * owner-authored data in src/data/prices/index.ts (out of scope here).
+ * as final. Names, notes and governorates in ES/JA: src/data/prices/localized.ts.
  *
  * DATA: prices/names are owner-verified; hours are legacy-sourced and
  * unverified (owner's explicit call) — rows without hours render an em dash.
@@ -104,7 +104,7 @@ export default function PriceManifest({ page, locale }: Props) {
 
       {page.sections.map((section) => (
         <div key={section.kicker}>
-          <div className="price-manifest__gov">{section.kicker}</div>
+          <div className="price-manifest__gov">{localizedKicker(section.kicker, locale)}</div>
           <table>
             <thead>
               <tr>
@@ -118,8 +118,8 @@ export default function PriceManifest({ page, locale }: Props) {
               {section.rows.map((row) => (
                 <tr key={row.site}>
                   <td className="site">
-                    {row.site}
-                    {row.note && <span className="note">{row.note}</span>}
+                    {localizedSite(row.site, locale)}
+                    {row.note && <span className="note">{localizedText(row.note, locale)}</span>}
                   </td>
                   <td className="num" data-label={t.headerAdult}>
                     <span className="cur">EGP</span>
@@ -130,7 +130,11 @@ export default function PriceManifest({ page, locale }: Props) {
                     {row.student}
                   </td>
                   <td className="hours">
-                    {row.hours ?? <span className="dash">—</span>}
+                    {row.hours ? (
+                      localizedText(row.hours, locale)
+                    ) : (
+                      <span className="dash">—</span>
+                    )}
                   </td>
                 </tr>
               ))}
