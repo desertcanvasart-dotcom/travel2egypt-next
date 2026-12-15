@@ -42,17 +42,17 @@ const CITY_LANDINGS = {
 } as const;
 
 const navPricesQuery = groq`{
-  "packages": *[_type == "tour" && type == "package" && tourMode == "private" && !(_id in path("drafts.**")) && priceFrom > 0]{ durationDays, "priceFrom": ${guidePriceParam}, ${ONE_DAY_CHECK_FIELDS} },
+  "packages": *[_type == "tour" && type == "package" && tourMode == "private" && hidden != true && !(_id in path("drafts.**")) && priceFrom > 0]{ durationDays, "priceFrom": ${guidePriceParam}, ${ONE_DAY_CHECK_FIELDS} },
   "journeys": *[${PRODUCTS_BY_SLUGS_FILTER.replace('$slugs', '$journeySlugs')}]{ "slug": ${EN_SLUG}, "priceFrom": ${guidePriceParam} },
   "cities": *[_type == "tourLanding" && _id in $landingIds]{
     _id,
-    "min": math::min(*[_type == "tour" && !(_id in path("drafts.**")) && type == "dayTour" && tourMode == "private"
+    "min": math::min(*[_type == "tour" && hidden != true && !(_id in path("drafts.**")) && type == "dayTour" && tourMode == "private"
       && priceFrom > 0 && ^.destinationCity._ref in cities[]._ref]{ "p": select($locale == "es" => coalesce(guideLanguagePrices.es, priceFrom), $locale == "ja" => coalesce(guideLanguagePrices.ja, priceFrom), priceFrom) }.p)
   },
-  "ship": math::min(*[_type == "tour" && !(_id in path("drafts.**")) && priceFrom > 0
+  "ship": math::min(*[_type == "tour" && hidden != true && !(_id in path("drafts.**")) && priceFrom > 0
     && theme->slug[_key=="en"][0].value.current == "nile-cruise"
     && !(slug[_key=="en"][0].value.current match "*nasser*")]{ "p": select($locale == "es" => coalesce(guideLanguagePrices.es, priceFrom), $locale == "ja" => coalesce(guideLanguagePrices.ja, priceFrom), priceFrom) }.p),
-  "dahabiya": math::min(*[_type == "tour" && !(_id in path("drafts.**")) && priceFrom > 0
+  "dahabiya": math::min(*[_type == "tour" && hidden != true && !(_id in path("drafts.**")) && priceFrom > 0
     && theme->slug[_key=="en"][0].value.current == "dahabiya-nile-cruise"
     && !(slug[_key=="en"][0].value.current match "*nasser*")]{ "p": select($locale == "es" => coalesce(guideLanguagePrices.es, priceFrom), $locale == "ja" => coalesce(guideLanguagePrices.ja, priceFrom), priceFrom) }.p),
   "steamers": count(*[_type == "hotelAndCruise" && !(_id in path("drafts.**")) && "steam" in poweredBy && cruiseRoute != "lake-nasser"])

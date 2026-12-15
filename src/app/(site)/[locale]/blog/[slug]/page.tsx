@@ -293,7 +293,9 @@ export default async function ArticlePage({ params }: Props) {
   const cityName = primaryCity?.name ?? '';
   const weaveColumns: WeaveColumn[] = [
     { heading: t('readNextLabel'), items: readNextItems },
-    ...(cityName
+    // Hand-picked end tours win: an automatic city list beside them put a desert
+    // safari on a Cairo market article (15 Dec 2026).
+    ...(cityName && (article.endTours?.length ?? 0) < 2
       ? [{ heading: t('doInCityLabel', { city: cityName }), items: tourItems }]
       : []),
     { heading: t('readGuideLabel'), items: guideItems },
