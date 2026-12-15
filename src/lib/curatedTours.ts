@@ -47,6 +47,11 @@ export const TIP_TOURS: Record<string, string[]> = {
   'about-egypt': FIRST_VISIT,
   'choosing-a-guide-or-tour-operator-in-egypt': FIRST_VISIT,
   'vegetarian-travelers-to-egypt': FIRST_VISIT,
+  'booking-a-nile-cruise-without-surprises': [
+    '5-day-river-cruise-from-luxor',
+    '4-days-cruise-from-aswan-to-luxor',
+    'cairo-and-nile-cruise-tour',
+  ],
   'airports-in-egypt': AIRPORT_TRANSFERS,
   'getting-there': AIRPORT_TRANSFERS,
   'bargaining-in-egypt': CAIRO_ON_FOOT,
