@@ -402,7 +402,7 @@ export async function SubcategoryView({ doc, locale }: { doc: SubcategoryDoc; lo
         )}
 
         {/* 6. FAQ — unchanged. */}
-        <LandingFaq items={withStandardFaq(doc.faq, locale)} locale={locale} />
+        <LandingFaq items={withStandardFaq(doc.faq, locale, { kind: 'dayTourHub' })} locale={locale} />
 
         {/* 7. The closing form (source day_tour_hub, as before). */}
         <DayHubEnd locale={locale} hub={hub} city={cityName} responseTimeFull={rtFull} />

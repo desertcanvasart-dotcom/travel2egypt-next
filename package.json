@@ -28,6 +28,7 @@
     "test:price-form": "tsx src/lib/__tests__/price-form.test.ts",
     "test:sales": "tsx src/lib/__tests__/sales.test.ts",
     "test:monastery-hours": "tsx src/lib/__tests__/monastery-hours.test.ts",
+    "test:standard-faq": "tsx src/lib/__tests__/standard-faq.test.ts",
     "test:content-lint": "node scripts/content-lint/__tests__/lint.test.mjs",
     "content-lint": "node scripts/content-lint/index.mjs",
     "test:retired-content": "tsx src/lib/__tests__/retired-content.test.ts",
