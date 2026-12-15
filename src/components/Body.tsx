@@ -10,6 +10,7 @@ import {
 } from '@/sanity/lib/i18n';
 import { createHeadingIdGenerator } from '@/lib/portable-text';
 import { canonicalContentHref } from '@/lib/canonical-content-href';
+import { commitmentsFor, COMMITMENTS_CHECKED } from '@/data/commitments';
 import type { Locale } from '@/i18n/routing';
 
 /**
@@ -92,6 +93,22 @@ export function getBodyComponents(locale: 'en' | 'es' | 'ja'): PortableTextCompo
               <PortableText value={value.body} components={baseComponents} />
             </div>
           </aside>
+        );
+      },
+      commitments: ({ value }) => {
+        const items = commitmentsFor(value?.keys, locale);
+        if (items.length === 0) return null;
+        return (
+          <div className="my-7 border-t border-rule">
+            <ul className="m-0 list-none p-0">
+              {items.map((item) => (
+                <li key={item.key} className="m-0 border-b border-rule px-0 py-4">
+                  {item.text}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 font-sans text-xs text-night-soft">{COMMITMENTS_CHECKED[locale]}</p>
+          </div>
         );
       },
       definitionList: ({ value }) => {

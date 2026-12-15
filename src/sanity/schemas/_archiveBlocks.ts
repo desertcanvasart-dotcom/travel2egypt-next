@@ -100,5 +100,40 @@ export const CONCIERGE_NOTE_BLOCK = {
   ],
 };
 
+/**
+ * Our promises to guests. Stores only which promises to show; the wording lives
+ * in src/data/commitments (owner-locked) and is rendered by components/Body.tsx.
+ */
+export const COMMITMENTS_BLOCK = {
+  type: 'object',
+  name: 'commitments',
+  title: 'What we promise',
+  description: 'Shows our confirmed promises in the page language. Choose which ones; the wording is fixed.',
+  fields: [
+    defineField({
+      name: 'keys',
+      title: 'Promises to show',
+      type: 'array',
+      of: [{ type: 'string' }],
+      options: {
+        list: [
+          { title: 'Price does not go up', value: 'price_promise' },
+          { title: 'Shopping stops and commission', value: 'shopping_stops' },
+          { title: 'Someone to call', value: 'escalation_contact' },
+          { title: 'Change of ship', value: 'cruise_vessel_substitution' },
+        ],
+      },
+      validation: (Rule: any) => Rule.required().min(1).unique(),
+    }),
+  ],
+  preview: {
+    select: { keys: 'keys' },
+    prepare({ keys }: any) {
+      const n = Array.isArray(keys) ? keys.length : 0;
+      return { title: `What we promise: ${n} promise${n === 1 ? '' : 's'}` };
+    },
+  },
+};
+
 /** Convenience: the standard archive-essay extra block set. */
 export const ARCHIVE_ESSAY_EXTRA_BLOCKS = [DEFINITION_LIST_BLOCK, CONCIERGE_NOTE_BLOCK];

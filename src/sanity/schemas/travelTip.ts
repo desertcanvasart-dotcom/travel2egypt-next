@@ -2,7 +2,7 @@ import { defineField, defineType } from 'sanity';
 import { HelpCircleIcon, TagIcon } from '@sanity/icons';
 
 import { localizedSlugField, localizedPortableTextField } from './_helpers';
-import { DEFINITION_LIST_BLOCK } from './_archiveBlocks';
+import { COMMITMENTS_BLOCK, DEFINITION_LIST_BLOCK } from './_archiveBlocks';
 
 export const travelTipCategorySchema = defineType({
   name: 'travelTipCategory',
@@ -84,7 +84,8 @@ export const travelTipSchema = defineType({
         group: 'content',
         // Provider comparison rows (staying-connected-in-egypt) use the shared
         // definitionList block; declare it so Studio can render and edit it.
-        extraBlocks: [DEFINITION_LIST_BLOCK],
+        // commitments: our promises to guests, worded in src/data/commitments.
+        extraBlocks: [DEFINITION_LIST_BLOCK, COMMITMENTS_BLOCK],
       }) as any
     ),
     defineField({

@@ -54,5 +54,7 @@ jobs:
         run: npm run test:planner
       - name: Monastery hours data
         run: npm run test:monastery-hours
+      - name: Promises match the locked copy
+        run: npm run test:commitments
       - name: Standard FAQ answers match the locked copy
         run: npm run test:standard-faq

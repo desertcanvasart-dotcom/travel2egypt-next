@@ -2,7 +2,7 @@ import { defineField, defineType } from 'sanity';
 import { CaseIcon } from '@sanity/icons';
 
 import { MIGRATION_GROUP, localizedPortableTextField, migrationField } from './_helpers';
-import { ARCHIVE_ESSAY_EXTRA_BLOCKS } from './_archiveBlocks';
+import { ARCHIVE_ESSAY_EXTRA_BLOCKS, COMMITMENTS_BLOCK } from './_archiveBlocks';
 
 /**
  * Settings doc for the BESPOKE /travel-tips reading archive (NOT an
@@ -48,7 +48,7 @@ export const travelTipsArchiveSchema = defineType({
         title: 'Essay',
         description: 'Editorial intro. May include a concierge note.',
         group: 'essay',
-        extraBlocks: ARCHIVE_ESSAY_EXTRA_BLOCKS,
+        extraBlocks: [...ARCHIVE_ESSAY_EXTRA_BLOCKS, COMMITMENTS_BLOCK],
       }) as any
     ),
 
