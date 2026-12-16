@@ -13,6 +13,56 @@ export interface RedirectRule {
 
 export const redirects: RedirectRule[] = [
   {
+    "source": "/wiki/monuments/khnum-temple",
+    "destination": "/guide/esna/the-temple-of-khnum-at-esna",
+    "permanent": true
+  },
+  {
+    "source": "/guide/kom-ombo/khnum-temple",
+    "destination": "/guide/esna/the-temple-of-khnum-at-esna",
+    "permanent": true
+  },
+  {
+    "source": "/khnum-temple",
+    "destination": "/guide/esna/the-temple-of-khnum-at-esna",
+    "permanent": true
+  },
+  {
+    "source": "/es/wiki/monuments/templo-de-khnum-en-kom-ombo",
+    "destination": "/es/guide/esna/templo-de-jnum-esna",
+    "permanent": true
+  },
+  {
+    "source": "/es/wiki/monuments/khnum-temple",
+    "destination": "/es/guide/esna/templo-de-jnum-esna",
+    "permanent": true
+  },
+  {
+    "source": "/es/guide/kom-ombo/templo-de-khnum-2",
+    "destination": "/es/guide/esna/templo-de-jnum-esna",
+    "permanent": true
+  },
+  {
+    "source": "/es/guide/kom-ombo/khnum-temple",
+    "destination": "/es/guide/esna/templo-de-jnum-esna",
+    "permanent": true
+  },
+  {
+    "source": "/ja/wiki/monuments/コム・オンボのクヌム神殿",
+    "destination": "/ja/guide/esuna/esuna-no-kunumu-shinden",
+    "permanent": true
+  },
+  {
+    "source": "/ja/wiki/monuments/khnum-temple",
+    "destination": "/ja/guide/esuna/esuna-no-kunumu-shinden",
+    "permanent": true
+  },
+  {
+    "source": "/ja/guide/komu-ombo/kunumu-shinden",
+    "destination": "/ja/guide/esuna/esuna-no-kunumu-shinden",
+    "permanent": true
+  },
+  {
     "source": "/es/guide/qena/el-templo-de-hathor",
     "destination": "/es/wiki/monuments/el-templo-de-hathor",
     "permanent": true
@@ -4194,7 +4244,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/guide/komu-ombo/khnum-temple",
-    "destination": "/ja/guide/komu-ombo/kunumu-shinden",
+    "destination": "/ja/guide/esuna/esuna-no-kunumu-shinden",
     "permanent": true
   },
   {
@@ -25464,7 +25514,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/kom-ombo-travel-guide/khnum-temple",
-    "destination": "/guide/kom-ombo/khnum-temple",
+    "destination": "/guide/esna/the-temple-of-khnum-at-esna",
     "permanent": true
   },
   {
@@ -27009,7 +27059,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/guia-de-viaje-de-kom-ombo/templo-de-khnum",
-    "destination": "/es/guide/kom-ombo/templo-de-khnum-2",
+    "destination": "/es/guide/esna/templo-de-jnum-esna",
     "permanent": true
   },
   {
@@ -28759,7 +28809,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/es/templo-de-khnum",
-    "destination": "/es/wiki/monuments/templo-de-khnum-en-kom-ombo",
+    "destination": "/es/guide/esna/templo-de-jnum-esna",
     "permanent": true
   },
   {
@@ -30479,7 +30529,7 @@ export const redirects: RedirectRule[] = [
   },
   {
     "source": "/ja/クヌム神殿",
-    "destination": "/ja/guide/komu-ombo/kunumu-shinden",
+    "destination": "/ja/guide/esuna/esuna-no-kunumu-shinden",
     "permanent": true
   },
   {
