@@ -58,6 +58,10 @@ async function main() {
     targetsFor({ _id: 'g', _type: 'guideArticle', after: { slugs: s('m', 'mm', 'mj') }, citySlugs: s('siwa-oasis', 'siwa', null) }).paths,
     ['/en/guide/siwa-oasis/m', '/guide/siwa-oasis/m', '/es/guide/siwa/mm', '/ja/guide/siwa-oasis/mj'],
   );
+  // A Japanese address is refreshed in its encoded form too: that is how Next stores it.
+  const ja = targetsFor({ _id: 'w', _type: 'wikiMonument', after: { slugs: s('karnak', null, 'カルナック神殿') } }).paths;
+  assert.ok(ja.includes('/ja/wiki/monuments/%E3%82%AB%E3%83%AB%E3%83%8A%E3%83%83%E3%82%AF%E7%A5%9E%E6%AE%BF'), ja.join(' '));
+  assert.equal(new Set(ja).size, ja.length, 'no repeats');
   assert.equal(targetsFor({ _id: 'siteSettings', _type: 'siteSettings' }).everything, true);
   assert.deepEqual(targetsFor({ _id: 'drafts.tour.x', _type: 'tour', after: { slugs: s('d', null, null) } }), { everything: false, paths: [], routes: [] });
   assert.equal(targetsFor({ _id: 'x', _type: 'sanity.imageAsset' }).routes.length, 0);
