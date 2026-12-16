@@ -74,6 +74,9 @@ function ownPaths(type: string, state: SlugState | null | undefined, citySlugs: 
     const path = slug ? pathFromDoc({ type: type as SitemapDocType, slug, parentCitySlug: city }) : null;
     if (!path) return;
     out.push(`/${locale}${path}`);
+    // Next matches addresses letter by letter and stores Japanese ones encoded (%E3…).
+    // encodeURI leaves a plain address unchanged; the Set below drops the repeat.
+    out.push(encodeURI(`/${locale}${path}`));
     // Next stores a page under the address it was rendered for: /en/… at build
     // time, but the visitor's address (no /en) once it has been refreshed.
     if (locale === routing.defaultLocale) out.push(path);
