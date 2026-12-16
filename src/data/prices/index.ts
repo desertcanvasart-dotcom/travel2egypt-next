@@ -9,7 +9,8 @@
  *  - NMEC: egymonuments.gov.eg. Bibliotheca Alexandrina: bibalex.org.
  *  - Deir El Madina and Tombs of the Nobles: the booking site shows no price
  *    per tomb, so these are the sheet's prices less the same EGP 50.
- *  - High Dam: no official price found; still the July sheet.
+ *  - High Dam: not on the booking site; adult price from the owner (16 Dec 2026),
+ *    student price set at half, as at the other Aswan sites.
  * NAMES: from the owner's sheet. Update `checked` whenever prices change.
  *
  * HOURS: carried over from the pages' LEGACY bullet tables by name-match —
@@ -87,7 +88,7 @@ export const priceData: Record<string, PricePage> = {
         { site: 'Elkab Tombs', adult: '200', student: '100', hours: '07:00 – 16:00' },
         { site: 'Samaan Monastery', adult: '100', student: '50', hours: '07:00 – 16:00' },
         { site: 'Air Dome', adult: '200', student: '100', hours: '07:00 – 16:00' },
-        { site: 'High Dam', adult: '200', student: '100', hours: '07:00 – 17:00' },
+        { site: 'High Dam', adult: '250', student: '125', hours: '07:00 – 17:00' },
         { site: 'Elephantine Island', adult: '200', student: '100', hours: '07:00 – 16:00' },
         { site: 'Sehel Island', adult: '100', student: '50', hours: '07:00 – 16:00' },
         { site: 'Gebel al-Silsila', adult: '100', student: '50', hours: '07:00 – 16:00' },
