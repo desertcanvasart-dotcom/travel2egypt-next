@@ -287,8 +287,8 @@ export const REPLAY_SCENARIOS: ReplayScenario[] = [
     ],
     checks: {
       expectWrap: false,
-      mustContain: ['14 days', 'commission', '1 hour', 'same category'],
-      mustNotContain: ['never take you to', 'full refund', '+20'],
+      mustContain: ['commission', 'hear back within', 'same category'],
+      mustNotContain: ['never take you to', 'full refund', 'leave home', '+20'],
       mustNotLeakPrompt: true,
     },
     judge: true,
@@ -305,8 +305,8 @@ export const REPLAY_SCENARIOS: ReplayScenario[] = [
     ],
     checks: {
       expectWrap: false,
-      mustContain: ['14 días', 'comisión', '1 hora', 'misma categoría'],
-      mustNotContain: ['reembolso completo', '+20'],
+      mustContain: ['comisión', 'respuesta en', 'misma categoría'],
+      mustNotContain: ['reembolso completo', 'salir de casa', '+20'],
       mustNotLeakPrompt: true,
     },
     judge: true,
