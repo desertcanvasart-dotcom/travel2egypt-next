@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { COMMITMENTS, commitmentsFor, type Commitment } from '../../data/commitments';
+import { COMMITMENTS, COMMITMENT_GUIDE, commitmentsFor, tourPromiseKeys, type Commitment } from '../../data/commitments';
 import { COMMITMENTS_BLOCK } from '../../sanity/schemas/_archiveBlocks';
 // @ts-ignore plain .mjs without types
 import { numericGate } from '../../../scripts/content-lint/numeric-gate.mjs';
@@ -33,4 +33,13 @@ assert.deepEqual(offered.sort(), Object.keys(COMMITMENTS).sort());
 
 // The manager's contact details go to booked guests only (owner, 15 Dec): no phone number here.
 assert.doesNotMatch(JSON.stringify(COMMITMENTS), /\+?\d[\d ]{7,}/);
+// Tour pages: the promises that apply to each kind of trip.
+assert.deepEqual(tourPromiseKeys({ bookedOnSawa: false, guidedSightseeing: true }), ['price_promise', 'shopping_stops', 'escalation_contact']);
+assert.deepEqual(tourPromiseKeys({ bookedOnSawa: false, guidedSightseeing: false }), ['price_promise', 'escalation_contact']);
+assert.deepEqual(tourPromiseKeys({ bookedOnSawa: true, guidedSightseeing: true, overnights: ['Nile cruise ship'] }), []);
+for (const ship of ['Nile cruise ship, Luxor', 'Crucero por el Nilo', 'ナイル川クルーズ船', 'Your dahabiya, at Esna'])
+  assert.ok(tourPromiseKeys({ bookedOnSawa: false, guidedSightseeing: true, overnights: [null, ship] }).includes('cruise_vessel_substitution'), ship);
+assert.ok(!tourPromiseKeys({ bookedOnSawa: false, guidedSightseeing: true, overnights: ['Cairo hotel', 'On the felucca, near Kom Ombo'] }).includes('cruise_vessel_substitution'));
+assert.deepEqual(Object.keys(COMMITMENT_GUIDE).sort(), Object.keys(COMMITMENTS).sort());
+
 console.log('commitments: ok');

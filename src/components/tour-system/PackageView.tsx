@@ -11,6 +11,8 @@ import { Price } from '../Price';
 import { JsonLd } from '../JsonLd';
 import { LandingFaq, type LandingFaqItem } from './LandingFaq';
 import { withStandardFaq } from '@/lib/standardFaq';
+import { tourPromiseKeys } from '@/data/commitments';
+import { TourPromises } from '../product/TourPromises';
 import { buildTouristTripSchema, buildBreadcrumbList } from '@/lib/structured-data';
 
 import { JourneyImage } from './JourneyImage';
@@ -155,6 +157,17 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
   // Owner, 27 Nov 2026: a group package that runs on Sawa (our group-tours site) is booked there:
   // its buttons link to the same trip on sawa.tours, and the dates live on Sawa, not here.
   const sawaUrl = isGroup && !fixedPrivate && tour.sawaUrl ? tour.sawaUrl : null;
+  const promises = (
+    <TourPromises
+      locale={locale}
+      keys={tourPromiseKeys({
+        bookedOnSawa: !!sawaUrl,
+        guidedSightseeing: true,
+        // The title covers the few cruises whose days have no overnight line yet.
+        overnights: [tour.title, ...(tour.itineraryFormat?.days ?? []).map((d) => d.overnight), ...(tour.days ?? []).map((d) => d.accommodation)],
+      })}
+    />
+  );
   // Per-departure base price: the stored base price, else the tour's "from"
   // price (owner, 2026-11-11), so dates are priced instead of "On inquiry".
   const groupBase =
@@ -556,6 +569,7 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
                   excluded={notIncludedRows}
                   options={tour.approvedOptions ?? []}
                   beforeMakeItYours={afterDays}
+                  afterIncluded={promises}
                   yoursTitle={sawaUrl ? tp('endSawaH2') : undefined}
                   cta={
               <MidCta
@@ -602,6 +616,8 @@ export async function PackageView({ tour, locale }: { tour: PackageDoc; locale: 
                   </ol>
                 </>
               )}
+
+              {promises}
 
               {afterDays}
 

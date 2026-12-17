@@ -13,7 +13,9 @@ import type { Locale } from '@/i18n/routing';
 import { Price } from '../Price';
 import { JsonLd } from '../JsonLd';
 import { LandingFaq, type LandingFaqItem } from './LandingFaq';
-import { withStandardFaq } from '@/lib/standardFaq';
+import { dayTourAnswer, withStandardFaq } from '@/lib/standardFaq';
+import { tourPromiseKeys } from '@/data/commitments';
+import { TourPromises } from '../product/TourPromises';
 import { buildTouristTripSchema, buildBreadcrumbList } from '@/lib/structured-data';
 
 import { JourneyImage } from './JourneyImage';
@@ -115,6 +117,13 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
   // Owner, 27 Nov 2026: a group tour that also runs on Sawa (our group-tours site) is booked there:
   // every booking button links to the same tour on sawa.tours instead of opening our enquiry form.
   const sawaUrl = isGroup && tour.sawaUrl ? tour.sawaUrl : null;
+  // Every day tour with a sightseeing guide has its own "What's included" answer (A, H or C).
+  const promises = (
+    <TourPromises
+      locale={locale}
+      keys={tourPromiseKeys({ bookedOnSawa: !!sawaUrl, guidedSightseeing: dayTourAnswer({ kind: 'dayTour', docId: tour._id }) !== 'B' })}
+    />
+  );
   const trackLabel = isGroup ? tSub('trackGroup') : tSub('trackPrivate');
   const trackKicker = isGroup ? ts('kickerGroup') : ts('kickerPrivate');
   const city = tour.cities?.[0];
@@ -391,6 +400,7 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
                   options={tour.approvedOptions ?? []}
                   optionLinks={optionLinks}
                   beforeMakeItYours={accessBlock}
+                  afterIncluded={promises}
                   cta={
               <MidCta
                 locale={locale}
@@ -421,6 +431,8 @@ export async function SingleTourView({ tour, locale }: { tour: SingleTour; local
                   </ul>
                 </>
               )}
+
+              {promises}
 
               {accessBlock}
 
