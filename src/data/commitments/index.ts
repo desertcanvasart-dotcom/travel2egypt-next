@@ -8,6 +8,7 @@
  *
  * WHERE IT SHOWS: a `commitments` block in a travel tip (or the travel-tips essay)
  * stores only the keys below. Body.tsx renders the text for the page's language.
+ * Tour pages show the ones that apply to the tour (tourPromiseKeys, TourPromises.tsx).
  *
  * TO CHANGE A PROMISE: lock the new wording first, then change it here. The price
  * promise must also match /terms ("Our price promise").
@@ -76,4 +77,50 @@ export function commitmentsFor(
     const entry = typeof key === 'string' && Object.hasOwn(source, key) ? source[key] : undefined;
     return entry?.status === 'confirmed' ? [{ key: key as string, text: entry.text[locale] }] : [];
   });
+}
+
+/** The travel tip that explains each promise (published titles and addresses, 15 Dec 2026). */
+export const COMMITMENT_GUIDE: Record<CommitmentKey, Record<Locale, { slug: string; title: string }>> = {
+  price_promise: {
+    en: { slug: 'what-a-trip-to-egypt-really-costs', title: "What a Trip to Egypt Really Costs: Beyond the “From” Price" },
+    es: { slug: 'cuanto-cuesta-de-verdad-un-viaje-a-egipto', title: "Cuánto cuesta de verdad un viaje a Egipto: más allá del precio «desde»" },
+    ja: { slug: 'ejiputo-ryoko-no-honto-no-hiyo', title: "エジプト旅行の本当の費用：「〜から」の料金に含まれないもの" },
+  },
+  shopping_stops: {
+    en: { slug: 'choosing-a-guide-or-tour-operator-in-egypt', title: "Choosing a Guide or Tour Operator in Egypt: What to Check" },
+    es: { slug: 'como-elegir-guia-o-agencia-en-egipto', title: "Cómo elegir guía o agencia en Egipto: qué comprobar" },
+    ja: { slug: 'ejiputo-no-gaido-to-ryoko-gaisha-no-erabikata', title: "エジプトのガイド・旅行会社の選び方：予約前の確認事項" },
+  },
+  escalation_contact: {
+    en: { slug: 'when-something-goes-wrong-in-egypt', title: "When Something Goes Wrong in Egypt: Who to Call and What to Do" },
+    es: { slug: 'si-algo-sale-mal-en-egipto', title: "Si algo sale mal en Egipto: a quién llamar y qué hacer" },
+    ja: { slug: 'ejiputo-de-komatta-toki', title: "エジプトで困ったとき：連絡先と対処法" },
+  },
+  cruise_vessel_substitution: {
+    en: { slug: 'booking-a-nile-cruise-without-surprises', title: "Booking a Nile Cruise Without Surprises: The Ship, the Cabin, the Small Print" },
+    es: { slug: 'reservar-un-crucero-por-el-nilo-sin-sorpresas', title: "Reservar un crucero por el Nilo sin sorpresas: el barco, la cabina y la letra pequeña" },
+    ja: { slug: 'nairu-kuruzu-yoyaku-no-chuiten', title: "ナイル川クルーズの予約で後悔しないために：船、客室、契約条件の確認" },
+  },
+};
+
+/** A night on a Nile or Lake Nasser ship, or a dahabiya, in the page's language. */
+const SHIP_NIGHT = /cruise|crucero|クルーズ|dahabiya|dahabeya|ダハベイヤ|ダハビーヤ|ダハビヤ/i;
+
+/**
+ * The promises that apply to a tour (owner, 17 Dec 2026: promises on tour pages).
+ * Shopping stops: trips with a sightseeing guide. Change of ship: packages with a
+ * night on a ship. Group trips booked on Sawa show none: the booking is Sawa's.
+ */
+export function tourPromiseKeys(tour: {
+  bookedOnSawa: boolean;
+  guidedSightseeing: boolean;
+  overnights?: Array<string | null | undefined>;
+}): CommitmentKey[] {
+  if (tour.bookedOnSawa) return [];
+  return [
+    'price_promise',
+    ...(tour.guidedSightseeing ? (['shopping_stops'] as const) : []),
+    ...((tour.overnights ?? []).some((o) => o && SHIP_NIGHT.test(o)) ? (['cruise_vessel_substitution'] as const) : []),
+    'escalation_contact',
+  ];
 }

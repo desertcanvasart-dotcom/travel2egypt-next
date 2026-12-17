@@ -87,6 +87,7 @@ export async function ItineraryFormat({
   excluded,
   included,
   options,
+  afterIncluded,
   beforeMakeItYours,
   cta,
   yoursTitle,
@@ -102,6 +103,8 @@ export async function ItineraryFormat({
   options: string[];
   /** Practical info / departures / access note, between the days' sections and Make it yours. */
   beforeMakeItYours?: ReactNode;
+  /** What we promise, right after Included and extra. */
+  afterIncluded?: ReactNode;
   /** Customise + WhatsApp buttons (MidCta), rendered under Make it yours. */
   cta: ReactNode;
   /** Replaces the "Make it your own" heading (group trips booked on Sawa). */
@@ -264,6 +267,8 @@ export async function ItineraryFormat({
           return null;
         }}
       />
+
+      {afterIncluded}
 
       <ForYou locale={locale} heading={t('forYou')} fitFor={intro.fitFor ?? []} worthKnowing={intro.worthKnowing ?? []} />
 

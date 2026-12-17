@@ -131,6 +131,14 @@
 .pdp-stay p { margin: 0 0 10px; }
 .pdp-incl-extra h3 { font-family: var(--ui); font-weight: 500; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--navy-mute); margin: 0 0 8px; }
 .pdp-incl-extra .no a { color: inherit; text-underline-offset: 3px; }
+
+/* What we promise (tour pages, 17 Dec 2026): same order as in src/data/commitments. */
+.lvl-single .pdp-promises ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); font-family: var(--ui); font-size: 15px; line-height: 1.55; }
+.lvl-single .pdp-promises li { margin: 0; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.lvl-single .pdp-promises li p { margin: 0 0 6px; font: inherit; color: var(--navy); }
+.lvl-single .pdp-promises li a { font-size: 13.5px; color: var(--navy-mute); text-underline-offset: 3px; }
+.lvl-single .pdp-promises li a:hover { color: var(--gold-dark); }
+.lvl-single .pdp-promises small { display: block; margin-top: 10px; font-family: var(--ui); font-size: 12.5px; color: var(--navy-mute); }
 .lvl-single .body .pdp-foryou__h { font-family: var(--ui); font-weight: 500; font-size: 15px; margin: 16px 0 4px; }
 .pdp-foryou ul, .pdp-yours ul { margin: 0 0 8px; padding-left: 20px; }
 /* Monastery closure dates under a "Worth knowing" line (src/data/monastery-hours). */
