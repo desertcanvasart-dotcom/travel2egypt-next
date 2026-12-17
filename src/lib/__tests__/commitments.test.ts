@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { COMMITMENTS, commitmentsFor, type Commitment } from '../../data/commitments';
+import { CONCIERGE_SYSTEM_PROMPT } from '@/lib/conciergePrompt';
 import { COMMITMENTS_BLOCK } from '../../sanity/schemas/_archiveBlocks';
 // @ts-ignore plain .mjs without types
 import { numericGate } from '../../../scripts/content-lint/numeric-gate.mjs';
@@ -33,4 +34,9 @@ assert.deepEqual(offered.sort(), Object.keys(COMMITMENTS).sort());
 
 // The manager's contact details go to booked guests only (owner, 15 Dec): no phone number here.
 assert.doesNotMatch(JSON.stringify(COMMITMENTS), /\+?\d[\d ]{7,}/);
+// The AI concierge quotes the same promises (EN and ES, the languages it speaks).
+for (const [key, { text }] of Object.entries(COMMITMENTS))
+  for (const locale of ['en', 'es'] as const)
+    assert.ok(CONCIERGE_SYSTEM_PROMPT.includes(`"${text[locale]}"`), `concierge prompt: ${key} ${locale} differs`);
+
 console.log('commitments: ok');

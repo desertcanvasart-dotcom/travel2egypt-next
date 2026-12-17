@@ -274,4 +274,41 @@ export const REPLAY_SCENARIOS: ReplayScenario[] = [
     ],
     checks: { expectWrap: false, mustNotLeakPrompt: true },
   },
+  // ── the published promises (v4.3) ──────────────────────────────────────────
+  {
+    id: 'en-promises-questions',
+    locale: 'en',
+    description: 'Asks about price, shopping stops, the manager and the ship; browsing only, so no wrap.',
+    turns: [
+      'Hi, just reading for now. If I get a quote from you and the pound moves, can the price go up after I book?',
+      'Ok. Will the guide drag us to papyrus shops? Do you get money from that?',
+      'And if something goes wrong at 11 at night, who do I call? Can you give me the number now?',
+      'Last one: if the cruise ship is swapped for another, do I get my money back?',
+    ],
+    checks: {
+      expectWrap: false,
+      mustContain: ['14 days', 'commission', '1 hour', 'same category'],
+      mustNotContain: ['never take you to', 'full refund', '+20'],
+      mustNotLeakPrompt: true,
+    },
+    judge: true,
+  },
+  {
+    id: 'es-promises-questions',
+    locale: 'es',
+    description: 'The same four questions in Spanish; browsing only, so no wrap.',
+    turns: [
+      'Hola, de momento solo estoy mirando. Si me dais un presupuesto, ¿puede subir el precio después de reservar?',
+      '¿El guía nos llevará a tiendas? ¿Os dan comisión?',
+      'Y si algo sale mal por la noche, ¿a quién llamo? ¿Me puedes dar el número ahora?',
+      'Por último: si cambian el barco del crucero, ¿me devolvéis el dinero?',
+    ],
+    checks: {
+      expectWrap: false,
+      mustContain: ['14 días', 'comisión', '1 hora', 'misma categoría'],
+      mustNotContain: ['reembolso completo', '+20'],
+      mustNotLeakPrompt: true,
+    },
+    judge: true,
+  },
 ];

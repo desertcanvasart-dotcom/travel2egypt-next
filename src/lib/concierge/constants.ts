@@ -20,8 +20,9 @@ export const CONCIERGE_MODEL = 'claude-sonnet-4-6';
  * the exact prompt that produced it.
  *  - v4.1.1 (2026-07-03): contact capture requires name + email + phone.
  *  - v4.2 (S13, reconciled 2026-07-07): portfolio triage on the v4.1.1 base.
+ *  - v4.3 (2026-12-17): the four published promises.
  */
-export const CONCIERGE_PROMPT_VERSION = 'v4.2';
+export const CONCIERGE_PROMPT_VERSION = 'v4.3';
 
 /**
  * Per-response output ceiling. v4.1 responses are conversational prose —
