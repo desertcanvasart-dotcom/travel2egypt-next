@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { CONCIERGE_SYSTEM_PROMPT } from '@/lib/conciergePrompt';
 import { COMMITMENTS, COMMITMENT_GUIDE, commitmentsFor, tourPromiseKeys, type Commitment } from '../../data/commitments';
 import { COMMITMENTS_BLOCK } from '../../sanity/schemas/_archiveBlocks';
 // @ts-ignore plain .mjs without types
@@ -33,6 +34,11 @@ assert.deepEqual(offered.sort(), Object.keys(COMMITMENTS).sort());
 
 // The manager's contact details go to booked guests only (owner, 15 Dec): no phone number here.
 assert.doesNotMatch(JSON.stringify(COMMITMENTS), /\+?\d[\d ]{7,}/);
+// The AI concierge quotes the same promises (EN and ES, the languages it speaks).
+for (const [key, { text }] of Object.entries(COMMITMENTS))
+  for (const locale of ['en', 'es'] as const)
+    assert.ok(CONCIERGE_SYSTEM_PROMPT.includes(`"${text[locale]}"`), `concierge prompt: ${key} ${locale} differs`);
+
 // Tour pages: the promises that apply to each kind of trip.
 assert.deepEqual(tourPromiseKeys({ bookedOnSawa: false, guidedSightseeing: true }), ['price_promise', 'shopping_stops', 'escalation_contact']);
 assert.deepEqual(tourPromiseKeys({ bookedOnSawa: false, guidedSightseeing: false }), ['price_promise', 'escalation_contact']);
