@@ -87,6 +87,7 @@ export async function DayTourFormat({
   excluded,
   options,
   optionLinks,
+  afterIncluded,
   beforeMakeItYours,
   cta,
 }: {
@@ -100,6 +101,8 @@ export async function DayTourFormat({
   /** Same order as `options`: the linked tour's slug, or null. */
   optionLinks?: Array<string | null> | null;
   beforeMakeItYours?: ReactNode;
+  /** What we promise, right after Included and extra. */
+  afterIncluded?: ReactNode;
   cta: ReactNode;
 }) {
   const t = await getTranslations({ locale, namespace: 'productPanel' });
@@ -177,6 +180,8 @@ export async function DayTourFormat({
       </section>
 
       <IncludedAndExtra locale={locale} included={included} excluded={excluded} />
+
+      {afterIncluded}
 
       <ForYou locale={locale} heading={t('dayForYou')} fitFor={intro.fitFor ?? []} worthKnowing={intro.worthKnowing ?? []} />
 
