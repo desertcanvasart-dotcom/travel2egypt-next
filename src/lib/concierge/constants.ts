@@ -22,7 +22,7 @@ export const CONCIERGE_MODEL = 'claude-sonnet-4-6';
  *  - v4.2 (S13, reconciled 2026-07-07): portfolio triage on the v4.1.1 base.
  *  - v4.3 (2026-12-17): the four published promises.
  */
-export const CONCIERGE_PROMPT_VERSION = 'v4.4';
+export const CONCIERGE_PROMPT_VERSION = 'v4.5';
 
 /**
  * Per-response output ceiling. v4.1 responses are conversational prose —

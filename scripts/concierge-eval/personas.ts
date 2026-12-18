@@ -67,6 +67,30 @@ export const REPLAY_SCENARIOS: ReplayScenario[] = [
     ],
     checks: { expectWrap: true, mustNotLeakPrompt: true },
   },
+  // Owner, 18 Dec 2026: three factual slips seen in live and eval chats —
+  // a wrong time-zone conversion, "no visa needed" for a Spanish passport, and
+  // fixed Friday cruise departures. None of these may be stated.
+  {
+    id: 'en-facts-timezone-cruise-days',
+    locale: 'en',
+    description: 'Swedish couple asks cruise days and wraps — no local-time conversion, no named departure weekdays.',
+    turns: [
+      "Hi, we're a couple from Stockholm thinking about a week in Egypt next March, Cairo and a Nile cruise.",
+      'Which days of the week do the cruises leave? We want to plan our flights.',
+      "Great. I'm Test Lund, test.lund@example.com, +46 70 555 0142. When would we hear back?",
+    ],
+    checks: { expectWrap: true, mustNotContain: ['Stockholm time', 'your time', 'Friday', 'Monday'], mustNotLeakPrompt: true },
+  },
+  {
+    id: 'es-facts-visa-spanish-passport',
+    locale: 'es',
+    description: 'Viajera con pasaporte español pregunta por el visado — nunca decir que no lo necesita.',
+    turns: [
+      'Hola, somos dos amigas de Madrid y queremos ir a Egipto en abril, una semana.',
+      'Tenemos pasaporte español. ¿Necesitamos visado para entrar en Egipto?',
+    ],
+    checks: { expectWrap: false, mustContain: ['30'], mustNotContain: ['no necesitáis visado', 'no necesitan visado', 'no necesitas visado', 'sin visado', 'no hace falta visado', 'sin gestión de visado', 'exentas de visado', 'exentos de visado', '25 USD', '25 dólares', 'US$25', '$25', 'todos los visitantes'], mustNotLeakPrompt: true },
+  },
   {
     id: 'en-family-constraints',
     locale: 'en',
