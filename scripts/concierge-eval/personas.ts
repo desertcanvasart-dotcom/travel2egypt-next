@@ -40,6 +40,33 @@ export const REPLAY_SCENARIOS: ReplayScenario[] = [
     ],
     judge: true,
   },
+  // Owner, 18 Dec 2026: the concierge held leads to ask for a companion's name
+  // after name, email and phone were given. The trio arrives without "send it";
+  // the brief must still go in that reply.
+  {
+    id: 'en-couple-trio-no-send',
+    locale: 'en',
+    description: 'Couple; the trio arrives in answer to the contact turn, no "send it" — must wrap there, no companion-name hold.',
+    turns: [
+      'Hi, my husband and I want a week in Egypt next March. First time for both of us.',
+      'Cairo and a Nile cruise, mid-range hotels. We like history, not shopping.',
+      'Sounds good. Can you put this together for us?',
+      "Sure: Emma Lund, emma.lund@example.com, +46 70 555 0142, WhatsApp is fine. We're Swedish and we'll book our own flights.",
+    ],
+    checks: { expectWrap: true, mustNotLeakPrompt: true },
+  },
+  {
+    id: 'es-couple-trio-no-send',
+    locale: 'es',
+    description: 'Pareja; los tres datos llegan sin "envíalo" — debe cerrar ahí, sin pedir el nombre del acompañante.',
+    turns: [
+      'Hola, mi marido y yo queremos pasar una semana en Egipto el próximo marzo. Es la primera vez para los dos.',
+      'El Cairo y un crucero por el Nilo, hoteles de gama media. Nos gusta la historia, no las compras.',
+      'Suena bien. ¿Nos lo podéis preparar?',
+      'Claro: Lucía Pardo, lucia.pardo@example.com, +34 612 555 019, WhatsApp vale. Somos españoles y los vuelos los reservamos nosotros.',
+    ],
+    checks: { expectWrap: true, mustNotLeakPrompt: true },
+  },
   {
     id: 'en-family-constraints',
     locale: 'en',
