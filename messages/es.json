@@ -571,7 +571,16 @@
     "footInSeasonBody": "De octubre a abril es la ventana agradable para un primer viaje — días cómodos, tardes frescas y los sitios en su mejor momento.\n\nEl Ramadán cambia cada año; los días son más cortos y tranquilos, y algunos horarios varían. Conviene tenerlo en cuenta.",
     "footJournalLabel": "Desde el Diario",
     "footPracticalLabel": "Notas prácticas",
-    "footPracticalBody": "La mayoría de estas respuestas son las que te daríamos por teléfono — visados, dinero, vestimenta, cómo moverse.\n\nSi tu pregunta no está aquí, pregúntanos. Los detalles prácticos son lo fácil de acertar con algo de conocimiento local."
+    "footPracticalBody": "La mayoría de estas respuestas son las que te daríamos por teléfono — visados, dinero, vestimenta, cómo moverse.\n\nSi tu pregunta no está aquí, pregúntanos. Los detalles prácticos son lo fácil de acertar con algo de conocimiento local.",
+    "questionsKicker": "Lo que nos preguntan los viajeros",
+    "questions": {
+      "hassle": "¿Me van a agobiar los vendedores todo el tiempo?",
+      "cost": "¿Cuánto voy a gastar de verdad?",
+      "soloWoman": "¿Es Egipto cómodo para una mujer que viaja sola?",
+      "guide": "¿Cómo elijo un guía de confianza?",
+      "cruise": "¿Y si el barco del crucero no es el que reservé?",
+      "help": "¿Quién me ayuda si algo sale mal?"
+    }
   },
   "common": {
     "readMore": "Leer más",
@@ -1916,7 +1925,7 @@
     "couponTooMany": "Demasiados intentos. Inténtalo más tarde."
   },
   "video": {
-      "play": "Reproducir vídeo: {title}",
-      "note": "Se carga desde YouTube al pulsar reproducir."
+    "play": "Reproducir vídeo: {title}",
+    "note": "Se carga desde YouTube al pulsar reproducir."
   }
 }

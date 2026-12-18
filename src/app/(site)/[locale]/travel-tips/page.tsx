@@ -20,6 +20,7 @@ import { isChatEnabled } from '@/lib/concierge/chatEnabled';
 import { ArticleFootBand, type WeaveItem } from '@/components/ArticleConnective';
 import { FloatingConcierge } from '@/components/FloatingConcierge';
 import { buildStaticMetadata } from '@/lib/seo';
+import { TRAVEL_TIP_QUESTIONS } from '@/data/travelTipQuestions';
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -180,6 +181,29 @@ export default async function TravelTipsArchivePage({ params }: Props) {
           </div>
           <EditorialHeroStats stats={tipStats} />
         </header>
+
+        {/* Six common worries, each to the guide that answers it */}
+        <section aria-labelledby="tips-questions" className="border-b border-rule py-12 md:py-14">
+          <h2
+            id="tips-questions"
+            className="mb-6 font-sans text-xs font-medium uppercase tracking-[0.2em] text-gold-ink"
+          >
+            {t('questionsKicker')}
+          </h2>
+          <ul className="grid grid-cols-1 gap-x-12 sm:grid-cols-2">
+            {TRAVEL_TIP_QUESTIONS.map((q) => (
+              <li key={q.key} className="border-b border-rule">
+                <Link
+                  href={`/travel-tips/${q.slug[locale as Locale]}`}
+                  className="group flex items-baseline justify-between gap-4 py-4 font-serif text-xl leading-snug text-night transition-colors hover:text-faience"
+                >
+                  {t(`questions.${q.key}`)}
+                  <span aria-hidden className="text-gold-ink transition-transform duration-200 group-hover:translate-x-1">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         {/* Essay */}
         {hasEssay && (

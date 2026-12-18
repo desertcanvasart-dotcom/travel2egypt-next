@@ -571,7 +571,16 @@
     "footInSeasonBody": "October to April is the gentle window for a first trip — comfortable days, cool evenings, and the sites at their kindest.\n\nRamadan shifts each year; days run shorter and quieter, and some opening hours change. Worth planning around either way.",
     "footJournalLabel": "From the Journal",
     "footPracticalLabel": "Practical notes",
-    "footPracticalBody": "Most of these answers are the ones we'd give you on the phone — visas, money, dress, getting around.\n\nIf your question isn't here, ask us. The practical details are the easy part to get right with a little local knowledge."
+    "footPracticalBody": "Most of these answers are the ones we'd give you on the phone — visas, money, dress, getting around.\n\nIf your question isn't here, ask us. The practical details are the easy part to get right with a little local knowledge.",
+    "questionsKicker": "Questions travellers ask us",
+    "questions": {
+      "hassle": "Will I be constantly hassled?",
+      "cost": "How much will I really spend?",
+      "soloWoman": "Is Egypt comfortable for women travelling alone?",
+      "guide": "How do I choose a trustworthy guide?",
+      "cruise": "What if my cruise ship is not the one I booked?",
+      "help": "Who helps if something goes wrong?"
+    }
   },
   "common": {
     "readMore": "Read more",
@@ -1916,7 +1925,7 @@
     "couponTooMany": "Too many tries. Please try again later."
   },
   "video": {
-      "play": "Play video: {title}",
-      "note": "Plays from YouTube when you press play."
+    "play": "Play video: {title}",
+    "note": "Plays from YouTube when you press play."
   }
 }

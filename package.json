@@ -29,6 +29,7 @@
     "test:sales": "tsx src/lib/__tests__/sales.test.ts",
     "test:monastery-hours": "tsx src/lib/__tests__/monastery-hours.test.ts",
     "test:commitments": "tsx src/lib/__tests__/commitments.test.ts",
+    "test:travel-tip-questions": "tsx src/lib/__tests__/travel-tip-questions.test.ts",
     "test:standard-faq": "tsx src/lib/__tests__/standard-faq.test.ts",
     "test:content-lint": "node scripts/content-lint/__tests__/lint.test.mjs",
     "content-lint": "node scripts/content-lint/index.mjs",
