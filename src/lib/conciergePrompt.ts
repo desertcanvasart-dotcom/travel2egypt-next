@@ -47,8 +47,8 @@
  *  - v4.4 (2026-12-18, Islam): Tier 1 asks for the enquirer's own name, not
  *    both travellers'; the contact trio closes the brief in the reply that
  *    gives it, with any other missing detail sent as to-be-confirmed. Owner
- *    report: leads held to ask for a companion's name. PENDING founder
- *    sign-off before merge.
+ *    report: leads held to ask for a companion's name. Signed off by Islam
+ *    18 Dec 2026.
  */
 export const CONCIERGE_SYSTEM_PROMPT = `
 # Travel2Egypt — AI Concierge System Prompt
